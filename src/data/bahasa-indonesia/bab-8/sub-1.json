@@ -1,0 +1,533 @@
+{
+  "id": "bahasa-indonesia-b8-s1",
+  "mapelSlug": "bahasa-indonesia",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 8,
+  "babJudul": "Sehatlah Ragaku",
+  "subBabNo": 1,
+  "subBabJudul": "Membedakan Fakta dan Opini dalam Teks Kesehatan",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik membedakan informasi yang bersifat fakta dan opini pada teks informasi."
+  ],
+  "atp": [
+    "Mengidentifikasi ciri-ciri kalimat fakta dan kalimat opini tentang hidup sehat."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Lihat Sekitar untuk SD/MI Kelas IV (Edisi Revisi)",
+      "penulis": "Eva Y. Nukman dan Cicilia Erni Setyowati",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2023,
+      "halaman": "175–188",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Berapa gelas air putih yang kamu minum setiap hari?",
+    "Jika ada berita bahwa suatu minuman \"paling enak sedunia\", apakah itu fakta atau pendapat?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Fakta",
+      "arti": "Kenyataan yang benar terjadi dan bisa dibuktikan dengan data",
+      "contohKalimat": "Indonesia merdeka 17 Agustus 1945 adalah fakta."
+    },
+    {
+      "istilah": "Opini",
+      "arti": "Pendapat atau anggapan pribadi seseorang",
+      "contohKalimat": "Kalimat \"menurutku\" biasanya menandakan opini."
+    },
+    {
+      "istilah": "Dehidrasi",
+      "arti": "Kondisi tubuh kekurangan cairan",
+      "contohKalimat": "Kurang minum saat cuaca panas di Sidoarjo memicu dehidrasi."
+    },
+    {
+      "istilah": "Gizi Seimbang",
+      "arti": "Susunan asupan zat makanan yang beragam dan cukup bagi pertumbuhan tubuh",
+      "contohKalimat": "Sayur, buah, dan ikan bandeng kaya akan gizi seimbang."
+    },
+    {
+      "istilah": "Objektif",
+      "arti": "Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi",
+      "contohKalimat": "Kalimat fakta bersifat objektif."
+    }
+  ],
+  "pengertian": "Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain.",
+  "contoh": [
+    "Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.",
+    "Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak.",
+    "Opini: Menurutku, jus mangga adalah minuman yang paling segar di siang hari.",
+    "Opini: Sebaiknya semua siswa membawa botol minum berwarna biru."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Cara Cepat Mengenali Fakta dan Opini",
+      "paragraf": [
+        "Saat membaca artikel kesehatan tentang pentingnya minum air putih dan makan bergizi seimbang, kita harus pandai memilah antara fakta dan opini. Fakta memuat data akurat (angka, tanggal, tempat, hasil pengamatan) dan dapat dibuktikan kebenarannya oleh siapa saja.",
+        "Sebaliknya, opini berisi pendapat, anjuran, atau penilaian pribadi yang sering ditandai kata sifat relatif atau penanda pendapat seperti: menurutku, sebaiknya, mungkin, kira-kira, paling enak, atau sangat bagus."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Kalimat \"Sebanyak 6–8 gelas air putih membantu mencegah dehidrasi\" termasuk fakta atau opini?",
+        "jawaban": "Fakta, karena berdasarkan anjuran kesehatan yang jelas dan dapat dibuktikan."
+      }
+    }
+  ],
+  "tabel": {
+    "judul": "Perbedaan Fakta dan Opini",
+    "kolom": [
+      "Ciri",
+      "Fakta",
+      "Opini"
+    ],
+    "baris": [
+      [
+        "Sifat",
+        "Objektif (sama bagi semua orang)",
+        "Subjektif (tergantung orangnya)"
+      ],
+      [
+        "Pembuktian",
+        "Dapat dibuktikan kebenarannya",
+        "Belum tentu dapat dibuktikan"
+      ],
+      [
+        "Kata penanda",
+        "Angka pasti, tanggal, hasil ukur",
+        "Menurut saya, sebaiknya, mungkin, paling"
+      ],
+      [
+        "Contoh",
+        "Air mendidih pada suhu 100°C.",
+        "Mandi air hangat terasa paling nyaman."
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Fakta adalah hal yang benar-benar terjadi dan dapat dibuktikan kebenarannya.",
+    "Opini adalah pendapat, saran, atau penilaian pribadi seseorang.",
+    "Fakta bersifat objektif dan sering memuat angka, waktu, atau tempat yang pasti.",
+    "Opini bersifat subjektif dan memakai kata: menurutku, sebaiknya, mungkin, paling, kira-kira.",
+    "Tubuh anak membutuhkan sekitar 6–8 gelas air putih sehari agar tidak dehidrasi.",
+    "Kita harus selalu memeriksa fakta sebelum mempercayai informasi kesehatan."
+  ],
+  "tahukahKamu": "Sekitar 60–70% bagian tubuh manusia terdiri atas air, sehingga kekurangan air sedikit saja bisa membuat kita sulit berkonsentrasi belajar!",
+  "rangkuman": [
+    "Fakta berbasis kenyataan dan bukti; opini berbasis pendapat pribadi.",
+    "Keterampilan membedakan fakta dan opini melindungi kita dari berita bohong (hoaks)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+      "caption": "Ilustrasi pendukung materi Membedakan Fakta dan Opini dalam Teks Kesehatan pada Bhs. Indonesia Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Membedakan Fakta dan Opini dalam Teks Kesehatan tanpa teks",
+      "prompt": "Ilustrasi konsep Membedakan Fakta dan Opini dalam Teks Kesehatan dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 8, tentang Membedakan Fakta dan Opini dalam Teks Kesehatan. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-01",
+      "indikator": "Mengidentifikasi ciri-ciri kalimat fakta dan kalimat opini tentang hidup sehat.",
+      "soal": "Manakah pernyataan di bawah ini yang merupakan kalimat OPINI?",
+      "pilihan": {
+        "A": "Pemeriksaan kesehatan kelas 4 dilaksanakan hari Selasa.",
+        "B": "Demam berdarah ditularkan oleh nyamuk Aedes aegypti.",
+        "C": "Menurut Edo, pepes bandeng buatan ibu adalah lauk paling lezat.",
+        "D": "Suhu tubuh normal manusia berkisar 36,5°C–37,5°C."
+      },
+      "kunci": "C",
+      "pembahasan": "Kata \"Menurut Edo\" dan \"paling lezat\" menunjukkan penilaian pribadi (opini).",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-02",
+      "indikator": "Memahami kosakata inti pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Dalam materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", arti dari istilah \"Fakta\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi",
+        "B": "Kenyataan yang benar terjadi dan bisa dibuktikan dengan data",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Fakta\" berarti: Kenyataan yang benar terjadi dan bisa dibuktikan dengan data.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-03",
+      "indikator": "Memahami kosakata inti pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Dalam materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", arti dari istilah \"Opini\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pendapat atau anggapan pribadi seseorang",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Opini\" berarti: Pendapat atau anggapan pribadi seseorang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-04",
+      "indikator": "Memahami kosakata inti pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Dalam materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", arti dari istilah \"Dehidrasi\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pendapat atau anggapan pribadi seseorang",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kondisi tubuh kekurangan cairan",
+        "D": "Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Dehidrasi\" berarti: Kondisi tubuh kekurangan cairan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-05",
+      "indikator": "Memahami kosakata inti pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Dalam materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", arti dari istilah \"Gizi Seimbang\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi",
+        "B": "Susunan asupan zat makanan yang beragam dan cukup bagi pertumbuhan tubuh",
+        "C": "Kondisi tubuh kekurangan cairan",
+        "D": "Pendapat atau anggapan pribadi seseorang"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Gizi Seimbang\" berarti: Susunan asupan zat makanan yang beragam dan cukup bagi pertumbuhan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-06",
+      "indikator": "Memahami kosakata inti pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Dalam materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", arti dari istilah \"Objektif\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kenyataan yang benar terjadi dan bisa dibuktikan dengan data",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Kondisi tubuh kekurangan cairan",
+        "D": "Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Objektif\" berarti: Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-07",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kenyataan yang benar terjadi dan bisa dibuktikan dengan data\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Fakta",
+        "B": "Opini",
+        "C": "Catatan",
+        "D": "Objektif"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fakta\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-08",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pendapat atau anggapan pribadi seseorang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Ringkasan",
+        "C": "Objektif",
+        "D": "Opini"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Opini\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-09",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kondisi tubuh kekurangan cairan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Dehidrasi",
+        "C": "Objektif",
+        "D": "Opini"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dehidrasi\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-10",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Susunan asupan zat makanan yang beragam dan cukup bagi pertumbuhan tubuh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gizi Seimbang",
+        "B": "Objektif",
+        "C": "Fakta",
+        "D": "Dehidrasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gizi Seimbang\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-11",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Berdasarkan kenyataan tanpa dipengaruhi perasaan pribadi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Dehidrasi",
+        "C": "Opini",
+        "D": "Objektif"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Objektif\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-12",
+      "indikator": "Membaca informasi tabel pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Berdasarkan tabel \"Perbedaan Fakta dan Opini\", pasangan fakta yang tepat untuk \"Sifat\" adalah ....",
+      "pilihan": {
+        "A": "Dapat dibuktikan kebenarannya",
+        "B": "Objektif (sama bagi semua orang)",
+        "C": "Angka pasti, tanggal, hasil ukur",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Perbedaan Fakta dan Opini, Sifat memiliki fakta: Objektif (sama bagi semua orang).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-13",
+      "indikator": "Membaca informasi tabel pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Berdasarkan tabel \"Perbedaan Fakta dan Opini\", pasangan fakta yang tepat untuk \"Pembuktian\" adalah ....",
+      "pilihan": {
+        "A": "Dapat dibuktikan kebenarannya",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Air mendidih pada suhu 100°C."
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Perbedaan Fakta dan Opini, Pembuktian memiliki fakta: Dapat dibuktikan kebenarannya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-14",
+      "indikator": "Membaca informasi tabel pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Berdasarkan tabel \"Perbedaan Fakta dan Opini\", pasangan fakta yang tepat untuk \"Kata penanda\" adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Angka pasti, tanggal, hasil ukur",
+        "D": "Dapat dibuktikan kebenarannya"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Perbedaan Fakta dan Opini, Kata penanda memiliki fakta: Angka pasti, tanggal, hasil ukur.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-15",
+      "indikator": "Membaca informasi tabel pada Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Berdasarkan tabel \"Perbedaan Fakta dan Opini\", pasangan fakta yang tepat untuk \"Contoh\" adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Dapat dibuktikan kebenarannya",
+        "C": "Air mendidih pada suhu 100°C.",
+        "D": "Angka pasti, tanggal, hasil ukur"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Perbedaan Fakta dan Opini, Contoh memiliki fakta: Air mendidih pada suhu 100°C..",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-16",
+      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Fakta dan Opini",
+      "soal": "Pada materi Membedakan Fakta dan Opini dalam Teks Kesehatan, manakah ciri yang sesuai dengan opini \"Subjektif (tergantung orangnya)\"?",
+      "pilihan": {
+        "A": "Sifat",
+        "B": "Pembuktian",
+        "C": "Bentuk campuran lain",
+        "D": "Kata penanda"
+      },
+      "kunci": "A",
+      "pembahasan": "Contoh/keterangan \"Subjektif (tergantung orangnya)\" merupakan bagian dari Sifat.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-17",
+      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Fakta dan Opini",
+      "soal": "Pada materi Membedakan Fakta dan Opini dalam Teks Kesehatan, manakah ciri yang sesuai dengan opini \"Belum tentu dapat dibuktikan\"?",
+      "pilihan": {
+        "A": "Bentuk campuran lain",
+        "B": "Contoh",
+        "C": "Bukan bagian tabel",
+        "D": "Pembuktian"
+      },
+      "kunci": "D",
+      "pembahasan": "Contoh/keterangan \"Belum tentu dapat dibuktikan\" merupakan bagian dari Pembuktian.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-18",
+      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Fakta dan Opini",
+      "soal": "Pada materi Membedakan Fakta dan Opini dalam Teks Kesehatan, manakah ciri yang sesuai dengan opini \"Menurut saya, sebaiknya, mungkin, paling\"?",
+      "pilihan": {
+        "A": "Bentuk campuran lain",
+        "B": "Bukan bagian tabel",
+        "C": "Kata penanda",
+        "D": "Contoh"
+      },
+      "kunci": "C",
+      "pembahasan": "Contoh/keterangan \"Menurut saya, sebaiknya, mungkin, paling\" merupakan bagian dari Kata penanda.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-19",
+      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Fakta dan Opini",
+      "soal": "Pada materi Membedakan Fakta dan Opini dalam Teks Kesehatan, manakah ciri yang sesuai dengan opini \"Mandi air hangat terasa paling nyaman.\"?",
+      "pilihan": {
+        "A": "Sifat",
+        "B": "Bukan bagian tabel",
+        "C": "Pembuktian",
+        "D": "Contoh"
+      },
+      "kunci": "D",
+      "pembahasan": "Contoh/keterangan \"Mandi air hangat terasa paling nyaman.\" merupakan bagian dari Contoh.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-pg-20",
+      "indikator": "Menjelaskan pengertian Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Membedakan Fakta dan Opini dalam Teks Kesehatan\"?",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali pengertian dari \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi. 2. Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak. 3. Opini: Menurutku, jus mangga adalah minuman yang paling segar di siang hari.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Membedakan Fakta dan Opini dalam Teks Kesehatan\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Fakta adalah hal yang benar-benar terjadi dan dapat dibuktikan kebenarannya. 2. Opini adalah pendapat, saran, atau penilaian pribadi seseorang. 3. Fakta bersifat objektif dan sering memuat angka, waktu, atau tempat yang pasti.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Opini bersifat subjektif dan memakai kata: menurutku, sebaiknya, mungkin, paling, kira-kira. 5. Tubuh anak membutuhkan sekitar 6–8 gelas air putih sehari agar tidak dehidrasi. 6. Kita harus selalu memeriksa fakta sebelum mempercayai informasi kesehatan.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Fakta, (b) Opini, dan (c) Dehidrasi!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Fakta: Kenyataan yang benar terjadi dan bisa dibuktikan dengan data. (b) Opini: Pendapat atau anggapan pribadi seseorang. (c) Dehidrasi: Kondisi tubuh kekurangan cairan.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Tuliskan kembali rangkuman materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Fakta berbasis kenyataan dan bukti; opini berbasis pendapat pribadi. Keterampilan membedakan fakta dan opini melindungi kita dari berita bohong (hoaks).",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Gizi Seimbang\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Sayur, buah, dan ikan bandeng kaya akan gizi seimbang.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perbedaan Fakta dan Opini\"!",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Sifat: Objektif (sama bagi semua orang); Pembuktian: Dapat dibuktikan kebenarannya",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Berapa gelas air putih yang kamu minum setiap hari?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Membedakan Fakta dan Opini dalam Teks Kesehatan, misalnya: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" bersama teman di sekolah atau keluarga di rumah!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Membedakan Fakta dan Opini dalam Teks Kesehatan, misalnya: Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak. dan Opini: Menurutku, jus mangga adalah minuman yang paling segar di siang hari..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}

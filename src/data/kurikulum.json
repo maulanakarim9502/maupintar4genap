@@ -1,0 +1,1395 @@
+{
+  "judul": "Dunia Belajar Kotak — SD/MI Kelas IV Semester Genap",
+  "jenjang": "SD/MI Kelas IV (Fase B, usia 9–10 tahun)",
+  "semester": "Semester Genap (II)",
+  "kurikulum": "Kurikulum Merdeka",
+  "regulasiCP": "Keputusan Kepala BSKAP No. 032/H/KR/2024",
+  "konteksLokal": "Kecamatan Porong, Kabupaten Sidoarjo, Provinsi Jawa Timur",
+  "catatanModulLokal": "Seluruh bab, materi artikel, dan soal latihan mengacu pada Buku Siswa SIBI Kemendikbudristek, Tantri Basa Jawa Timur, CP/TP BSKAP 032/H/KR/2024 untuk wilayah Kabupaten Sidoarjo (Kec. Porong), serta sistematika modul pendamping siswa (gaya SIBER / Sigap Belajar).",
+  "agamaTersedia": [
+    "islam",
+    "kristen",
+    "katolik",
+    "hindu",
+    "buddha",
+    "konghucu"
+  ],
+  "mapel": [
+    {
+      "slug": "pai",
+      "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+      "namaPendek": "PAI & Budi Pekerti",
+      "ikon": "crescent",
+      "warnaBlok": "#2E7D32",
+      "warnaAksen": "#1B5E20",
+      "opsional": false,
+      "agama": "islam",
+      "deskripsi": "Q.S. At-Tin, hadis silaturahmi, iman kepada rasul, akhlak anak saleh, salat sunah & Jumat, dan hijrah membangun Madinah.",
+      "bukuUtama": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas IV",
+      "bab": [
+        {
+          "babNo": 6,
+          "babJudul": "Mari Mengaji dan Mengkaji Q.S. At-Tin dan Hadis tentang Silaturahmi",
+          "ikon": "book",
+          "deskripsi": "Membaca, menghafal, memahami pesan pokok Q.S. At-Tin, hukum nun sukun/tanwin, dan hadis silaturahmi.",
+          "halaman": "97–116",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+              "halaman": "97–108",
+              "cp": "Peserta didik mampu membaca, menghafal, dan memahami pesan pokok surah-surah pendek Al-Qur’an dengan tartil.",
+              "atp": "Menjelaskan identitas, hukum bacaan dasar, dan pesan pokok Q.S. At-Tin (8 ayat).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-6/sub-1.json"
+            },
+            {
+              "id": "pai-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+              "halaman": "109–116",
+              "cp": "Peserta didik memahami hadis tentang kewajiban menyambung silaturahmi dan menerapkannya.",
+              "atp": "Menyebutkan arti, hikmah, dan cara nyata menyambung silaturahmi dalam kehidupan sehari-hari.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-6/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Beriman kepada Rasul-Rasul Allah",
+          "ikon": "star",
+          "deskripsi": "Makna iman kepada rasul, 4 sifat wajib & mustahil rasul, serta meneladani kejujuran dan amanah.",
+          "halaman": "117–134",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Makna Iman kepada Rasul dan Tugasnya",
+              "halaman": "117–125",
+              "cp": "Peserta didik memahami sifat-sifat bagi rasul dan makna beriman kepada rasul-rasul Allah.",
+              "atp": "Menjelaskan pengertian iman kepada rasul, perbedaan nabi dan rasul, serta tugas utama rasul.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-7/sub-1.json"
+            },
+            {
+              "id": "pai-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+              "halaman": "126–134",
+              "cp": "Peserta didik mengenal sifat wajib dan mustahil rasul serta meneladaninya dalam kehidupan sehari-hari.",
+              "atp": "Membedakan 4 sifat wajib dan 4 sifat mustahil rasul serta memberikan contoh penerapannya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Aku Anak Saleh",
+          "ikon": "heart",
+          "deskripsi": "Membiasakan salam, sikap senang menolong sesama, serta mengenal dan menjauhi ciri-ciri orang munafik.",
+          "halaman": "135–152",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Salam dan Senang Menolong Sesama",
+              "halaman": "135–143",
+              "cp": "Peserta didik memahami arti salam dan perilaku senang menolong sebagai cerminan akhlak mulia.",
+              "atp": "Mempraktikkan adab mengucapkan salam dan contoh sikap tolong-menolong dalam kebaikan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-8/sub-1.json"
+            },
+            {
+              "id": "pai-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Mengenal dan Menjauhi Ciri-Ciri Munafik",
+              "halaman": "144–152",
+              "cp": "Peserta didik memahami ciri-ciri orang munafik dan berkomitmen menghindarinya.",
+              "atp": "Menyebutkan 3 ciri orang munafik berdasarkan hadis Nabi dan cara menjauhinya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-8/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "babJudul": "Mengenal Salat Jumat, Duha, dan Tahajud",
+          "ikon": "clock",
+          "deskripsi": "Ketentuan, syarat, rukun, dan hikmah Salat Jumat serta salat sunah Duha dan Tahajud.",
+          "halaman": "153–172",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-b9-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Ketentuan dan Tata Cara Salat Jumat",
+              "halaman": "153–162",
+              "cp": "Peserta didik memahami ketentuan salat Jumat dan mempraktikkan adabnya.",
+              "atp": "Menjelaskan hukum, syarat wajib, rukun khotbah, dan adab Salat Jumat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-9/sub-1.json"
+            },
+            {
+              "id": "pai-b9-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Mengenal Salat Sunah Duha dan Tahajud",
+              "halaman": "163–172",
+              "cp": "Peserta didik memahami ketentuan dan keutamaan salat sunah Duha serta Tahajud.",
+              "atp": "Membedakan waktu, jumlah rakaat, dan keutamaan Salat Duha dan Salat Tahajud.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-9/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "babJudul": "Kisah Nabi Muhammad saw. Membangun Kota Madinah",
+          "ikon": "compass",
+          "deskripsi": "Langkah strategis Nabi Muhammad saw. membangun Masjid Nabawi, mempersaudarakan Muhajirin-Ansar, dan Piagam Madinah.",
+          "halaman": "173–190",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-b10-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+              "halaman": "173–181",
+              "cp": "Peserta didik memahami kisah Nabi Muhammad saw. membangun Kota Madinah dengan semangat persaudaraan.",
+              "atp": "Menjelaskan peran Masjid Nabawi dan makna persaudaraan kaum Muhajirin serta Ansar.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-10/sub-1.json"
+            },
+            {
+              "id": "pai-b10-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Kerukunan dan Piagam Madinah",
+              "halaman": "182–190",
+              "cp": "Peserta didik meneladani sikap toleransi dan musyawarah dari peristiwa Piagam Madinah.",
+              "atp": "Menjelaskan pengertian, isi pokok, dan teladan toleransi dalam Piagam Madinah.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pai/bab-10/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaPendek": "Pend. Pancasila",
+      "ikon": "shield",
+      "warnaBlok": "#B91C1C",
+      "warnaAksen": "#991B1B",
+      "opsional": false,
+      "deskripsi": "Kerja sama di lingkunganku (kebinekaan, gotong royong, bahasa persatuan) serta Pancasila dalam diriku (makna sila, sejarah perumusan, & teladan tokoh).",
+      "bukuUtama": "Pendidikan Pancasila untuk SD/MI Kelas IV",
+      "bab": [
+        {
+          "babNo": 3,
+          "babJudul": "Kerja Sama di Lingkunganku",
+          "ikon": "users",
+          "deskripsi": "Mengenal keberagaman sosial budaya Nusantara, mempraktikkan gotong royong, serta menjaga persatuan dengan Bahasa Indonesia.",
+          "halaman": "63–96",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pancasila-b3-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+              "halaman": "65–78",
+              "cp": "Peserta didik membedakan dan menghargai identitas diri, keluarga, dan teman-temannya sesuai budaya, suku bangsa, dan bahasa serta menampilkan sikap kerja sama.",
+              "atp": "Mengidentifikasi keberagaman sosial budaya di Sidoarjo/Nusantara dan mempraktikkan gotong royong di rumah, sekolah, dan masyarakat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pancasila/bab-3/sub-1.json"
+            },
+            {
+              "id": "pancasila-b3-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+              "halaman": "79–96",
+              "cp": "Peserta didik mengidentifikasi makna keutuhan NKRI serta peran Bahasa Indonesia dan sikap kompak sebagai pemersatu bangsa.",
+              "atp": "Menjelaskan peran Sumpah Pemuda, Bahasa Indonesia sebagai bahasa persatuan, dan identitas pemersatu NKRI.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pancasila/bab-3/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "babJudul": "Pancasila dalam Diriku",
+          "ikon": "flag",
+          "deskripsi": "Memahami makna dan pengamalan sila-sila Pancasila serta sejarah perumusan dan keteladanan para tokoh perumus Pancasila.",
+          "halaman": "97–136",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pancasila-b4-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Makna dan Pengamalan Sila-Sila Pancasila",
+              "halaman": "99–117",
+              "cp": "Peserta didik memahami dan menjelaskan makna sila-sila Pancasila serta menceritakan contoh penerapannya dalam kehidupan sehari-hari.",
+              "atp": "Menghubungkan 5 simbol perisai Garuda Pancasila dengan bunyi, makna, dan pengamalan sila ke-1 hingga ke-5.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pancasila/bab-4/sub-1.json"
+            },
+            {
+              "id": "pancasila-b4-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+              "halaman": "118–136",
+              "cp": "Peserta didik mengenal sejarah perumusan Pancasila serta meneladani karakter mulia para tokoh perumus Pancasila.",
+              "atp": "Menyebutkan peran BPUPKI, Panitia Sembilan, 1 Juni 1945, 18 Agustus 1945, dan meneladani sikap luhur para tokoh perumus Pancasila.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pancasila/bab-4/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bahasa-indonesia",
+      "nama": "Bahasa Indonesia",
+      "namaPendek": "Bhs. Indonesia",
+      "ikon": "feather",
+      "warnaBlok": "#0284C7",
+      "warnaAksen": "#0369A1",
+      "opsional": false,
+      "deskripsi": "Fabel & nilai uang, teks prosedur, kalimat efektif & puisi, rima & konjungsi, teks informasi & paragraf.",
+      "bukuUtama": "Bahasa Indonesia: Lihat Sekitar untuk SD/MI Kelas IV (Edisi Revisi)",
+      "bab": [
+        {
+          "babNo": 5,
+          "babJudul": "Bertukar atau Membayar",
+          "ikon": "wallet",
+          "deskripsi": "Memahami cerita fabel, infografik sejarah uang, penulisan nilai uang, dan teks prosedur menabung.",
+          "halaman": "101–126",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-indonesia-b5-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Cerita Fabel, Barter, dan Penulisan Nilai Uang",
+              "halaman": "101–113",
+              "cp": "Peserta didik memahami pesan dan informasi dari teks narasi fabel serta kaidah penulisan nilai mata uang.",
+              "atp": "Menjelaskan isi fabel, konsep barter, dan menuliskan nilai uang rupiah sesuai EYD V.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-5/sub-1.json"
+            },
+            {
+              "id": "bahasa-indonesia-b5-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Teks Prosedur dan Bijak Menabung",
+              "halaman": "114–126",
+              "cp": "Peserta didik memahami dan menulis teks prosedur sederhana dengan bahasa yang runtut.",
+              "atp": "Mengidentifikasi ciri, struktur, dan kata kerja perintah pada teks prosedur menabung.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-5/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "babJudul": "Satu Titik",
+          "ikon": "compass",
+          "deskripsi": "Membaca teks narasi perjalanan, menyusun kalimat efektif, majas metafora, dan menulis puisi alam.",
+          "halaman": "127–150",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-indonesia-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Kalimat Efektif dan Majas Metafora",
+              "halaman": "127–138",
+              "cp": "Peserta didik memahami penggunaan kalimat efektif dan ungkapan majas dalam teks bacaan.",
+              "atp": "Memperbaiki kalimat tidak efektif menjadi efektif serta mengenali majas metafora.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-6/sub-1.json"
+            },
+            {
+              "id": "bahasa-indonesia-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Laporan Perjalanan dan Menulis Puisi Alam",
+              "halaman": "139–150",
+              "cp": "Peserta didik menulis teks laporan perjalanan singkat dan puisi sederhana tentang keindahan alam.",
+              "atp": "Menentukan unsur ADiKSiMBa pada laporan perjalanan serta bait, larik, dan pilihan kata puisi.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-6/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Asal-Usul",
+          "ikon": "book",
+          "deskripsi": "Memahami rima lagu/puisi, konjungsi antarkalimat, dan menulis cerita asal-usul keluarga/daerah.",
+          "halaman": "151–174",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-indonesia-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Rima dalam Lagu dan Syair",
+              "halaman": "151–162",
+              "cp": "Peserta didik mengidentifikasi bunyi akhir (rima) dalam lagu, pantun, dan puisi.",
+              "atp": "Menentukan pola rima a-a-a-a dan a-b-a-b pada teks syair, pantun, atau lagu anak.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-7/sub-1.json"
+            },
+            {
+              "id": "bahasa-indonesia-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Konjungsi Antarkalimat dan Cerita Asal-Usul",
+              "halaman": "163–174",
+              "cp": "Peserta didik menggunakan konjungsi antarkalimat dengan tepat dalam paragraf narasi.",
+              "atp": "Memilih konjungsi antarkalimat yang tepat dan menyertakan tanda koma sesudahnya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Sehatlah Ragaku",
+          "ikon": "heart",
+          "deskripsi": "Teks informasi kesehatan, membedakan fakta dan opini, serta paragraf deduktif, induktif, dan campuran.",
+          "halaman": "175–202",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-indonesia-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Membedakan Fakta dan Opini dalam Teks Kesehatan",
+              "halaman": "175–188",
+              "cp": "Peserta didik membedakan informasi yang bersifat fakta dan opini pada teks informasi.",
+              "atp": "Mengidentifikasi ciri-ciri kalimat fakta dan kalimat opini tentang hidup sehat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-8/sub-1.json"
+            },
+            {
+              "id": "bahasa-indonesia-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Paragraf Deduktif, Induktif, dan Campuran",
+              "halaman": "189–202",
+              "cp": "Peserta didik menentukan ide pokok dan jenis paragraf berdasarkan letak kalimat utamanya.",
+              "atp": "Membedakan paragraf deduktif, induktif, dan campuran dalam teks bacaan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-indonesia/bab-8/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "matematika",
+      "nama": "Matematika",
+      "namaPendek": "Matematika",
+      "ikon": "calculator",
+      "warnaBlok": "#D97706",
+      "warnaAksen": "#B45309",
+      "opsional": false,
+      "deskripsi": "Pengukuran luas dan volume (baku & tidak baku), ciri segitiga, segi empat, dan segi banyak, komposisi bangun, piktogram, dan diagram batang.",
+      "bukuUtama": "Matematika untuk SD/MI Kelas IV",
+      "bab": [
+        {
+          "babNo": 4,
+          "babJudul": "Pengukuran Luas dan Volume",
+          "ikon": "grid",
+          "deskripsi": "Mengukur dan mengestimasi luas dengan persegi satuan dan cm²/m², serta volume dengan satuan tidak baku dan liter/mL.",
+          "halaman": "105–138",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-b4-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+              "halaman": "105–121",
+              "cp": "Peserta didik dapat mengukur dan mengestimasi luas menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
+              "atp": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-4/sub-1.json"
+            },
+            {
+              "id": "matematika-b4-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+              "halaman": "122–138",
+              "cp": "Peserta didik dapat mengukur dan mengestimasi volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
+              "atp": "Menghitung volume dengan kubus satuan serta mengubah satuan baku liter (L) dan mililiter (mL).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-4/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "babJudul": "Bangun Datar",
+          "ikon": "shapes",
+          "deskripsi": "Ciri-ciri segitiga dan segi empat, serta komposisi (penggabungan) dan dekomposisi (penguraian) bangun datar.",
+          "halaman": "139–178",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-b5-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Ciri-Ciri Segitiga, Segi Empat, dan Segi Banyak",
+              "halaman": "139–160",
+              "cp": "Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak).",
+              "atp": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan berdasarkan panjang sisi dan besar sudutnya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-5/sub-1.json"
+            },
+            {
+              "id": "matematika-b5-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Komposisi dan Dekomposisi Bangun Datar",
+              "halaman": "161–178",
+              "cp": "Peserta didik dapat menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara.",
+              "atp": "Menggabungkan bangun datar sederhana menjadi bangun baru dan menguraikan bangun gabungan (tangram).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-5/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "babJudul": "Piktogram dan Diagram Batang",
+          "ikon": "chart",
+          "deskripsi": "Mengumpulkan data, membaca dan membuat piktogram (diagram gambar) serta diagram batang tegak/mendatar.",
+          "halaman": "179–206",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Membaca dan Membuat Piktogram (Diagram Gambar)",
+              "halaman": "179–191",
+              "cp": "Peserta didik dapat mengurutkan, membandingkan, menyajikan, dan menganalisis data dalam bentuk piktogram.",
+              "atp": "Menghitung nilai data pada piktogram ketika 1 simbol mewakili lebih dari 1 satuan (skala).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-6/sub-1.json"
+            },
+            {
+              "id": "matematika-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Membaca dan Menyajikan Diagram Batang",
+              "halaman": "192–206",
+              "cp": "Peserta didik dapat menyajikan dan menganalisis data dalam bentuk diagram batang skala satu satuan maupun banyak satuan.",
+              "atp": "Membaca nilai tertinggi, terendah, selisih, dan jumlah total pada diagram batang tegak dan mendatar.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-6/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ipas",
+      "nama": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+      "namaPendek": "IPAS",
+      "ikon": "globe",
+      "warnaBlok": "#0D9488",
+      "warnaAksen": "#0F766E",
+      "opsional": false,
+      "deskripsi": "Ini khas daerahku (sejarah & SDA Sidoarjo), peranku di sekolah & masyarakat (norma & aturan), keragaman budaya & kearifan lokal, serta pahlawan lingkungan & bijak berekonomi.",
+      "bukuUtama": "Ilmu Pengetahuan Alam dan Sosial untuk SD/MI Kelas IV (Edisi Revisi)",
+      "bab": [
+        {
+          "babNo": 5,
+          "babJudul": "Ini Khas Daerahku!",
+          "ikon": "landmark",
+          "deskripsi": "Mengenal keanekaragaman hayati khas daerah, sejarah peninggalan Nusantara & Sidoarjo (Candi Pari), serta potensi SDA dan mata pencaharian.",
+          "halaman": "115–146",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "ipas-b5-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Keanekaragaman Hayati dan Sejarah Khas Daerahku",
+              "halaman": "115–130",
+              "cp": "Peserta didik mengenal sejarah, peninggalan bersejarah, dan keanekaragaman hayati khas daerah tempat tinggalnya.",
+              "atp": "Menyebutkan flora/fauna khas daerah serta peninggalan sejarah Nusantara dan lokal Sidoarjo seperti Candi Pari di Porong.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-5/sub-1.json"
+            },
+            {
+              "id": "ipas-b5-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+              "halaman": "131–146",
+              "cp": "Peserta didik mengaitkan kondisi geografis dengan kekayaan sumber daya alam serta mata pencaharian masyarakat daerahnya.",
+              "atp": "Membedakan SDA dapat diperbarui/tidak dapat diperbarui dan menjelaskan mata pencaharian khas Sidoarjo serta bentang alam.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-5/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "babJudul": "Peranku di Lingkungan Sekolah dan Masyarakat",
+          "ikon": "scale",
+          "deskripsi": "Memahami peran, tugas, dan interaksi sosial positif di sekolah & masyarakat serta norma, adat istiadat, dan peraturan.",
+          "halaman": "147–178",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "ipas-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+              "halaman": "147–162",
+              "cp": "Peserta didik memahami peran dan tugas individu dalam interaksi sosial di lingkungan sekolah dan masyarakat.",
+              "atp": "Menjelaskan peran siswa, guru, warga masyarakat serta dampak interaksi sosial positif terhadap ketertiban bersama.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-6/sub-1.json"
+            },
+            {
+              "id": "ipas-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+              "halaman": "163–178",
+              "cp": "Peserta didik mengenal norma, adat istiadat, serta peraturan tertulis dan tidak tertulis yang berlaku di lingkungan tempat tinggalnya.",
+              "atp": "Membedakan 4 macam norma beserta sanksinya serta memberikan contoh peraturan tertulis dan tidak tertulis.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-6/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Keragaman Budaya dan Kearifan Lokal",
+          "ikon": "sparkles",
+          "deskripsi": "Kearifan lokal di masyarakat Jawa Timur/Nusantara, faktor penyebab keragaman budaya, dan cara melestarikannya.",
+          "halaman": "179–206",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "ipas-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Kearifan Lokal di Jawa Timur dan Nusantara",
+              "halaman": "179–192",
+              "cp": "Peserta didik mengidentifikasi kearifan lokal yang berkembang di masyarakat sekitar dan manfaatnya.",
+              "atp": "Menjelaskan pengertian, fungsi, dan contoh kearifan lokal di Sidoarjo/Jawa Timur serta Nusantara.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-7/sub-1.json"
+            },
+            {
+              "id": "ipas-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+              "halaman": "193–206",
+              "cp": "Peserta didik memahami faktor penyebab keberagaman budaya serta cara melestarikannya.",
+              "atp": "Menyebutkan faktor penyebab keragaman budaya, warisan budaya UNESCO, dan langkah nyata pelestarian seperti Batik Jetis Sidoarjo.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Menjadi Pahlawan Lingkungan",
+          "ikon": "shopping",
+          "deskripsi": "Memahami ancaman pemanasan global & jejak karbon, melakukan aksi penyelamatan lingkungan (mangrove & 3R), serta bijak berekonomi memenuhi kebutuhan.",
+          "halaman": "207–238",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "ipas-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+              "halaman": "207–222",
+              "cp": "Peserta didik mengidentifikasi masalah lingkungan akibat ulah manusia serta dampak pemanasan global bagi makhluk hidup.",
+              "atp": "Menjelaskan penyebab pemanasan global, arti jejak karbon, peran tumbuhan menyerap CO₂, dan bahaya pencemaran sungai.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-8/sub-1.json"
+            },
+            {
+              "id": "ipas-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+              "halaman": "223–238",
+              "cp": "Peserta didik merancang aksi pelestarian lingkungan (3R, hemat energi) serta membedakan kebutuhan–keinginan dan mengenal kegiatan ekonomi secara bijak.",
+              "atp": "Menerapkan aksi 3R, skala prioritas kebutuhan (primer, sekunder, tersier), dan kegiatan ekonomi (produksi, distribusi, konsumsi) yang ramah lingkungan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "ipas/bab-8/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pjok",
+      "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan (PJOK)",
+      "namaPendek": "PJOK",
+      "ikon": "activity",
+      "warnaBlok": "#EA580C",
+      "warnaAksen": "#C2410C",
+      "opsional": false,
+      "deskripsi": "Aktivitas gerak berirama, olahraga air & gaya dada, kebugaran jasmani, serta kebersihan & pencegahan penyakit.",
+      "bukuUtama": "Pendidikan Jasmani, Olahraga, dan Kesehatan untuk SD/MI Kelas IV",
+      "bab": [
+        {
+          "babNo": 5,
+          "babJudul": "Aktivitas Gerak Berirama",
+          "ikon": "music",
+          "deskripsi": "Variasi pola gerak langkah kaki dan ayunan lengan mengikuti ketukan/irama musik.",
+          "halaman": "121–146",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-b5-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Variasi Gerak Langkah Kaki Berirama",
+              "halaman": "121–133",
+              "cp": "Peserta didik menunjukkan kemampuan mempraktikkan variasi dan kombinasi pola gerak dasar langkah kaki berirama.",
+              "atp": "Menyebutkan jenis langkah dasar (biasa, rapat, keseimbangan, samping) sesuai hitungan 1–8.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-5/sub-1.json"
+            },
+            {
+              "id": "pjok-b5-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Kombinasi Ayunan Lengan dan Langkah Kaki",
+              "halaman": "134–146",
+              "cp": "Peserta didik mengombinasikan ayunan lengan dengan langkah kaki secara serasi.",
+              "atp": "Menjelaskan teknik ayunan satu lengan, dua lengan, dan kombinasi langkah kaki.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-5/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "babJudul": "Aktivitas Permainan dan Olahraga di Air",
+          "ikon": "waves",
+          "deskripsi": "Pengenalan air, keselamatan di kolam renang, gerak meluncur, dan dasar renang gaya dada.",
+          "halaman": "147–172",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Keselamatan di Air dan Pengenalan Dasar Renang",
+              "halaman": "147–158",
+              "cp": "Peserta didik memahami dan mempraktikkan aturan keselamatan di kolam renang serta pengenalan air.",
+              "atp": "Menyebutkan aturan keselamatan di air, cara mengambil napas, dan teknik mengapung/meluncur.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-6/sub-1.json"
+            },
+            {
+              "id": "pjok-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+              "halaman": "159–172",
+              "cp": "Peserta didik mengenal teknik dasar posisi badan, gerakan kaki, lengan, dan pernapasan renang gaya dada.",
+              "atp": "Menjelaskan urutan gerak kaki, tangan, dan napas pada renang gaya dada.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-6/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Aktivitas Kebugaran Jasmani",
+          "ikon": "dumbbell",
+          "deskripsi": "Latihan kekuatan otot, daya tahan tubuh, kelenturan, dan kelincahan bagi siswa kelas 4.",
+          "halaman": "173–194",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Latihan Kekuatan dan Daya Tahan Otot",
+              "halaman": "173–183",
+              "cp": "Peserta didik memahami dan mempraktikkan latihan kebugaran jasmani untuk kesehatan (kekuatan & daya tahan).",
+              "atp": "Menyebutkan contoh latihan kekuatan otot lengan, perut, punggung, dan tungkai kaki.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-7/sub-1.json"
+            },
+            {
+              "id": "pjok-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Latihan Kelenturan dan Kelincahan",
+              "halaman": "184–194",
+              "cp": "Peserta didik mempraktikkan latihan kelenturan sendi dan kelincahan mengubah arah gerak.",
+              "atp": "Menyebutkan contoh latihan kelenturan (mencium lutut) dan kelincahan (lari zig-zag, shuttle run).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Kebersihan dan Kesehatan Alat Reproduksi serta Pencegahan Penyakit",
+          "ikon": "shield",
+          "deskripsi": "Menjaga kebersihan diri dan alat reproduksi serta mengenal pencegahan penyakit menular dan tidak menular.",
+          "halaman": "195–218",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Menjaga Kebersihan Diri dan Kesehatan Alat Reproduksi",
+              "halaman": "195–206",
+              "cp": "Peserta didik memahami konsep pemeliharaan kebersihan dan kesehatan diri serta alat reproduksi secara santun dan sesuai usia.",
+              "atp": "Menyebutkan cara menjaga kebersihan diri, pakaian dalam, dan privasi tubuh yang sehat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-8/sub-1.json"
+            },
+            {
+              "id": "pjok-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Pencegahan Penyakit Menular dan Tidak Menular",
+              "halaman": "207–218",
+              "cp": "Peserta didik mengenali contoh penyakit menular dan tidak menular serta perilaku hidup bersih dan sehat (PHBS).",
+              "atp": "Menjelaskan gerakan 3M Plus untuk mencegah DBD serta contoh PHBS di sekolah dan rumah.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "pjok/bab-8/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seni-rupa",
+      "nama": "Seni dan Budaya (Seni Rupa)",
+      "namaPendek": "Seni Rupa",
+      "ikon": "palette",
+      "warnaBlok": "#9333EA",
+      "warnaAksen": "#7E22CE",
+      "opsional": false,
+      "deskripsi": "SIBI Unit 7–12: Komik sederhana, celengan daur ulang, layang-layang hias, wayang bayangan (shadow puppet), menghias jadwal pelajaran, dan kelas apresiasi seniman setempat.",
+      "bukuUtama": "Buku Panduan Guru Seni Rupa untuk SD Kelas IV",
+      "bab": [
+        {
+          "babNo": 7,
+          "babJudul": "Unit 7: Komik Sederhana tentang Sahabat dan Keluarga",
+          "ikon": "book",
+          "deskripsi": "Mengenal unsur komik (panel, tokoh, balon kata) dan merancang komik strip 4–6 panel.",
+          "halaman": "75–92",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Mengenal Unsur-Unsur Komik Sederhana",
+              "halaman": "75–83",
+              "cp": "Peserta didik memahami unsur rupa dan narasi visual pada karya komik sederhana.",
+              "atp": "Menyebutkan pengertian dan bagian utama komik (panel, parit, balon kata, efek suara, tokoh).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-7/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Langkah Membuat Komik Strip Bertema Lokal",
+              "halaman": "84–92",
+              "cp": "Peserta didik menciptakan karya komik sederhana tentang kehidupan sahabat dan keluarga.",
+              "atp": "Mengurutkan tahapan membuat komik: ide, naskah, sketsa pensil, penebalan garis, dan pewarnaan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Unit 8: Menabung pada Celengan Indah Buatan Sendiri",
+          "ikon": "recycle",
+          "deskripsi": "Kriya 3 dimensi dari bahan daur ulang, prinsip 3R, serta desain celengan kreatif.",
+          "halaman": "93–108",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+              "halaman": "93–100",
+              "cp": "Peserta didik mengenal karya seni rupa tiga dimensi fungsional dari bahan bekas.",
+              "atp": "Menjelaskan ciri karya 3 dimensi, prinsip 3R, dan contoh bahan bekas aman untuk celengan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-8/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Merancang dan Menghias Celengan dengan Aman",
+              "halaman": "101–108",
+              "cp": "Peserta didik merancang dan menghias celengan dengan memperhatikan fungsi, estetika, dan keselamatan kerja.",
+              "atp": "Menyebutkan alat, langkah pembuatan, dan aturan keselamatan saat memotong bahan celengan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-8/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "babJudul": "Unit 9: Membuat dan Menghias Layang-Layang",
+          "ikon": "wind",
+          "deskripsi": "Prinsip keseimbangan simetris, desain motif layang-layang, dan cara bermain aman.",
+          "halaman": "109–124",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b9-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+              "halaman": "109–116",
+              "cp": "Peserta didik memahami prinsip keseimbangan simetris dan fungsi bagian-bagian layang-layang.",
+              "atp": "Menyebutkan bagian layang-layang (rangka, sayap, tali goci, ekor) serta bahan ringan yang tepat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-9/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b9-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Menghias Motif dan Bermain Layang-Layang dengan Aman",
+              "halaman": "117–124",
+              "cp": "Peserta didik menghias layang-layang secara kreatif dan memahami keselamatan bermain.",
+              "atp": "Merancang motif hias kontras dan menyebutkan aturan aman saat menerbangkan layang-layang.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-9/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "babJudul": "Unit 10: Membuat Shadow Puppet (Wayang) yang Menakjubkan",
+          "ikon": "theater",
+          "deskripsi": "Mengenal seni wayang bayangan, membuat tokoh wayang dari karton, dan pementasan sederhana.",
+          "halaman": "125–142",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b10-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Mengenal Wayang dan Prinsip Bayangan Cahaya",
+              "halaman": "125–133",
+              "cp": "Peserta didik mengenal seni wayang Nusantara dan konsep bayangan dari sumber cahaya.",
+              "atp": "Menyebutkan unsur pementasan wayang (dalang, kelir, blencong, wayang) dan sifat bayangan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-10/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b10-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Membuat dan Memainkan Shadow Puppet Sederhana",
+              "halaman": "134–142",
+              "cp": "Peserta didik membuat tokoh shadow puppet dari karton dan mementaskan cerita pendek berkelompok.",
+              "atp": "Menyebutkan bahan, langkah membuat wayang karton bersendi, dan kerja sama pementasan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-10/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 11,
+          "babJudul": "Unit 11: Menghias Jadwal Pelajaran",
+          "ikon": "calendar",
+          "deskripsi": "Mengenal seni rupa terapan tipografi sederhana, tata letak tabel jadwal, dan menghias jadwal pelajaran komunikatif.",
+          "halaman": "143–158",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b11-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+              "halaman": "143–150",
+              "cp": "Peserta didik memahami tata letak (layout), tipografi sederhana, dan perpaduan warna pada karya seni rupa terapan.",
+              "atp": "Menjelaskan syarat jadwal pelajaran yang komunikatif (tulisan jelas, kontras warna baik, garis rapi).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-11/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b11-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+              "halaman": "151–158",
+              "cp": "Peserta didik merancang dan membuat karya jadwal pelajaran terhias dengan teknik gambar dan kolase.",
+              "atp": "Mengurutkan langkah pembuatan jadwal pelajaran serta memadukan teknik menggambar dan menempel (kolase).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-11/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 12,
+          "babJudul": "Unit 12: Kelas Apresiasi — Bertemu Seniman dan Pengrajin Setempat",
+          "ikon": "sparkles",
+          "deskripsi": "Mengenal seniman/pengrajin lokal Sidoarjo & Nusantara serta berlatih mengapresiasi karya seni rupa secara santun dan objektif.",
+          "halaman": "159–176",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-rupa-b12-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+              "halaman": "159–167",
+              "cp": "Peserta didik mengenal peran seniman dan pengrajin di lingkungan sekitar serta hasil karyanya.",
+              "atp": "Membedakan karya seni murni dan seni kriya serta menyebut contoh sentra pengrajin Sidoarjo (Batik Jetis, tas kulit Tanggulangin).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-12/sub-1.json"
+            },
+            {
+              "id": "seni-rupa-b12-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+              "halaman": "168–176",
+              "cp": "Peserta didik mengomunikasikan tanggapan atau apresiasi terhadap karya seni milik sendiri, teman, dan seniman secara santun.",
+              "atp": "Menerapkan 4 langkah apresiasi karya (mengamati, mendeskripsikan, menghargai proses, memberi pujian & saran membangun).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-rupa/bab-12/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bahasa-inggris",
+      "nama": "Bahasa Inggris (Opsional)",
+      "namaPendek": "Bhs. Inggris",
+      "ikon": "languages",
+      "warnaBlok": "#2563EB",
+      "warnaAksen": "#1D4ED8",
+      "opsional": true,
+      "deskripsi": "My Next Words Grade 4: Unit 8–12 (Be on time / telling time, daily routines, adverbs of frequency, dan transportation — termasuk judul cetakan alternatif \"Mom Picks Me Up by Car\" / \"He Goes to School by Bike\").",
+      "bukuUtama": "My Next Words Grade 4 – Student’s Book for Elementary School",
+      "bab": [
+        {
+          "babNo": 8,
+          "babJudul": "Unit 8: Be on Time!",
+          "ikon": "clock",
+          "deskripsi": "Menanyakan dan menyebutkan waktu (o’clock, half past, quarter past, quarter to).",
+          "halaman": "83–94",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-inggris-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Telling Exact Time & Half Past (o’clock & half past)",
+              "halaman": "83–88",
+              "cp": "Peserta didik memahami dan mengungkapkan informasi waktu secara sederhana dalam Bahasa Inggris.",
+              "atp": "Menyebutkan jam tepat (o’clock) dan lewat 30 menit (half past) serta menanyakan waktu (\"What time is it?\").",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-8/sub-1.json"
+            },
+            {
+              "id": "bahasa-inggris-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Quarter Past & Quarter To (Seperempat Jam)",
+              "halaman": "89–94",
+              "cp": "Peserta didik menyebutkan waktu seperempat lewat dan seperempat kurang dalam Bahasa Inggris.",
+              "atp": "Membedakan penggunaan \"a quarter past\" (.15) dan \"a quarter to\" (.45).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-8/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "babJudul": "Unit 9: I Go to School after Having Breakfast",
+          "ikon": "sun",
+          "deskripsi": "Kosakata kegiatan sehari-hari (daily activities) dan kata hubung waktu (before/after).",
+          "halaman": "95–106",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-inggris-b9-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Daily Activities (Kegiatan Sehari-Hari)",
+              "halaman": "95–100",
+              "cp": "Peserta didik menyebutkan kosakata aktivitas harian dari pagi hingga malam dalam Bahasa Inggris.",
+              "atp": "Menggunakan frasa kerja harian (get up, take a bath, have breakfast, study, go to bed) dalam kalimat sederhana.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-9/sub-1.json"
+            },
+            {
+              "id": "bahasa-inggris-b9-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Using \"Before\" and \"After\" in Daily Routines",
+              "halaman": "101–106",
+              "cp": "Peserta didik merangkai urutan kegiatan harian dengan kata \"before\" dan \"after\".",
+              "atp": "Menyusun kalimat sederhana menggunakan before (sebelum) dan after (sesudah).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-9/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "babJudul": "Unit 10: He Always Gets Up at 5 O’clock",
+          "ikon": "repeat",
+          "deskripsi": "Kata keterangan frekuensi (always, usually, sometimes, never) dan penambahan -s/-es untuk He/She.",
+          "halaman": "107–118",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-inggris-b10-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+              "halaman": "107–112",
+              "cp": "Peserta didik menggunakan kata keterangan frekuensi untuk menyatakan kebiasaan sehari-hari.",
+              "atp": "Membedakan makna always, usually, sometimes, dan never serta posisinya dalam kalimat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-10/sub-1.json"
+            },
+            {
+              "id": "bahasa-inggris-b10-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Simple Present: I/You/We/They vs He/She/It",
+              "halaman": "113–118",
+              "cp": "Peserta didik menerapkan perubahan kata kerja dasar (+s/+es) pada kalimat kebiasaan.",
+              "atp": "Memilih bentuk kata kerja yang benar untuk subjek I/You/We/They dan He/She/It.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-10/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 11,
+          "babJudul": "Unit 11: How Do You Go to School?",
+          "ikon": "bike",
+          "deskripsi": "Mengenal kosakata kendaraan darat, laut, dan udara (vehicles/transportation).",
+          "halaman": "119–128",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-inggris-b11-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Land, Water, and Air Transportation",
+              "halaman": "119–123",
+              "cp": "Peserta didik mengidentifikasi nama-nama alat transportasi dalam Bahasa Inggris.",
+              "atp": "Mengelompokkan kendaraan darat (land), air (water), dan udara (air).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-11/sub-1.json"
+            },
+            {
+              "id": "bahasa-inggris-b11-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Asking About Transportation (\"How do you go...?\")",
+              "halaman": "124–128",
+              "cp": "Peserta didik menanyakan dan menjawab cara menuju suatu tempat dengan tepat.",
+              "atp": "Menggunakan dialog \"How do you go to ...?\" dan jawaban \"by + kendaraan\" atau \"on foot\".",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-11/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 12,
+          "babJudul": "Unit 12: He Goes to School by Bike",
+          "ikon": "navigation",
+          "deskripsi": "Menyusun kalimat lengkap tentang kendaraan orang lain (He/She goes ... by ...) dan profesi pengemudi.",
+          "halaman": "129–140",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-inggris-b12-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Talking About Others’ Transportation (He/She goes ...)",
+              "halaman": "129–134",
+              "cp": "Peserta didik mengungkapkan dan menanyakan cara bepergian orang lain (He/She) dengan tepat.",
+              "atp": "Menggunakan \"How does he/she go ...?\" dan \"He/She goes ... by ...\".",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-12/sub-1.json"
+            },
+            {
+              "id": "bahasa-inggris-b12-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Combining Time, Routine, and Transportation",
+              "halaman": "135–140",
+              "cp": "Peserta didik menulis paragraf pendek sederhana yang menggabungkan waktu, rutinitas, dan transportasi.",
+              "atp": "Membaca dan melengkapi teks pendek tentang jadwal harian siswa kelas 4.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-inggris/bab-12/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bahasa-jawa",
+      "nama": "Muatan Lokal Bahasa Jawa",
+      "namaPendek": "Bahasa Jawa",
+      "ikon": "scroll",
+      "warnaBlok": "#78350F",
+      "warnaAksen": "#451A03",
+      "opsional": false,
+      "deskripsi": "Tantri Basa Jawa Timur Kelas IV: Tembang Macapat Gambuh & Dolanan, cerita rakyat & geguritan, sandhangan aksara Jawa (swara, panyigeg, wyanjana), tembung wuwuhan, serta unggah-ungguh basa.",
+      "bukuUtama": "Tantri Basa Kelas IV SD/MI (Muatan Lokal Bahasa Jawa Provinsi Jawa Timur)",
+      "bab": [
+        {
+          "babNo": 5,
+          "babJudul": "Wulangan 5: Tembang Macapat Gambuh",
+          "ikon": "music",
+          "deskripsi": "Mengenal paugeran tembang Macapat (guru gatra, guru wilangan, guru lagu) dan isi pitutur luhur Gambuh.",
+          "halaman": "85–102",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-jawa-b5-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Paugeran Tembang Macapat Gambuh",
+              "halaman": "85–93",
+              "cp": "Peserta didik memahami ciri, paugeran, dan nilai budi pekerti dalam tembang Macapat sederhana (Gambuh).",
+              "atp": "Menyebutkan guru gatra, guru wilangan, dan guru lagu Tembang Gambuh (7u, 10u, 12i, 8u, 8o).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-5/sub-1.json"
+            },
+            {
+              "id": "bahasa-jawa-b5-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Pitutur Luhur lan Nggancarake Tembang Gambuh",
+              "halaman": "94–102",
+              "cp": "Peserta didik menangkap isi pesan moral tembang Gambuh dan menerapkannya dalam perilaku.",
+              "atp": "Menjelaskan makna kata sulit dalam Gambuh serta menyebutkan pitutur luhurnya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-5/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "babJudul": "Wulangan 6: Cerita Rakyat lan Geguritan",
+          "ikon": "feather",
+          "deskripsi": "Unsur intrinsik cerita rakyat Jawa Timur/Sidoarjo lan cara maca geguritan (puisi Jawa modern).",
+          "halaman": "103–120",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-jawa-b6-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Cerita Rakyat Jawa Timur lan Unsur Intrinsik",
+              "halaman": "103–111",
+              "cp": "Peserta didik memahami isi dan unsur intrinsik cerita rakyat daerah Jawa Timur.",
+              "atp": "Menyebutkan tema, paraga, watak, latar, alur, lan amanat ing cerita rakyat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-6/sub-1.json"
+            },
+            {
+              "id": "bahasa-jawa-b6-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Maca lan Nulis Geguritan (Puisi Jawa)",
+              "halaman": "112–120",
+              "cp": "Peserta didik membaca geguritan dengan lafal, intonasi, dan ekspresi yang sesuai (4W).",
+              "atp": "Menyebutkan ciri geguritan lan patang perkara penting maca geguritan (wirama, wirasa, wiraga, wicara).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-6/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Wulangan 7: Sandhangan Aksara Jawa",
+          "ikon": "type",
+          "deskripsi": "Mengenal sandhangan swara (wulu, suku, pepet, taling, taling tarung) lan sandhangan panyigeg wanda.",
+          "halaman": "121–138",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-jawa-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+              "halaman": "121–129",
+              "cp": "Peserta didik membaca dan menulis kata sederhana beraksara Jawa menggunakan sandhangan swara.",
+              "atp": "Membedakan 5 sandhangan swara (wulu, suku, pepet, taling, taling tarung) beserta posisinya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-7/sub-1.json"
+            },
+            {
+              "id": "bahasa-jawa-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
+              "halaman": "130–138",
+              "cp": "Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata).",
+              "atp": "Membedakan wignyan (-h), layar (-r), cecak (-ng), dan pangkon dalam kata sederhana.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-7/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "babJudul": "Wulangan 8: Unggah-Ungguh Basa, Panganan Sehat, lan Tembung Wuwuhan",
+          "ikon": "message",
+          "deskripsi": "Penerapan basa ngoko–krama lan tata krama saben dina, sarta kawruh tembung lingga lan tembung wuwuhan (Tantri Basa Panganan lan Gizi).",
+          "halaman": "139–156",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bahasa-jawa-b8-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Basa Ngoko lan Basa Krama ing Pacelathon",
+              "halaman": "139–147",
+              "cp": "Peserta didik menggunakan unggah-ungguh basa Jawa secara santun sesuai lawan bicara.",
+              "atp": "Membedakan penggunaan basa ngoko (kanca sapantaran) dan basa krama (wong sing luwih tuwa).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-8/sub-1.json"
+            },
+            {
+              "id": "bahasa-jawa-b8-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+              "halaman": "148–156",
+              "cp": "Peserta didik mempraktikkan tata krama berbahasa krama serta mengenali tembung lingga dan tembung andhahan (wuwuhan) bertema panganan sehat.",
+              "atp": "Menyusun kalimat pamit dan terima kasih yang sopan serta membedakan ater-ater, seselan, lan panambang pada tembung Jawa.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "bahasa-jawa/bab-8/sub-2.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

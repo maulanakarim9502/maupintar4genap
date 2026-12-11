@@ -1,0 +1,404 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+  }
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', monospace;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Original pixel-sandbox CSS textures (zero copyrighted assets) */
+.bg-voxel-sky {
+  background-color: #dceef7;
+  background-image:
+    linear-gradient(180deg, #b9dff2 0%, #dceef7 45%, #edf4f0 100%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+}
+
+.dark .bg-voxel-sky {
+  background-color: #101822;
+  background-image:
+    linear-gradient(180deg, #0d1624 0%, #111c29 55%, #121a22 100%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+}
+
+.voxel-grass-strip {
+  height: 10px;
+  background: repeating-linear-gradient(
+    90deg,
+    #3b8c3e 0px,
+    #3b8c3e 12px,
+    #2f7a32 12px,
+    #2f7a32 24px,
+    #499f4c 24px,
+    #499f4c 36px
+  );
+  border-bottom: 3px solid #6b4e31;
+}
+
+.dark .voxel-grass-strip {
+  background: repeating-linear-gradient(
+    90deg,
+    #215325 0px,
+    #215325 12px,
+    #1b451e 12px,
+    #1b451e 24px,
+    #29622d 24px,
+    #29622d 36px
+  );
+  border-bottom: 3px solid #3f2d1c;
+}
+
+/* Tactile flat-3D pixel block buttons */
+.btn-block {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 42px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  border: 2px solid #2b3530;
+  border-radius: 4px;
+  box-shadow: 0 3px 0 #2b3530;
+  transition: transform 110ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 110ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.dark .btn-block {
+  border-color: #0b1015;
+  box-shadow: 0 3px 0 #070a0d;
+}
+
+.btn-block:hover:not(:disabled) {
+  filter: brightness(1.04);
+}
+
+.btn-block:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #2b3530;
+}
+
+.btn-block:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-block-primary {
+  background-color: #2e7d32;
+  color: #ffffff;
+  border-color: #194d1c;
+  box-shadow: 0 3px 0 #194d1c;
+}
+
+.btn-block-primary:hover:not(:disabled) {
+  background-color: #358c3a;
+}
+
+.btn-block-stone {
+  background-color: #f3f5f3;
+  color: #1c2420;
+  border-color: #4b5750;
+  box-shadow: 0 3px 0 #4b5750;
+}
+
+.dark .btn-block-stone {
+  background-color: #222d38;
+  color: #edf2ee;
+  border-color: #0f161d;
+  box-shadow: 0 3px 0 #0b1015;
+}
+
+.btn-block-amber {
+  background-color: #d97706;
+  color: #ffffff;
+  border-color: #92400e;
+  box-shadow: 0 3px 0 #92400e;
+}
+
+.btn-block-danger {
+  background-color: #dc2626;
+  color: #ffffff;
+  border-color: #7f1d1d;
+  box-shadow: 0 3px 0 #7f1d1d;
+}
+
+/* Pixel-bevel paper board (crisp single elevation) */
+.paper-board {
+  background-color: #ffffff;
+  border: 2px solid #cbd5ce;
+  border-radius: 6px;
+  box-shadow: 0 4px 0 rgba(35, 50, 42, 0.12);
+}
+
+.dark .paper-board {
+  background-color: #18222c;
+  border-color: #2b3947;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+/* XP progress bar */
+.xp-bar-track {
+  height: 10px;
+  background-color: #d7e0da;
+  border: 2px solid #3c4a42;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.dark .xp-bar-track {
+  background-color: #0e151d;
+  border-color: #324150;
+}
+
+.xp-bar-fill {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #38a169 0px,
+    #38a169 8px,
+    #2f855a 8px,
+    #2f855a 10px
+  );
+  transition: width 260ms ease;
+}
+
+/* Strict Exam Lockdown surface */
+.exam-lockdown-surface {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+/* ============================================================================
+   STRICT A4 PRINT ENGINE (Times New Roman 11pt, black-on-white, zero game UI)
+   ============================================================================ */
+.print-document {
+  position: relative;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.22;
+  color: #000000;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.print-content-layer {
+  position: relative;
+  z-index: 1;
+}
+
+.print-watermark {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8pt;
+  opacity: 0.07;
+  user-select: none;
+}
+
+.print-watermark-logo {
+  width: 92mm;
+  height: 92mm;
+  object-fit: contain;
+  filter: grayscale(100%) contrast(1.1);
+}
+
+.print-watermark-text {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #000000;
+  text-transform: uppercase;
+  transform: rotate(-18deg);
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 2pt 10pt;
+}
+
+.print-kop {
+  display: flex;
+  align-items: center;
+  gap: 10pt;
+  border-bottom: 2.5px double #000000;
+  padding-bottom: 6pt;
+  margin-bottom: 8pt;
+}
+
+.print-doc-footer {
+  margin-top: 8pt;
+  padding-top: 3pt;
+  border-top: 1px solid #555555;
+  display: flex;
+  justify-content: space-between;
+  gap: 8pt;
+  font-size: 8pt;
+  color: #222222;
+}
+
+.print-document h1 {
+  font-size: 13pt;
+  font-weight: 700;
+  margin: 0 0 6pt 0;
+  color: #000;
+}
+
+.print-document h2 {
+  font-size: 12pt;
+  font-weight: 700;
+  margin: 12pt 0 4pt 0;
+  break-after: avoid;
+  page-break-after: avoid;
+  color: #000;
+}
+
+.print-document h3 {
+  font-size: 11pt;
+  font-weight: 700;
+  margin: 8pt 0 3pt 0;
+  break-after: avoid;
+  page-break-after: avoid;
+  color: #000;
+}
+
+.print-document p {
+  text-align: justify;
+  margin: 0 0 5pt 0;
+}
+
+.print-document table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6pt 0 10pt 0;
+  font-size: 10.5pt;
+}
+
+.print-document th,
+.print-document td {
+  border: 1px solid #000000;
+  padding: 4pt 6pt;
+  vertical-align: top;
+  text-align: left;
+}
+
+.print-document th {
+  background-color: #eeeeee !important;
+  font-weight: 700;
+}
+
+.print-document tr,
+.print-document figure,
+.print-avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.print-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+.print-answer-line {
+  border-bottom: 1px dotted #333333;
+  height: 22pt;
+  width: 100%;
+}
+
+@page {
+  size: A4 portrait;
+  margin: 20mm 15mm 20mm 20mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: "Times New Roman", Times, serif !important;
+    font-size: 11pt !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-full {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .print-watermark {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 0 !important;
+    opacity: 0.065 !important;
+  }
+
+  .print-watermark-logo {
+    max-width: 95mm !important;
+    max-height: 95mm !important;
+    width: 95mm !important;
+    height: 95mm !important;
+  }
+
+  .bg-voxel-sky,
+  .paper-board {
+    background: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    max-height: 85mm !important;
+    object-fit: contain !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

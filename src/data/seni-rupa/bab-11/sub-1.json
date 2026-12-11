@@ -1,0 +1,532 @@
+{
+  "id": "seni-rupa-b11-s1",
+  "mapelSlug": "seni-rupa",
+  "mapel": "Seni dan Budaya (Seni Rupa)",
+  "babNo": 11,
+  "babJudul": "Unit 11: Menghias Jadwal Pelajaran",
+  "subBabNo": 1,
+  "subBabJudul": "Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik memahami tata letak (layout), tipografi sederhana, dan perpaduan warna pada karya seni rupa terapan."
+  ],
+  "atp": [
+    "Menjelaskan syarat jadwal pelajaran yang komunikatif (tulisan jelas, kontras warna baik, garis rapi)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas IV",
+      "penulis": "Samuel Indratma dan Faisal Kamandobat",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "143–150",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Di mana kamu biasa menempel jadwal pelajaran agar mudah dilihat sebelum tidur?",
+    "Mengapa tulisan pada jadwal pelajaran tidak boleh tertutup hiasan yang terlalu ramai?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tipografi",
+      "arti": "Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas",
+      "contohKalimat": "Gunakan tipografi huruf balok rapi untuk judul jadwal."
+    },
+    {
+      "istilah": "Tata Letak (Layout)",
+      "arti": "Pengaturan posisi tabel, judul, dan hiasan di atas kertas",
+      "contohKalimat": "Layout yang rapi membuat informasi cepat dibaca."
+    },
+    {
+      "istilah": "Kontras",
+      "arti": "Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca",
+      "contohKalimat": "Tinta hitam di kertas putih memiliki kontras sangat baik."
+    },
+    {
+      "istilah": "Bingkai (Border)",
+      "arti": "Garis atau motif hias di tepi kertas",
+      "contohKalimat": "Hiasan diletakkan di bagian bingkai tepi saja."
+    },
+    {
+      "istilah": "Seni Rupa Terapan",
+      "arti": "Karya seni yang mengutamakan keindahan sekaligus fungsi pakai",
+      "contohKalimat": "Jadwal pelajaran hias termasuk seni rupa terapan."
+    }
+  ],
+  "pengertian": "Menghias jadwal pelajaran adalah kegiatan seni rupa terapan (desain grafis sederhana) yang memadukan keteraturan tabel informasi (hari dan mata pelajaran), huruf yang mudah dibaca (tipografi), dan hiasan bingkai yang serasi.",
+  "contoh": [
+    "Tabel jadwal hari Senin sampai Sabtu dibuat rapi dengan penggaris.",
+    "Judul \"JADWAL PELAJARAN KELAS IV\" memakai huruf cetak tebal berwarna kontras.",
+    "Isi mata pelajaran memakai tinta hitam/biru tua di atas kertas putih atau pastel lembut agar mudah terbaca.",
+    "Bingkai (border) dihias gambar alat tulis, bandeng, atau bunga melati tanpa menutupi tulisan."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Prinsip Utama: Fungsi Lebih Penting daripada Hiasan Berlebihan",
+      "paragraf": [
+        "Tujuan utama jadwal pelajaran adalah membantu siswa menyiapkan buku dengan tepat setiap malam. Karena itu, keterbacaan (legibility) harus diutamakan! Jangan menulis teks jadwal memakai warna kuning muda di atas kertas putih, atau menumpuk stiker tepat di atas nama mata pelajaran."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Mengapa menulis jadwal pelajaran dengan huruf kuning muda di kertas putih kurang tepat?",
+        "jawaban": "Karena kontrasnya rendah sehingga tulisan sulit dan melelahkan saat dibaca."
+      }
+    }
+  ],
+  "tabel": {
+    "judul": "Bagian Jadwal Pelajaran yang Komunikatif",
+    "kolom": [
+      "Bagian",
+      "Fungsi",
+      "Cara Mendesain yang Tepat"
+    ],
+    "baris": [
+      [
+        "Judul (Header)",
+        "Menunjukkan nama dokumen & kelas",
+        "Huruf besar, tebal, kontras, rata tengah"
+      ],
+      [
+        "Tabel / Grid Hari",
+        "Wadah daftar mapel Senin–Sabtu",
+        "Garis lurus memakai penggaris, kolom cukup lebar"
+      ],
+      [
+        "Isi Mata Pelajaran",
+        "Informasi inti yang dibaca setiap hari",
+        "Tulisan bersih, tinta gelap, ukuran seragam"
+      ],
+      [
+        "Bingkai & Ikon",
+        "Pemanis visual agar semangat belajar",
+        "Motif rapi di pinggir kertas, tidak menutupi teks"
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Jadwal pelajaran hias adalah contoh karya seni rupa terapan dan desain grafis sederhana.",
+    "Prinsip terpenting menghias jadwal pelajaran adalah KETERBACAAN (fungsi tetap nomor satu).",
+    "Tipografi adalah seni menata bentuk, ukuran, dan kejelasan huruf.",
+    "Tata letak (layout) menjaga susunan judul, tabel hari, dan ruang hiasan tetap seimbang.",
+    "Pilih warna kontras antara tulisan (gelap) dan kertas latar (terang) agar mudah dibaca.",
+    "Letakkan motif hias pada bagian pinggir/bingkai agar tidak mengganggu kotak mata pelajaran."
+  ],
+  "tahukahKamu": "Banyak perancang buku dan desainer poster profesional belajar tata letak sejak kecil dengan cara membuat jadwal pelajaran, kartu ucapan, dan majalah dinding (mading)!",
+  "rangkuman": [
+    "Jadwal pelajaran memadukan fungsi informasi rapi dan keindahan hiasan.",
+    "Utamakan kontras warna, tipografi jelas, dan tata letak kolom yang seimbang."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+      "caption": "Ilustrasi pendukung materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran pada Seni Rupa Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran tanpa teks",
+      "prompt": "Ilustrasi konsep Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 11, tentang Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "seni-rupa-b11-s1-pg-01",
+      "indikator": "Menjelaskan syarat jadwal pelajaran yang komunikatif (tulisan jelas, kontras warna baik, garis rapi).",
+      "soal": "Hal paling utama yang wajib dijaga saat menghias jadwal pelajaran agar tetap berfungsi dengan baik adalah ....",
+      "pilihan": {
+        "A": "Menulis dengan tinta putih di atas kertas putih",
+        "B": "Menghilangkan nama hari Senin sampai Sabtu",
+        "C": "Menutup seluruh kotak tulisan dengan tempelan kertas warna",
+        "D": "Tulisan mata pelajaran tetap jelas dan mudah dibaca (keterbacaan tinggi)"
+      },
+      "kunci": "D",
+      "pembahasan": "Fungsi jadwal adalah dibaca setiap hari, sehingga keterbacaan tulisan lebih utama daripada hiasan berlebihan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-02",
+      "indikator": "Memahami kosakata inti pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Dalam materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\", arti dari istilah \"Tipografi\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Garis atau motif hias di tepi kertas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Karya seni yang mengutamakan keindahan sekaligus fungsi pakai",
+        "D": "Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Tipografi\" berarti: Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-03",
+      "indikator": "Memahami kosakata inti pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Dalam materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\", arti dari istilah \"Tata Letak (Layout)\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Garis atau motif hias di tepi kertas",
+        "B": "Pengaturan posisi tabel, judul, dan hiasan di atas kertas",
+        "C": "Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas",
+        "D": "Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Tata Letak (Layout)\" berarti: Pengaturan posisi tabel, judul, dan hiasan di atas kertas.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-04",
+      "indikator": "Memahami kosakata inti pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Dalam materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\", arti dari istilah \"Kontras\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pengaturan posisi tabel, judul, dan hiasan di atas kertas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca",
+        "D": "Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Kontras\" berarti: Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-05",
+      "indikator": "Memahami kosakata inti pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Dalam materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\", arti dari istilah \"Bingkai (Border)\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Garis atau motif hias di tepi kertas",
+        "B": "Karya seni yang mengutamakan keindahan sekaligus fungsi pakai",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Bingkai (Border)\" berarti: Garis atau motif hias di tepi kertas.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-06",
+      "indikator": "Memahami kosakata inti pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Dalam materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\", arti dari istilah \"Seni Rupa Terapan\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Garis atau motif hias di tepi kertas",
+        "C": "Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca",
+        "D": "Karya seni yang mengutamakan keindahan sekaligus fungsi pakai"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Seni Rupa Terapan\" berarti: Karya seni yang mengutamakan keindahan sekaligus fungsi pakai.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-07",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tipografi",
+        "B": "Kontras",
+        "C": "Lampiran",
+        "D": "Ringkasan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tipografi\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-08",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pengaturan posisi tabel, judul, dan hiasan di atas kertas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Kontras",
+        "B": "Tata Letak (Layout)",
+        "C": "Catatan",
+        "D": "Seni Rupa Terapan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tata Letak (Layout)\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-09",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tata Letak (Layout)",
+        "B": "Ringkasan",
+        "C": "Kontras",
+        "D": "Bingkai (Border)"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kontras\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-10",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Garis atau motif hias di tepi kertas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Bingkai (Border)",
+        "B": "Catatan",
+        "C": "Tata Letak (Layout)",
+        "D": "Tipografi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bingkai (Border)\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-11",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Karya seni yang mengutamakan keindahan sekaligus fungsi pakai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Bingkai (Border)",
+        "B": "Seni Rupa Terapan",
+        "C": "Tata Letak (Layout)",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seni Rupa Terapan\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-12",
+      "indikator": "Membaca informasi tabel pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Berdasarkan tabel \"Bagian Jadwal Pelajaran yang Komunikatif\", pasangan fungsi yang tepat untuk \"Judul (Header)\" adalah ....",
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Pemanis visual agar semangat belajar",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Menunjukkan nama dokumen & kelas"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Bagian Jadwal Pelajaran yang Komunikatif, Judul (Header) memiliki fungsi: Menunjukkan nama dokumen & kelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-13",
+      "indikator": "Membaca informasi tabel pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Berdasarkan tabel \"Bagian Jadwal Pelajaran yang Komunikatif\", pasangan fungsi yang tepat untuk \"Tabel / Grid Hari\" adalah ....",
+      "pilihan": {
+        "A": "Informasi inti yang dibaca setiap hari",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Wadah daftar mapel Senin–Sabtu",
+        "D": "Menunjukkan nama dokumen & kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Bagian Jadwal Pelajaran yang Komunikatif, Tabel / Grid Hari memiliki fungsi: Wadah daftar mapel Senin–Sabtu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-14",
+      "indikator": "Membaca informasi tabel pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Berdasarkan tabel \"Bagian Jadwal Pelajaran yang Komunikatif\", pasangan fungsi yang tepat untuk \"Isi Mata Pelajaran\" adalah ....",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Informasi inti yang dibaca setiap hari",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Pemanis visual agar semangat belajar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Bagian Jadwal Pelajaran yang Komunikatif, Isi Mata Pelajaran memiliki fungsi: Informasi inti yang dibaca setiap hari.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-15",
+      "indikator": "Membaca informasi tabel pada Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Berdasarkan tabel \"Bagian Jadwal Pelajaran yang Komunikatif\", pasangan fungsi yang tepat untuk \"Bingkai & Ikon\" adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Menunjukkan nama dokumen & kelas",
+        "C": "Pemanis visual agar semangat belajar",
+        "D": "Informasi inti yang dibaca setiap hari"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Bagian Jadwal Pelajaran yang Komunikatif, Bingkai & Ikon memiliki fungsi: Pemanis visual agar semangat belajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-16",
+      "indikator": "Menganalisis hubungan konsep pada tabel Bagian Jadwal Pelajaran yang Komunikatif",
+      "soal": "Pada materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, manakah bagian yang sesuai dengan cara mendesain yang tepat \"Huruf besar, tebal, kontras, rata tengah\"?",
+      "pilihan": {
+        "A": "Tabel / Grid Hari",
+        "B": "Judul (Header)",
+        "C": "Isi Mata Pelajaran",
+        "D": "Bingkai & Ikon"
+      },
+      "kunci": "B",
+      "pembahasan": "Contoh/keterangan \"Huruf besar, tebal, kontras, rata tengah\" merupakan bagian dari Judul (Header).",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-17",
+      "indikator": "Menganalisis hubungan konsep pada tabel Bagian Jadwal Pelajaran yang Komunikatif",
+      "soal": "Pada materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, manakah bagian yang sesuai dengan cara mendesain yang tepat \"Garis lurus memakai penggaris, kolom cukup lebar\"?",
+      "pilihan": {
+        "A": "Bukan bagian tabel",
+        "B": "Judul (Header)",
+        "C": "Bentuk campuran lain",
+        "D": "Tabel / Grid Hari"
+      },
+      "kunci": "D",
+      "pembahasan": "Contoh/keterangan \"Garis lurus memakai penggaris, kolom cukup lebar\" merupakan bagian dari Tabel / Grid Hari.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-18",
+      "indikator": "Menganalisis hubungan konsep pada tabel Bagian Jadwal Pelajaran yang Komunikatif",
+      "soal": "Pada materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, manakah bagian yang sesuai dengan cara mendesain yang tepat \"Tulisan bersih, tinta gelap, ukuran seragam\"?",
+      "pilihan": {
+        "A": "Isi Mata Pelajaran",
+        "B": "Bingkai & Ikon",
+        "C": "Tidak termasuk kategori",
+        "D": "Bentuk campuran lain"
+      },
+      "kunci": "A",
+      "pembahasan": "Contoh/keterangan \"Tulisan bersih, tinta gelap, ukuran seragam\" merupakan bagian dari Isi Mata Pelajaran.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-19",
+      "indikator": "Menganalisis hubungan konsep pada tabel Bagian Jadwal Pelajaran yang Komunikatif",
+      "soal": "Pada materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, manakah bagian yang sesuai dengan cara mendesain yang tepat \"Motif rapi di pinggir kertas, tidak menutupi teks\"?",
+      "pilihan": {
+        "A": "Bingkai & Ikon",
+        "B": "Judul (Header)",
+        "C": "Bukan bagian tabel",
+        "D": "Isi Mata Pelajaran"
+      },
+      "kunci": "A",
+      "pembahasan": "Contoh/keterangan \"Motif rapi di pinggir kertas, tidak menutupi teks\" merupakan bagian dari Bingkai & Ikon.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b11-s1-pg-20",
+      "indikator": "Menjelaskan pengertian Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\"?",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
+        "C": "Menghias jadwal pelajaran adalah kegiatan seni rupa terapan (desain grafis sederhana) yang memadukan keteraturan tabel informasi (hari dan mata pelajaran), huruf yang mudah dibaca (tipografi), dan hiasan bingkai yang serasi.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengertian utamanya adalah: Menghias jadwal pelajaran adalah kegiatan seni rupa terapan (desain grafis sederhana) yang memadukan keteraturan tabel informasi (hari dan mata pelajaran), huruf yang mudah dibaca (tipografi), dan hiasan bingkai yang serasi.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-rupa-b11-s1-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali pengertian dari \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Menghias jadwal pelajaran adalah kegiatan seni rupa terapan (desain grafis sederhana) yang memadukan keteraturan tabel informasi (hari dan mata pelajaran), huruf yang mudah dibaca (tipografi), dan hiasan bingkai yang serasi.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Tabel jadwal hari Senin sampai Sabtu dibuat rapi dengan penggaris. 2. Judul \"JADWAL PELAJARAN KELAS IV\" memakai huruf cetak tebal berwarna kontras. 3. Isi mata pelajaran memakai tinta hitam/biru tua di atas kertas putih atau pastel lembut agar mudah terbaca.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Jadwal pelajaran hias adalah contoh karya seni rupa terapan dan desain grafis sederhana. 2. Prinsip terpenting menghias jadwal pelajaran adalah KETERBACAAN (fungsi tetap nomor satu). 3. Tipografi adalah seni menata bentuk, ukuran, dan kejelasan huruf.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Tata letak (layout) menjaga susunan judul, tabel hari, dan ruang hiasan tetap seimbang. 5. Pilih warna kontras antara tulisan (gelap) dan kertas latar (terang) agar mudah dibaca. 6. Letakkan motif hias pada bagian pinggir/bingkai agar tidak mengganggu kotak mata pelajaran.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Tipografi, (b) Tata Letak (Layout), dan (c) Kontras!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Tipografi: Seni merancang bentuk dan ukuran huruf agar indah sekaligus terbaca jelas. (b) Tata Letak (Layout): Pengaturan posisi tabel, judul, dan hiasan di atas kertas. (c) Kontras: Perbedaan warna tulisan dan latar yang jelas sehingga mudah dibaca.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Tuliskan kembali rangkuman materi \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Jadwal pelajaran memadukan fungsi informasi rapi dan keindahan hiasan. Utamakan kontras warna, tipografi jelas, dan tata letak kolom yang seimbang.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Bingkai (Border)\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Hiasan diletakkan di bagian bingkai tepi saja.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Bagian Jadwal Pelajaran yang Komunikatif\"!",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Judul (Header): Menunjukkan nama dokumen & kelas; Tabel / Grid Hari: Wadah daftar mapel Senin–Sabtu",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Di mana kamu biasa menempel jadwal pelajaran agar mudah dilihat sebelum tidur?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, misalnya: Tabel jadwal hari Senin sampai Sabtu dibuat rapi dengan penggaris.",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "seni-rupa-b11-s1-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran\" bersama teman di sekolah atau keluarga di rumah!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Unsur Seni Rupa Terapan dan Tipografi pada Jadwal Pelajaran, misalnya: Judul \"JADWAL PELAJARAN KELAS IV\" memakai huruf cetak tebal berwarna kontras. dan Isi mata pelajaran memakai tinta hitam/biru tua di atas kertas putih atau pastel lembut agar mudah terbaca..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}
