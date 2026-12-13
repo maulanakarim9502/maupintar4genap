@@ -37,6 +37,10 @@ export const SUBJECTS_PART_3 = [
               'Apa bedanya balon kata yang runcing dengan balon kata berbentuk awan?',
             ],
             pengertian: 'Komik adalah karya seni rupa yang memadukan rangkaian gambar berurutan dan teks percakapan singkat di dalam kotak-kotak (panel) untuk menyampaikan cerita atau pesan secara menarik.',
+            bacaanInti: {
+              judul: 'Tiga Bentuk Balon Kata Komik',
+              teks: 'Dalam membuat komik strip 4–6 panel, bentuk balon kata membantu pembaca langsung tahu suara tokohnya! Balon oval berekor lurus berarti dialog biasa; balon berbentuk awan berekor gelembung kecil berarti suara dalam hati (pikiran); sedangkan balon bergerigi tajam dipakai saat tokoh berteriak kaget atau penuh semangat!',
+            },
             contoh: [
               'Komik strip 4 panel tentang tolong-menolong di sekolah.',
               'Balon kata berbentuk bulat/lonjong untuk dialog biasa.',
@@ -1009,6 +1013,24 @@ export const SUBJECTS_PART_3 = [
             ],
             extraPg: [
               {
+                svgVisual: {
+                  jenis: 'jam-analog',
+                  judul: 'Look at the Two Analog Clocks Below',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: { clocks: [{ h: 7, m: 0, label: 'Clock A' }, { h: 8, m: 30, label: 'Clock B' }] },
+                },
+                soal: 'Look at Clock A (left) and Clock B (right) above! What time do Clock A and Clock B show in English?',
+                benar: 'Seven o’clock and half past eight',
+                salah: [
+                  'Seven o’clock and half past nine',
+                  'Six o’clock and half past seven',
+                  'Eight o’clock and quarter past seven',
+                ],
+                pembahasan: 'Clock A menunjukkan 07.00 (seven o’clock) dan Clock B menunjukkan 08.30 (half past eight).',
+                level: 'mudah',
+                indikator: 'Membaca jam analog Bahasa Inggris secara visual',
+              },
+              {
                 soal: '07.30 in English is ....',
                 benar: 'It is half past seven',
                 salah: ['It is half past eight', 'It is seven o’clock', 'It is quarter to seven'],
@@ -1595,6 +1617,10 @@ export const SUBJECTS_PART_3 = [
               'Dapatkah kamu menceritakan rutinitas pagimu dalam 3 kalimat Bahasa Inggris?',
             ],
             pengertian: 'Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam].',
+            bacaanInti: {
+              judul: 'Reading Passage: Raka’s Morning Routine in Porong',
+              teks: 'Hello! My name is Raka and I live in Porong, Sidoarjo. I always get up at five o’clock in the morning. After taking a bath and having fried milkfish for breakfast, I usually go to school by bike at half past six. My sister Cici goes to school on foot at a quarter to seven because her school is very near.',
+            },
             contoh: [
               'Hello, my name is Raka. I live in Porong, Sidoarjo.',
               'I always get up at five o’clock in the morning.',
@@ -1694,6 +1720,10 @@ export const SUBJECTS_PART_3 = [
               'Pira cacahe larik (gatra) ing sapada Tembang Gambuh?',
             ],
             pengertian: 'Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).',
+            bacaanInti: {
+              judul: 'Cara Ngapalke Cepet Gambuh: 7u – 10u – 12i – 8u – 8o',
+              teks: 'Tembang Macapat Gambuh ing Serat Wulangreh cacahe ana 5 larik (5 guru gatra). Cara ngitung guru wilangan yaiku misahake saben suku kata (wanda), dene guru lagu yaiku huruf vokal paling mburi saben larik. Wacanen sapada Gambuh iki: "Sekar gambuh ping catur (7u) / Kang cinatur polah kang kalantur (10u) / Tanpa tutur katula-tula katali (12i) / Kadaluwarsa kapatuh (8u) / Kapatuh pan dadi awon (8o)."',
+            },
             contoh: [
               'Gatra 1: "Sekar gambuh ping catur" → 7 wanda, vokal pungkasan u (7u).',
               'Gatra 2: "Kang cinatur polah kang kalantur" → 10 wanda, vokal u (10u).',
@@ -1852,6 +1882,10 @@ export const SUBJECTS_PART_3 = [
               'Sapa jenenge paraga utama ing legenda asal-usul Candi Pari?',
             ],
             pengertian: 'Cerita rakyat yaiku crita tradisional sing ngrembaka kanthi lisan (gethok tular) turun-temurun ing masyarakat, ora dingerteni sapa pangarange (anonim), lan ngemot amanat becik.',
+            bacaanInti: {
+              judul: 'Ringkesan Legenda Candi Pari (Porong, Sidoarjo)',
+              teks: 'Ing jaman biyen ing tlatah Porong, ana pasangan tani sregep aran Jaka Pandelegan lan Dewi Walangangin. Amarga sregep nandur pari lan gelem tetulung marang warga sing kekurangan, panen parine melimpah ruah. Kanggo ngeling-eling rasa syukur marang Gusti lan kabecikan kulawarga tani mau, papan lumbung pari iku banjur kondhang minangka Candi Pari lan Candi Sumur.',
+            },
             contoh: [
               'Legenda Candi Pari (Porong, Sidoarjo) — nyritakake Kyai Gede Penanggungan, Jaka Pandelegan, lan Dewi Walangangin (pesan: ngajeni pangan/pari).',
               'Asal-usul Kutha Surabaya (Sura lan Baya).',
@@ -2056,34 +2090,34 @@ export const SUBJECTS_PART_3 = [
           },
           {
             subBabNo: 2,
-            subBabJudul: 'Sandhangan Panyigeg Wanda (h, r, ng, pangkon)',
+            subBabJudul: 'Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana',
             halaman: '130–138',
-            cp: 'Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata).',
-            atp: 'Membedakan wignyan (-h), layar (-r), cecak (-ng), dan pangkon dalam kata sederhana.',
+            cp: 'Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata) dan sandhangan wyanjana (cakra, keret, pengkal).',
+            atp: 'Membedakan wignyan (-h), layar (-r), cecak (-ng), pangkon, sarta cakra (-ra-), keret (-re-), lan pengkal (-ya-).',
             pemantik: [
               'Ing tembung "Porong", ana swara mati "-ng" ing mburi. Sandhangan apa sing dienggo?',
-              'Kepriye carane nulis swara mati "-r" ing tembung "pasar"?',
+              'Kepriye carane nulis gugus konsonan ing tembung "krupuk", "sregep", utawa "kyai"?',
             ],
-            pengertian: 'Sandhangan panyigeg wanda yaiku tandha ing aksara Jawa kanggo menehi swara konsonan mati (sigeg) ing pungkasaning wanda (suku kata), yaiku wignyan (-h), layar (-r), cecak (-ng), lan pangkon.',
+            pengertian: 'Sandhangan panyigeg wanda yaiku tandha kanggo menehi swara konsonan mati ing pungkasaning wanda (wignyan -h, layar -r, cecak -ng, pangkon). Dene sandhangan wyanjana yaiku tandha gugus konsonan ing tengah wanda (cakra -ra-, keret -re-, pengkal -ya-).',
             contoh: [
               'Wignyan (-h): "sawah", "gajah", "omah", "bocah".',
-              'Layar (-r): "pasar", "layar", "sekar", "sumber".',
-              'Cecak (-ng): "Porong", "bandeng", "kupang", "udang".',
-              'Pangkon (mateni konsonan liyane ing pungkasaning ukara): "bapak", "petis", "krupuk".',
+              'Layar (-r): "pasar", "layar", "sekar", "sumur"; Cecak (-ng): "Porong", "bandeng", "kupang".',
+              'Pangkon (mateni konsonan liyane ing pungkasaning ukara): "bapak", "petis", "jeruk".',
+              'Wyanjana: Cakra (-ra- ing "krupuk, krama"), Keret (-re- ing "sregep, kreteg"), Pengkal (-ya- ing "kyai, setya").',
             ],
             kosakata: [
-              ['Panyigeg Wanda', 'Sandhangan panutup/pemati konsonan ing mburi suku kata', 'Ana 4 sandhangan panyigeg wanda.'],
-              ['Wignyan', 'Panyigeg swara "-h" ing mburi aksara', 'Tembung "sawah" nganggo wignyan.'],
-              ['Layar', 'Panyigeg swara "-r" ing ndhuwur aksara', 'Tembung "pasar" nganggo layar.'],
-              ['Cecak', 'Panyigeg swara "-ng" ing ndhuwur aksara', 'Tembung "Porong" lan "bandeng" nganggo cecak.'],
-              ['Pangkon', 'Pemati aksara konsonan ing pungkasan ukara/tembung', 'Pangkon ora kena dipasang ing tengah ukara.'],
+              ['Panyigeg Wanda', 'Sandhangan panutup/pemati konsonan ing mburi suku kata', 'Ana 4 sandhangan panyigeg wanda: wignyan, layar, cecak, pangkon.'],
+              ['Wignyan & Layar', 'Wignyan panyigeg "-h" (omah); Layar panyigeg "-r" (pasar)', 'Tembung "sawah" nganggo wignyan, dene "pasar" nganggo layar.'],
+              ['Cecak & Pangkon', 'Cecak panyigeg "-ng" (Porong); Pangkon pemati konsonan pungkasan', 'Pangkon ora kena dipasang ing tengah ukara.'],
+              ['Cakra & Keret', 'Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)', '"Krupuk" nganggo Cakra + suku, dene "sregep" nganggo Keret.'],
+              ['Pengkal', 'Sandhangan wyanjana kanggo sisipan bunyi "-ya-"', 'Tembung "kyai" lan "setya" nganggo sandhangan Pengkal.'],
             ],
             penjelasan: [
               {
                 subjudul: 'Aturan Pangkon lan Pengenalan Sandhangan Wyanjana',
                 paragraf: [
                   'Pangkon mung dienggo mateni huruf konsonan (kaya k, t, p, l, s, m, n) ing pungkasaning tembung/ukara. Aja nganggo pangkon kanggo mateni h, r, utawa ng amarga wis duwe wignyan, layar, lan cecak dhewe!',
-                  'Saliyane sandhangan swara lan panyigeg wanda, ana uga sandhangan wyanjana kanggo gugus konsonan ing tengah wanda: Cakra (-ra-, tuladha: krupuk, krama), Keret (-re-, tuladha: sregep, kreteg), lan Pengkal (-ya-, tuladha: kyai, setya).',
+                  'Kanggo gugus konsonan ing tengah wanda, sinau telung sandhangan wyanjana ing Tantri Basa: Cakra (-ra-, tuladha: krupuk, praja), Keret (-re-, tuladha: sregep, kreteg), lan Pengkal (-ya-, tuladha: kyai, setya).',
                 ],
                 latihanSingkat: {
                   pertanyaan: 'Yen arep nulis tembung "krupuk" lan "sregep" nganggo aksara Jawa, sandhangan wyanjana apa sing dienggo?',
@@ -2092,27 +2126,28 @@ export const SUBJECTS_PART_3 = [
               },
             ],
             tabel: {
-              judul: 'Papat Sandhangan Panyigeg Wanda',
-              kolom: ['Jeneng', 'Swara Mati', 'Tuladha Tembung Sidoarjo'],
+              judul: 'Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)',
+              kolom: ['Jeneng Sandhangan', 'Swara / Fungsi', 'Tuladha Tembung Sidoarjo/Tantri'],
               baris: [
-                ['Wignyan', '-h', 'sawah, omah, gajah'],
-                ['Layar', '-r', 'pasar, sekar, sumur'],
-                ['Cecak', '-ng', 'Porong, bandeng, kupang, udang'],
-                ['Pangkon', 'konsonan liya (akhir)', 'petis, bapak, jeruk'],
+                ['Wignyan (Panyigeg)', 'Swara mati -h', 'sawah, omah, gajah'],
+                ['Layar (Panyigeg)', 'Swara mati -r', 'pasar, sekar, sumur'],
+                ['Cecak (Panyigeg)', 'Swara mati -ng', 'Porong, bandeng, kupang'],
+                ['Pangkon (Panyigeg)', 'Mateni konsonan liya ing akhir ukara', 'petis, bapak, jeruk'],
+                ['Cakra / Keret / Pengkal', 'Wyanjana: -ra- / -re- / -ya-', 'krupuk (cakra), sregep (keret), kyai (pengkal)'],
               ],
             },
             hafalkan: [
-              'Sandhangan panyigeg wanda cacahe ana 4: wignyan, layar, cecak, lan pangkon.',
-              'Wignyan = mateni swara "-h" (sawah, omah).',
-              'Layar = mateni swara "-r" (pasar, sumur).',
-              'Cecak = mateni swara "-ng" (Porong, bandeng, kupang).',
-              'Pangkon = mateni aksara konsonan liyane ing pungkasaning ukara.',
+              'Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon.',
               'Huruf mati h, r, ng ORA oleh nganggo pangkon.',
+              'Sandhangan wyanjana ana 3: Cakra (-ra-), Keret (-re-), lan Pengkal (-ya-).',
+              'Tuladha Cakra: krupuk, praja, krama; tuladha Keret: sregep, kreteg; tuladha Pengkal: kyai, setya.',
+              'Tembung "Porong", "bandeng", lan "kupang" kabeh nganggo cecak (-ng).',
+              'Pangkon mung dipasang ing pungkasaning ukara utawa tembung kanggo mateni konsonan liyane.',
             ],
-            tahukahKamu: 'Nulis tembung "Candi Sumur" ing Porong nganggo sandhangan suku (u) lan layar (-r)!',
+            tahukahKamu: 'Nulis tembung "Candi Sumur" ing Porong nganggo sandhangan suku (u) lan layar (-r), dene "Krupuk Udang" nganggo Cakra lan Cecak!',
             rangkuman: [
               'Wignyan (-h), layar (-r), cecak (-ng), lan pangkon nutup swara konsonan ing aksara Jawa.',
-              'Elinga: Porong, bandeng, lan kupang kabeh nganggo cecak (-ng)!',
+              'Sandhangan wyanjana (cakra, keret, pengkal) nulisake gugus konsonan -ra-, -re-, lan -ya-.',
             ],
             extraPg: [
               {
@@ -2121,6 +2156,13 @@ export const SUBJECTS_PART_3 = [
                 salah: ['Layar (-r)', 'Wignyan (-h)', 'Pangkon'],
                 pembahasan: 'Swara konsonan mati "-ng" ing pungkasaning suku kata ditulis nganggo cecak.',
                 level: 'mudah',
+              },
+              {
+                soal: 'Sandhangan wyanjana kanggo nulis tembung "krupuk" (-ra-) lan "sregep" (-re-) secara urut yaiku ....',
+                benar: 'Cakra lan Keret',
+                salah: ['Wulu lan Suku', 'Layar lan Wignyan', 'Pengkal lan Pangkon'],
+                pembahasan: 'Cakra ngasilake sisipan -ra- (krupuk), dene Keret ngasilake sisipan -re- (sregep).',
+                level: 'sedang',
               },
             ],
           },
@@ -2145,6 +2187,10 @@ export const SUBJECTS_PART_3 = [
               'Kenapa basa Jawa mbedakake cara ngomong karo kanca lan karo wong tuwa?',
             ],
             pengertian: 'Unggah-ungguh basa yaiku tata krama utawa aturan sopan santun nggunakake basa Jawa miturut sapa sing diajak guneman. Sing pokok ana loro: basa Ngoko (akrab/sapantaran) lan basa Krama (alus/ngajeni wong luwih tuwa).',
+            bacaanInti: {
+              judul: 'Pacelathon Pamit Sekolah (Basa Krama Alus)',
+              teks: 'Raka: "Bu, nyuwun pangapunten, kula sampun nedha sekulipun. Ibu sampun dhahar?" Ibu: "Sampun, Le. Kowe budhal jam pira?" Raka: "Kula nyuwun pamit badhe bidhal sekolah samenika, Bu. Assalamu’alaikum." — Elinga: "dhahar" lan "tindak" mung kanggo wong tuwa/guru, dene kanggo awake dhewe nganggo "nedha" lan "bidhal/kesah".',
+            },
             contoh: [
               'Ngoko (marang kanca): "Kowe wis mangan, ta?"',
               'Krama alus (marang ibu/guru): "Panjenengan sampun dhahar, Bu?"',

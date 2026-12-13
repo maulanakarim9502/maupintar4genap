@@ -158,68 +158,274 @@
     },
     {
       "id": "bahasa-inggris-b10-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+        "teks": "Letakkan always, usually, sometimes, atau never tepat SEBELUM kata kerja utama! Contoh: \"I always study\" (bukan \"I study always\"). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa I always pray five times a day. (Selalu — setiap hari.)"
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%).",
+        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" adalah: Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Adverbs of Frequency (Always, Usually, Sometimes, Never). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: always = selalu (100%). Mereka juga berlatih melalui contoh nyata, yaitu We usually ride bicycles on Sunday morning. (Biasanya.)."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "always = selalu (100%)."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: always = selalu (100%).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tingkatan Adverbs of Frequency",
+      "soal": "Perhatikan tabel di atas! Pasangan arti indonesia yang benar untuk \"Always\" adalah ....",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Selalu",
+        "B": "Kadang-kadang",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Always\", kolom Arti Indonesia menunjukkan: Selalu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tingkatan Adverbs of Frequency",
+      "soal": "Perhatikan tabel di atas! Pasangan arti indonesia yang benar untuk \"Usually\" adalah ....",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak pernah",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Biasanya",
+        "D": "Selalu"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Usually\", kolom Arti Indonesia menunjukkan: Biasanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Tingkatan Adverbs of Frequency",
+      "soal": "Amati tabel di atas! Kata manakah yang paling sesuai dengan keterangan \"0% (0 hari/minggu)\"?",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar tabel",
+        "B": "Sometimes",
+        "C": "Tidak termasuk materi",
+        "D": "Never"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"0% (0 hari/minggu)\" pada tabel tersebut merujuk pada Never.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Adverbs of Frequency (Always, Usually, Sometimes, Never) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Adverbs of Frequency (Always, Usually, Sometimes, Never) berikut."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "I always pray five times a day. (Selalu — setiap hari.)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", misalnya: I always pray five times a day. (Selalu — setiap hari.).",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Adverbs of Frequency (Always, Usually, Sometimes, Never) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Adverbs of Frequency (Always, Usually, Sometimes, Never) berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "usually = biasanya (±80%).",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" mengingatkan poin penting: usually = biasanya (±80%).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Dalam materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", arti dari istilah \"always\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Sering",
-        "C": "Selalu (100% — setiap saat)",
-        "D": "Biasanya (sering dilakukan)"
+        "A": "Selalu (100% — setiap saat)",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"always\" berarti: Selalu (100% — setiap saat).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-03",
+      "id": "bahasa-inggris-b10-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Dalam materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", arti dari istilah \"usually\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kadang-kadang (tidak selalu)",
-        "C": "Sering",
-        "D": "Biasanya (sering dilakukan)"
+        "A": "Sering",
+        "B": "Biasanya (sering dilakukan)",
+        "C": "Kadang-kadang (tidak selalu)",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"usually\" berarti: Biasanya (sering dilakukan).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-04",
+      "id": "bahasa-inggris-b10-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Dalam materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", arti dari istilah \"sometimes\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kadang-kadang (tidak selalu)",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Selalu (100% — setiap saat)",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sering",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kadang-kadang (tidak selalu)",
+        "D": "Biasanya (sering dilakukan)"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"sometimes\" berarti: Kadang-kadang (tidak selalu).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-05",
+      "id": "bahasa-inggris-b10-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Dalam materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", arti dari istilah \"never\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Selalu (100% — setiap saat)",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Tidak pernah (0%)",
-        "D": "Biasanya (sering dilakukan)"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kadang-kadang (tidak selalu)",
+        "D": "Tidak pernah (0%)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"never\" berarti: Tidak pernah (0%).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-06",
+      "id": "bahasa-inggris-b10-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Dalam materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", arti dari istilah \"often\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tidak pernah (0%)",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Selalu (100% — setiap saat)",
         "D": "Sering"
       },
       "kunci": "D",
@@ -227,200 +433,162 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-07",
+      "id": "bahasa-inggris-b10-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Selalu (100% — setiap saat)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "sometimes",
-        "B": "usually",
-        "C": "always",
-        "D": "Lampiran"
+        "A": "never",
+        "B": "always",
+        "C": "often",
+        "D": "usually"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"always\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-08",
+      "id": "bahasa-inggris-b10-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Biasanya (sering dilakukan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "never",
-        "B": "usually",
-        "C": "always",
-        "D": "sometimes"
+        "A": "usually",
+        "B": "Ringkasan",
+        "C": "Lampiran",
+        "D": "often"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"usually\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-09",
+      "id": "bahasa-inggris-b10-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kadang-kadang (tidak selalu)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "sometimes",
-        "B": "always",
-        "C": "Catatan",
-        "D": "often"
+        "A": "Ringkasan",
+        "B": "often",
+        "C": "sometimes",
+        "D": "never"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"sometimes\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-10",
+      "id": "bahasa-inggris-b10-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tidak pernah (0%)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "often",
-        "B": "never",
-        "C": "sometimes",
-        "D": "Lampiran"
+        "A": "usually",
+        "B": "Ringkasan",
+        "C": "always",
+        "D": "never"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"never\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-11",
+      "id": "bahasa-inggris-b10-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sering\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "sometimes",
-        "C": "often",
-        "D": "usually"
+        "A": "Catatan",
+        "B": "often",
+        "C": "usually",
+        "D": "sometimes"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"often\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-12",
+      "id": "bahasa-inggris-b10-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Berdasarkan tabel \"Tingkatan Adverbs of Frequency\", pasangan arti indonesia yang tepat untuk \"Always\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kadang-kadang",
-        "C": "Biasanya",
-        "D": "Selalu"
+      "soal": "Perhatikan tabel \"Tingkatan Adverbs of Frequency\" di atas! Data pada kolom arti indonesia untuk \"Sometimes\" adalah ....",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Tingkatan Adverbs of Frequency, Always memiliki arti indonesia: Selalu.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Berdasarkan tabel \"Tingkatan Adverbs of Frequency\", pasangan arti indonesia yang tepat untuk \"Usually\" adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Selalu",
-        "C": "Kadang-kadang",
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kadang-kadang",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Biasanya"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Tingkatan Adverbs of Frequency, Usually memiliki arti indonesia: Biasanya.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Berdasarkan tabel \"Tingkatan Adverbs of Frequency\", pasangan arti indonesia yang tepat untuk \"Sometimes\" adalah ....",
-      "pilihan": {
-        "A": "Biasanya",
-        "B": "Kadang-kadang",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Tingkatan Adverbs of Frequency, Sometimes memiliki arti indonesia: Kadang-kadang.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s1-pg-15",
+      "id": "bahasa-inggris-b10-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Berdasarkan tabel \"Tingkatan Adverbs of Frequency\", pasangan arti indonesia yang tepat untuk \"Never\" adalah ....",
+      "soal": "Perhatikan tabel \"Tingkatan Adverbs of Frequency\" di atas! Data pada kolom arti indonesia untuk \"Never\" adalah ....",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Tidak pernah",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kadang-kadang",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Selalu",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Tingkatan Adverbs of Frequency, Never memiliki arti indonesia: Tidak pernah.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tingkatan Adverbs of Frequency",
-      "soal": "Pada materi Adverbs of Frequency (Always, Usually, Sometimes, Never), manakah kata yang sesuai dengan perkiraan seringnya \"100% (7 hari/minggu)\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Sometimes",
-        "C": "Always",
-        "D": "Never"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"100% (7 hari/minggu)\" merupakan bagian dari Always.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tingkatan Adverbs of Frequency",
-      "soal": "Pada materi Adverbs of Frequency (Always, Usually, Sometimes, Never), manakah kata yang sesuai dengan perkiraan seringnya \"±80% (5–6 hari/minggu)\"?",
-      "pilihan": {
-        "A": "Sometimes",
-        "B": "Bentuk campuran lain",
-        "C": "Bukan bagian tabel",
-        "D": "Usually"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"±80% (5–6 hari/minggu)\" merupakan bagian dari Usually.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tingkatan Adverbs of Frequency",
-      "soal": "Pada materi Adverbs of Frequency (Always, Usually, Sometimes, Never), manakah kata yang sesuai dengan perkiraan seringnya \"±50% (2–3 hari/minggu)\"?",
-      "pilihan": {
-        "A": "Always",
-        "B": "Sometimes",
-        "C": "Tidak termasuk kategori",
-        "D": "Never"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"±50% (2–3 hari/minggu)\" merupakan bagian dari Sometimes.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tingkatan Adverbs of Frequency",
-      "soal": "Pada materi Adverbs of Frequency (Always, Usually, Sometimes, Never), manakah kata yang sesuai dengan perkiraan seringnya \"0% (0 hari/minggu)\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Never",
-        "C": "Usually",
-        "D": "Sometimes"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"0% (0 hari/minggu)\" merupakan bagian dari Never.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\"?",
-      "pilihan": {
-        "A": "Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%).",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah"
-      },
-      "kunci": "A",
-      "pembahasan": "Pengertian utamanya adalah: Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%).",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "bahasa-inggris-b10-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Tingkatan Adverbs of Frequency\"!",
+      "soal": "Perhatikan tabel \"Tingkatan Adverbs of Frequency\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "bahasa-inggris-b10-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Adverbs of Frequency (Always, Usually, Sometimes, Never)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Adverbs of Frequency (Always, Usually, Sometimes, Never) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Adverbs of Frequency (Always, Usually, Sometimes, Never) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

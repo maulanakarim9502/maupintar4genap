@@ -35,4 +35,10 @@ export const ILLUSTRATION_ASSETS = {
   inggris: '/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg',
   jawaBudaya: '/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg',
   lingkungan: '/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg',
+  btqMengaji: '/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg',
+  pecahanPizza: '/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg',
+  seniMusikTari: '/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg',
+  sejarahCandiEkonomi: '/src/assets/images/ilustrasi_sejarah_candi_ekonomi_1797153995075.jpg',
+  literasiUangKoperasi: '/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg',
+  menulisArabRapi: '/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg',
 } as const;

@@ -5,14 +5,14 @@
   "babNo": 7,
   "babJudul": "Wulangan 7: Sandhangan Aksara Jawa",
   "subBabNo": 2,
-  "subBabJudul": "Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
+  "subBabJudul": "Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
   "verifikasi": true,
   "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
   "cp": [
-    "Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata)."
+    "Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata) dan sandhangan wyanjana (cakra, keret, pengkal)."
   ],
   "atp": [
-    "Membedakan wignyan (-h), layar (-r), cecak (-ng), dan pangkon dalam kata sederhana."
+    "Membedakan wignyan (-h), layar (-r), cecak (-ng), pangkon, sarta cakra (-ra-), keret (-re-), lan pengkal (-ya-)."
   ],
   "sumber": [
     {
@@ -42,48 +42,48 @@
   ],
   "pemantik": [
     "Ing tembung \"Porong\", ana swara mati \"-ng\" ing mburi. Sandhangan apa sing dienggo?",
-    "Kepriye carane nulis swara mati \"-r\" ing tembung \"pasar\"?"
+    "Kepriye carane nulis gugus konsonan ing tembung \"krupuk\", \"sregep\", utawa \"kyai\"?"
   ],
   "kosakata": [
     {
       "istilah": "Panyigeg Wanda",
       "arti": "Sandhangan panutup/pemati konsonan ing mburi suku kata",
-      "contohKalimat": "Ana 4 sandhangan panyigeg wanda."
+      "contohKalimat": "Ana 4 sandhangan panyigeg wanda: wignyan, layar, cecak, pangkon."
     },
     {
-      "istilah": "Wignyan",
-      "arti": "Panyigeg swara \"-h\" ing mburi aksara",
-      "contohKalimat": "Tembung \"sawah\" nganggo wignyan."
+      "istilah": "Wignyan & Layar",
+      "arti": "Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)",
+      "contohKalimat": "Tembung \"sawah\" nganggo wignyan, dene \"pasar\" nganggo layar."
     },
     {
-      "istilah": "Layar",
-      "arti": "Panyigeg swara \"-r\" ing ndhuwur aksara",
-      "contohKalimat": "Tembung \"pasar\" nganggo layar."
-    },
-    {
-      "istilah": "Cecak",
-      "arti": "Panyigeg swara \"-ng\" ing ndhuwur aksara",
-      "contohKalimat": "Tembung \"Porong\" lan \"bandeng\" nganggo cecak."
-    },
-    {
-      "istilah": "Pangkon",
-      "arti": "Pemati aksara konsonan ing pungkasan ukara/tembung",
+      "istilah": "Cecak & Pangkon",
+      "arti": "Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan",
       "contohKalimat": "Pangkon ora kena dipasang ing tengah ukara."
+    },
+    {
+      "istilah": "Cakra & Keret",
+      "arti": "Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)",
+      "contohKalimat": "\"Krupuk\" nganggo Cakra + suku, dene \"sregep\" nganggo Keret."
+    },
+    {
+      "istilah": "Pengkal",
+      "arti": "Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\"",
+      "contohKalimat": "Tembung \"kyai\" lan \"setya\" nganggo sandhangan Pengkal."
     }
   ],
-  "pengertian": "Sandhangan panyigeg wanda yaiku tandha ing aksara Jawa kanggo menehi swara konsonan mati (sigeg) ing pungkasaning wanda (suku kata), yaiku wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
+  "pengertian": "Sandhangan panyigeg wanda yaiku tandha kanggo menehi swara konsonan mati ing pungkasaning wanda (wignyan -h, layar -r, cecak -ng, pangkon). Dene sandhangan wyanjana yaiku tandha gugus konsonan ing tengah wanda (cakra -ra-, keret -re-, pengkal -ya-).",
   "contoh": [
     "Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\".",
-    "Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumber\".",
-    "Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\", \"udang\".",
-    "Pangkon (mateni konsonan liyane ing pungkasaning ukara): \"bapak\", \"petis\", \"krupuk\"."
+    "Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumur\"; Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\".",
+    "Pangkon (mateni konsonan liyane ing pungkasaning ukara): \"bapak\", \"petis\", \"jeruk\".",
+    "Wyanjana: Cakra (-ra- ing \"krupuk, krama\"), Keret (-re- ing \"sregep, kreteg\"), Pengkal (-ya- ing \"kyai, setya\")."
   ],
   "penjelasan": [
     {
       "subjudul": "Aturan Pangkon lan Pengenalan Sandhangan Wyanjana",
       "paragraf": [
         "Pangkon mung dienggo mateni huruf konsonan (kaya k, t, p, l, s, m, n) ing pungkasaning tembung/ukara. Aja nganggo pangkon kanggo mateni h, r, utawa ng amarga wis duwe wignyan, layar, lan cecak dhewe!",
-        "Saliyane sandhangan swara lan panyigeg wanda, ana uga sandhangan wyanjana kanggo gugus konsonan ing tengah wanda: Cakra (-ra-, tuladha: krupuk, krama), Keret (-re-, tuladha: sregep, kreteg), lan Pengkal (-ya-, tuladha: kyai, setya)."
+        "Kanggo gugus konsonan ing tengah wanda, sinau telung sandhangan wyanjana ing Tantri Basa: Cakra (-ra-, tuladha: krupuk, praja), Keret (-re-, tuladha: sregep, kreteg), lan Pengkal (-ya-, tuladha: kyai, setya)."
       ],
       "latihanSingkat": {
         "pertanyaan": "Yen arep nulis tembung \"krupuk\" lan \"sregep\" nganggo aksara Jawa, sandhangan wyanjana apa sing dienggo?",
@@ -92,64 +92,69 @@
     }
   ],
   "tabel": {
-    "judul": "Papat Sandhangan Panyigeg Wanda",
+    "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
     "kolom": [
-      "Jeneng",
-      "Swara Mati",
-      "Tuladha Tembung Sidoarjo"
+      "Jeneng Sandhangan",
+      "Swara / Fungsi",
+      "Tuladha Tembung Sidoarjo/Tantri"
     ],
     "baris": [
       [
-        "Wignyan",
-        "-h",
+        "Wignyan (Panyigeg)",
+        "Swara mati -h",
         "sawah, omah, gajah"
       ],
       [
-        "Layar",
-        "-r",
+        "Layar (Panyigeg)",
+        "Swara mati -r",
         "pasar, sekar, sumur"
       ],
       [
-        "Cecak",
-        "-ng",
-        "Porong, bandeng, kupang, udang"
+        "Cecak (Panyigeg)",
+        "Swara mati -ng",
+        "Porong, bandeng, kupang"
       ],
       [
-        "Pangkon",
-        "konsonan liya (akhir)",
+        "Pangkon (Panyigeg)",
+        "Mateni konsonan liya ing akhir ukara",
         "petis, bapak, jeruk"
+      ],
+      [
+        "Cakra / Keret / Pengkal",
+        "Wyanjana: -ra- / -re- / -ya-",
+        "krupuk (cakra), sregep (keret), kyai (pengkal)"
       ]
     ]
   },
   "hafalkan": [
-    "Sandhangan panyigeg wanda cacahe ana 4: wignyan, layar, cecak, lan pangkon.",
-    "Wignyan = mateni swara \"-h\" (sawah, omah).",
-    "Layar = mateni swara \"-r\" (pasar, sumur).",
-    "Cecak = mateni swara \"-ng\" (Porong, bandeng, kupang).",
-    "Pangkon = mateni aksara konsonan liyane ing pungkasaning ukara.",
-    "Huruf mati h, r, ng ORA oleh nganggo pangkon."
+    "Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
+    "Huruf mati h, r, ng ORA oleh nganggo pangkon.",
+    "Sandhangan wyanjana ana 3: Cakra (-ra-), Keret (-re-), lan Pengkal (-ya-).",
+    "Tuladha Cakra: krupuk, praja, krama; tuladha Keret: sregep, kreteg; tuladha Pengkal: kyai, setya.",
+    "Tembung \"Porong\", \"bandeng\", lan \"kupang\" kabeh nganggo cecak (-ng).",
+    "Pangkon mung dipasang ing pungkasaning ukara utawa tembung kanggo mateni konsonan liyane."
   ],
-  "tahukahKamu": "Nulis tembung \"Candi Sumur\" ing Porong nganggo sandhangan suku (u) lan layar (-r)!",
+  "tahukahKamu": "Nulis tembung \"Candi Sumur\" ing Porong nganggo sandhangan suku (u) lan layar (-r), dene \"Krupuk Udang\" nganggo Cakra lan Cecak!",
   "rangkuman": [
     "Wignyan (-h), layar (-r), cecak (-ng), lan pangkon nutup swara konsonan ing aksara Jawa.",
-    "Elinga: Porong, bandeng, lan kupang kabeh nganggo cecak (-ng)!"
+    "Sandhangan wyanjana (cakra, keret, pengkal) nulisake gugus konsonan -ra-, -re-, lan -ya-."
   ],
   "gambar": [
     {
       "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
-      "caption": "Ilustrasi pendukung materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon) pada Bahasa Jawa Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
-      "alt": "Ilustrasi kartun ramah anak tentang Sandhangan Panyigeg Wanda (h, r, ng, pangkon) tanpa teks",
-      "prompt": "Ilustrasi konsep Sandhangan Panyigeg Wanda (h, r, ng, pangkon) dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "caption": "Ilustrasi pendukung materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana pada Bahasa Jawa Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana tanpa teks",
+      "prompt": "Ilustrasi konsep Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
       "model": "gemini-3.1-flash-lite-image",
       "dibuatAI": true,
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Panyigeg Wanda (h, r, ng, pangkon). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-jawa-b7-s2-pg-01",
-      "indikator": "Membedakan wignyan (-h), layar (-r), cecak (-ng), dan pangkon dalam kata sederhana.",
+      "indikator": "Membedakan wignyan (-h), layar (-r), cecak (-ng), pangkon, sarta cakra (-ra-), keret (-re-), lan pengkal (-ya-).",
       "soal": "Tembung \"Porong\" lan \"bandeng\" mbutuhake sandhangan panyigeg wanda ....",
       "pilihan": {
         "A": "Pangkon",
@@ -163,370 +168,568 @@
     },
     {
       "id": "bahasa-jawa-b7-s2-pg-02",
-      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\", arti dari istilah \"Panyigeg Wanda\" yang paling tepat adalah ....",
+      "indikator": "Membedakan wignyan (-h), layar (-r), cecak (-ng), pangkon, sarta cakra (-ra-), keret (-re-), lan pengkal (-ya-).",
+      "soal": "Sandhangan wyanjana kanggo nulis tembung \"krupuk\" (-ra-) lan \"sregep\" (-re-) secara urut yaiku ....",
       "pilihan": {
-        "A": "Pemati aksara konsonan ing pungkasan ukara/tembung",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Sandhangan panutup/pemati konsonan ing mburi suku kata",
-        "D": "Panyigeg swara \"-ng\" ing ndhuwur aksara"
+        "A": "Layar lan Wignyan",
+        "B": "Wulu lan Suku",
+        "C": "Cakra lan Keret",
+        "D": "Pengkal lan Pangkon"
       },
       "kunci": "C",
+      "pembahasan": "Cakra ngasilake sisipan -ra- (krupuk), dene Keret ngasilake sisipan -re- (sregep).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+        "teks": "Pangkon mung dienggo mateni huruf konsonan (kaya k, t, p, l, s, m, n) ing pungkasaning tembung/ukara. Aja nganggo pangkon kanggo mateni h, r, utawa ng amarga wis duwe wignyan, layar, lan cecak dhewe! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\"."
+      },
+      "pilihan": {
+        "A": "Sandhangan panyigeg wanda yaiku tandha kanggo menehi swara konsonan mati ing pungkasaning wanda (wignyan -h, layar -r, cecak -ng, pangkon). Dene sandhangan wyanjana yaiku tandha gugus konsonan ing tengah wanda (cakra -ra-, keret -re-, pengkal -ya-).",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" adalah: Sandhangan panyigeg wanda yaiku tandha kanggo menehi swara konsonan mati ing pungkasaning wanda (wignyan -h, layar -r, cecak -ng, pangkon). Dene sandhangan wyanjana yaiku tandha gugus konsonan ing tengah wanda (cakra -ra-, keret -re-, pengkal -ya-).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon. Mereka juga berlatih melalui contoh nyata, yaitu Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumur\"; Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\".."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+      "soal": "Perhatikan tabel di atas! Pasangan swara / fungsi yang benar untuk \"Wignyan (Panyigeg)\" adalah ....",
+      "tabel": {
+        "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara / Fungsi",
+          "Tuladha Tembung Sidoarjo/Tantri"
+        ],
+        "baris": [
+          [
+            "Wignyan (Panyigeg)",
+            "Swara mati -h",
+            "sawah, omah, gajah"
+          ],
+          [
+            "Layar (Panyigeg)",
+            "Swara mati -r",
+            "pasar, sekar, sumur"
+          ],
+          [
+            "Cecak (Panyigeg)",
+            "Swara mati -ng",
+            "Porong, bandeng, kupang"
+          ],
+          [
+            "Pangkon (Panyigeg)",
+            "Mateni konsonan liya ing akhir ukara",
+            "petis, bapak, jeruk"
+          ],
+          [
+            "Cakra / Keret / Pengkal",
+            "Wyanjana: -ra- / -re- / -ya-",
+            "krupuk (cakra), sregep (keret), kyai (pengkal)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Swara mati -ng",
+        "C": "Swara mati -h",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Wignyan (Panyigeg)\", kolom Swara / Fungsi menunjukkan: Swara mati -h.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+      "soal": "Perhatikan tabel di atas! Pasangan swara / fungsi yang benar untuk \"Layar (Panyigeg)\" adalah ....",
+      "tabel": {
+        "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara / Fungsi",
+          "Tuladha Tembung Sidoarjo/Tantri"
+        ],
+        "baris": [
+          [
+            "Wignyan (Panyigeg)",
+            "Swara mati -h",
+            "sawah, omah, gajah"
+          ],
+          [
+            "Layar (Panyigeg)",
+            "Swara mati -r",
+            "pasar, sekar, sumur"
+          ],
+          [
+            "Cecak (Panyigeg)",
+            "Swara mati -ng",
+            "Porong, bandeng, kupang"
+          ],
+          [
+            "Pangkon (Panyigeg)",
+            "Mateni konsonan liya ing akhir ukara",
+            "petis, bapak, jeruk"
+          ],
+          [
+            "Cakra / Keret / Pengkal",
+            "Wyanjana: -ra- / -re- / -ya-",
+            "krupuk (cakra), sregep (keret), kyai (pengkal)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Swara mati -h",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Swara mati -r"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Layar (Panyigeg)\", kolom Swara / Fungsi menunjukkan: Swara mati -r.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+      "soal": "Amati tabel di atas! Jeneng Sandhangan manakah yang paling sesuai dengan keterangan \"krupuk (cakra), sregep (keret), kyai (pengkal)\"?",
+      "tabel": {
+        "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara / Fungsi",
+          "Tuladha Tembung Sidoarjo/Tantri"
+        ],
+        "baris": [
+          [
+            "Wignyan (Panyigeg)",
+            "Swara mati -h",
+            "sawah, omah, gajah"
+          ],
+          [
+            "Layar (Panyigeg)",
+            "Swara mati -r",
+            "pasar, sekar, sumur"
+          ],
+          [
+            "Cecak (Panyigeg)",
+            "Swara mati -ng",
+            "Porong, bandeng, kupang"
+          ],
+          [
+            "Pangkon (Panyigeg)",
+            "Mateni konsonan liya ing akhir ukara",
+            "petis, bapak, jeruk"
+          ],
+          [
+            "Cakra / Keret / Pengkal",
+            "Wyanjana: -ra- / -re- / -ya-",
+            "krupuk (cakra), sregep (keret), kyai (pengkal)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cakra / Keret / Pengkal",
+        "B": "Pangkon (Panyigeg)",
+        "C": "Cecak (Panyigeg)",
+        "D": "Tidak termasuk materi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"krupuk (cakra), sregep (keret), kyai (pengkal)\" pada tabel tersebut merujuk pada Cakra / Keret / Pengkal.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-08",
+      "indikator": "Mengamati gambar ilustrasi materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana berikut."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\".",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", misalnya: Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\"..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana berikut."
+      },
+      "pilihan": {
+        "A": "Huruf mati h, r, ng ORA oleh nganggo pangkon.",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" mengingatkan poin penting: Huruf mati h, r, ng ORA oleh nganggo pangkon.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-10",
+      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", arti dari istilah \"Panyigeg Wanda\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan",
+        "B": "Sandhangan panutup/pemati konsonan ing mburi suku kata",
+        "C": "Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
       "pembahasan": "Istilah \"Panyigeg Wanda\" berarti: Sandhangan panutup/pemati konsonan ing mburi suku kata.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b7-s2-pg-03",
-      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\", arti dari istilah \"Wignyan\" yang paling tepat adalah ....",
+      "id": "bahasa-jawa-b7-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", arti dari istilah \"Wignyan & Layar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Panyigeg swara \"-h\" ing mburi aksara",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Panyigeg swara \"-ng\" ing ndhuwur aksara"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Wignyan\" berarti: Panyigeg swara \"-h\" ing mburi aksara.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-04",
-      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\", arti dari istilah \"Layar\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Panyigeg swara \"-r\" ing ndhuwur aksara",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Layar\" berarti: Panyigeg swara \"-r\" ing ndhuwur aksara.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-05",
-      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\", arti dari istilah \"Cecak\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Panyigeg swara \"-h\" ing mburi aksara",
-        "C": "Panyigeg swara \"-ng\" ing ndhuwur aksara",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)",
+        "D": "Sandhangan panutup/pemati konsonan ing mburi suku kata"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Cecak\" berarti: Panyigeg swara \"-ng\" ing ndhuwur aksara.",
+      "pembahasan": "Istilah \"Wignyan & Layar\" berarti: Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b7-s2-pg-06",
-      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\", arti dari istilah \"Pangkon\" yang paling tepat adalah ....",
+      "id": "bahasa-jawa-b7-s2-pg-12",
+      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", arti dari istilah \"Cecak & Pangkon\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Panyigeg swara \"-ng\" ing ndhuwur aksara",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Pemati aksara konsonan ing pungkasan ukara/tembung"
+        "A": "Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\"",
+        "D": "Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Pangkon\" berarti: Pemati aksara konsonan ing pungkasan ukara/tembung.",
+      "pembahasan": "Istilah \"Cecak & Pangkon\" berarti: Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b7-s2-pg-07",
+      "id": "bahasa-jawa-b7-s2-pg-13",
+      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", arti dari istilah \"Cakra & Keret\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)",
+        "B": "Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)",
+        "C": "Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\"",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Cakra & Keret\" berarti: Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-).",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-14",
+      "indikator": "Memahami kosakata inti pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Dalam materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\", arti dari istilah \"Pengkal\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)",
+        "B": "Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan",
+        "C": "Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)",
+        "D": "Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\""
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Pengkal\" berarti: Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-jawa-b7-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sandhangan panutup/pemati konsonan ing mburi suku kata\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Panyigeg Wanda",
-        "B": "Wignyan",
-        "C": "Pangkon",
-        "D": "Ringkasan"
+        "B": "Catatan",
+        "C": "Ringkasan",
+        "D": "Lampiran"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Panyigeg Wanda\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b7-s2-pg-08",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Panyigeg swara \"-h\" ing mburi aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Catatan",
-        "B": "Wignyan",
-        "C": "Pangkon",
-        "D": "Lampiran"
-      },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wignyan\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-09",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Panyigeg swara \"-r\" ing ndhuwur aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Layar",
-        "B": "Wignyan",
-        "C": "Panyigeg Wanda",
-        "D": "Ringkasan"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Layar\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-10",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Panyigeg swara \"-ng\" ing ndhuwur aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Lampiran",
-        "B": "Cecak",
-        "C": "Ringkasan",
-        "D": "Pangkon"
-      },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Cecak\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-11",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pemati aksara konsonan ing pungkasan ukara/tembung\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Wignyan",
-        "B": "Ringkasan",
-        "C": "Pangkon",
-        "D": "Catatan"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pangkon\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-12",
-      "indikator": "Membaca informasi tabel pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Berdasarkan tabel \"Papat Sandhangan Panyigeg Wanda\", pasangan swara mati yang tepat untuk \"Wignyan\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "-ng",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "-h"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Papat Sandhangan Panyigeg Wanda, Wignyan memiliki swara mati: -h.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Berdasarkan tabel \"Papat Sandhangan Panyigeg Wanda\", pasangan swara mati yang tepat untuk \"Layar\" adalah ....",
-      "pilihan": {
-        "A": "-r",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "-ng"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Papat Sandhangan Panyigeg Wanda, Layar memiliki swara mati: -r.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Berdasarkan tabel \"Papat Sandhangan Panyigeg Wanda\", pasangan swara mati yang tepat untuk \"Cecak\" adalah ....",
-      "pilihan": {
-        "A": "-r",
-        "B": "konsonan liya (akhir)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "-ng"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Papat Sandhangan Panyigeg Wanda, Cecak memiliki swara mati: -ng.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Berdasarkan tabel \"Papat Sandhangan Panyigeg Wanda\", pasangan swara mati yang tepat untuk \"Pangkon\" adalah ....",
-      "pilihan": {
-        "A": "konsonan liya (akhir)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "-ng",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Papat Sandhangan Panyigeg Wanda, Pangkon memiliki swara mati: konsonan liya (akhir).",
-      "level": "sedang"
-    },
-    {
       "id": "bahasa-jawa-b7-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Papat Sandhangan Panyigeg Wanda",
-      "soal": "Pada materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon), manakah jeneng yang sesuai dengan tuladha tembung sidoarjo \"sawah, omah, gajah\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Cecak",
-        "C": "Bentuk campuran lain",
-        "D": "Wignyan"
+        "A": "Pengkal",
+        "B": "Cecak & Pangkon",
+        "C": "Ringkasan",
+        "D": "Wignyan & Layar"
       },
       "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"sawah, omah, gajah\" merupakan bagian dari Wignyan.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wignyan & Layar\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-jawa-b7-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Papat Sandhangan Panyigeg Wanda",
-      "soal": "Pada materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon), manakah jeneng yang sesuai dengan tuladha tembung sidoarjo \"pasar, sekar, sumur\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Wignyan",
-        "B": "Bentuk campuran lain",
-        "C": "Layar",
-        "D": "Bukan bagian tabel"
+        "A": "Lampiran",
+        "B": "Pengkal",
+        "C": "Cecak & Pangkon",
+        "D": "Catatan"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"pasar, sekar, sumur\" merupakan bagian dari Layar.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Cecak & Pangkon\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-jawa-b7-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Papat Sandhangan Panyigeg Wanda",
-      "soal": "Pada materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon), manakah jeneng yang sesuai dengan tuladha tembung sidoarjo \"Porong, bandeng, kupang, udang\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan wyanjana: Cakra (-ra-) lan Keret (-re-)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Bukan bagian tabel",
-        "C": "Cecak",
-        "D": "Layar"
+        "A": "Catatan",
+        "B": "Pengkal",
+        "C": "Cakra & Keret",
+        "D": "Wignyan & Layar"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Porong, bandeng, kupang, udang\" merupakan bagian dari Cecak.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Cakra & Keret\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-jawa-b7-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Papat Sandhangan Panyigeg Wanda",
-      "soal": "Pada materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon), manakah jeneng yang sesuai dengan tuladha tembung sidoarjo \"petis, bapak, jeruk\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan wyanjana kanggo sisipan bunyi \"-ya-\"\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Cecak",
-        "B": "Pangkon",
-        "C": "Layar",
-        "D": "Bukan bagian tabel"
+        "A": "Ringkasan",
+        "B": "Pengkal",
+        "C": "Cecak & Pangkon",
+        "D": "Panyigeg Wanda"
       },
       "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"petis, bapak, jeruk\" merupakan bagian dari Pangkon.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pengkal\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-jawa-b7-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\"?",
+      "indikator": "Membaca informasi tabel pada Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Perhatikan tabel \"Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)\" di atas! Data pada kolom swara / fungsi untuk \"Cecak (Panyigeg)\" adalah ....",
+      "tabel": {
+        "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara / Fungsi",
+          "Tuladha Tembung Sidoarjo/Tantri"
+        ],
+        "baris": [
+          [
+            "Wignyan (Panyigeg)",
+            "Swara mati -h",
+            "sawah, omah, gajah"
+          ],
+          [
+            "Layar (Panyigeg)",
+            "Swara mati -r",
+            "pasar, sekar, sumur"
+          ],
+          [
+            "Cecak (Panyigeg)",
+            "Swara mati -ng",
+            "Porong, bandeng, kupang"
+          ],
+          [
+            "Pangkon (Panyigeg)",
+            "Mateni konsonan liya ing akhir ukara",
+            "petis, bapak, jeruk"
+          ],
+          [
+            "Cakra / Keret / Pengkal",
+            "Wyanjana: -ra- / -re- / -ya-",
+            "krupuk (cakra), sregep (keret), kyai (pengkal)"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Mateni konsonan liya ing akhir ukara",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Sandhangan panyigeg wanda yaiku tandha ing aksara Jawa kanggo menehi swara konsonan mati (sigeg) ing pungkasaning wanda (suku kata), yaiku wignyan (-h), layar (-r), cecak (-ng), lan pangkon."
+        "D": "Swara mati -ng"
       },
       "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Sandhangan panyigeg wanda yaiku tandha ing aksara Jawa kanggo menehi swara konsonan mati (sigeg) ing pungkasaning wanda (suku kata), yaiku wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3), Cecak (Panyigeg) memiliki swara / fungsi: Swara mati -ng.",
+      "level": "sedang"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-jawa-b7-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali pengertian dari \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\" dengan bahasamu sendiri secara jelas!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali pengertian dari \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
       "tulisKembali": true,
-      "kunci": "Sandhangan panyigeg wanda yaiku tandha ing aksara Jawa kanggo menehi swara konsonan mati (sigeg) ing pungkasaning wanda (suku kata), yaiku wignyan (-h), layar (-r), cecak (-ng), lan pangkon.",
+      "kunci": "Sandhangan panyigeg wanda yaiku tandha kanggo menehi swara konsonan mati ing pungkasaning wanda (wignyan -h, layar -r, cecak -ng, pangkon). Dene sandhangan wyanjana yaiku tandha gugus konsonan ing tengah wanda (cakra -ra-, keret -re-, pengkal -ya-).",
       "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
       "tulisKembali": true,
-      "kunci": "1. Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\". 2. Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumber\". 3. Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\", \"udang\".",
+      "kunci": "1. Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\". 2. Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumur\"; Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\". 3. Pangkon (mateni konsonan liyane ing pungkasaning ukara): \"bapak\", \"petis\", \"jeruk\".",
       "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\"!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\"!",
       "skor": 12,
       "barisJawaban": 5,
       "tulisKembali": true,
-      "kunci": "1. Sandhangan panyigeg wanda cacahe ana 4: wignyan, layar, cecak, lan pangkon. 2. Wignyan = mateni swara \"-h\" (sawah, omah). 3. Layar = mateni swara \"-r\" (pasar, sumur).",
+      "kunci": "1. Sandhangan panyigeg wanda ana 4: wignyan (-h), layar (-r), cecak (-ng), lan pangkon. 2. Huruf mati h, r, ng ORA oleh nganggo pangkon. 3. Sandhangan wyanjana ana 3: Cakra (-ra-), Keret (-re-), lan Pengkal (-ya-).",
       "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\"!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\"!",
       "skor": 12,
       "barisJawaban": 5,
       "tulisKembali": true,
-      "kunci": "4. Cecak = mateni swara \"-ng\" (Porong, bandeng, kupang). 5. Pangkon = mateni aksara konsonan liyane ing pungkasaning ukara. 6. Huruf mati h, r, ng ORA oleh nganggo pangkon.",
+      "kunci": "4. Tuladha Cakra: krupuk, praja, krama; tuladha Keret: sregep, kreteg; tuladha Pengkal: kyai, setya. 5. Tembung \"Porong\", \"bandeng\", lan \"kupang\" kabeh nganggo cecak (-ng). 6. Pangkon mung dipasang ing pungkasaning ukara utawa tembung kanggo mateni konsonan liyane.",
       "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Panyigeg Wanda, (b) Wignyan, dan (c) Layar!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Panyigeg Wanda, (b) Wignyan & Layar, dan (c) Cecak & Pangkon!",
       "skor": 9,
       "barisJawaban": 4,
       "tulisKembali": true,
-      "kunci": "(a) Panyigeg Wanda: Sandhangan panutup/pemati konsonan ing mburi suku kata. (b) Wignyan: Panyigeg swara \"-h\" ing mburi aksara. (c) Layar: Panyigeg swara \"-r\" ing ndhuwur aksara.",
+      "kunci": "(a) Panyigeg Wanda: Sandhangan panutup/pemati konsonan ing mburi suku kata. (b) Wignyan & Layar: Wignyan panyigeg \"-h\" (omah); Layar panyigeg \"-r\" (pasar). (c) Cecak & Pangkon: Cecak panyigeg \"-ng\" (Porong); Pangkon pemati konsonan pungkasan.",
       "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Tuliskan kembali rangkuman materi \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\" minimal dalam 3 kalimat runtut!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Tuliskan kembali rangkuman materi \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": true,
-      "kunci": "Wignyan (-h), layar (-r), cecak (-ng), lan pangkon nutup swara konsonan ing aksara Jawa. Elinga: Porong, bandeng, lan kupang kabeh nganggo cecak (-ng)!",
+      "kunci": "Wignyan (-h), layar (-r), cecak (-ng), lan pangkon nutup swara konsonan ing aksara Jawa. Sandhangan wyanjana (cakra, keret, pengkal) nulisake gugus konsonan -ra-, -re-, lan -ya-.",
       "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Cecak\" yang berkaitan dengan kehidupan sehari-hari!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Cakra & Keret\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
       "tulisKembali": false,
-      "kunci": "Tembung \"Porong\" lan \"bandeng\" nganggo cecak.",
+      "kunci": "\"Krupuk\" nganggo Cakra + suku, dene \"sregep\" nganggo Keret.",
       "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Papat Sandhangan Panyigeg Wanda\"!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Perhatikan tabel \"Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Sandhangan Panyigeg Wanda (4) dan Sandhangan Wyanjana (3)",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara / Fungsi",
+          "Tuladha Tembung Sidoarjo/Tantri"
+        ],
+        "baris": [
+          [
+            "Wignyan (Panyigeg)",
+            "Swara mati -h",
+            "sawah, omah, gajah"
+          ],
+          [
+            "Layar (Panyigeg)",
+            "Swara mati -r",
+            "pasar, sekar, sumur"
+          ],
+          [
+            "Cecak (Panyigeg)",
+            "Swara mati -ng",
+            "Porong, bandeng, kupang"
+          ],
+          [
+            "Pangkon (Panyigeg)",
+            "Mateni konsonan liya ing akhir ukara",
+            "petis, bapak, jeruk"
+          ],
+          [
+            "Cakra / Keret / Pengkal",
+            "Wyanjana: -ra- / -re- / -ya-",
+            "krupuk (cakra), sregep (keret), kyai (pengkal)"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
-      "kunci": "Wignyan: -h; Layar: -r",
+      "kunci": "Wignyan (Panyigeg): Swara mati -h; Layar (Panyigeg): Swara mati -r",
       "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
       "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Ing tembung \"Porong\", ana swara mati \"-ng\" ing mburi. Sandhangan apa sing dienggo?",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Sandhangan Panyigeg Wanda (h, r, ng, pangkon), misalnya: Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\".",
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana, misalnya: Wignyan (-h): \"sawah\", \"gajah\", \"omah\", \"bocah\".",
       "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
     },
     {
       "id": "bahasa-jawa-b7-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Sandhangan Panyigeg Wanda (h, r, ng, pangkon)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
-      "kunci": "Siswa menjelaskan langkah nyata menerapkan Sandhangan Panyigeg Wanda (h, r, ng, pangkon), misalnya: Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumber\". dan Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\", \"udang\"..",
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana, misalnya: Layar (-r): \"pasar\", \"layar\", \"sekar\", \"sumur\"; Cecak (-ng): \"Porong\", \"bandeng\", \"kupang\". dan Pangkon (mateni konsonan liyane ing pungkasaning ukara): \"bapak\", \"petis\", \"jeruk\"..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
     }
   ]

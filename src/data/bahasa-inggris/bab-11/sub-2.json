@@ -158,67 +158,273 @@
     },
     {
       "id": "bahasa-inggris-b11-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Asking About Transportation (\"How do you go...?\")",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Asking About Transportation (\"How do you go...?\")\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Asking About Transportation (\"How do you go...?\")",
+        "teks": "Semua kendaraan memakai kata depan \"by\" tanpa kata \"a/the\" (by car, by bus, by bike, by train). Hanya berjalan kaki yang memakai \"on foot\"! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa A: How do you go to school? B: I go to school by bike."
+      },
+      "pilihan": {
+        "A": "Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki.",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Asking About Transportation (\"How do you go...?\")\" adalah: Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Asking About Transportation (\"How do you go...?\")",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Asking About Transportation (\"How do you go...?\"). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Pertanyaan: \"How do you go to school?\" = Naik apa kamu berangkat sekolah? Mereka juga berlatih melalui contoh nyata, yaitu A: How do you go to the market? B: I go to the market on foot.."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Pertanyaan: \"How do you go to school?\" = Naik apa kamu berangkat sekolah?"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Pertanyaan: \"How do you go to school?\" = Naik apa kamu berangkat sekolah?",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Dialog Pendek Transportasi",
+      "soal": "Perhatikan tabel di atas! Pasangan jawaban benar yang benar untuk \"How do you go to school?\" adalah ....",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "We go to Madura by car.",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "I go to school by bike.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"How do you go to school?\", kolom Jawaban Benar menunjukkan: I go to school by bike..",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Dialog Pendek Transportasi",
+      "soal": "Perhatikan tabel di atas! Pasangan jawaban benar yang benar untuk \"How do you go to the mosque?\" adalah ....",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "They go to Surabaya by train.",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "I go to the mosque on foot."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"How do you go to the mosque?\", kolom Jawaban Benar menunjukkan: I go to the mosque on foot..",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Dialog Pendek Transportasi",
+      "soal": "Amati tabel di atas! Pertanyaan manakah yang paling sesuai dengan keterangan \"Kami ke Madura naik mobil.\"?",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "Kategori lain di luar tabel",
+        "C": "How do we go to Madura?",
+        "D": "How do they go to Surabaya?"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"Kami ke Madura naik mobil.\" pada tabel tersebut merujuk pada How do we go to Madura?.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Asking About Transportation (\"How do you go...?\")",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Asking About Transportation (\"How do you go...?\")\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Asking About Transportation (\"How do you go...?\") untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Asking About Transportation (\"How do you go...?\") berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "A: How do you go to school? B: I go to school by bike."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Asking About Transportation (\"How do you go...?\")\", misalnya: A: How do you go to school? B: I go to school by bike..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Asking About Transportation (\"How do you go...?\")",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Asking About Transportation (\"How do you go...?\")\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Asking About Transportation (\"How do you go...?\") untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Asking About Transportation (\"How do you go...?\") berikut."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Jawaban memakai kendaraan: \"I go to ... by [kendaraan]\".",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Asking About Transportation (\"How do you go...?\")\" mengingatkan poin penting: Jawaban memakai kendaraan: \"I go to ... by [kendaraan]\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Asking About Transportation (\"How do you go...?\")",
       "soal": "Dalam materi \"Asking About Transportation (\"How do you go...?\")\", arti dari istilah \"How do you go...?\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bagaimana / naik apa kamu pergi...?",
-        "B": "Aman",
-        "C": "Dekat / jauh",
-        "D": "Berjalan kaki"
+        "A": "Aman",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Bagaimana / naik apa kamu pergi...?",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"How do you go...?\" berarti: Bagaimana / naik apa kamu pergi...?.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-03",
+      "id": "bahasa-inggris-b11-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Asking About Transportation (\"How do you go...?\")",
       "soal": "Dalam materi \"Asking About Transportation (\"How do you go...?\")\", arti dari istilah \"by\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Aman",
-        "D": "Naik / dengan (di depan nama kendaraan)"
+        "A": "Naik / dengan (di depan nama kendaraan)",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Berjalan kaki"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"by\" berarti: Naik / dengan (di depan nama kendaraan).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-04",
+      "id": "bahasa-inggris-b11-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Asking About Transportation (\"How do you go...?\")",
       "soal": "Dalam materi \"Asking About Transportation (\"How do you go...?\")\", arti dari istilah \"on foot\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Aman",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Berjalan kaki",
+        "B": "Berjalan kaki",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"on foot\" berarti: Berjalan kaki.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-05",
+      "id": "bahasa-inggris-b11-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Asking About Transportation (\"How do you go...?\")",
       "soal": "Dalam materi \"Asking About Transportation (\"How do you go...?\")\", arti dari istilah \"near / far\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Berjalan kaki",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Naik / dengan (di depan nama kendaraan)",
-        "D": "Dekat / jauh"
+        "A": "Dekat / jauh",
+        "B": "Aman",
+        "C": "Bagaimana / naik apa kamu pergi...?",
+        "D": "Berjalan kaki"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"near / far\" berarti: Dekat / jauh.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-06",
+      "id": "bahasa-inggris-b11-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Asking About Transportation (\"How do you go...?\")",
       "soal": "Dalam materi \"Asking About Transportation (\"How do you go...?\")\", arti dari istilah \"safe\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Berjalan kaki",
+        "A": "Dekat / jauh",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "C": "Aman",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
@@ -227,200 +433,162 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-07",
+      "id": "bahasa-inggris-b11-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bagaimana / naik apa kamu pergi...?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "near / far",
-        "B": "Ringkasan",
-        "C": "by",
-        "D": "How do you go...?"
+        "A": "by",
+        "B": "How do you go...?",
+        "C": "safe",
+        "D": "on foot"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"How do you go...?\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-08",
+      "id": "bahasa-inggris-b11-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Naik / dengan (di depan nama kendaraan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "near / far",
-        "B": "by",
-        "C": "Ringkasan",
+        "A": "by",
+        "B": "How do you go...?",
+        "C": "Lampiran",
         "D": "Catatan"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"by\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-09",
+      "id": "bahasa-inggris-b11-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Berjalan kaki\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
+        "A": "How do you go...?",
+        "B": "by",
         "C": "on foot",
-        "D": "Lampiran"
+        "D": "Catatan"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"on foot\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-10",
+      "id": "bahasa-inggris-b11-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Dekat / jauh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "near / far",
-        "B": "Ringkasan",
-        "C": "Catatan",
-        "D": "on foot"
+        "A": "Catatan",
+        "B": "How do you go...?",
+        "C": "safe",
+        "D": "near / far"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"near / far\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-11",
+      "id": "bahasa-inggris-b11-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Aman\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "How do you go...?",
-        "B": "safe",
-        "C": "Ringkasan",
+        "A": "safe",
+        "B": "Ringkasan",
+        "C": "by",
         "D": "near / far"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"safe\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-12",
+      "id": "bahasa-inggris-b11-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Asking About Transportation (\"How do you go...?\")",
-      "soal": "Berdasarkan tabel \"Dialog Pendek Transportasi\", pasangan jawaban benar yang tepat untuk \"How do you go to school?\" adalah ....",
-      "pilihan": {
-        "A": "I go to school by bike.",
-        "B": "I go to the mosque on foot.",
-        "C": "They go to Surabaya by train.",
-        "D": "We go to Madura by car."
+      "soal": "Perhatikan tabel \"Dialog Pendek Transportasi\" di atas! Data pada kolom jawaban benar untuk \"How do they go to Surabaya?\" adalah ....",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Dialog Pendek Transportasi, How do you go to school? memiliki jawaban benar: I go to school by bike..",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Asking About Transportation (\"How do you go...?\")",
-      "soal": "Berdasarkan tabel \"Dialog Pendek Transportasi\", pasangan jawaban benar yang tepat untuk \"How do you go to the mosque?\" adalah ....",
       "pilihan": {
         "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "B": "They go to Surabaya by train.",
-        "C": "I go to the mosque on foot.",
-        "D": "We go to Madura by car."
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Dialog Pendek Transportasi, How do you go to the mosque? memiliki jawaban benar: I go to the mosque on foot..",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Asking About Transportation (\"How do you go...?\")",
-      "soal": "Berdasarkan tabel \"Dialog Pendek Transportasi\", pasangan jawaban benar yang tepat untuk \"How do they go to Surabaya?\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "They go to Surabaya by train.",
-        "C": "I go to the mosque on foot.",
-        "D": "I go to school by bike."
+        "C": "We go to Madura by car.",
+        "D": "I go to the mosque on foot."
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Dialog Pendek Transportasi, How do they go to Surabaya? memiliki jawaban benar: They go to Surabaya by train..",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b11-s2-pg-15",
+      "id": "bahasa-inggris-b11-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Asking About Transportation (\"How do you go...?\")",
-      "soal": "Berdasarkan tabel \"Dialog Pendek Transportasi\", pasangan jawaban benar yang tepat untuk \"How do we go to Madura?\" adalah ....",
-      "pilihan": {
-        "A": "We go to Madura by car.",
-        "B": "I go to school by bike.",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      "soal": "Perhatikan tabel \"Dialog Pendek Transportasi\" di atas! Data pada kolom jawaban benar untuk \"How do we go to Madura?\" adalah ....",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
       },
-      "kunci": "A",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "They go to Surabaya by train.",
+        "D": "We go to Madura by car."
+      },
+      "kunci": "D",
       "pembahasan": "Pada tabel Dialog Pendek Transportasi, How do we go to Madura? memiliki jawaban benar: We go to Madura by car..",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Dialog Pendek Transportasi",
-      "soal": "Pada materi Asking About Transportation (\"How do you go...?\"), manakah pertanyaan yang sesuai dengan arti \"Saya ke sekolah naik sepeda.\"?",
-      "pilihan": {
-        "A": "How do they go to Surabaya?",
-        "B": "Tidak termasuk kategori",
-        "C": "How do you go to school?",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Saya ke sekolah naik sepeda.\" merupakan bagian dari How do you go to school?.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Dialog Pendek Transportasi",
-      "soal": "Pada materi Asking About Transportation (\"How do you go...?\"), manakah pertanyaan yang sesuai dengan arti \"Saya ke masjid berjalan kaki.\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "How do we go to Madura?",
-        "C": "Bentuk campuran lain",
-        "D": "How do you go to the mosque?"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Saya ke masjid berjalan kaki.\" merupakan bagian dari How do you go to the mosque?.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Dialog Pendek Transportasi",
-      "soal": "Pada materi Asking About Transportation (\"How do you go...?\"), manakah pertanyaan yang sesuai dengan arti \"Mereka ke Surabaya naik kereta.\"?",
-      "pilihan": {
-        "A": "How do they go to Surabaya?",
-        "B": "How do you go to the mosque?",
-        "C": "Tidak termasuk kategori",
-        "D": "How do you go to school?"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Mereka ke Surabaya naik kereta.\" merupakan bagian dari How do they go to Surabaya?.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Dialog Pendek Transportasi",
-      "soal": "Pada materi Asking About Transportation (\"How do you go...?\"), manakah pertanyaan yang sesuai dengan arti \"Kami ke Madura naik mobil.\"?",
-      "pilihan": {
-        "A": "How do you go to the mosque?",
-        "B": "How do we go to Madura?",
-        "C": "Bentuk campuran lain",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Kami ke Madura naik mobil.\" merupakan bagian dari How do we go to Madura?.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b11-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Asking About Transportation (\"How do you go...?\")",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Asking About Transportation (\"How do you go...?\")\"?",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki."
-      },
-      "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "bahasa-inggris-b11-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Asking About Transportation (\"How do you go...?\")",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Dialog Pendek Transportasi\"!",
+      "soal": "Perhatikan tabel \"Dialog Pendek Transportasi\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "bahasa-inggris-b11-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Asking About Transportation (\"How do you go...?\")",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Asking About Transportation (\"How do you go...?\")\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Asking About Transportation (\"How do you go...?\") untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Asking About Transportation (\"How do you go...?\") berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

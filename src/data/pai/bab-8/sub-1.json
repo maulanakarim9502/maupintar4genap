@@ -165,81 +165,287 @@
     },
     {
       "id": "pai-b8-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Salam dan Senang Menolong Sesama",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Salam dan Senang Menolong Sesama\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Salam dan Senang Menolong Sesama",
+        "teks": "Salam artinya \"Semoga keselamatan, rahmat Allah, dan keberkahan-Nya tercurah kepada kalian.\" Jadi, setiap kali kita mengucap salam, kita sedang mendoakan teman kita! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Mengucapkan salam dengan tersenyum ketika tiba di gerbang sekolah."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Salam adalah doa keselamatan dan kedamaian yang diucapkan saat bertemu atau berpisah (Assalamu’alaikum warahmatullahi wabarakatuh), sedangkan senang menolong berarti ikhlas membantu orang lain dalam kebaikan.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Salam dan Senang Menolong Sesama\" adalah: Salam adalah doa keselamatan dan kedamaian yang diucapkan saat bertemu atau berpisah (Assalamu’alaikum warahmatullahi wabarakatuh), sedangkan senang menolong berarti ikhlas membantu orang lain dalam kebaikan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Salam dan Senang Menolong Sesama",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Salam dan Senang Menolong Sesama. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Mengucapkan salam hukumnya sunah, sedangkan menjawab salam hukumnya wajib. Mereka juga berlatih melalui contoh nyata, yaitu Menjawab salam dengan ucapan \"Wa’alaikumussalam warahmatullahi wabarakatuh\".."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Mengucapkan salam hukumnya sunah, sedangkan menjawab salam hukumnya wajib.",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Mengucapkan salam hukumnya sunah, sedangkan menjawab salam hukumnya wajib.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
+      "soal": "Perhatikan tabel di atas! Pasangan status yang benar untuk \"Mengajari teman cara menghitung luas setelah sekolah\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Salah (Dilarang)",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Benar (Baik)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Mengajari teman cara menghitung luas setelah sekolah\", kolom Status menunjukkan: Benar (Baik).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
+      "soal": "Perhatikan tabel di atas! Pasangan status yang benar untuk \"Memberi contekan saat ulangan berlangsung\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Benar (Baik)",
+        "C": "Salah (Dilarang)",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Memberi contekan saat ulangan berlangsung\", kolom Status menunjukkan: Salah (Dilarang).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
+      "soal": "Amati tabel di atas! Kegiatan manakah yang paling sesuai dengan keterangan \"Menyakiti hati orang lain\"?",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Mengajari teman cara menghitung luas setelah sekolah",
+        "B": "Ikut mengejek teman agar terlihat kompak",
+        "C": "Memberi contekan saat ulangan berlangsung",
+        "D": "Tidak termasuk materi"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Menyakiti hati orang lain\" pada tabel tersebut merujuk pada Ikut mengejek teman agar terlihat kompak.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b8-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Salam dan Senang Menolong Sesama",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Salam dan Senang Menolong Sesama\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Salam dan Senang Menolong Sesama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Salam dan Senang Menolong Sesama berikut."
+      },
+      "pilihan": {
+        "A": "Mengucapkan salam dengan tersenyum ketika tiba di gerbang sekolah.",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Salam dan Senang Menolong Sesama\", misalnya: Mengucapkan salam dengan tersenyum ketika tiba di gerbang sekolah..",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Salam dan Senang Menolong Sesama",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Salam dan Senang Menolong Sesama\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Salam dan Senang Menolong Sesama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Salam dan Senang Menolong Sesama berikut."
+      },
+      "pilihan": {
+        "A": "Salam adalah doa keselamatan, rahmat, dan berkah dari Allah Swt.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Salam dan Senang Menolong Sesama\" mengingatkan poin penting: Salam adalah doa keselamatan, rahmat, dan berkah dari Allah Swt.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Salam dan Senang Menolong Sesama",
       "soal": "Dalam materi \"Salam dan Senang Menolong Sesama\", arti dari istilah \"Salam\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
-        "D": "Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan"
+        "A": "Melakukan kebaikan dengan tulus hanya karena Allah tanpa pamrih",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Salam\" berarti: Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama.",
       "level": "mudah"
     },
     {
-      "id": "pai-b8-s1-pg-03",
+      "id": "pai-b8-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Salam dan Senang Menolong Sesama",
       "soal": "Dalam materi \"Salam dan Senang Menolong Sesama\", arti dari istilah \"Ikhlas\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Melakukan kebaikan dengan tulus hanya karena Allah tanpa pamrih",
-        "C": "Perbuatan yang apabila dikerjakan mendapat pahala",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "C": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
+        "D": "Perbuatan yang apabila dikerjakan mendapat pahala"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Ikhlas\" berarti: Melakukan kebaikan dengan tulus hanya karena Allah tanpa pamrih.",
       "level": "mudah"
     },
     {
-      "id": "pai-b8-s1-pg-04",
+      "id": "pai-b8-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Salam dan Senang Menolong Sesama",
       "soal": "Dalam materi \"Salam dan Senang Menolong Sesama\", arti dari istilah \"Ta’awun\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Sikap saling tolong-menolong dalam kebaikan dan ketakwaan",
-        "D": "Melakukan kebaikan dengan tulus hanya karena Allah tanpa pamrih"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Perbuatan yang apabila dikerjakan mendapat pahala",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Sikap saling tolong-menolong dalam kebaikan dan ketakwaan"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Ta’awun\" berarti: Sikap saling tolong-menolong dalam kebaikan dan ketakwaan.",
       "level": "mudah"
     },
     {
-      "id": "pai-b8-s1-pg-05",
+      "id": "pai-b8-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Salam dan Senang Menolong Sesama",
       "soal": "Dalam materi \"Salam dan Senang Menolong Sesama\", arti dari istilah \"Sunah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
-        "C": "Perbuatan yang apabila dikerjakan mendapat pahala",
-        "D": "Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Perbuatan yang apabila dikerjakan mendapat pahala",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Sunah\" berarti: Perbuatan yang apabila dikerjakan mendapat pahala.",
       "level": "mudah"
     },
     {
-      "id": "pai-b8-s1-pg-06",
+      "id": "pai-b8-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Salam dan Senang Menolong Sesama",
       "soal": "Dalam materi \"Salam dan Senang Menolong Sesama\", arti dari istilah \"Wajib\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Perbuatan yang apabila dikerjakan mendapat pahala",
-        "B": "Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan",
-        "C": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Wajib\" berarti: Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan.",
       "level": "mudah"
     },
     {
-      "id": "pai-b8-s1-pg-07",
+      "id": "pai-b8-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Ucapan doa keselamatan, rahmat, dan keberkahan bagi sesama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Salam",
-        "B": "Ikhlas",
+        "B": "Wajib",
         "C": "Ta’awun",
         "D": "Lampiran"
       },
@@ -248,55 +454,55 @@
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-08",
+      "id": "pai-b8-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Melakukan kebaikan dengan tulus hanya karena Allah tanpa pamrih\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ikhlas",
-        "B": "Wajib",
+        "B": "Lampiran",
         "C": "Ta’awun",
-        "D": "Ringkasan"
+        "D": "Salam"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ikhlas\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-09",
+      "id": "pai-b8-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sikap saling tolong-menolong dalam kebaikan dan ketakwaan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Lampiran",
-        "C": "Ikhlas",
-        "D": "Ta’awun"
+        "A": "Salam",
+        "B": "Ikhlas",
+        "C": "Ta’awun",
+        "D": "Wajib"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ta’awun\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-10",
+      "id": "pai-b8-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perbuatan yang apabila dikerjakan mendapat pahala\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ikhlas",
-        "B": "Sunah",
-        "C": "Catatan",
+        "A": "Sunah",
+        "B": "Lampiran",
+        "C": "Ringkasan",
         "D": "Salam"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sunah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-11",
+      "id": "pai-b8-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perbuatan yang harus dilakukan dan mendapat pahala jika dikerjakan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Lampiran",
+        "A": "Ta’awun",
+        "B": "Lampiran",
+        "C": "Sunah",
         "D": "Wajib"
       },
       "kunci": "D",
@@ -304,130 +510,92 @@
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-12",
+      "id": "pai-b8-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Salam dan Senang Menolong Sesama",
-      "soal": "Berdasarkan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\", pasangan status yang tepat untuk \"Mengajari teman cara menghitung luas setelah sekolah\" adalah ....",
+      "soal": "Perhatikan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\" di atas! Data pada kolom status untuk \"Membantu kerja bakti membersihkan selokan kampung\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Benar (Baik)",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "B",
-      "pembahasan": "Pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah, Mengajari teman cara menghitung luas setelah sekolah memiliki status: Benar (Baik).",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b8-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Salam dan Senang Menolong Sesama",
-      "soal": "Berdasarkan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\", pasangan status yang tepat untuk \"Memberi contekan saat ulangan berlangsung\" adalah ....",
-      "pilihan": {
-        "A": "Benar (Baik)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Salah (Dilarang)"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah, Memberi contekan saat ulangan berlangsung memiliki status: Salah (Dilarang).",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b8-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Salam dan Senang Menolong Sesama",
-      "soal": "Berdasarkan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\", pasangan status yang tepat untuk \"Membantu kerja bakti membersihkan selokan kampung\" adalah ....",
-      "pilihan": {
-        "A": "Benar (Baik)",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Salah (Dilarang)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "A",
       "pembahasan": "Pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah, Membantu kerja bakti membersihkan selokan kampung memiliki status: Benar (Baik).",
       "level": "sedang"
     },
     {
-      "id": "pai-b8-s1-pg-15",
+      "id": "pai-b8-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Salam dan Senang Menolong Sesama",
-      "soal": "Berdasarkan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\", pasangan status yang tepat untuk \"Ikut mengejek teman agar terlihat kompak\" adalah ....",
-      "pilihan": {
-        "A": "Salah (Dilarang)",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Benar (Baik)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      "soal": "Perhatikan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\" di atas! Data pada kolom status untuk \"Ikut mengejek teman agar terlihat kompak\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
       },
-      "kunci": "A",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Benar (Baik)",
+        "C": "Salah (Dilarang)",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
       "pembahasan": "Pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah, Ikut mengejek teman agar terlihat kompak memiliki status: Salah (Dilarang).",
       "level": "sedang"
-    },
-    {
-      "id": "pai-b8-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
-      "soal": "Pada materi Salam dan Senang Menolong Sesama, manakah kegiatan yang sesuai dengan alasan \"Membantu teman benar-benar paham\"?",
-      "pilihan": {
-        "A": "Membantu kerja bakti membersihkan selokan kampung",
-        "B": "Ikut mengejek teman agar terlihat kompak",
-        "C": "Mengajari teman cara menghitung luas setelah sekolah",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Membantu teman benar-benar paham\" merupakan bagian dari Mengajari teman cara menghitung luas setelah sekolah.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b8-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
-      "soal": "Pada materi Salam dan Senang Menolong Sesama, manakah kegiatan yang sesuai dengan alasan \"Termasuk perbuatan tidak jujur\"?",
-      "pilihan": {
-        "A": "Memberi contekan saat ulangan berlangsung",
-        "B": "Tidak termasuk kategori",
-        "C": "Bukan bagian tabel",
-        "D": "Membantu kerja bakti membersihkan selokan kampung"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Termasuk perbuatan tidak jujur\" merupakan bagian dari Memberi contekan saat ulangan berlangsung.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b8-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
-      "soal": "Pada materi Salam dan Senang Menolong Sesama, manakah kegiatan yang sesuai dengan alasan \"Menjaga kebersihan dan mencegah banjir\"?",
-      "pilihan": {
-        "A": "Memberi contekan saat ulangan berlangsung",
-        "B": "Tidak termasuk kategori",
-        "C": "Bukan bagian tabel",
-        "D": "Membantu kerja bakti membersihkan selokan kampung"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Menjaga kebersihan dan mencegah banjir\" merupakan bagian dari Membantu kerja bakti membersihkan selokan kampung.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b8-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Tolong-Menolong yang Benar dan yang Salah",
-      "soal": "Pada materi Salam dan Senang Menolong Sesama, manakah kegiatan yang sesuai dengan alasan \"Menyakiti hati orang lain\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Ikut mengejek teman agar terlihat kompak",
-        "C": "Bukan bagian tabel",
-        "D": "Membantu kerja bakti membersihkan selokan kampung"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Menyakiti hati orang lain\" merupakan bagian dari Ikut mengejek teman agar terlihat kompak.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b8-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Salam dan Senang Menolong Sesama",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Salam dan Senang Menolong Sesama\"?",
-      "pilihan": {
-        "A": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Salam adalah doa keselamatan dan kedamaian yang diucapkan saat bertemu atau berpisah (Assalamu’alaikum warahmatullahi wabarakatuh), sedangkan senang menolong berarti ikhlas membantu orang lain dalam kebaikan.",
-        "D": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD"
-      },
-      "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Salam adalah doa keselamatan dan kedamaian yang diucapkan saat bertemu atau berpisah (Assalamu’alaikum warahmatullahi wabarakatuh), sedangkan senang menolong berarti ikhlas membantu orang lain dalam kebaikan.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -504,7 +672,37 @@
     {
       "id": "pai-b8-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Salam dan Senang Menolong Sesama",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\"!",
+      "soal": "Perhatikan tabel \"Contoh Tolong-Menolong yang Benar dan yang Salah\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Contoh Tolong-Menolong yang Benar dan yang Salah",
+        "kolom": [
+          "Kegiatan",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Mengajari teman cara menghitung luas setelah sekolah",
+            "Benar (Baik)",
+            "Membantu teman benar-benar paham"
+          ],
+          [
+            "Memberi contekan saat ulangan berlangsung",
+            "Salah (Dilarang)",
+            "Termasuk perbuatan tidak jujur"
+          ],
+          [
+            "Membantu kerja bakti membersihkan selokan kampung",
+            "Benar (Baik)",
+            "Menjaga kebersihan dan mencegah banjir"
+          ],
+          [
+            "Ikut mengejek teman agar terlihat kompak",
+            "Salah (Dilarang)",
+            "Menyakiti hati orang lain"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -525,6 +723,11 @@
       "id": "pai-b8-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Salam dan Senang Menolong Sesama",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Salam dan Senang Menolong Sesama\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Salam dan Senang Menolong Sesama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Salam dan Senang Menolong Sesama berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

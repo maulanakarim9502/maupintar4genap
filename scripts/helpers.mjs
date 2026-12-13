@@ -11,6 +11,12 @@ export const IMG = {
   inggris: '/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg',
   jawaBudaya: '/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg',
   lingkungan: '/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg',
+  btqMengaji: '/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg',
+  pecahanPizza: '/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg',
+  seniMusikTari: '/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg',
+  sejarahCandiEkonomi: '/src/assets/images/ilustrasi_sejarah_candi_ekonomi_1797153995075.jpg',
+  literasiUangKoperasi: '/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg',
+  menulisArabRapi: '/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg',
 };
 
 export const GAYA_GAMBAR_BAKU =
@@ -89,6 +95,10 @@ export function buildBalancedPilgan(subBabId, defaultIndikator, rawList) {
       id: `${subBabId}-pg-${num}`,
       indikator: item.indikator || defaultIndikator,
       soal: item.soal,
+      ...(item.bacaan ? { bacaan: item.bacaan } : {}),
+      ...(item.tabel ? { tabel: item.tabel } : {}),
+      ...(item.gambar ? { gambar: item.gambar } : {}),
+      ...(item.svgVisual ? { svgVisual: item.svgVisual } : {}),
       pilihan,
       kunci,
       pembahasan: item.pembahasan,
@@ -130,6 +140,17 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
     }
   }
 
+  const gambarFile = spec.gambarFile || mapelMeta.defaultImg;
+  const gambarCaption =
+    spec.gambarCaption ||
+    `Ilustrasi pendukung materi ${spec.subBabJudul} pada ${mapelMeta.namaPendek} Kelas 4 (ilustrasi).`;
+  const gambarPrompt = `${spec.gambarPrompt || `Ilustrasi konsep ${spec.subBabJudul} dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo`}. ${GAYA_GAMBAR_BAKU}`;
+  const defaultQuestionImg = {
+    file: gambarFile,
+    alt: `Ilustrasi materi ${spec.subBabJudul} untuk diamati siswa`,
+    caption: `Amati ilustrasi tentang ${spec.subBabJudul} berikut.`,
+  };
+
   // Helper to get 3 distinct distractors from a pool
   const pickDistractors = (correct, pool, fallbacks) => {
     const clean = [];
@@ -152,6 +173,126 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
     'Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama',
     'Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas',
   ];
+
+  const wrongExamples = spec.wrongExamples || [
+    'Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli',
+    'Menolak belajar bersama teman sekelas yang berbeda pendapat',
+    'Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo',
+    'Mencontek jawaban teman ketika guru sedang mengawasi ulangan',
+    'Memotong antrean saat membeli kerupuk udang di warung sekolah',
+  ];
+
+  const countStimuli = () => ({
+    bacaan: rawPg.filter((q) => Boolean(q.bacaan)).length,
+    tabel: rawPg.filter((q) => Boolean(q.tabel)).length,
+    visual: rawPg.filter((q) => Boolean(q.gambar || q.svgVisual)).length,
+  });
+
+  // 1b. Guarantee >= 2 PG berbasis teks bacaan
+  const bacaanTeks1 =
+    spec.bacaanInti?.teks ||
+    `${spec.penjelasan?.[0]?.paragraf?.[0] || pengertian} Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa ${contoh[0]}`;
+  if (countStimuli().bacaan < 1 && rawPg.length < 20) {
+    addPg({
+      bacaan: {
+        judul: spec.bacaanInti?.judul || `Bacaan Inti: ${spec.subBabJudul}`,
+        teks: bacaanTeks1,
+      },
+      soal: `Berdasarkan teks bacaan di atas, gagasan pokok tentang "${spec.subBabJudul}" yang paling tepat adalah ....`,
+      benar: pengertian,
+      salah: pickDistractors(pengertian, genericWrongDefs, wrongExamples),
+      pembahasan: `Berdasarkan bacaan, inti materi "${spec.subBabJudul}" adalah: ${pengertian}`,
+      level: 'sedang',
+      indikator: `Menemukan informasi utama dari teks bacaan ${spec.subBabJudul}`,
+    });
+  }
+  if (countStimuli().bacaan < 2 && rawPg.length < 20) {
+    const ceritaTeks = `Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi ${spec.subBabJudul}. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: ${hafalkan[0]} Mereka juga berlatih melalui contoh nyata, yaitu ${contoh[1] || contoh[0]}.`;
+    addPg({
+      bacaan: {
+        judul: 'Kisah Belajar Kelas IV Porong',
+        teks: ceritaTeks,
+      },
+      soal: `Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....`,
+      benar: hafalkan[0],
+      salah: pickDistractors(hafalkan[0], wrongExamples, genericWrongDefs),
+      pembahasan: `Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: ${hafalkan[0]}`,
+      level: 'sedang',
+      indikator: `Menyimpulkan pesan dari bacaan kontekstual ${spec.subBabJudul}`,
+    });
+  }
+
+  // 1c. Guarantee >= 2 PG berbasis tabel (table embedded on question!)
+  if (tabel && tabel.baris.length >= 3 && tabel.kolom.length >= 2) {
+    const col0 = tabel.kolom[0];
+    const col1 = tabel.kolom[1];
+    const allC1 = tabel.baris.map((r) => r[1]);
+    const allC0 = tabel.baris.map((r) => r[0]);
+    for (let i = 0; i < Math.min(2, tabel.baris.length) && rawPg.length < 20 && countStimuli().tabel < 2; i++) {
+      const row = tabel.baris[i];
+      addPg({
+        tabel,
+        soal: `Perhatikan tabel di atas! Pasangan ${col1.toLowerCase()} yang benar untuk "${row[0]}" adalah ....`,
+        benar: row[1],
+        salah: pickDistractors(row[1], allC1, genericWrongDefs),
+        pembahasan: `Pada baris tabel "${row[0]}", kolom ${col1} menunjukkan: ${row[1]}.`,
+        level: 'sedang',
+        indikator: `Membaca dan menafsirkan data pada tabel ${tabel.judul}`,
+      });
+    }
+    if (tabel.kolom.length >= 3 && countStimuli().tabel < 3 && rawPg.length < 20) {
+      const row = tabel.baris[tabel.baris.length - 1];
+      addPg({
+        tabel,
+        soal: `Amati tabel di atas! ${col0} manakah yang paling sesuai dengan keterangan "${row[2]}"?`,
+        benar: row[0],
+        salah: pickDistractors(row[0], allC0, ['Kategori lain di luar tabel', 'Semua pilihan salah', 'Tidak termasuk materi']),
+        pembahasan: `Keterangan "${row[2]}" pada tabel tersebut merujuk pada ${row[0]}.`,
+        level: 'sulit',
+        indikator: `Menganalisis pasangan informasi dalam tabel ${tabel.judul}`,
+      });
+    }
+  }
+
+  // 1d. Guarantee >= 2 PG berbasis gambar / SVG
+  if (countStimuli().visual < 1 && rawPg.length < 20) {
+    if (spec.svgVisual) {
+      addPg({
+        svgVisual: {
+          ...spec.svgVisual,
+          keterangan: 'Amati gambar diagram di atas dengan teliti.',
+        },
+        soal: `Perhatikan gambar diagram pada materi "${spec.subBabJudul}" di atas! Kesimpulan atau penjelasan yang sesuai dengan diagram tersebut adalah ....`,
+        benar: spec.svgVisual.keterangan,
+        salah: pickDistractors(spec.svgVisual.keterangan, genericWrongDefs, wrongExamples),
+        pembahasan: `Diagram di atas menggambarkan: ${spec.svgVisual.keterangan}.`,
+        level: 'sedang',
+        indikator: `Membaca diagram visual ${spec.subBabJudul}`,
+      });
+    } else {
+      addPg({
+        gambar: defaultQuestionImg,
+        soal: `Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema "${spec.subBabJudul}" adalah ....`,
+        benar: contoh[0],
+        salah: pickDistractors(contoh[0], wrongExamples, genericWrongDefs),
+        pembahasan: `Gambar ilustrasi menggambarkan suasana positif tentang "${spec.subBabJudul}", misalnya: ${contoh[0]}.`,
+        level: 'mudah',
+        indikator: `Mengamati gambar ilustrasi materi ${spec.subBabJudul}`,
+      });
+    }
+  }
+  if (countStimuli().visual < 2 && rawPg.length < 20) {
+    const factImg = hafalkan[Math.min(1, hafalkan.length - 1)];
+    addPg({
+      gambar: defaultQuestionImg,
+      soal: `Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi "${spec.subBabJudul}", pernyataan yang paling tepat diingat adalah ....`,
+      benar: factImg,
+      salah: pickDistractors(factImg, wrongExamples, genericWrongDefs),
+      pembahasan: `Ilustrasi dan materi "${spec.subBabJudul}" mengingatkan poin penting: ${factImg}`,
+      level: 'sedang',
+      indikator: `Mengaitkan ilustrasi visual dengan konsep ${spec.subBabJudul}`,
+    });
+  }
 
   // 2. Kosakata meaning questions
   const allArti = kosakata.map((k) => k[1]);
@@ -183,37 +324,21 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
     }
   }
 
-  // 4. Table row factual questions (if table has >= 3 rows and >= 2 columns)
+  // 4. Extra table row factual questions (if room remains)
   if (tabel && tabel.baris.length >= 3 && tabel.kolom.length >= 2) {
-    const col0 = tabel.kolom[0];
     const col1 = tabel.kolom[1];
     const allC1 = tabel.baris.map((r) => r[1]);
-    const allC0 = tabel.baris.map((r) => r[0]);
-    for (let i = 0; i < tabel.baris.length && rawPg.length < 20; i++) {
+    for (let i = 2; i < tabel.baris.length && rawPg.length < 20; i++) {
       const row = tabel.baris[i];
       addPg({
-        soal: `Berdasarkan tabel "${tabel.judul}", pasangan ${col1.toLowerCase()} yang tepat untuk "${row[0]}" adalah ....`,
+        tabel,
+        soal: `Perhatikan tabel "${tabel.judul}" di atas! Data pada kolom ${col1.toLowerCase()} untuk "${row[0]}" adalah ....`,
         benar: row[1],
         salah: pickDistractors(row[1], allC1, genericWrongDefs),
         pembahasan: `Pada tabel ${tabel.judul}, ${row[0]} memiliki ${col1.toLowerCase()}: ${row[1]}.`,
         level: 'sedang',
         indikator: `Membaca informasi tabel pada ${spec.subBabJudul}`,
       });
-    }
-    if (tabel.kolom.length >= 3) {
-      const col2 = tabel.kolom[2];
-      const allC2 = tabel.baris.map((r) => r[2]);
-      for (let i = 0; i < tabel.baris.length && rawPg.length < 20; i++) {
-        const row = tabel.baris[i];
-        addPg({
-          soal: `Pada materi ${spec.subBabJudul}, manakah ${col0.toLowerCase()} yang sesuai dengan ${col2.toLowerCase()} "${row[2]}"?`,
-          benar: row[0],
-          salah: pickDistractors(row[0], allC0, ['Tidak termasuk kategori', 'Bentuk campuran lain', 'Bukan bagian tabel']),
-          pembahasan: `Contoh/keterangan "${row[2]}" merupakan bagian dari ${row[0]}.`,
-          level: 'sulit',
-          indikator: `Menganalisis hubungan konsep pada tabel ${tabel.judul}`,
-        });
-      }
     }
   }
 
@@ -234,13 +359,6 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
   }
 
   // 6. Contoh nyata questions (incl. Sidoarjo/Porong)
-  const wrongExamples = spec.wrongExamples || [
-    'Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli',
-    'Menolak belajar bersama teman sekelas yang berbeda pendapat',
-    'Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo',
-    'Mencontek jawaban teman ketika guru sedang mengawasi ulangan',
-    'Memotong antrean saat membeli kerupuk udang di warung sekolah',
-  ];
   for (let i = 0; i < contoh.length && rawPg.length < 20; i++) {
     addPg({
       soal: `Salah satu contoh penerapan materi "${spec.subBabJudul}" dalam kehidupan sehari-hari (pilihan ${i + 1}) adalah ....`,
@@ -357,7 +475,8 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
           pedoman: 'Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi.',
         },
         {
-          soal: `Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel "${tabel.judul}"!`,
+          soal: `Perhatikan tabel "${tabel.judul}" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!`,
+          tabel,
           skor: 8,
           barisJawaban: 4,
           tulisKembali: true,
@@ -374,6 +493,7 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
         },
         {
           soal: spec.soalCeritaUraian || `Ceritakan pengalaman atau rencanamu menerapkan "${spec.subBabJudul}" bersama teman di sekolah atau keluarga di rumah!`,
+          gambar: defaultQuestionImg,
           skor: 10,
           barisJawaban: 5,
           tulisKembali: false,
@@ -386,18 +506,16 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
     id: `${subBabId}-ur-${String(idx + 1).padStart(2, '0')}`,
     indikator: u.indikator || `Menuliskan kembali dan menerapkan materi ${spec.subBabJudul}`,
     soal: u.soal,
+    ...(u.bacaan ? { bacaan: u.bacaan } : {}),
+    ...(u.tabel ? { tabel: u.tabel } : {}),
+    ...(u.gambar ? { gambar: u.gambar } : {}),
+    ...(u.svgVisual ? { svgVisual: u.svgVisual } : {}),
     skor: u.skor,
     barisJawaban: u.barisJawaban || 4,
     tulisKembali: Boolean(u.tulisKembali),
     kunci: u.kunci,
     pedoman: u.pedoman,
   }));
-
-  const gambarFile = spec.gambarFile || mapelMeta.defaultImg;
-  const gambarCaption =
-    spec.gambarCaption ||
-    `Ilustrasi pendukung materi ${spec.subBabJudul} pada ${mapelMeta.namaPendek} Kelas 4 (ilustrasi).`;
-  const gambarPrompt = `${spec.gambarPrompt || `Ilustrasi konsep ${spec.subBabJudul} dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo`}. ${GAYA_GAMBAR_BAKU}`;
 
   return {
     id: subBabId,
@@ -445,6 +563,7 @@ export function compileSubBab(mapelMeta, babMeta, spec) {
       contohKalimat,
     })),
     pengertian,
+    ...(spec.bacaanInti ? { bacaanInti: spec.bacaanInti } : {}),
     contoh,
     penjelasan: spec.penjelasan,
     tabel,

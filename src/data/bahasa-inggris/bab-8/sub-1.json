@@ -167,283 +167,435 @@
   "pilgan": [
     {
       "id": "bahasa-inggris-b8-s1-pg-01",
-      "indikator": "Menyebutkan jam tepat (o’clock) dan lewat 30 menit (half past) serta menanyakan waktu (\"What time is it?\").",
-      "soal": "07.30 in English is ....",
+      "indikator": "Membaca jam analog Bahasa Inggris secara visual",
+      "soal": "Look at Clock A (left) and Clock B (right) above! What time do Clock A and Clock B show in English?",
+      "svgVisual": {
+        "jenis": "jam-analog",
+        "judul": "Look at the Two Analog Clocks Below",
+        "keterangan": "Amati gambar diagram di atas dengan teliti.",
+        "data": {
+          "clocks": [
+            {
+              "h": 7,
+              "m": 0,
+              "label": "Clock A"
+            },
+            {
+              "h": 8,
+              "m": 30,
+              "label": "Clock B"
+            }
+          ]
+        }
+      },
       "pilihan": {
-        "A": "It is seven o’clock",
-        "B": "It is half past eight",
-        "C": "It is half past seven",
-        "D": "It is quarter to seven"
+        "A": "Six o’clock and half past seven",
+        "B": "Seven o’clock and half past nine",
+        "C": "Seven o’clock and half past eight",
+        "D": "Eight o’clock and quarter past seven"
       },
       "kunci": "C",
-      "pembahasan": "07.30 berarti 30 menit setelah pukul 7 → half past seven.",
+      "pembahasan": "Clock A menunjukkan 07.00 (seven o’clock) dan Clock B menunjukkan 08.30 (half past eight).",
       "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-02",
       "indikator": "Menyebutkan jam tepat (o’clock) dan lewat 30 menit (half past) serta menanyakan waktu (\"What time is it?\").",
-      "soal": "The long hand points to 12, and the short hand points to 9. What time is it?",
+      "soal": "07.30 in English is ....",
       "pilihan": {
-        "A": "It is ten o’clock",
-        "B": "It is half past nine",
-        "C": "It is twelve o’clock",
-        "D": "It is nine o’clock"
+        "A": "It is quarter to seven",
+        "B": "It is seven o’clock",
+        "C": "It is half past eight",
+        "D": "It is half past seven"
       },
       "kunci": "D",
-      "pembahasan": "Jarum panjang di 12 (o’clock) dan jarum pendek di 9 → nine o’clock (09.00).",
+      "pembahasan": "07.30 berarti 30 menit setelah pukul 7 → half past seven.",
       "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-03",
-      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"What time is it?\" yang paling tepat adalah ....",
+      "indikator": "Menyebutkan jam tepat (o’clock) dan lewat 30 menit (half past) serta menanyakan waktu (\"What time is it?\").",
+      "soal": "The long hand points to 12, and the short hand points to 9. What time is it?",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Tepat waktu",
-        "C": "Jam berapa sekarang?",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "It is ten o’clock",
+        "B": "It is twelve o’clock",
+        "C": "It is nine o’clock",
+        "D": "It is half past nine"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"What time is it?\" berarti: Jam berapa sekarang?.",
+      "pembahasan": "Jarum panjang di 12 (o’clock) dan jarum pendek di 9 → nine o’clock (09.00).",
       "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-04",
-      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"o’clock\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Telling Exact Time & Half Past (o’clock & half past)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Telling Exact Time & Half Past (o’clock & half past)",
+        "teks": "Dalam Bahasa Indonesia, 06.30 disebut \"setengah tujuh\". Namun dalam Bahasa Inggris, 06.30 adalah \"half past six\" (lewat setengah jam dari pukul enam), BUKAN half past seven! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)"
+      },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Tepat (menit ke-00)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\".",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"o’clock\" berarti: Tepat (menit ke-00).",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b8-s1-pg-05",
-      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"half past\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Jam berapa sekarang?",
-        "B": "Jam dinding / jam tangan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Lewat 30 menit (setengah)"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"half past\" berarti: Lewat 30 menit (setengah).",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b8-s1-pg-06",
-      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"clock / watch\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Jam berapa sekarang?",
-        "B": "Jam dinding / jam tangan",
-        "C": "Tepat waktu",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"clock / watch\" berarti: Jam dinding / jam tangan.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b8-s1-pg-07",
-      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"on time\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Tepat waktu",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Jam berapa sekarang?",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"on time\" berarti: Tepat waktu.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b8-s1-pg-08",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Jam berapa sekarang?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Ringkasan",
-        "B": "on time",
-        "C": "Catatan",
-        "D": "What time is it?"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"What time is it?\".",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Telling Exact Time & Half Past (o’clock & half past)\" adalah: Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s1-pg-09",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tepat (menit ke-00)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "id": "bahasa-inggris-b8-s1-pg-05",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Telling Exact Time & Half Past (o’clock & half past). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: \"What time is it?\" artinya \"Jam berapa sekarang?\". Mereka juga berlatih melalui contoh nyata, yaitu 05.30 → It is half past five. (Pukul lima lewat tiga puluh / setengah enam.)."
+      },
       "pilihan": {
-        "A": "Catatan",
-        "B": "What time is it?",
-        "C": "o’clock",
-        "D": "half past"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "\"What time is it?\" artinya \"Jam berapa sekarang?\"."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: \"What time is it?\" artinya \"Jam berapa sekarang?\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penyebutan Jam (o’clock & half past)",
+      "soal": "Perhatikan tabel di atas! Pasangan bahasa inggris yang benar untuk \"06.00\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "It is six o’clock",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"06.00\", kolom Bahasa Inggris menunjukkan: It is six o’clock.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-pg-07",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penyebutan Jam (o’clock & half past)",
+      "soal": "Perhatikan tabel di atas! Pasangan bahasa inggris yang benar untuk \"06.30\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "It is half past six",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "It is six o’clock"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"06.30\", kolom Bahasa Inggris menunjukkan: It is half past six.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-pg-08",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Penyebutan Jam (o’clock & half past)",
+      "soal": "Amati tabel di atas! Waktu manakah yang paling sesuai dengan keterangan \"Pukul 2 lewat 30 (setengah 3)\"?",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "Semua pilihan salah",
+        "C": "Kategori lain di luar tabel",
+        "D": "02.30"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"Pukul 2 lewat 30 (setengah 3)\" pada tabel tersebut merujuk pada 02.30.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Telling Exact Time & Half Past (o’clock & half past)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Telling Exact Time & Half Past (o’clock & half past) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Telling Exact Time & Half Past (o’clock & half past) berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "o’clock dipakai untuk jam tepat (menit .00), contoh: 08.00 = eight o’clock.",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"o’clock\".",
+      "pembahasan": "Ilustrasi dan materi \"Telling Exact Time & Half Past (o’clock & half past)\" mengingatkan poin penting: o’clock dipakai untuk jam tepat (menit .00), contoh: 08.00 = eight o’clock.",
       "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-10",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Lewat 30 menit (setengah)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"What time is it?\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "half past",
-        "B": "Lampiran",
-        "C": "clock / watch",
-        "D": "Ringkasan"
+        "A": "Jam berapa sekarang?",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Lewat 30 menit (setengah)",
+        "D": "Tepat waktu"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"half past\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"What time is it?\" berarti: Jam berapa sekarang?.",
+      "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-11",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Jam dinding / jam tangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"o’clock\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "on time",
-        "B": "o’clock",
-        "C": "clock / watch",
-        "D": "Catatan"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Lewat 30 menit (setengah)",
+        "C": "Tepat (menit ke-00)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"clock / watch\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"o’clock\" berarti: Tepat (menit ke-00).",
+      "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-12",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tepat waktu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"half past\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "on time",
-        "B": "clock / watch",
-        "C": "o’clock",
-        "D": "Catatan"
+        "A": "Lewat 30 menit (setengah)",
+        "B": "Tepat (menit ke-00)",
+        "C": "Tepat waktu",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"on time\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"half past\" berarti: Lewat 30 menit (setengah).",
+      "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Berdasarkan tabel \"Contoh Penyebutan Jam (o’clock & half past)\", pasangan bahasa inggris yang tepat untuk \"06.00\" adalah ....",
+      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"clock / watch\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "It is six o’clock",
-        "B": "It is half past two",
-        "C": "It is half past six",
-        "D": "It is ten o’clock"
+        "A": "Jam dinding / jam tangan",
+        "B": "Tepat (menit ke-00)",
+        "C": "Lewat 30 menit (setengah)",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Contoh Penyebutan Jam (o’clock & half past), 06.00 memiliki bahasa inggris: It is six o’clock.",
-      "level": "sedang"
+      "pembahasan": "Istilah \"clock / watch\" berarti: Jam dinding / jam tangan.",
+      "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Berdasarkan tabel \"Contoh Penyebutan Jam (o’clock & half past)\", pasangan bahasa inggris yang tepat untuk \"06.30\" adalah ....",
+      "indikator": "Memahami kosakata inti pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Dalam materi \"Telling Exact Time & Half Past (o’clock & half past)\", arti dari istilah \"on time\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "It is ten o’clock",
-        "B": "It is half past six",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "It is half past two"
+        "A": "Lewat 30 menit (setengah)",
+        "B": "Tepat waktu",
+        "C": "Jam dinding / jam tangan",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
-      "pembahasan": "Pada tabel Contoh Penyebutan Jam (o’clock & half past), 06.30 memiliki bahasa inggris: It is half past six.",
-      "level": "sedang"
+      "pembahasan": "Istilah \"on time\" berarti: Tepat waktu.",
+      "level": "mudah"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Berdasarkan tabel \"Contoh Penyebutan Jam (o’clock & half past)\", pasangan bahasa inggris yang tepat untuk \"10.00\" adalah ....",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Jam berapa sekarang?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "It is ten o’clock",
-        "D": "It is half past six"
+        "A": "on time",
+        "B": "half past",
+        "C": "What time is it?",
+        "D": "Ringkasan"
       },
       "kunci": "C",
-      "pembahasan": "Pada tabel Contoh Penyebutan Jam (o’clock & half past), 10.00 memiliki bahasa inggris: It is ten o’clock.",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"What time is it?\".",
       "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Berdasarkan tabel \"Contoh Penyebutan Jam (o’clock & half past)\", pasangan bahasa inggris yang tepat untuk \"02.30\" adalah ....",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tepat (menit ke-00)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "It is ten o’clock",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "It is half past two"
+        "A": "half past",
+        "B": "Catatan",
+        "C": "clock / watch",
+        "D": "o’clock"
       },
       "kunci": "D",
-      "pembahasan": "Pada tabel Contoh Penyebutan Jam (o’clock & half past), 02.30 memiliki bahasa inggris: It is half past two.",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"o’clock\".",
       "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penyebutan Jam (o’clock & half past)",
-      "soal": "Pada materi Telling Exact Time & Half Past (o’clock & half past), manakah waktu yang sesuai dengan arti indonesia \"Pukul 6 tepat\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Lewat 30 menit (setengah)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "02.30",
-        "B": "06.30",
-        "C": "10.00",
-        "D": "06.00"
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "o’clock",
+        "D": "half past"
       },
       "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Pukul 6 tepat\" merupakan bagian dari 06.00.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"half past\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penyebutan Jam (o’clock & half past)",
-      "soal": "Pada materi Telling Exact Time & Half Past (o’clock & half past), manakah waktu yang sesuai dengan arti indonesia \"Pukul 6 lewat 30 (setengah 7)\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Jam dinding / jam tangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "06.00",
-        "B": "06.30",
-        "C": "02.30",
-        "D": "Bentuk campuran lain"
+        "A": "What time is it?",
+        "B": "clock / watch",
+        "C": "Ringkasan",
+        "D": "Lampiran"
       },
       "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Pukul 6 lewat 30 (setengah 7)\" merupakan bagian dari 06.30.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"clock / watch\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penyebutan Jam (o’clock & half past)",
-      "soal": "Pada materi Telling Exact Time & Half Past (o’clock & half past), manakah waktu yang sesuai dengan arti indonesia \"Pukul 10 tepat\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tepat waktu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "06.00",
-        "B": "10.00",
-        "C": "06.30",
-        "D": "Bukan bagian tabel"
+        "A": "clock / watch",
+        "B": "on time",
+        "C": "What time is it?",
+        "D": "Catatan"
       },
       "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Pukul 10 tepat\" merupakan bagian dari 10.00.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"on time\".",
+      "level": "sedang"
     },
     {
       "id": "bahasa-inggris-b8-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penyebutan Jam (o’clock & half past)",
-      "soal": "Pada materi Telling Exact Time & Half Past (o’clock & half past), manakah waktu yang sesuai dengan arti indonesia \"Pukul 2 lewat 30 (setengah 3)\"?",
+      "indikator": "Membaca informasi tabel pada Telling Exact Time & Half Past (o’clock & half past)",
+      "soal": "Perhatikan tabel \"Contoh Penyebutan Jam (o’clock & half past)\" di atas! Data pada kolom bahasa inggris untuk \"10.00\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "02.30",
-        "B": "06.00",
-        "C": "06.30",
-        "D": "10.00"
+        "A": "It is ten o’clock",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "It is six o’clock"
       },
       "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Pukul 2 lewat 30 (setengah 3)\" merupakan bagian dari 02.30.",
-      "level": "sulit"
+      "pembahasan": "Pada tabel Contoh Penyebutan Jam (o’clock & half past), 10.00 memiliki bahasa inggris: It is ten o’clock.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -520,7 +672,37 @@
     {
       "id": "bahasa-inggris-b8-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Contoh Penyebutan Jam (o’clock & half past)\"!",
+      "soal": "Perhatikan tabel \"Contoh Penyebutan Jam (o’clock & half past)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -541,6 +723,11 @@
       "id": "bahasa-inggris-b8-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Telling Exact Time & Half Past (o’clock & half past)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Telling Exact Time & Half Past (o’clock & half past)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Telling Exact Time & Half Past (o’clock & half past) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Telling Exact Time & Half Past (o’clock & half past) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

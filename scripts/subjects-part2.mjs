@@ -2,7 +2,7 @@ import { IMG } from './helpers.mjs';
 
 export const SUBJECTS_PART_2 = [
   // =========================================================================
-  // 4. MATEMATIKA — 3 BAB, 6 SUB BAB (Kurikulum Merdeka Kelas IV Vol. 2 / Edisi 2022)
+  // 4. MATEMATIKA — 4 BAB, 8 SUB BAB (Vol. 2 Edisi 2022 + Keliling, Pecahan & Desimal SIBER)
   // =========================================================================
   {
     slug: 'matematika',
@@ -12,7 +12,7 @@ export const SUBJECTS_PART_2 = [
     warnaBlok: '#D97706',
     warnaAksen: '#B45309',
     defaultImg: IMG.matematika,
-    deskripsi: 'Pengukuran luas dan volume (baku & tidak baku), ciri segitiga, segi empat, dan segi banyak, komposisi bangun, piktogram, dan diagram batang.',
+    deskripsi: 'Pengukuran luas & volume, keliling dan ciri bangun datar, komposisi bangun, piktogram, diagram batang, serta penguatan pecahan senilai dan bilangan desimal.',
     bukuUtama: 'Matematika untuk SD/MI Kelas IV',
     penulisBuku: 'Hobri, Susanto, Kristiana, dkk.',
     penerbitBuku: 'Pusat Perbukuan, Kemendikbudristek',
@@ -94,6 +94,20 @@ export const SUBJECTS_PART_2 = [
             ],
             extraPg: [
               {
+                svgVisual: {
+                  jenis: 'grid-luas',
+                  judul: 'Petak Persegi Satuan Bidang ABCD (1 petak = 1 cm²)',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: { cols: 6, rows: 4, unit: 'cm²' },
+                },
+                soal: 'Perhatikan gambar petak persegi satuan di atas! Luas seluruh bidang berpetak pada diagram tersebut adalah ....',
+                benar: '24 cm² (6 kolom × 4 baris)',
+                salah: ['10 cm² (6 + 4)', '20 cm²', '28 cm²'],
+                pembahasan: 'Terdapat 6 petak ke samping dan 4 petak ke bawah, sehingga luasnya = 6 × 4 = 24 cm².',
+                level: 'mudah',
+                indikator: 'Menghitung luas bangun dari gambar petak persegi satuan',
+              },
+              {
                 soal: 'Sebuah persegi memiliki panjang sisi 9 cm. Luas persegi tersebut adalah ....',
                 benar: '81 cm²',
                 salah: ['18 cm²', '36 cm²', '72 cm²'],
@@ -140,13 +154,6 @@ export const SUBJECTS_PART_2 = [
                 benar: '90 m²',
                 salah: ['42 m²', '80 m²', '96 m²'],
                 pembahasan: 'Luas = 15 × 6 = 90 m².',
-                level: 'sedang',
-              },
-              {
-                soal: 'Sebuah bingkai foto panjangnya 20 cm dan lebarnya 15 cm. Luas bingkai tersebut adalah ....',
-                benar: '300 cm²',
-                salah: ['70 cm²', '250 cm²', '350 cm²'],
-                pembahasan: 'Luas = 20 × 15 = 300 cm².',
                 level: 'sedang',
               },
             ],
@@ -220,6 +227,20 @@ export const SUBJECTS_PART_2 = [
             ],
             extraPg: [
               {
+                svgVisual: {
+                  jenis: 'kubus-volume',
+                  judul: 'Susunan Kubus Satuan Balok',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: { p: 3, l: 2, t: 2 },
+                },
+                soal: 'Hitunglah volume bangun susunan kubus satuan pada gambar di atas!',
+                benar: '12 kubus satuan (3 × 2 × 2)',
+                salah: ['7 kubus satuan', '10 kubus satuan', '18 kubus satuan'],
+                pembahasan: 'Panjang = 3 kubus, lebar = 2 kubus, tinggi = 2 lapis → 3 × 2 × 2 = 12 kubus satuan.',
+                level: 'mudah',
+                indikator: 'Menghitung volume balok kubus satuan dari gambar visual',
+              },
+              {
                 soal: '3 liter + 450 mililiter sama dengan ... mililiter.',
                 benar: '3.450 mL',
                 salah: ['750 mL', '3.045 mL', '34.500 mL'],
@@ -261,51 +282,54 @@ export const SUBJECTS_PART_2 = [
         subBab: [
           {
             subBabNo: 1,
-            subBabJudul: 'Ciri-Ciri Segitiga, Segi Empat, dan Segi Banyak',
+            subBabJudul: 'Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun',
             halaman: '139–160',
-            cp: 'Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak).',
-            atp: 'Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan berdasarkan panjang sisi dan besar sudutnya.',
+            cp: 'Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak) dan menghitung kelilingnya.',
+            atp: 'Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan serta menghitung keliling persegi, persegi panjang, dan segitiga.',
             pemantik: [
               'Bentuk bangun datar apa saja yang terlihat pada layang-layang, sarang lebah (segi enam), dan rambu lalu lintas?',
-              'Mengapa lingkaran bukan termasuk bangun segi banyak?',
+              'Jika kita berlari mengelilingi lapangan persegi sisi 20 meter sebanyak 1 kali, berapa meter total jaraknya?',
             ],
-            pengertian: 'Bangun datar adalah bangun dua dimensi yang memiliki panjang dan lebar tanpa ketebalan. Segi banyak (poligon) adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus—meliputi segitiga (3 sisi), segi empat (4 sisi), segi lima (5 sisi), segi enam (6 sisi), dan seterusnya.',
+            pengertian: 'Bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut.',
+            bacaanInti: {
+              judul: 'Rumus Cepat Keliling vs Luas (Jangan Tertukar!)',
+              teks: 'Di modul SIBER Sidoarjo, keliling selalu berarti menjumlahkan seluruh sisi tepi (seperti memasang pagar kebun): Keliling Persegi = 4 × sisi (4 × s); Keliling Persegi Panjang = 2 × (p + l); Keliling Segitiga = sisi 1 + sisi 2 + sisi 3. Ingat: keliling satuannya cm atau m (bukan cm²)!',
+            },
             contoh: [
               'Segi banyak beraturan: segitiga sama sisi, persegi, segi lima beraturan (semua sisi dan sudut sama besar).',
               'Segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku.',
-              'Bukan segi banyak: lingkaran dan setengah lingkaran karena sisinya berupa garis lengkung.',
-              'Layang-layang di lapangan Porong memiliki 4 sisi (segi empat) dengan 2 pasang sisi berdekatan sama panjang.',
+              'Keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²).',
+              'Keliling persegi panjang (p = 12 m, l = 8 m) di taman sekolah Porong = 2 × (12 + 8) = 40 m.',
             ],
             kosakata: [
               ['Sisi', 'Ruas garis lurus yang membatasi bangun datar', 'Segi empat memiliki tepat 4 sisi.'],
+              ['Keliling', 'Jumlah seluruh panjang sisi tepi luar suatu bangun datar', 'Keliling kolam diukur untuk membeli panjang kawat pagar.'],
               ['Sudut Siku-Siku', 'Sudut yang besarnya tepat 90° (seperti pojok buku)', 'Persegi memiliki 4 sudut siku-siku.'],
               ['Sejajar', 'Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan', 'Trapesium memiliki tepat sepasang sisi sejajar.'],
-              ['Diagonal', 'Garis yang menghubungkan dua titik sudut yang berhadapan', 'Diagonal persegi panjang sama panjang.'],
               ['Segi Banyak Beraturan', 'Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar', 'Persegi dan segitiga sama sisi adalah segi banyak beraturan.'],
             ],
             penjelasan: [
               {
-                subjudul: 'Mengenal Segitiga, Segi Empat, dan Segi Banyak',
+                subjudul: 'Mengenal Jenis Bangun Datar & Menghitung Kelilingnya',
                 paragraf: [
-                  'Berdasarkan panjang sisinya, segitiga dibedakan menjadi segitiga sama sisi (3 sisi sama panjang), segitiga sama kaki (2 sisi sama panjang), dan segitiga sembarang. Berdasarkan besar sudutnya, ada segitiga lancip (<90°), segitiga siku-siku (ada 1 sudut 90°), dan segitiga tumpul (ada 1 sudut >90°).',
-                  'Sementara itu, seluruh bangun datar tertutup yang dibatasi garis lurus disebut segi banyak (poligon). Jika seluruh sisinya sama panjang dan seluruh sudutnya sama besar disebut segi banyak beraturan (contoh: segitiga sama sisi, persegi, segi enam beraturan). Bangun seperti lingkaran atau bangun terbuka BUKAN segi banyak.',
+                  'Berdasarkan panjang sisinya, segitiga terbagi menjadi sama sisi (3 sisi sama), sama kaki (2 sisi sama), dan sembarang. Bangun bersisi lengkung seperti lingkaran BUKAN segi banyak.',
+                  'Untuk mencari KELILING bangun apa pun, cukup tambahkan seluruh sisi pinggirnya: K persegi = 4 × s; K persegi panjang = 2 × (p + l); K segitiga sama sisi = 3 × s.',
                 ],
                 latihanSingkat: {
-                  pertanyaan: 'Apakah persegi panjang termasuk segi banyak beraturan? Jelaskan alasannya!',
-                  jawaban: 'Bukan segi banyak beraturan, karena walaupun keempat sudutnya sama (90°), keempat sisinya tidak sama panjang.',
+                  pertanyaan: 'Sebuah bingkai foto persegi panjang panjangnya 25 cm dan lebarnya 15 cm. Berapa keliling pita hias di tepinya?',
+                  jawaban: 'K = 2 × (25 + 15) = 2 × 40 = 80 cm.',
                 },
               },
             ],
             tabel: {
-              judul: 'Ciri Utama Bangun Datar Segi Empat & Segi Banyak',
-              kolom: ['Nama Bangun', 'Ciri Sisi', 'Ciri Sudut'],
+              judul: 'Ciri Utama Bangun Datar Segi Empat & Rumus Keliling',
+              kolom: ['Nama Bangun', 'Ciri Sisi & Sudut', 'Rumus Keliling'],
               baris: [
-                ['Persegi', '4 sisi sama panjang, berhadapan sejajar', '4 sudut siku-siku (90°) — Beraturan'],
-                ['Persegi Panjang', '2 pasang sisi sejajar & sama panjang', '4 sudut siku-siku (90°) — Tidak beraturan'],
-                ['Jajar Genjang', '2 pasang sisi sejajar & sama panjang', 'Sudut berhadapan sama besar'],
-                ['Trapesium', 'Tepat 1 pasang sisi sejajar', 'Bervariasi sesuai jenisnya'],
-                ['Belah Ketupat', '4 sisi sama panjang', 'Sudut berhadapan sama besar (tidak harus 90°)'],
-                ['Layang-Layang', '2 pasang sisi berdekatan sama panjang', 'Sepasang sudut berhadapan sama besar'],
+                ['Persegi', '4 sisi sama panjang, 4 sudut 90° (Beraturan)', 'K = 4 × sisi'],
+                ['Persegi Panjang', '2 pasang sisi sejajar sama panjang, 4 sudut 90°', 'K = 2 × (p + l)'],
+                ['Segitiga Sama Sisi', '3 sisi sama panjang, 3 sudut 60° (Beraturan)', 'K = 3 × sisi'],
+                ['Trapesium', 'Tepat 1 pasang sisi sejajar', 'K = jumlah keempat sisinya'],
+                ['Belah Ketupat', '4 sisi sama panjang, sudut berhadapan sama', 'K = 4 × sisi'],
               ],
             },
             svgVisual: {
@@ -317,17 +341,31 @@ export const SUBJECTS_PART_2 = [
             hafalkan: [
               'Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°.',
               'Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.',
-              'Segi banyak beraturan memiliki semua sisi sama panjang dan semua sudut sama besar.',
               'Lingkaran bukan segi banyak karena dibatasi oleh garis lengkung.',
-              'Trapesium: memiliki tepat sepasang (1 pasang) sisi sejajar.',
-              'Persegi: 4 sisi sama panjang & 4 sudut 90°; Belah ketupat: 4 sisi sama panjang, sudut tidak harus 90°.',
+              'Trapesium memiliki tepat sepasang (1 pasang) sisi sejajar.',
+              'Rumus Keliling Persegi = 4 × s; mencari sisi dari keliling: s = Keliling ÷ 4.',
+              'Rumus Keliling Persegi Panjang = 2 × (p + l).',
             ],
             tahukahKamu: 'Sarang lebah berbentuk segi enam (heksagon) beraturan karena bentuk ini paling kuat sekaligus paling hemat lilin dibanding bangun lain!',
             rangkuman: [
-              'Segitiga, segi empat, dan segi banyak dikenali dari jumlah sisi, panjang sisi, kesejajaran, dan besar sudutnya.',
-              'Bangun bersisi lengkung atau terbuka bukan termasuk segi banyak.',
+              'Segitiga, segi empat, dan segi banyak dikenali dari jumlah sisi, panjang sisi, kesejajaran, dan sudutnya.',
+              'Keliling selalu diperoleh dengan menjumlahkan panjang seluruh sisi luar bangun datar.',
             ],
             extraPg: [
+              {
+                svgVisual: {
+                  jenis: 'bangun-datar',
+                  judul: 'Diagram Koleksi Bangun Datar',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: {},
+                },
+                soal: 'Pada gambar bangun datar di atas, bangun manakah yang memiliki 4 sisi sama panjang dan 4 sudut tepat 90° (segi banyak beraturan)?',
+                benar: 'Persegi',
+                salah: ['Persegi panjang', 'Trapesium', 'Segitiga siku-siku'],
+                pembahasan: 'Hanya persegi pada diagram tersebut yang keempat sisinya sama panjang sekaligus keempat sudutnya siku-siku.',
+                level: 'mudah',
+                indikator: 'Mengidentifikasi ciri segi banyak beraturan dari gambar bangun datar',
+              },
               {
                 soal: 'Bangun datar segi empat yang memiliki TEPAT sepasang sisi sejajar adalah ....',
                 benar: 'Trapesium',
@@ -336,11 +374,18 @@ export const SUBJECTS_PART_2 = [
                 level: 'mudah',
               },
               {
-                soal: 'Segitiga yang memiliki dua sisi sama panjang dan dua sudut sama besar disebut segitiga ....',
-                benar: 'Sama kaki',
-                salah: ['Sama sisi', 'Sembarang', 'Tumpul'],
-                pembahasan: 'Segitiga sama kaki memiliki 2 sisi sama panjang (kaki) dan 2 sudut alas sama besar.',
-                level: 'mudah',
+                soal: 'Sebuah papan tulis kelas berbentuk persegi panjang berukuran panjang 200 cm dan lebar 100 cm. Keliling papan tulis tersebut adalah ....',
+                benar: '600 cm',
+                salah: ['300 cm', '400 cm', '20.000 cm'],
+                pembahasan: 'Keliling = 2 × (p + l) = 2 × (200 + 100) = 2 × 300 = 600 cm.',
+                level: 'sedang',
+              },
+              {
+                soal: 'Keliling sebuah taman kecil berbentuk persegi adalah 48 m. Panjang setiap sisi taman itu adalah ....',
+                benar: '12 m',
+                salah: ['8 m', '16 m', '24 m'],
+                pembahasan: 'Sisi persegi = Keliling ÷ 4 = 48 ÷ 4 = 12 m.',
+                level: 'sulit',
               },
               {
                 soal: 'Manakah pasangan bangun datar yang termasuk segi banyak BERATURAN?',
@@ -352,17 +397,6 @@ export const SUBJECTS_PART_2 = [
                 ],
                 pembahasan: 'Segitiga sama sisi dan persegi memiliki seluruh sisi sama panjang dan seluruh sudut sama besar.',
                 level: 'sedang',
-              },
-              {
-                soal: 'Perbedaan utama antara persegi dan belah ketupat adalah ....',
-                benar: 'Keempat sudut persegi pasti siku-siku (90°), sedangkan belah ketupat tidak harus siku-siku',
-                salah: [
-                  'Persegi punya 4 sisi, belah ketupat punya 5 sisi',
-                  'Sisi belah ketupat berbeda semua',
-                  'Persegi tidak memiliki diagonal',
-                ],
-                pembahasan: 'Keduanya punya 4 sisi sama panjang, namun sudut persegi wajib 90°.',
-                level: 'sulit',
               },
             ],
           },
@@ -599,6 +633,28 @@ export const SUBJECTS_PART_2 = [
             ],
             extraPg: [
               {
+                svgVisual: {
+                  jenis: 'diagram-batang',
+                  judul: 'Diagram Batang Ekstrakurikuler Kelas 4',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: {
+                    max: 20,
+                    bars: [
+                      { label: 'Pramuka', value: 20, color: '#2E7D32' },
+                      { label: 'Futsal', value: 16, color: '#0284C7' },
+                      { label: 'Tari', value: 12, color: '#D97706' },
+                      { label: 'Melukis', value: 8, color: '#B91C1C' },
+                    ],
+                  },
+                },
+                soal: 'Amati diagram batang di atas! Selisih jumlah siswa yang mengikuti ekstrakurikuler terbanyak (Pramuka) dan paling sedikit (Melukis) adalah ....',
+                benar: '12 siswa',
+                salah: ['8 siswa', '10 siswa', '28 siswa'],
+                pembahasan: 'Pramuka = 20 siswa, Melukis = 8 siswa. Selisihnya = 20 − 8 = 12 siswa.',
+                level: 'sedang',
+                indikator: 'Menghitung selisih data dari gambar diagram batang',
+              },
+              {
                 soal: 'Dari data ekstrakurikuler (Pramuka 20, Futsal 16, Tari 12, Melukis 8), jumlah seluruh siswa kelas 4 tersebut adalah ....',
                 benar: '56 siswa',
                 salah: ['48 siswa', '52 siswa', '60 siswa'],
@@ -611,6 +667,219 @@ export const SUBJECTS_PART_2 = [
                 salah: ['1', '5', '10'],
                 pembahasan: 'Memulai dari 0 membuat perbandingan tinggi setiap batang akurat dan jujur.',
                 level: 'mudah',
+              },
+            ],
+          },
+        ],
+      },
+      {
+        babNo: 7,
+        babJudul: 'Pecahan dan Bilangan Desimal (Penguatan Vol. 2 / SIBER)',
+        ikon: 'pie-chart',
+        halaman: '207–240',
+        verifikasi: true,
+        deskripsi: 'Penguatan materi SIBER Kelas IV Semester Genap: pecahan senilai, membandingkan pecahan, penjumlahan/pengurangan berpenyebut sama, serta konversi desimal dan persen.',
+        subBab: [
+          {
+            subBabNo: 1,
+            subBabJudul: 'Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama',
+            gambarFile: IMG.pecahanPizza,
+            halaman: '207–223',
+            cp: 'Peserta didik memahami pecahan senilai, membandingkan pecahan, serta melakukan penjumlahan dan pengurangan pecahan berpenyebut sama.',
+            atp: 'Menentukan pecahan senilai, memberi tanda perbandingan (<, >, =), dan menghitung penjumlahan/pengurangan pecahan berpenyebut sama.',
+            pemantik: [
+              'Jika sebuah pizza dipotong jadi 2 bagian lalu kamu makan 1 potong (1/2), apakah sama banyaknya dengan pizza yang dipotong 4 lalu kamu makan 2 potong (2/4)?',
+              'Mengapa saat menjumlahkan 2/5 + 1/5 yang dijumlahkan hanya pembilangnya saja?',
+            ],
+            pengertian: 'Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar.',
+            bacaanInti: {
+              judul: 'Trik Cepat Pecahan (Cara Ruangguru/Zenius)',
+              teks: '1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP!',
+            },
+            contoh: [
+              'Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4).',
+              'Menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4.',
+              'Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8).',
+              'Penjumlahan & pengurangan: 2/7 + 3/7 = 5/7; 5/6 − 1/6 = 4/6 = 2/3.',
+            ],
+            kosakata: [
+              ['Pembilang', 'Angka bagian atas pada pecahan yang menyatakan bagian diambil', 'Pada pecahan 3/4, pembilangnya adalah 3.'],
+              ['Penyebut', 'Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar', 'Pada pecahan 3/4, penyebutnya adalah 4.'],
+              ['Pecahan Senilai', 'Pecahan yang angkanya berbeda tetapi besar nilainya sama persis', '1/2 dan 2/4 adalah pecahan senilai.'],
+              ['Pecahan Sederhana', 'Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi', 'Bentuk paling sederhana dari 6/10 adalah 3/5.'],
+              ['Perkalian Silang', 'Cara cepat membandingkan dua pecahan berbeda penyebut', 'Kalikan penyebut kanan ke pembilang kiri dan sebaliknya.'],
+            ],
+            penjelasan: [
+              {
+                subjudul: 'Tiga Aturan Wajib Pecahan Kelas 4',
+                paragraf: [
+                  'Untuk membuat pecahan senilai, JANGAN pernah menambah atau mengurangi pembilang dan penyebut dengan angka yang sama—selalu KALIKAN atau BAGI dengan angka yang sama (misal ×2/2 atau ÷3/3).',
+                  'Jika penyebut sudah sama (misal 3/8 + 4/8), penyebut JANGAN ikut dijumlahkan (bukan 7/16!), melainkan tetap 8 sehingga hasilnya 7/8.',
+                ],
+                latihanSingkat: {
+                  pertanyaan: 'Ibu memotong kue bandeng presto menjadi 8 bagian sama besar. Adik makan 2 potong dan Kakak makan 3 potong. Berapa bagian kue yang dimakan keduanya?',
+                  jawaban: '2/8 + 3/8 = 5/8 bagian kue.',
+                },
+              },
+            ],
+            tabel: {
+              judul: 'Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama',
+              kolom: ['Konsep', 'Aturan / Rumus', 'Contoh'],
+              baris: [
+                ['Pecahan Senilai', 'Pembilang & penyebut dikali/dibagi bilangan sama', '2/3 × 2/2 = 4/6'],
+                ['Menyederhanakan', 'Bagi pembilang & penyebut sampai habis', '8/12 ÷ 4/4 = 2/3'],
+                ['Membandingkan (≠)', 'Kali silang pembilang dengan penyebut lawan', '2/3 (2×4=8) < 3/4 (3×3=9)'],
+                ['Tambah/Kurang (=)', 'Pembilang dihitung, penyebut TETAP', '5/9 − 2/9 = 3/9 = 1/3'],
+              ],
+            },
+            svgVisual: {
+              jenis: 'pecahan',
+              judul: 'Visual Pecahan Senilai: 1/2 dan 2/4',
+              keterangan: 'Bagian berwarna pada 1/2 (1 dari 2 potong) sama luasnya dengan 2/4 (2 dari 4 potong).',
+              data: { items: [{ num: 1, den: 2, label: '1/2' }, { num: 2, den: 4, label: '2/4' }] },
+            },
+            hafalkan: [
+              'Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah).',
+              'Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.',
+              '1/2 = 2/4 = 3/6 = 4/8 = 5/10.',
+              'Membandingkan pecahan berbeda penyebut: kalikan silang dari bawah ke atas.',
+              'Penjumlahan/pengurangan berpenyebut sama: pembilang dihitung, penyebut TETAP.',
+              'Pecahan paling sederhana dari 4/8 adalah 1/2.',
+            ],
+            tahukahKamu: 'Garis mendatar di tengah pecahan sebenarnya sudah dipakai matematikawan Arab pada abad ke-12 sebelum populer di seluruh dunia!',
+            rangkuman: [
+              'Pecahan senilai memiliki besar daerah yang sama walau potongannya berbeda jumlah.',
+              'Operasi tambah/kurang pecahan berpenyebut sama tidak mengubah angka penyebutnya.',
+            ],
+            extraPg: [
+              {
+                svgVisual: {
+                  jenis: 'pecahan',
+                  judul: 'Diagram Lingkaran Pecahan',
+                  keterangan: 'Amati gambar diagram di atas dengan teliti.',
+                  data: { items: [{ num: 1, den: 2, label: '1/2' }, { num: 2, den: 4, label: '2/4' }] },
+                },
+                soal: 'Perhatikan gambar dua lingkaran di atas! Kesimpulan yang tepat mengenai daerah yang diwarnai pada gambar kiri dan gambar kanan adalah ....',
+                benar: '1/2 senilai (sama besar) dengan 2/4',
+                salah: [
+                  '1/2 lebih kecil daripada 2/4',
+                  '2/4 dua kali lebih besar daripada 1/2',
+                  'Keduanya tidak dapat dibandingkan',
+                ],
+                pembahasan: 'Setengah lingkaran (1/2) memiliki luas yang tepat sama dengan dua seperempat lingkaran (2/4).',
+                level: 'mudah',
+                indikator: 'Mengidentifikasi pecahan senilai dari model lingkaran visual',
+              },
+              {
+                soal: 'Tanda perbandingan yang tepat untuk mengisi titik-titik pada pecahan 3/4 ... 2/3 adalah ....',
+                benar: '> (lebih besar)',
+                salah: ['< (lebih kecil)', '= (sama dengan)', '÷ (dibagi)'],
+                pembahasan: 'Kali silang: kiri 3 × 3 = 9, kanan 4 × 2 = 8. Karena 9 > 8, maka 3/4 > 2/3.',
+                level: 'sedang',
+              },
+              {
+                soal: 'Hasil dari 3/8 + 2/8 adalah ....',
+                benar: '5/8',
+                salah: ['5/16', '6/8', '1/8'],
+                pembahasan: 'Penyebut sudah sama (8), jadi pembilang dijumlahkan: 3 + 2 = 5, penyebut tetap 8 → 5/8.',
+                level: 'mudah',
+              },
+              {
+                soal: 'Bentuk pecahan paling sederhana dari 6/12 adalah ....',
+                benar: '1/2',
+                salah: ['2/3', '3/4', '2/6'],
+                pembahasan: '6/12 dibagi 6/6 = 1/2.',
+                level: 'mudah',
+              },
+            ],
+          },
+          {
+            subBabNo: 2,
+            subBabJudul: 'Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)',
+            gambarFile: IMG.pecahanPizza,
+            halaman: '224–240',
+            cp: 'Peserta didik memahami pecahan desimal persepuluhan dan perseratusan serta menghubungkannya dengan konsep persen (%).',
+            atp: 'Mengubah pecahan biasa berpenyebut 10/100 menjadi desimal dan persen serta menyelesaikan soal cerita belanja.',
+            pemantik: [
+              'Pernahkah kamu melihat tulisan diskon "25%" atau "0,5 kg" di toko atau pasar Sidoarjo?',
+              'Bagaimana cara mengubah 3/10 dan 75/100 menjadi bilangan berkoma (desimal)?',
+            ],
+            pengertian: 'Bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 ("perseratus").',
+            bacaanInti: {
+              judul: 'Hitung Nol, Geser Koma! (Cara Cepat Desimal)',
+              teks: 'Untuk mengubah pecahan ke desimal, jadikan penyebutnya 10 (1 angka di belakang koma) atau 100 (2 angka di belakang koma)! Contoh: 4/10 = 0,4 (nol ada 1 → 1 angka di belakang koma). 7/100 = 0,07 (nol ada 2 → 2 angka di belakang koma, tambah 0 di depan 7!). Sedangkan persen tinggal ambil pembilang saat penyebutnya 100: 25/100 = 25% = 0,25.',
+            },
+            contoh: [
+              'Persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9.',
+              'Perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%.',
+              'Pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%.',
+              'Di Pasar Porong, Ibu membeli 0,5 kg udang segar (= 1/2 kg atau 500 gram).',
+            ],
+            kosakata: [
+              ['Bilangan Desimal', 'Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)', 'Pecahan 7/10 ditulis sebagai desimal 0,7.'],
+              ['Persepuluhan', 'Angka pertama tepat di sebelah kanan tanda koma', 'Pada 0,6 angka 6 bernilai 6 persepuluhan (6/10).'],
+              ['Perseratusan', 'Angka kedua di sebelah kanan tanda koma', 'Pada 0,35 angka 5 bernilai 5 perseratusan (5/100).'],
+              ['Persen (%)', 'Bentuk pecahan dengan penyebut 100 (perseratus)', 'Diskon 50% artinya potongan harga setengah (1/2).'],
+              ['Senilai Desimal', 'Nilai pecahan dan desimal yang sama besarnya', '1/5 senilai dengan 2/10 = 0,2 = 20%.'],
+            ],
+            penjelasan: [
+              {
+                subjudul: 'Tabel Sakti Pecahan – Desimal – Persen (Wajib Hafal Kelas 4)',
+                paragraf: [
+                  'Untuk mengubah pecahan yang penyebutnya belum 10 atau 100 (seperti 1/2, 1/4, 1/5), ubahlah penyebut menjadi 10 atau 100 terlebih dahulu: 2 × 5 = 10; 4 × 25 = 100; 5 × 2 = 10.',
+                  'Menghafal pasangan cepat seperti 1/2 = 0,5 = 50% dan 1/4 = 0,25 = 25% membuatmu sangat cepat mengerjakan ulangan maupun soal cerita belanja!',
+                ],
+                latihanSingkat: {
+                  pertanyaan: 'Sebuah toko tas kulit Tanggulangin memberi diskon 25% untuk tas seharga Rp100.000,00. Berapa besar potongan harganya?',
+                  jawaban: '25% = 25/100 = 1/4. Jadi potongannya 25/100 × Rp100.000,00 = Rp25.000,00.',
+                },
+              },
+            ],
+            tabel: {
+              judul: 'Pasangan Istimewa Pecahan, Desimal, dan Persen',
+              kolom: ['Pecahan Biasa', 'Bilangan Desimal', 'Persen (%)'],
+              baris: [
+                ['1/10', '0,1', '10%'],
+                ['1/5', '0,2', '20%'],
+                ['1/4', '0,25', '25%'],
+                ['1/2', '0,5 (atau 0,50)', '50%'],
+                ['3/4', '0,75', '75%'],
+              ],
+            },
+            hafalkan: [
+              'Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4).',
+              'Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05).',
+              '1/2 = 0,5 = 50%; dan 1/4 = 0,25 = 25%.',
+              '3/4 = 0,75 = 75%; dan 1/5 = 0,2 = 20%.',
+              'Persen (%) selalu berarti perseratus (a% = a/100).',
+              'Untuk membandingkan desimal (misal 0,45 dan 0,6), samakan jumlah angka di belakang koma: 0,45 < 0,60.',
+            ],
+            tahukahKamu: 'Simbol "%" berevolusi di Italia pada abad ke-15 dari tulisan singkatan "per cento" (per seratus)!',
+            rangkuman: [
+              'Desimal adalah cara lain menulis pecahan berpenyebut 10, 100, dan seterusnya.',
+              'Persen (%) menyatakan pecahan berpenyebut 100 yang sering ditemui pada diskon toko.',
+            ],
+            extraPg: [
+              {
+                soal: 'Bentuk bilangan desimal dari pecahan 3/4 adalah ....',
+                benar: '0,75',
+                salah: ['0,34', '0,25', '0,43'],
+                pembahasan: '3/4 × 25/25 = 75/100 = 0,75.',
+                level: 'sedang',
+              },
+              {
+                soal: 'Bentuk desimal dari 7/100 yang paling tepat adalah ....',
+                benar: '0,07',
+                salah: ['0,7', '7,0', '0,007'],
+                pembahasan: 'Penyebut 100 mempunyai dua angka di belakang koma, sehingga 7/100 = 0,07.',
+                level: 'sedang',
+              },
+              {
+                soal: 'Ibu membeli 0,5 kg ikan bandeng dan 0,25 kg udang di Pasar Porong. Berat seluruh belanjaan ibu jika dinyatakan dalam pecahan biasa paling sederhana adalah ....',
+                benar: '3/4 kg',
+                salah: ['1/4 kg', '1/2 kg', '2/5 kg'],
+                pembahasan: '0,5 + 0,25 = 0,75 = 75/100 = 3/4 kg.',
+                level: 'sulit',
               },
             ],
           },
@@ -646,34 +915,39 @@ export const SUBJECTS_PART_2 = [
         subBab: [
           {
             subBabNo: 1,
-            subBabJudul: 'Keanekaragaman Hayati dan Sejarah Khas Daerahku',
+            subBabJudul: 'Keanekaragaman Hayati dan Sejarah Kerajaan Khas Daerahku',
+            gambarFile: IMG.sejarahCandiEkonomi,
             halaman: '115–130',
             cp: 'Peserta didik mengenal sejarah, peninggalan bersejarah, dan keanekaragaman hayati khas daerah tempat tinggalnya.',
-            atp: 'Menyebutkan flora/fauna khas daerah serta peninggalan sejarah Nusantara dan lokal Sidoarjo seperti Candi Pari di Porong.',
+            atp: 'Menyebutkan flora/fauna khas daerah serta peninggalan sejarah kerajaan Nusantara (Kutai, Sriwijaya, Majapahit, Demak) dan lokal Sidoarjo seperti Candi Pari di Porong.',
             pemantik: [
               'Pernahkah kamu melihat Candi Pari atau Candi Sumur di Kecamatan Porong?',
               'Mengapa Kabupaten Sidoarjo dijuluki Kota Delta serta ikon Ikan Bandeng dan Udang?',
             ],
-            pengertian: 'Kekhasan daerah mencakup keanekaragaman hayati (tumbuhan dan hewan endemik atau unggulan daerah) serta sejarah lokal berupa peninggalan kerajaan, candi, dan tokoh yang membentuk identitas tempat tinggal kita.',
+            pengertian: 'Kekhasan daerah mencakup keanekaragaman hayati (tumbuhan dan hewan endemik atau unggulan daerah) serta sejarah lokal berupa peninggalan kerajaan Hindu, Buddha, dan Islam yang membentuk identitas tempat tinggal kita.',
+            bacaanInti: {
+              judul: 'Jejak Candi Pari Porong & Kerajaan Besar Nusantara',
+              teks: 'Dalam buku SIBER IPAS Sidoarjo, sejarah kerajaan Nusantara dirangkum berurutan: Kutai (Hindu tertua di Kaltim, Prasasti Yupa), Tarumanegara (Jabar), Sriwijaya (kerajaan maritim Buddha di Sumsel), hingga Kerajaan Majapahit di Jawa Timur yang dipimpin Raja Hayam Wuruk dan Patih Gajah Mada. Di Kecamatan Porong, Sidoarjo, peninggalan megah Majapahit itu berdiri nyata dalam bentuk Candi Pari (1371 M)!',
+            },
             contoh: [
-              'Candi Pari dan Candi Sumur di Kecamatan Porong merupakan peninggalan Kerajaan Majapahit (sekitar tahun 1371 M) dari batu bata merah.',
+              'Candi Pari dan Candi Sumur di Kecamatan Porong merupakan peninggalan Kerajaan Majapahit (tahun 1371 M) dari batu bata merah.',
               'Sidoarjo dijuluki "Kota Delta" karena diapit dua cabang Sungai Brantas: Kali Mas dan Kali Porong.',
-              'Keanekaragaman hayati & fauna ikonik: ikan bandeng dan udang tambak (Sidoarjo), apel & bunga hias (Batu), komodo (NTT), raflesia arnoldii (Bengkulu).',
-              'Peninggalan sejarah nasional: Kutai (Hindu tertua), Sriwijaya (Buddha), Majapahit (Hindu), dan Demak (Islam).',
+              'Keanekaragaman hayati & fauna ikonik: ikan bandeng dan udang tambak (Sidoarjo), komodo (NTT), raflesia arnoldii (Bengkulu).',
+              'Kerajaan bercorak Islam pertama di Jawa: Kerajaan Demak dengan peninggalan Masjid Agung Demak.',
             ],
             kosakata: [
               ['Keanekaragaman Hayati', 'Keragaman makhluk hidup (tumbuhan, hewan, ekosistem) di suatu wilayah', 'Indonesia memiliki keanekaragaman hayati sangat tinggi.'],
               ['Endemik', 'Hewan atau tumbuhan asli yang hanya ditemukan hidup alami di daerah tertentu', 'Komodo di NTT adalah hewan endemik Indonesia.'],
               ['Candi & Prasasti', 'Bangunan kuno batu/bata dan batu bertulis bukti sejarah kerajaan lampau', 'Candi Pari di Porong adalah warisan sejarah Majapahit.'],
               ['Kota Delta', 'Julukan Kabupaten Sidoarjo karena letaknya di antara Kali Mas dan Kali Porong', 'Tanah delta Sidoarjo sangat subur bagi pertanian dan tambak.'],
-              ['Akulturasi', 'Percampuran dua budaya menjadi bentuk baru tanpa menghilangkan ciri asli', 'Arsitektur Candi Pari memadukan gaya Jawa Timur dan Champa.'],
+              ['Sumpah Palapa', 'Ikrar Patih Gajah Mada untuk menyatukan Nusantara di bawah Majapahit', 'Sumpah Palapa terkenal dalam sejarah Majapahit Jawa Timur.'],
             ],
             penjelasan: [
               {
                 subjudul: 'Kekayaan Hayati dan Jejak Sejarah di Tanah Sidoarjo',
                 paragraf: [
-                  'Setiap daerah di Indonesia memiliki ciri khas alam dan sejarahnya sendiri. Di Kalimantan dan Sumatra ada orangutan serta bunga raflesia; di Jawa Timur bagian timur selatan ada Sidoarjo sebagai Kota Delta yang subur karena endapan lumpur aluvial dari percabangan Sungai Brantas (Kali Mas dan Kali Porong).',
-                  'Dari sisi sejarah, dahulu Nusantara berjaya lewat kerajaan Hindu-Buddha hingga Islam seperti Kutai, Tarumanegara, Sriwijaya, Singhasari, Majapahit, dan Demak. Bukti sejarah Kerajaan Majapahit di Kecamatan Porong berdiri megah hingga kini dalam wujud Candi Pari dan Candi Sumur.',
+                  'Setiap daerah di Indonesia memiliki ciri khas alam dan sejarahnya sendiri. Di Jawa Timur, Sidoarjo terkenal sebagai Kota Delta yang subur karena diapit dua cabang Sungai Brantas (Kali Mas dan Kali Porong) dan menghasilkan bandeng serta udang.',
+                  'Dari sisi sejarah (modul SIBI & SIBER), Nusantara berjaya lewat kerajaan Hindu-Buddha hingga Islam: Kutai (Hindu tertua), Sriwijaya (maritim Buddha), Singhasari & Majapahit (Hindu di Jatim), lalu Kesultanan Demak & Samudra Pasai (Islam). Bukti sejarah Majapahit di Kecamatan Porong adalah Candi Pari dan Candi Sumur.',
                 ],
                 latihanSingkat: {
                   pertanyaan: 'Mengapa Kabupaten Sidoarjo dijuluki "Kota Delta" dan candi apa yang menjadi peninggalan Majapahit di Porong?',
@@ -685,10 +959,10 @@ export const SUBJECTS_PART_2 = [
               judul: 'Kerajaan Nusantara dan Peninggalan Khas Daerah',
               kolom: ['Kerajaan / Daerah', 'Corak / Kekhasan', 'Contoh Peninggalan / Ikon'],
               baris: [
-                ['Kutai (Kalimantan Timur)', 'Kerajaan Hindu tertua', 'Prasasti Yupa'],
+                ['Kutai (Kalimantan Timur)', 'Kerajaan Hindu tertua', 'Prasasti Yupa (Raja Mulawarman)'],
                 ['Sriwijaya (Sumatra Selatan)', 'Kerajaan maritim Buddha', 'Prasasti Kedukan Bukit, Candi Muara Takus'],
-                ['Majapahit (Jawa Timur)', 'Kerajaan Hindu besar', 'Candi Pari & Sumur (Porong), Candi Tikus, Kitab Sutasoma'],
-                ['Demak (Jawa Tengah)', 'Kerajaan Islam', 'Masjid Agung Demak'],
+                ['Majapahit (Jawa Timur)', 'Kerajaan Hindu terbesar', 'Candi Pari & Sumur (Porong), Kitab Sutasoma'],
+                ['Demak (Jawa Tengah)', 'Kerajaan Islam di Jawa', 'Masjid Agung Demak (Walisongo)'],
               ],
             },
             hafalkan: [
@@ -1198,7 +1472,7 @@ export const SUBJECTS_PART_2 = [
           {
             subBabNo: 2,
             subBabJudul: 'Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan',
-            gambarFile: IMG.lingkungan,
+            gambarFile: IMG.literasiUangKoperasi,
             halaman: '223–238',
             cp: 'Peserta didik merancang aksi pelestarian lingkungan (3R, hemat energi) serta membedakan kebutuhan–keinginan dan mengenal kegiatan ekonomi secara bijak.',
             atp: 'Menerapkan aksi 3R, skala prioritas kebutuhan (primer, sekunder, tersier), dan kegiatan ekonomi (produksi, distribusi, konsumsi) yang ramah lingkungan.',
@@ -1207,6 +1481,10 @@ export const SUBJECTS_PART_2 = [
               'Bagaimana kerupuk udang Sidoarjo bisa sampai dari pabrik ke meja makan kita?',
             ],
             pengertian: 'Menjadi pahlawan lingkungan berarti bertindak nyata menjaga bumi lewat 3R dan hemat energi sekaligus bijak dalam kegiatan ekonomi: mendahulukan kebutuhan (primer–sekunder–tersier) di atas keinginan dan memahami peran produksi, distribusi, serta konsumsi yang bertanggung jawab.',
+            bacaanInti: {
+              judul: 'Bijak Berekonomi di Koperasi Sekolah & Pasar Porong',
+              teks: 'Dalam pelajaran ekonomi IPAS SIBER, setiap orang memiliki tiga tingkat kebutuhan: PRIMER (pokok: pangan, sandang, papan), SEKUNDER (pelengkap: buku, sepatu, sepeda), dan TERSIER (mewah). Agar tidak boros dan tidak menambah sampah plastik, buatlah skala prioritas sebelum berbelanja dan pilih produk lokal Sidoarjo dengan tas kain sendiri!',
+            },
             contoh: [
               'Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle).',
               'Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong.',
@@ -1816,6 +2094,10 @@ export const SUBJECTS_PART_2 = [
               'Apa perbedaan flu (menular) dengan sakit maag (tidak menular)?',
             ],
             pengertian: 'Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.',
+            bacaanInti: {
+              judul: 'Cegah DBD & Diare di Sekolah dengan 3M Plus + PHBS',
+              teks: 'Ketika musim penghujan tiba di Kecamatan Porong, jentik nyamuk Aedes aegypti cepat berkembang biak di genangan air bersih seperti pot bunga dan bak mandi. Karena itu warga melakukan gerakan 3M Plus: Menguras bak air, Menutup rapat penampungan air, dan Mendaur ulang barang bekas. Di sekolah, siswa mencegah diare dengan mencuci tangan pakai sabun dan memilih jajanan tertutup yang higienis.',
+            },
             contoh: [
               'Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.',
               'Tidak menular: sakit maag, sariawan, asma, diabetes, obesitas.',

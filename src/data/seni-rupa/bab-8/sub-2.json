@@ -158,26 +158,232 @@
     },
     {
       "id": "seni-rupa-b8-s2-pg-02",
-      "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Estetika\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Merancang dan Menghias Celengan dengan Aman",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Merancang dan Menghias Celengan dengan Aman\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Merancang dan Menghias Celengan dengan Aman",
+        "teks": "Siapkan alas koran sebelum mengecat atau mengelem. Setelah selesai membuat karya, bersihkan meja, tutup botol lem, dan buang potongan sampah kecil ke tempat sampah. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Meminta bantuan guru atau orang tua saat melubangi botol dengan cutter."
+      },
       "pilihan": {
-        "A": "Tahap penyelesaian akhir agar karya rapi, kuat, dan bersih",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Nilai keindahan pada bentuk, warna, dan kerapian karya",
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Merancang celengan berarti menentukan bentuk, ukuran lubang uang, warna, dan bahan hiasan secara terencana sambil mengutamakan keselamatan saat memakai gunting, cutter, atau lem.",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Merancang dan Menghias Celengan dengan Aman\" adalah: Merancang celengan berarti menentukan bentuk, ukuran lubang uang, warna, dan bahan hiasan secara terencana sambil mengutamakan keselamatan saat memakai gunting, cutter, atau lem.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Merancang dan Menghias Celengan dengan Aman",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Merancang dan Menghias Celengan dengan Aman. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Urutan membuat celengan: siapkan bahan bersih → desain → lubangi → lapisi badan → hias → finishing. Mereka juga berlatih melalui contoh nyata, yaitu Melapisi tepi lubang koin dengan selotip kertas agar tidak tajam melukai jari.."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Urutan membuat celengan: siapkan bahan bersih → desain → lubangi → lapisi badan → hias → finishing."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Urutan membuat celengan: siapkan bahan bersih → desain → lubangi → lapisi badan → hias → finishing.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Alat dan Fungsi Pembuatan Celengan",
+      "soal": "Perhatikan tabel di atas! Pasangan fungsi yang benar untuk \"Gunting\" adalah ....",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Menempel origami & hiasan",
+        "C": "Menutup pinggiran lubang",
+        "D": "Memotong kertas hias/flanel"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Gunting\", kolom Fungsi menunjukkan: Memotong kertas hias/flanel.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Alat dan Fungsi Pembuatan Celengan",
+      "soal": "Perhatikan tabel di atas! Pasangan fungsi yang benar untuk \"Cutter\" adalah ....",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Menutup pinggiran lubang",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Membuat celah lubang uang",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Cutter\", kolom Fungsi menunjukkan: Membuat celah lubang uang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Alat dan Fungsi Pembuatan Celengan",
+      "soal": "Amati tabel di atas! Alat / Bahan manakah yang paling sesuai dengan keterangan \"Agar jari tidak tergores saat menabung\"?",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Selotip / lakban kertas",
+        "B": "Lem kertas / lem PVA",
+        "C": "Cutter",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Agar jari tidak tergores saat menabung\" pada tabel tersebut merujuk pada Selotip / lakban kertas.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Merancang dan Menghias Celengan dengan Aman",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Merancang dan Menghias Celengan dengan Aman\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Celengan dengan Aman untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Celengan dengan Aman berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Meminta bantuan guru atau orang tua saat melubangi botol dengan cutter."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Merancang dan Menghias Celengan dengan Aman\", misalnya: Meminta bantuan guru atau orang tua saat melubangi botol dengan cutter..",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Merancang dan Menghias Celengan dengan Aman",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Merancang dan Menghias Celengan dengan Aman\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Celengan dengan Aman untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Celengan dengan Aman berikut."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Pemakaian cutter untuk melubangi bahan keras WAJIB dibantu orang dewasa.",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Merancang dan Menghias Celengan dengan Aman\" mengingatkan poin penting: Pemakaian cutter untuk melubangi bahan keras WAJIB dibantu orang dewasa.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b8-s2-pg-09",
+      "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
+      "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Estetika\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Nilai keindahan pada bentuk, warna, dan kerapian karya",
+        "B": "Aturan agar tidak terluka saat menggunakan alat tajam",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
       "pembahasan": "Istilah \"Estetika\" berarti: Nilai keindahan pada bentuk, warna, dan kerapian karya.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-03",
+      "id": "seni-rupa-b8-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
       "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Rancangan / Desain\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan agar tidak terluka saat menggunakan alat tajam",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Tahap penyelesaian akhir agar karya rapi, kuat, dan bersih",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Pengaturan perpaduan warna agar sedap dipandang",
         "D": "Gambar rencana bentuk sebelum karya dibuat"
       },
       "kunci": "D",
@@ -185,13 +391,13 @@
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-04",
+      "id": "seni-rupa-b8-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
       "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Komposisi Warna\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Gambar rencana bentuk sebelum karya dibuat",
-        "B": "Aturan agar tidak terluka saat menggunakan alat tajam",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Pengaturan perpaduan warna agar sedap dipandang"
       },
       "kunci": "D",
@@ -199,53 +405,53 @@
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-05",
+      "id": "seni-rupa-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
       "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Keselamatan Kerja\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Gambar rencana bentuk sebelum karya dibuat",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "C": "Aturan agar tidak terluka saat menggunakan alat tajam",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "D": "Pengaturan perpaduan warna agar sedap dipandang"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Keselamatan Kerja\" berarti: Aturan agar tidak terluka saat menggunakan alat tajam.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-06",
+      "id": "seni-rupa-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Celengan dengan Aman",
       "soal": "Dalam materi \"Merancang dan Menghias Celengan dengan Aman\", arti dari istilah \"Finishing\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Tahap penyelesaian akhir agar karya rapi, kuat, dan bersih",
-        "B": "Aturan agar tidak terluka saat menggunakan alat tajam",
-        "C": "Pengaturan perpaduan warna agar sedap dipandang",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Nilai keindahan pada bentuk, warna, dan kerapian karya",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Aturan agar tidak terluka saat menggunakan alat tajam"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Finishing\" berarti: Tahap penyelesaian akhir agar karya rapi, kuat, dan bersih.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-07",
+      "id": "seni-rupa-b8-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Nilai keindahan pada bentuk, warna, dan kerapian karya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Finishing",
-        "C": "Lampiran",
-        "D": "Estetika"
+        "A": "Keselamatan Kerja",
+        "B": "Estetika",
+        "C": "Komposisi Warna",
+        "D": "Rancangan / Desain"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Estetika\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-08",
+      "id": "seni-rupa-b8-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Gambar rencana bentuk sebelum karya dibuat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
+        "A": "Lampiran",
         "B": "Rancangan / Desain",
         "C": "Keselamatan Kerja",
         "D": "Ringkasan"
@@ -255,172 +461,134 @@
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-09",
+      "id": "seni-rupa-b8-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pengaturan perpaduan warna agar sedap dipandang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Komposisi Warna",
-        "B": "Rancangan / Desain",
-        "C": "Keselamatan Kerja",
-        "D": "Estetika"
+        "A": "Ringkasan",
+        "B": "Komposisi Warna",
+        "C": "Rancangan / Desain",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Komposisi Warna\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-10",
+      "id": "seni-rupa-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Aturan agar tidak terluka saat menggunakan alat tajam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Finishing",
-        "B": "Komposisi Warna",
-        "C": "Rancangan / Desain",
-        "D": "Keselamatan Kerja"
+        "A": "Keselamatan Kerja",
+        "B": "Rancangan / Desain",
+        "C": "Estetika",
+        "D": "Catatan"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keselamatan Kerja\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-11",
+      "id": "seni-rupa-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tahap penyelesaian akhir agar karya rapi, kuat, dan bersih\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Rancangan / Desain",
-        "C": "Ringkasan",
-        "D": "Finishing"
+        "A": "Rancangan / Desain",
+        "B": "Lampiran",
+        "C": "Finishing",
+        "D": "Estetika"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Finishing\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-12",
+      "id": "seni-rupa-b8-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Berdasarkan tabel \"Alat dan Fungsi Pembuatan Celengan\", pasangan fungsi yang tepat untuk \"Gunting\" adalah ....",
+      "soal": "Perhatikan tabel \"Alat dan Fungsi Pembuatan Celengan\" di atas! Data pada kolom fungsi untuk \"Lem kertas / lem PVA\" adalah ....",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Menempel origami & hiasan",
-        "B": "Membuat celah lubang uang",
-        "C": "Memotong kertas hias/flanel",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Alat dan Fungsi Pembuatan Celengan, Gunting memiliki fungsi: Memotong kertas hias/flanel.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Berdasarkan tabel \"Alat dan Fungsi Pembuatan Celengan\", pasangan fungsi yang tepat untuk \"Cutter\" adalah ....",
-      "pilihan": {
-        "A": "Membuat celah lubang uang",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "C": "Memotong kertas hias/flanel",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Alat dan Fungsi Pembuatan Celengan, Cutter memiliki fungsi: Membuat celah lubang uang.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Berdasarkan tabel \"Alat dan Fungsi Pembuatan Celengan\", pasangan fungsi yang tepat untuk \"Lem kertas / lem PVA\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Menempel origami & hiasan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "B",
       "pembahasan": "Pada tabel Alat dan Fungsi Pembuatan Celengan, Lem kertas / lem PVA memiliki fungsi: Menempel origami & hiasan.",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b8-s2-pg-15",
+      "id": "seni-rupa-b8-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Berdasarkan tabel \"Alat dan Fungsi Pembuatan Celengan\", pasangan fungsi yang tepat untuk \"Selotip / lakban kertas\" adalah ....",
+      "soal": "Perhatikan tabel \"Alat dan Fungsi Pembuatan Celengan\" di atas! Data pada kolom fungsi untuk \"Selotip / lakban kertas\" adalah ....",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "B": "Menutup pinggiran lubang",
-        "C": "Memotong kertas hias/flanel",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "C": "Menempel origami & hiasan",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Alat dan Fungsi Pembuatan Celengan, Selotip / lakban kertas memiliki fungsi: Menutup pinggiran lubang.",
       "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Alat dan Fungsi Pembuatan Celengan",
-      "soal": "Pada materi Merancang dan Menghias Celengan dengan Aman, manakah alat / bahan yang sesuai dengan catatan aman \"Gunakan dengan hati-hati, jangan diarahkan ke teman\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Gunting",
-        "C": "Selotip / lakban kertas",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Gunakan dengan hati-hati, jangan diarahkan ke teman\" merupakan bagian dari Gunting.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Alat dan Fungsi Pembuatan Celengan",
-      "soal": "Pada materi Merancang dan Menghias Celengan dengan Aman, manakah alat / bahan yang sesuai dengan catatan aman \"Wajib dibantu guru/orang tua\"?",
-      "pilihan": {
-        "A": "Cutter",
-        "B": "Selotip / lakban kertas",
-        "C": "Bentuk campuran lain",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Wajib dibantu guru/orang tua\" merupakan bagian dari Cutter.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Alat dan Fungsi Pembuatan Celengan",
-      "soal": "Pada materi Merancang dan Menghias Celengan dengan Aman, manakah alat / bahan yang sesuai dengan catatan aman \"Oleskan secukupnya agar tidak belepotan\"?",
-      "pilihan": {
-        "A": "Gunting",
-        "B": "Bukan bagian tabel",
-        "C": "Lem kertas / lem PVA",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Oleskan secukupnya agar tidak belepotan\" merupakan bagian dari Lem kertas / lem PVA.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Alat dan Fungsi Pembuatan Celengan",
-      "soal": "Pada materi Merancang dan Menghias Celengan dengan Aman, manakah alat / bahan yang sesuai dengan catatan aman \"Agar jari tidak tergores saat menabung\"?",
-      "pilihan": {
-        "A": "Selotip / lakban kertas",
-        "B": "Cutter",
-        "C": "Tidak termasuk kategori",
-        "D": "Gunting"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Agar jari tidak tergores saat menabung\" merupakan bagian dari Selotip / lakban kertas.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b8-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Merancang dan Menghias Celengan dengan Aman\"?",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Merancang celengan berarti menentukan bentuk, ukuran lubang uang, warna, dan bahan hiasan secara terencana sambil mengutamakan keselamatan saat memakai gunting, cutter, atau lem.",
-        "C": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "B",
-      "pembahasan": "Pengertian utamanya adalah: Merancang celengan berarti menentukan bentuk, ukuran lubang uang, warna, dan bahan hiasan secara terencana sambil mengutamakan keselamatan saat memakai gunting, cutter, atau lem.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "seni-rupa-b8-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Merancang dan Menghias Celengan dengan Aman",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Alat dan Fungsi Pembuatan Celengan\"!",
+      "soal": "Perhatikan tabel \"Alat dan Fungsi Pembuatan Celengan\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Alat dan Fungsi Pembuatan Celengan",
+        "kolom": [
+          "Alat / Bahan",
+          "Fungsi",
+          "Catatan Aman"
+        ],
+        "baris": [
+          [
+            "Gunting",
+            "Memotong kertas hias/flanel",
+            "Gunakan dengan hati-hati, jangan diarahkan ke teman"
+          ],
+          [
+            "Cutter",
+            "Membuat celah lubang uang",
+            "Wajib dibantu guru/orang tua"
+          ],
+          [
+            "Lem kertas / lem PVA",
+            "Menempel origami & hiasan",
+            "Oleskan secukupnya agar tidak belepotan"
+          ],
+          [
+            "Selotip / lakban kertas",
+            "Menutup pinggiran lubang",
+            "Agar jari tidak tergores saat menabung"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "seni-rupa-b8-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Merancang dan Menghias Celengan dengan Aman",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Merancang dan Menghias Celengan dengan Aman\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Celengan dengan Aman untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Celengan dengan Aman berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

@@ -163,40 +163,246 @@
     },
     {
       "id": "ipas-b8-s1-pg-02",
-      "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Pemanasan Global\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+        "teks": "Setiap kali kita memakai kendaraan bermotor, membiarkan lampu menyala percuma, atau membakar sampah plastik, tercipta gas rumah kaca—terutama karbon dioksida (CO₂)—yang disebut jejak karbon. Gas ini bertindak seperti kaca yang memerangkap panas matahari di bumi. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon."
+      },
       "pilihan": {
-        "A": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
-        "B": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara",
-        "C": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global.",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" adalah: Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Pemanasan global adalah peningkatan suhu rata-rata permukaan bumi akibat gas rumah kaca. Mereka juga berlatih melalui contoh nyata, yaitu Membuang sampah rumah tangga ke Kali Porong menyumbat aliran air dan mencemari ekosistem ikan serta tambak pesisir.."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Pemanasan global adalah peningkatan suhu rata-rata permukaan bumi akibat gas rumah kaca.",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Pemanasan global adalah peningkatan suhu rata-rata permukaan bumi akibat gas rumah kaca.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
+      "soal": "Perhatikan tabel di atas! Pasangan dampak lingkungan yang benar untuk \"Membakar sampah plastik\" adalah ....",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Jejak karbon dari pembangkit listrik meningkat",
+        "C": "Emisi gas buang CO₂ bertambah",
+        "D": "Asap beracun & polusi udara"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Membakar sampah plastik\", kolom Dampak Lingkungan menunjukkan: Asap beracun & polusi udara.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
+      "soal": "Perhatikan tabel di atas! Pasangan dampak lingkungan yang benar untuk \"Membuang sampah ke Kali Porong\" adalah ....",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Asap beracun & polusi udara",
+        "B": "Emisi gas buang CO₂ bertambah",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Air tercemar, ikan mati, saluran mampet"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Membuang sampah ke Kali Porong\", kolom Dampak Lingkungan menunjukkan: Air tercemar, ikan mati, saluran mampet.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Penyebab Masalah Lingkungan dan Dampaknya",
+      "soal": "Amati tabel di atas! Aktivitas Manusia manakah yang paling sesuai dengan keterangan \"Jalan kaki atau bersepeda untuk jarak dekat\"?",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Selalu naik motor untuk jarak dekat",
+        "B": "Semua pilihan salah",
+        "C": "Membakar sampah plastik",
+        "D": "Tidak termasuk materi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Jalan kaki atau bersepeda untuk jarak dekat\" pada tabel tersebut merujuk pada Selalu naik motor untuk jarak dekat.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-b8-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg",
+        "alt": "Ilustrasi materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", misalnya: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon..",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-b8-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg",
+        "alt": "Ilustrasi materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global berikut."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Gas rumah kaca utama dari kendaraan dan pembakaran adalah karbon dioksida (CO₂).",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" mengingatkan poin penting: Gas rumah kaca utama dari kendaraan dan pembakaran adalah karbon dioksida (CO₂).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-09",
+      "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Pemanasan Global\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Proses tumbuhan menyerap karbon dioksida dan cahaya untuk menghasilkan oksigen",
+        "D": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara"
+      },
+      "kunci": "A",
       "pembahasan": "Istilah \"Pemanasan Global\" berarti: Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s1-pg-03",
+      "id": "ipas-b8-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
       "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Efek Rumah Kaca\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara",
-        "B": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
-        "C": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
+        "B": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Efek Rumah Kaca\" berarti: Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s1-pg-04",
+      "id": "ipas-b8-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
       "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Jejak Karbon\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
-        "B": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
-        "C": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "D": "Total jumlah gas karbon yang dihasilkan oleh aktivitas manusia sehari-hari"
       },
       "kunci": "D",
@@ -204,228 +410,190 @@
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s1-pg-05",
+      "id": "ipas-b8-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
       "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Pencemaran\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
-        "C": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
-        "D": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara"
+        "A": "Proses tumbuhan menyerap karbon dioksida dan cahaya untuk menghasilkan oksigen",
+        "B": "Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara",
+        "C": "Total jumlah gas karbon yang dihasilkan oleh aktivitas manusia sehari-hari",
+        "D": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Pencemaran\" berarti: Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s1-pg-06",
+      "id": "ipas-b8-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
       "soal": "Dalam materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", arti dari istilah \"Fotosintesis\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Proses tumbuhan menyerap karbon dioksida dan cahaya untuk menghasilkan oksigen",
-        "B": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
-        "C": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida",
+        "C": "Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Fotosintesis\" berarti: Proses tumbuhan menyerap karbon dioksida dan cahaya untuk menghasilkan oksigen.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s1-pg-07",
+      "id": "ipas-b8-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Pemanasan Global",
-        "C": "Catatan",
-        "D": "Jejak Karbon"
+        "A": "Catatan",
+        "B": "Fotosintesis",
+        "C": "Pemanasan Global",
+        "D": "Pencemaran"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pemanasan Global\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s1-pg-08",
+      "id": "ipas-b8-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Fotosintesis",
-        "B": "Lampiran",
-        "C": "Efek Rumah Kaca",
-        "D": "Catatan"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Efek Rumah Kaca\".",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s1-pg-09",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Total jumlah gas karbon yang dihasilkan oleh aktivitas manusia sehari-hari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Jejak Karbon",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "Efek Rumah Kaca"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Jejak Karbon\".",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s1-pg-10",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Efek Rumah Kaca",
         "B": "Pencemaran",
         "C": "Pemanasan Global",
-        "D": "Ringkasan"
+        "D": "Jejak Karbon"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Efek Rumah Kaca\".",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-16",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Total jumlah gas karbon yang dihasilkan oleh aktivitas manusia sehari-hari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Ringkasan",
+        "C": "Jejak Karbon",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Jejak Karbon\".",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s1-pg-17",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Masuknya zat atau sampah berbahaya yang merusak air, tanah, atau udara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Fotosintesis",
+        "B": "Pencemaran",
+        "C": "Lampiran",
+        "D": "Pemanasan Global"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pencemaran\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s1-pg-11",
+      "id": "ipas-b8-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Proses tumbuhan menyerap karbon dioksida dan cahaya untuk menghasilkan oksigen\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pemanasan Global",
-        "B": "Lampiran",
-        "C": "Pencemaran",
-        "D": "Fotosintesis"
+        "A": "Catatan",
+        "B": "Fotosintesis",
+        "C": "Ringkasan",
+        "D": "Pemanasan Global"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fotosintesis\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s1-pg-12",
+      "id": "ipas-b8-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Berdasarkan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\", pasangan dampak lingkungan yang tepat untuk \"Membakar sampah plastik\" adalah ....",
-      "pilihan": {
-        "A": "Jejak karbon dari pembangkit listrik meningkat",
-        "B": "Asap beracun & polusi udara",
-        "C": "Air tercemar, ikan mati, saluran mampet",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      "soal": "Perhatikan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\" di atas! Data pada kolom dampak lingkungan untuk \"Menyalakan listrik/AC berlebihan\" adalah ....",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Penyebab Masalah Lingkungan dan Dampaknya, Membakar sampah plastik memiliki dampak lingkungan: Asap beracun & polusi udara.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Berdasarkan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\", pasangan dampak lingkungan yang tepat untuk \"Membuang sampah ke Kali Porong\" adalah ....",
       "pilihan": {
-        "A": "Air tercemar, ikan mati, saluran mampet",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Asap beracun & polusi udara",
-        "D": "Emisi gas buang CO₂ bertambah"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Emisi gas buang CO₂ bertambah",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Jejak karbon dari pembangkit listrik meningkat"
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Penyebab Masalah Lingkungan dan Dampaknya, Membuang sampah ke Kali Porong memiliki dampak lingkungan: Air tercemar, ikan mati, saluran mampet.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Berdasarkan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\", pasangan dampak lingkungan yang tepat untuk \"Menyalakan listrik/AC berlebihan\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Asap beracun & polusi udara",
-        "C": "Jejak karbon dari pembangkit listrik meningkat",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Pada tabel Penyebab Masalah Lingkungan dan Dampaknya, Menyalakan listrik/AC berlebihan memiliki dampak lingkungan: Jejak karbon dari pembangkit listrik meningkat.",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s1-pg-15",
+      "id": "ipas-b8-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Berdasarkan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\", pasangan dampak lingkungan yang tepat untuk \"Selalu naik motor untuk jarak dekat\" adalah ....",
+      "soal": "Perhatikan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\" di atas! Data pada kolom dampak lingkungan untuk \"Selalu naik motor untuk jarak dekat\" adalah ....",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Emisi gas buang CO₂ bertambah",
-        "B": "Jejak karbon dari pembangkit listrik meningkat",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Asap beracun & polusi udara"
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Air tercemar, ikan mati, saluran mampet"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Penyebab Masalah Lingkungan dan Dampaknya, Selalu naik motor untuk jarak dekat memiliki dampak lingkungan: Emisi gas buang CO₂ bertambah.",
       "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
-      "soal": "Pada materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, manakah aktivitas manusia yang sesuai dengan alternatif ramah lingkungan \"Pilah dan daur ulang sampah (3R)\"?",
-      "pilihan": {
-        "A": "Selalu naik motor untuk jarak dekat",
-        "B": "Tidak termasuk kategori",
-        "C": "Membakar sampah plastik",
-        "D": "Membuang sampah ke Kali Porong"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Pilah dan daur ulang sampah (3R)\" merupakan bagian dari Membakar sampah plastik.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
-      "soal": "Pada materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, manakah aktivitas manusia yang sesuai dengan alternatif ramah lingkungan \"Buang sampah terpilah di tempat sampah\"?",
-      "pilihan": {
-        "A": "Membakar sampah plastik",
-        "B": "Membuang sampah ke Kali Porong",
-        "C": "Selalu naik motor untuk jarak dekat",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Buang sampah terpilah di tempat sampah\" merupakan bagian dari Membuang sampah ke Kali Porong.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
-      "soal": "Pada materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, manakah aktivitas manusia yang sesuai dengan alternatif ramah lingkungan \"Matikan lampu & alat listrik jika tidak dipakai\"?",
-      "pilihan": {
-        "A": "Membakar sampah plastik",
-        "B": "Menyalakan listrik/AC berlebihan",
-        "C": "Selalu naik motor untuk jarak dekat",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Matikan lampu & alat listrik jika tidak dipakai\" merupakan bagian dari Menyalakan listrik/AC berlebihan.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Penyebab Masalah Lingkungan dan Dampaknya",
-      "soal": "Pada materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, manakah aktivitas manusia yang sesuai dengan alternatif ramah lingkungan \"Jalan kaki atau bersepeda untuk jarak dekat\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Membakar sampah plastik",
-        "C": "Bentuk campuran lain",
-        "D": "Selalu naik motor untuk jarak dekat"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Jalan kaki atau bersepeda untuk jarak dekat\" merupakan bagian dari Selalu naik motor untuk jarak dekat.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\"?",
-      "pilihan": {
-        "A": "Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global.",
-        "B": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "A",
-      "pembahasan": "Pengertian utamanya adalah: Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -502,7 +670,37 @@
     {
       "id": "ipas-b8-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Penyebab Masalah Lingkungan dan Dampaknya\"!",
+      "soal": "Perhatikan tabel \"Penyebab Masalah Lingkungan dan Dampaknya\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +721,11 @@
       "id": "ipas-b8-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg",
+        "alt": "Ilustrasi materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

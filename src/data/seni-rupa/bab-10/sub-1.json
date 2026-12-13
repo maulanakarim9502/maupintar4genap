@@ -158,26 +158,232 @@
     },
     {
       "id": "seni-rupa-b10-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+        "teks": "Cahaya merambat lurus dan tidak dapat menembus benda gelap (karton). Jika wayang didekatkan ke sumber cahaya (senter), bayangan di layar tampak LEBIH BESAR. Jika didekatkan ke layar, bayangan tampak lebih kecil dan lebih tajam! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" adalah: Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Mengenal Wayang dan Prinsip Bayangan Cahaya. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Shadow puppet (wayang bayangan) memanfaatkan cahaya yang terhalang benda gelap. Mereka juga berlatih melalui contoh nyata, yaitu Dalang memainkan tokoh wayang dengan iringan musik gamelan.."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Shadow puppet (wayang bayangan) memanfaatkan cahaya yang terhalang benda gelap."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Shadow puppet (wayang bayangan) memanfaatkan cahaya yang terhalang benda gelap.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+      "soal": "Perhatikan tabel di atas! Pasangan wayang kulit asli yang benar untuk \"Tokoh wayang\" adalah ....",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Lampu minyak / listrik sorot",
+        "C": "Tanduk kerbau / bambu",
+        "D": "Kulit kerbau/sapi pahat"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Tokoh wayang\", kolom Wayang Kulit Asli menunjukkan: Kulit kerbau/sapi pahat.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+      "soal": "Perhatikan tabel di atas! Pasangan wayang kulit asli yang benar untuk \"Tangkai (gapit)\" adalah ....",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Tanduk kerbau / bambu",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kain putih lebar berbingkai"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Tangkai (gapit)\", kolom Wayang Kulit Asli menunjukkan: Tanduk kerbau / bambu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+      "soal": "Amati tabel di atas! Unsur manakah yang paling sesuai dengan keterangan \"Senter atau lampu belajar\"?",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Lampu (blencong)",
+        "B": "Tangkai (gapit)",
+        "C": "Semua pilihan salah",
+        "D": "Tokoh wayang"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Senter atau lampu belajar\" pada tabel tersebut merujuk pada Lampu (blencong).",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Mengenal Wayang dan Prinsip Bayangan Cahaya untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Mengenal Wayang dan Prinsip Bayangan Cahaya berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus.",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", misalnya: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus..",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Mengenal Wayang dan Prinsip Bayangan Cahaya untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Mengenal Wayang dan Prinsip Bayangan Cahaya berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Dalang adalah orang yang memainkan wayang dan membawakan cerita.",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" mengingatkan poin penting: Dalang adalah orang yang memainkan wayang dan membawakan cerita.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b10-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Dalam materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", arti dari istilah \"Dalang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampu tradisional penerang pada pertunjukan wayang kulit",
+        "A": "Seniman yang menggerakkan wayang dan menceritakan alur kisah",
         "B": "Bentuk bayangan gelap utuh dari suatu objek terkena cahaya",
-        "C": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
-        "D": "Seniman yang menggerakkan wayang dan menceritakan alur kisah"
+        "C": "Layar kain putih tempat bayangan wayang dipantulkan",
+        "D": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Dalang\" berarti: Seniman yang menggerakkan wayang dan menceritakan alur kisah.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-03",
+      "id": "seni-rupa-b10-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Dalam materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", arti dari istilah \"Kelir\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampu tradisional penerang pada pertunjukan wayang kulit",
-        "B": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "D": "Layar kain putih tempat bayangan wayang dipantulkan"
       },
       "kunci": "D",
@@ -185,40 +391,40 @@
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-04",
+      "id": "seni-rupa-b10-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Dalam materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", arti dari istilah \"Blencong\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
-        "D": "Lampu tradisional penerang pada pertunjukan wayang kulit"
+        "B": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
+        "C": "Lampu tradisional penerang pada pertunjukan wayang kulit",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Istilah \"Blencong\" berarti: Lampu tradisional penerang pada pertunjukan wayang kulit.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-05",
+      "id": "seni-rupa-b10-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Dalam materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", arti dari istilah \"Siluet\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampu tradisional penerang pada pertunjukan wayang kulit",
-        "B": "Bentuk bayangan gelap utuh dari suatu objek terkena cahaya",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang"
+        "A": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
+        "B": "Seniman yang menggerakkan wayang dan menceritakan alur kisah",
+        "C": "Bentuk bayangan gelap utuh dari suatu objek terkena cahaya",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Siluet\" berarti: Bentuk bayangan gelap utuh dari suatu objek terkena cahaya.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-06",
+      "id": "seni-rupa-b10-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Dalam materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", arti dari istilah \"Gapit\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Tangkai penjepit dari bambu/tanduk untuk memegang wayang",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "D": "Bentuk bayangan gelap utuh dari suatu objek terkena cahaya"
       },
@@ -227,68 +433,68 @@
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-07",
+      "id": "seni-rupa-b10-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Seniman yang menggerakkan wayang dan menceritakan alur kisah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
+        "A": "Ringkasan",
         "B": "Dalang",
         "C": "Catatan",
-        "D": "Blencong"
+        "D": "Gapit"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dalang\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-08",
+      "id": "seni-rupa-b10-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Layar kain putih tempat bayangan wayang dipantulkan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Siluet",
-        "B": "Kelir",
-        "C": "Dalang",
-        "D": "Blencong"
+        "A": "Dalang",
+        "B": "Blencong",
+        "C": "Kelir",
+        "D": "Catatan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelir\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-09",
+      "id": "seni-rupa-b10-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lampu tradisional penerang pada pertunjukan wayang kulit\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Blencong",
-        "B": "Gapit",
-        "C": "Dalang",
-        "D": "Catatan"
+        "A": "Ringkasan",
+        "B": "Kelir",
+        "C": "Blencong",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Blencong\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-10",
+      "id": "seni-rupa-b10-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bentuk bayangan gelap utuh dari suatu objek terkena cahaya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Gapit",
-        "B": "Kelir",
+        "A": "Siluet",
+        "B": "Lampiran",
         "C": "Catatan",
-        "D": "Siluet"
+        "D": "Dalang"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Siluet\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-11",
+      "id": "seni-rupa-b10-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tangkai penjepit dari bambu/tanduk untuk memegang wayang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Lampiran",
-        "B": "Siluet",
+        "B": "Kelir",
         "C": "Gapit",
         "D": "Catatan"
       },
@@ -297,130 +503,92 @@
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-12",
+      "id": "seni-rupa-b10-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Berdasarkan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\", pasangan wayang kulit asli yang tepat untuk \"Tokoh wayang\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kulit kerbau/sapi pahat",
-        "D": "Lampu minyak / listrik sorot"
+      "soal": "Perhatikan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\" di atas! Data pada kolom wayang kulit asli untuk \"Layar (kelir)\" adalah ....",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas, Tokoh wayang memiliki wayang kulit asli: Kulit kerbau/sapi pahat.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Berdasarkan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\", pasangan wayang kulit asli yang tepat untuk \"Tangkai (gapit)\" adalah ....",
       "pilihan": {
-        "A": "Tanduk kerbau / bambu",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Lampu minyak / listrik sorot",
+        "A": "Kain putih lebar berbingkai",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas, Tangkai (gapit) memiliki wayang kulit asli: Tanduk kerbau / bambu.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Berdasarkan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\", pasangan wayang kulit asli yang tepat untuk \"Layar (kelir)\" adalah ....",
-      "pilihan": {
-        "A": "Kulit kerbau/sapi pahat",
-        "B": "Kain putih lebar berbingkai",
-        "C": "Lampu minyak / listrik sorot",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "B",
       "pembahasan": "Pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas, Layar (kelir) memiliki wayang kulit asli: Kain putih lebar berbingkai.",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b10-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Berdasarkan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\", pasangan wayang kulit asli yang tepat untuk \"Lampu (blencong)\" adalah ....",
-      "pilihan": {
-        "A": "Kain putih lebar berbingkai",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Lampu minyak / listrik sorot",
-        "D": "Tanduk kerbau / bambu"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas, Lampu (blencong) memiliki wayang kulit asli: Lampu minyak / listrik sorot.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
-      "soal": "Pada materi Mengenal Wayang dan Prinsip Bayangan Cahaya, manakah unsur yang sesuai dengan shadow puppet kelas 4 \"Karton hitam / kardus tipis\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Layar (kelir)",
-        "C": "Tokoh wayang",
-        "D": "Lampu (blencong)"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Karton hitam / kardus tipis\" merupakan bagian dari Tokoh wayang.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
-      "soal": "Pada materi Mengenal Wayang dan Prinsip Bayangan Cahaya, manakah unsur yang sesuai dengan shadow puppet kelas 4 \"Sumpit bambu / tusuk sate tumpul\"?",
-      "pilihan": {
-        "A": "Tangkai (gapit)",
-        "B": "Bentuk campuran lain",
-        "C": "Layar (kelir)",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Sumpit bambu / tusuk sate tumpul\" merupakan bagian dari Tangkai (gapit).",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
-      "soal": "Pada materi Mengenal Wayang dan Prinsip Bayangan Cahaya, manakah unsur yang sesuai dengan shadow puppet kelas 4 \"Kertas putih / kain tipis + kardus\"?",
-      "pilihan": {
-        "A": "Tangkai (gapit)",
-        "B": "Tokoh wayang",
-        "C": "Layar (kelir)",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Kertas putih / kain tipis + kardus\" merupakan bagian dari Layar (kelir).",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b10-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
-      "soal": "Pada materi Mengenal Wayang dan Prinsip Bayangan Cahaya, manakah unsur yang sesuai dengan shadow puppet kelas 4 \"Senter atau lampu belajar\"?",
-      "pilihan": {
-        "A": "Lampu (blencong)",
-        "B": "Tidak termasuk kategori",
-        "C": "Tangkai (gapit)",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Senter atau lampu belajar\" merupakan bagian dari Lampu (blencong).",
-      "level": "sulit"
-    },
-    {
       "id": "seni-rupa-b10-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Mengenal Wayang dan Prinsip Bayangan Cahaya\"?",
+      "indikator": "Membaca informasi tabel pada Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "soal": "Perhatikan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\" di atas! Data pada kolom wayang kulit asli untuk \"Lampu (blencong)\" adalah ....",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD",
-        "D": "Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup."
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kain putih lebar berbingkai",
+        "C": "Tanduk kerbau / bambu",
+        "D": "Lampu minyak / listrik sorot"
       },
       "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Perlengkapan Pertunjukan Wayang Tradisional vs Kelas, Lampu (blencong) memiliki wayang kulit asli: Lampu minyak / listrik sorot.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "seni-rupa-b10-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\"!",
+      "soal": "Perhatikan tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "seni-rupa-b10-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Wayang dan Prinsip Bayangan Cahaya",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Mengenal Wayang dan Prinsip Bayangan Cahaya untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Mengenal Wayang dan Prinsip Bayangan Cahaya berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

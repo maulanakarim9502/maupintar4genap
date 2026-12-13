@@ -32,6 +32,7 @@ import { playSfx } from '../lib/sound';
 import { voiceGuide } from '../lib/voice';
 import { STORAGE_KEYS } from '../config';
 import suaraData from '../data/suara.json';
+import { SvgVisual } from './SvgVisual';
 
 interface ExamModeProps {
   target: {
@@ -853,6 +854,51 @@ export function ExamMode({
                     </span>
                   )}
                 </div>
+                {d.bacaan && (
+                  <div className="mt-2 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3 text-xs text-slate-800 dark:text-slate-200 space-y-1">
+                    {d.bacaan.judul && <div className="font-extrabold text-sky-900 dark:text-sky-300">{d.bacaan.judul}</div>}
+                    <p className="leading-relaxed">{d.bacaan.teks}</p>
+                  </div>
+                )}
+                {d.gambar && (
+                  <figure className="mt-2 rounded border border-slate-200 dark:border-slate-700 bg-white p-2 text-center">
+                    <img
+                      src={d.gambar.file}
+                      alt={d.gambar.alt}
+                      referrerPolicy="no-referrer"
+                      className="mx-auto max-h-36 w-auto rounded object-contain"
+                    />
+                    {d.gambar.caption && (
+                      <figcaption className="mt-1 text-[11px] text-slate-600">{d.gambar.caption}</figcaption>
+                    )}
+                  </figure>
+                )}
+                {d.svgVisual && <SvgVisual config={d.svgVisual} compact />}
+                {d.tabel && (
+                  <div className="mt-2 overflow-x-auto rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900">
+                    <div className="bg-slate-100 dark:bg-slate-800 px-3 py-1 text-xs font-extrabold text-slate-800 dark:text-slate-200">
+                      {d.tabel.judul}
+                    </div>
+                    <table className="w-full text-left text-xs border-collapse">
+                      <thead>
+                        <tr className="border-b border-slate-200 dark:border-slate-700">
+                          {d.tabel.kolom.map((col, ci) => (
+                            <th key={ci} className="px-2.5 py-1.5 font-bold text-slate-700 dark:text-slate-200">{col}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
+                        {d.tabel.baris.map((row, ri) => (
+                          <tr key={ri}>
+                            {row.map((cell, ci) => (
+                              <td key={ci} className="px-2.5 py-1.5 text-slate-700 dark:text-slate-300">{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
                 <div className="mt-2 grid gap-1 text-xs text-slate-700 dark:text-slate-300">
                   {(['A', 'B', 'C', 'D'] as ChoiceKey[]).map((k) => {
                     const isKey = k === d.kunci;
@@ -1103,6 +1149,57 @@ export function ExamMode({
                 </span>
                 <span>Tingkat: {currentQ.level} · Percobaan #{session.attemptNumber}</span>
               </div>
+
+              {currentQ.bacaan && (
+                <div className="mb-3 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1">
+                  {currentQ.bacaan.judul && (
+                    <div className="font-extrabold text-sky-900 dark:text-sky-300">{currentQ.bacaan.judul}</div>
+                  )}
+                  <p className="leading-relaxed">{currentQ.bacaan.teks}</p>
+                </div>
+              )}
+
+              {currentQ.gambar && (
+                <figure className="mb-3 rounded border border-slate-200 dark:border-slate-700 bg-white p-2.5 text-center">
+                  <img
+                    src={currentQ.gambar.file}
+                    alt={currentQ.gambar.alt}
+                    referrerPolicy="no-referrer"
+                    className="mx-auto max-h-44 w-auto rounded object-contain"
+                  />
+                  {currentQ.gambar.caption && (
+                    <figcaption className="mt-1 text-xs text-slate-600">{currentQ.gambar.caption}</figcaption>
+                  )}
+                </figure>
+              )}
+
+              {currentQ.svgVisual && <SvgVisual config={currentQ.svgVisual} compact />}
+
+              {currentQ.tabel && (
+                <div className="mb-3 overflow-x-auto rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900">
+                  <div className="bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-extrabold text-slate-800 dark:text-slate-200">
+                    {currentQ.tabel.judul}
+                  </div>
+                  <table className="w-full text-left text-xs border-collapse">
+                    <thead>
+                      <tr className="border-b border-slate-200 dark:border-slate-700">
+                        {currentQ.tabel.kolom.map((col, ci) => (
+                          <th key={ci} className="px-3 py-1.5 font-bold text-slate-700 dark:text-slate-200">{col}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
+                      {currentQ.tabel.baris.map((row, ri) => (
+                        <tr key={ri}>
+                          {row.map((cell, ci) => (
+                            <td key={ci} className="px-3 py-1.5 text-slate-700 dark:text-slate-300">{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
 
               <p className="text-base sm:text-lg font-bold leading-relaxed text-slate-900 dark:text-white">
                 {currentQ.soal}

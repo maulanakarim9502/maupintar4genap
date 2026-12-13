@@ -265,6 +265,10 @@ async function startServer() {
       id: u.id,
       indikator: u.indikator,
       soal: u.soal,
+      ...(u.bacaan ? { bacaan: u.bacaan } : {}),
+      ...(u.tabel ? { tabel: u.tabel } : {}),
+      ...(u.gambar ? { gambar: u.gambar } : {}),
+      ...(u.svgVisual ? { svgVisual: u.svgVisual } : {}),
       skor: u.skor,
       barisJawaban: u.barisJawaban,
       tulisKembali: u.tulisKembali,
@@ -295,6 +299,10 @@ async function startServer() {
       id: string;
       indikator: string;
       soal: string;
+      bacaan?: unknown;
+      tabel?: unknown;
+      gambar?: unknown;
+      svgVisual?: unknown;
       pilihan: Record<'A' | 'B' | 'C' | 'D', string>;
       level: string;
     }>, rng);
@@ -321,6 +329,10 @@ async function startServer() {
         id: q.id,
         indikator: q.indikator,
         soal: q.soal,
+        ...(q.bacaan ? { bacaan: q.bacaan } : {}),
+        ...(q.tabel ? { tabel: q.tabel } : {}),
+        ...(q.gambar ? { gambar: q.gambar } : {}),
+        ...(q.svgVisual ? { svgVisual: q.svgVisual } : {}),
         pilihan,
         level: q.level,
       };
@@ -350,6 +362,10 @@ async function startServer() {
     const byId = new Map<string, {
       id: string;
       soal: string;
+      bacaan?: unknown;
+      tabel?: unknown;
+      gambar?: unknown;
+      svgVisual?: unknown;
       pilihan: Record<'A' | 'B' | 'C' | 'D', string>;
       kunci: 'A' | 'B' | 'C' | 'D';
       pembahasan: string;
@@ -385,6 +401,10 @@ async function startServer() {
       return {
         id: q.id,
         soal: q.soal,
+        ...(q.bacaan ? { bacaan: q.bacaan } : {}),
+        ...(q.tabel ? { tabel: q.tabel } : {}),
+        ...(q.gambar ? { gambar: q.gambar } : {}),
+        ...(q.svgVisual ? { svgVisual: q.svgVisual } : {}),
         pilihan: q.pilihan,
         jawabanSiswa: origChoice,
         kunci: q.kunci,
@@ -422,8 +442,8 @@ async function startServer() {
 
   app.post('/api/teacher/subbabs-batch', requireTeacher, (req, res) => {
     const ids: unknown = req.body?.ids;
-    if (!Array.isArray(ids) || ids.length === 0 || ids.length > 70) {
-      res.status(400).json({ error: 'Daftar sub bab tidak valid (1–70 item).' });
+    if (!Array.isArray(ids) || ids.length === 0 || ids.length > 150) {
+      res.status(400).json({ error: 'Daftar sub bab tidak valid (1–150 item).' });
       return;
     }
     const items = [];

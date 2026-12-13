@@ -158,269 +158,437 @@
     },
     {
       "id": "bahasa-inggris-b8-s2-pg-02",
-      "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"a quarter\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Quarter Past & Quarter To (Seperempat Jam)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Quarter Past & Quarter To (Seperempat Jam)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Quarter Past & Quarter To (Seperempat Jam)",
+        "teks": "Untuk menit .45 (quarter to), TAMBAHKAN 1 pada angka jamnya! Contoh: 06.45 → 6 + 1 = 7 → \"a quarter to seven\" (kurang 15 menit menuju pukul 7). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)"
+      },
       "pilihan": {
-        "A": "Ante meridiem (tengah malam 00.00 s.d. siang 11.59)",
-        "B": "Seperempat (15 menit)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "\"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45).",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Quarter Past & Quarter To (Seperempat Jam)\" adalah: \"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Quarter Past & Quarter To (Seperempat Jam)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Quarter Past & Quarter To (Seperempat Jam). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: A quarter = 15 menit (seperempat jam). Mereka juga berlatih melalui contoh nyata, yaitu 07.45 → It is a quarter to eight. (Pukul 8 kurang 15 menit.)."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "A quarter = 15 menit (seperempat jam).",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: A quarter = 15 menit (seperempat jam).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Quarter Past dan Quarter To",
+      "soal": "Perhatikan tabel di atas! Pasangan jarum panjang yang benar untuk \"04.15\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Angka 3",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"04.15\", kolom Jarum Panjang menunjukkan: Angka 3.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Quarter Past dan Quarter To",
+      "soal": "Perhatikan tabel di atas! Pasangan jarum panjang yang benar untuk \"04.45\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Angka 9",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Angka 3"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"04.45\", kolom Jarum Panjang menunjukkan: Angka 9.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Quarter Past dan Quarter To",
+      "soal": "Amati tabel di atas! Waktu manakah yang paling sesuai dengan keterangan \"A quarter to eleven\"?",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "04.45",
+        "B": "Kategori lain di luar tabel",
+        "C": "10.45",
+        "D": "10.15"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"A quarter to eleven\" pada tabel tersebut merujuk pada 10.45.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Quarter Past & Quarter To (Seperempat Jam)",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Quarter Past & Quarter To (Seperempat Jam)\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Quarter Past & Quarter To (Seperempat Jam) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Quarter Past & Quarter To (Seperempat Jam) berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)"
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Quarter Past & Quarter To (Seperempat Jam)\", misalnya: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.).",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Quarter Past & Quarter To (Seperempat Jam)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Quarter Past & Quarter To (Seperempat Jam)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Quarter Past & Quarter To (Seperempat Jam) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Quarter Past & Quarter To (Seperempat Jam) berikut."
+      },
+      "pilihan": {
+        "A": "Menit .15 = a quarter past (jarum panjang di angka 3).",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Quarter Past & Quarter To (Seperempat Jam)\" mengingatkan poin penting: Menit .15 = a quarter past (jarum panjang di angka 3).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-pg-09",
+      "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
+      "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"a quarter\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Lewat 15 menit (jarum panjang di 3)",
+        "B": "Kurang 15 menit (jarum panjang di 9)",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Seperempat (15 menit)"
+      },
+      "kunci": "D",
       "pembahasan": "Istilah \"a quarter\" berarti: Seperempat (15 menit).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-03",
+      "id": "bahasa-inggris-b8-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
       "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"a quarter past\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kurang 15 menit (jarum panjang di 9)",
         "B": "Lewat 15 menit (jarum panjang di 3)",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Post meridiem (siang 12.00 s.d. malam 23.59)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"a quarter past\" berarti: Lewat 15 menit (jarum panjang di 3).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-04",
+      "id": "bahasa-inggris-b8-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
       "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"a quarter to\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Post meridiem (siang 12.00 s.d. malam 23.59)",
-        "C": "Kurang 15 menit (jarum panjang di 9)",
-        "D": "Lewat 15 menit (jarum panjang di 3)"
+        "A": "Kurang 15 menit (jarum panjang di 9)",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Ante meridiem (tengah malam 00.00 s.d. siang 11.59)"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"a quarter to\" berarti: Kurang 15 menit (jarum panjang di 9).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-05",
+      "id": "bahasa-inggris-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
       "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"a.m.\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ante meridiem (tengah malam 00.00 s.d. siang 11.59)",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kurang 15 menit (jarum panjang di 9)",
+        "B": "Lewat 15 menit (jarum panjang di 3)",
+        "C": "Ante meridiem (tengah malam 00.00 s.d. siang 11.59)",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"a.m.\" berarti: Ante meridiem (tengah malam 00.00 s.d. siang 11.59).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-06",
+      "id": "bahasa-inggris-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Quarter Past & Quarter To (Seperempat Jam)",
       "soal": "Dalam materi \"Quarter Past & Quarter To (Seperempat Jam)\", arti dari istilah \"p.m.\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kurang 15 menit (jarum panjang di 9)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Post meridiem (siang 12.00 s.d. malam 23.59)",
-        "D": "Lewat 15 menit (jarum panjang di 3)"
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Lewat 15 menit (jarum panjang di 3)",
+        "D": "Post meridiem (siang 12.00 s.d. malam 23.59)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"p.m.\" berarti: Post meridiem (siang 12.00 s.d. malam 23.59).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-07",
+      "id": "bahasa-inggris-b8-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Seperempat (15 menit)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "a quarter past",
-        "B": "a.m.",
-        "C": "Lampiran",
-        "D": "a quarter"
+        "A": "a quarter",
+        "B": "a quarter past",
+        "C": "a quarter to",
+        "D": "Ringkasan"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"a quarter\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-08",
+      "id": "bahasa-inggris-b8-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lewat 15 menit (jarum panjang di 3)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "a quarter past",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "p.m."
+        "A": "a.m.",
+        "B": "a quarter past",
+        "C": "Lampiran",
+        "D": "a quarter"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"a quarter past\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-09",
+      "id": "bahasa-inggris-b8-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kurang 15 menit (jarum panjang di 9)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "a quarter past",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "a quarter to"
+        "A": "Lampiran",
+        "B": "a quarter to",
+        "C": "Catatan",
+        "D": "p.m."
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"a quarter to\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-10",
+      "id": "bahasa-inggris-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Ante meridiem (tengah malam 00.00 s.d. siang 11.59)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "a quarter to",
-        "B": "a.m.",
-        "C": "a quarter past",
-        "D": "Catatan"
+        "A": "Lampiran",
+        "B": "a quarter to",
+        "C": "p.m.",
+        "D": "a.m."
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"a.m.\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-11",
+      "id": "bahasa-inggris-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Post meridiem (siang 12.00 s.d. malam 23.59)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "p.m.",
-        "B": "Catatan",
-        "C": "a quarter to",
-        "D": "Ringkasan"
+        "B": "Ringkasan",
+        "C": "a quarter",
+        "D": "Catatan"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"p.m.\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-12",
+      "id": "bahasa-inggris-b8-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Berdasarkan tabel \"Perbandingan Quarter Past dan Quarter To\", pasangan jarum panjang yang tepat untuk \"04.15\" adalah ....",
+      "soal": "Perhatikan tabel \"Perbandingan Quarter Past dan Quarter To\" di atas! Data pada kolom jarum panjang untuk \"10.15\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "C": "Angka 3",
         "D": "Angka 9"
       },
       "kunci": "C",
-      "pembahasan": "Pada tabel Perbandingan Quarter Past dan Quarter To, 04.15 memiliki jarum panjang: Angka 3.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Berdasarkan tabel \"Perbandingan Quarter Past dan Quarter To\", pasangan jarum panjang yang tepat untuk \"04.45\" adalah ....",
-      "pilihan": {
-        "A": "Angka 3",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Angka 9"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Perbandingan Quarter Past dan Quarter To, 04.45 memiliki jarum panjang: Angka 9.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Berdasarkan tabel \"Perbandingan Quarter Past dan Quarter To\", pasangan jarum panjang yang tepat untuk \"10.15\" adalah ....",
-      "pilihan": {
-        "A": "Angka 3",
-        "B": "Angka 9",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "A",
       "pembahasan": "Pada tabel Perbandingan Quarter Past dan Quarter To, 10.15 memiliki jarum panjang: Angka 3.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b8-s2-pg-15",
+      "id": "bahasa-inggris-b8-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Berdasarkan tabel \"Perbandingan Quarter Past dan Quarter To\", pasangan jarum panjang yang tepat untuk \"10.45\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Angka 9",
-        "C": "Angka 3",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Perbandingan Quarter Past dan Quarter To\" di atas! Data pada kolom jarum panjang untuk \"10.45\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
       },
-      "kunci": "B",
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Angka 3",
+        "D": "Angka 9"
+      },
+      "kunci": "D",
       "pembahasan": "Pada tabel Perbandingan Quarter Past dan Quarter To, 10.45 memiliki jarum panjang: Angka 9.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Quarter Past dan Quarter To",
-      "soal": "Pada materi Quarter Past & Quarter To (Seperempat Jam), manakah waktu yang sesuai dengan bahasa inggris \"A quarter past four\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "04.15",
-        "C": "10.15",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"A quarter past four\" merupakan bagian dari 04.15.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Quarter Past dan Quarter To",
-      "soal": "Pada materi Quarter Past & Quarter To (Seperempat Jam), manakah waktu yang sesuai dengan bahasa inggris \"A quarter to five\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "10.15",
-        "C": "04.15",
-        "D": "04.45"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"A quarter to five\" merupakan bagian dari 04.45.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Quarter Past dan Quarter To",
-      "soal": "Pada materi Quarter Past & Quarter To (Seperempat Jam), manakah waktu yang sesuai dengan bahasa inggris \"A quarter past ten\"?",
-      "pilihan": {
-        "A": "10.15",
-        "B": "Bentuk campuran lain",
-        "C": "04.15",
-        "D": "10.45"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"A quarter past ten\" merupakan bagian dari 10.15.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Quarter Past dan Quarter To",
-      "soal": "Pada materi Quarter Past & Quarter To (Seperempat Jam), manakah waktu yang sesuai dengan bahasa inggris \"A quarter to eleven\"?",
-      "pilihan": {
-        "A": "04.15",
-        "B": "Bentuk campuran lain",
-        "C": "10.45",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"A quarter to eleven\" merupakan bagian dari 10.45.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b8-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Quarter Past & Quarter To (Seperempat Jam)\"?",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD",
-        "D": "\"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45)."
-      },
-      "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: \"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45).",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "bahasa-inggris-b8-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perbandingan Quarter Past dan Quarter To\"!",
+      "soal": "Perhatikan tabel \"Perbandingan Quarter Past dan Quarter To\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "bahasa-inggris-b8-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Quarter Past & Quarter To (Seperempat Jam)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Quarter Past & Quarter To (Seperempat Jam)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Quarter Past & Quarter To (Seperempat Jam) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Quarter Past & Quarter To (Seperempat Jam) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

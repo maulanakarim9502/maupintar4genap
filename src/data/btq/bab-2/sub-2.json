@@ -1,0 +1,676 @@
+{
+  "id": "btq-b2-s2",
+  "mapelSlug": "btq",
+  "mapel": "Baca Tulis Al-Qur’an (BTQ)",
+  "babNo": 2,
+  "babJudul": "Hukum Bacaan Mim Sukun (مْ)",
+  "subBabNo": 2,
+  "subBabJudul": "Izhar Syafawi dan Penerapan pada Ayat Pendek",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik memahami hukum Izhar Syafawi serta mengidentifikasi seluruh hukum mim sukun dalam surah pendek."
+  ],
+  "atp": [
+    "Menyebutkan 26 huruf Izhar Syafawi, cara membacanya dengan jelas, dan membedakan 3 hukum mim sukun."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Muatan Lokal Baca Tulis Al-Qur’an (BTQ) SD/MI Kelas IV Semester Genap",
+      "penulis": "Tim Penyusun KKG PAI & Guru BTQ Kabupaten Sidoarjo",
+      "penerbit": "Dinas Pendidikan & KKG Sidoarjo · Modul SIBER",
+      "tahun": 2024,
+      "halaman": "34–42",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Jika bertemu ب jadi Ikhfa Syafawi dan bertemu م jadi Idgham Mimi, bagaimana jika mim sukun bertemu 26 huruf hijaiyah lainnya?",
+    "Mengapa saat membaca lafal \"alhamdu\" dan \"lakum diinukum\" tidak boleh mendengung lama?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Izhar Syafawi",
+      "arti": "Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung",
+      "contohKalimat": "Lafal \"an’amta\" adalah contoh Izhar Syafawi."
+    },
+    {
+      "istilah": "26 Huruf Sisa",
+      "arti": "Seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب)",
+      "contohKalimat": "Huruf Dal, Ta, Wau, dan Fa termasuk huruf Izhar Syafawi."
+    },
+    {
+      "istilah": "Tanpa Dengung",
+      "arti": "Suara dimatikan tegas di bibir tanpa ditahan 2 harakat",
+      "contohKalimat": "Izhar Syafawi wajib dibaca cepat jelas tanpa dengung."
+    },
+    {
+      "istilah": "Asyaddul Izhar",
+      "arti": "Izhar paling ketat saat mim sukun bertemu Wau (و) dan Fa (ف)",
+      "contohKalimat": "Wau dan Fa sangat dekat tempat keluarnya dengan Mim."
+    },
+    {
+      "istilah": "Surah Juz Amma",
+      "arti": "Surah-surah pendek di juz 30 sebagai bahan latihan tajwid",
+      "contohKalimat": "Q.S. Al-Kafirun kaya contoh Izhar Syafawi."
+    }
+  ],
+  "pengertian": "Izhar Syafawi adalah hukum bacaan apabila mim sukun (مْ) bertemu salah satu dari 26 huruf hijaiyah selain Mim (م) dan Ba (ب), dan cara membacanya harus JELAS di bibir tanpa dengung.",
+  "bacaanInti": {
+    "judul": "Waspada Huruf Waw (و) dan Fa (ف) pada Izhar Syafawi!",
+    "teks": "Pada Q.S. Al-Fatihah ayat 7 terdapat lafal \"ghairil maghdhuubi ‘alaihim wa ladh-dhaalliin\" dan pada Q.S. Al-Kafirun terdapat \"lakum diinukum waliya diin\". Hati-hati! Saat mim sukun bertemu huruf Wau (و) atau Fa (ف), bunyi \"m\" sering tidak sengaja ikut mendengung. Pastikan bibir cepat terkatup lalu langsung jelas tanpa mendengung."
+  },
+  "contoh": [
+    "Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
+    "Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas).",
+    "Izhar Syafawi (مْ + و): عَلَيْهِمْ وَلَا الضَّالِّيْنَ (‘alaihim wa ladh-dhaalliin — sangat jelas tanpa dengung).",
+    "Izhar Syafawi (مْ + ف): هُمْ فِيْهَا (hum fiihaa — dibaca terang tanpa ghunnah)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Tiga Hukum Mim Sukun Dalam Satu Peta Hafalan",
+      "paragraf": [
+        "Ingat angka sakti 28 huruf: Mim Sukun bertemu (1) Ba ب → Ikhfa Syafawi (samar + dengung), bertemu (1) Mim م → Idgham Mimi (lebur + dengung), dan bertemu (26) huruf lainnya → Izhar Syafawi (jelas TANPA dengung).",
+        "Tips Zenius/Ruangguru untuk ujian BTQ: kalau ditanya mana yang BUKAN berdengung pada hukum mim sukun, jawabannya pasti IZHAR SYAFAWI!"
+      ]
+    }
+  ],
+  "tabel": {
+    "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+    "kolom": [
+      "Nama Hukum",
+      "Huruf Pertemuan (Total 28)",
+      "Sifat Bacaan"
+    ],
+    "baris": [
+      [
+        "Ikhfa Syafawi",
+        "1 huruf: ب (Ba)",
+        "Samar + berdengung 2 harakat"
+      ],
+      [
+        "Idgham Mimi (Mitslain)",
+        "1 huruf: م (Mim)",
+        "Lebur tasydid + berdengung 2 harakat"
+      ],
+      [
+        "Izhar Syafawi",
+        "26 huruf selain م dan ب",
+        "JELAS di bibir TANPA dengung"
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب.",
+    "Cara membaca Izhar Syafawi: jelas dan terang di bibir tanpa dengung.",
+    "Contoh Izhar Syafawi: أَنْعَمْتَ (an’amta), اَلْحَمْدُ (alhamdu), لَكُمْ دِيْنُكُمْ (lakum diinukum).",
+    "Saat mim sukun bertemu Wau (و) atau Fa (ف), suara harus tetap sangat jelas tanpa dengung.",
+    "Perbedaan utama: Ikhfa Syafawi & Idgham Mimi didengungkan; Izhar Syafawi tidak didengungkan.",
+    "Total huruf Izhar Syafawi adalah 26 huruf."
+  ],
+  "tahukahKamu": "Dalam kitab tajwid Tuhfatul Athfal, Imam Sulaiman Al-Jamzuri memberi pesan khusus agar sangat berhati-hati membaca Izhar Syafawi ketika mim sukun bertemu huruf Wau dan Fa!",
+  "rangkuman": [
+    "Izhar Syafawi berlaku ketika مْ bertemu 26 huruf selain م dan ب.",
+    "Bacaan Izhar Syafawi harus jelas dan tidak boleh didengungkan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+      "caption": "Ilustrasi pendukung materi Izhar Syafawi dan Penerapan pada Ayat Pendek pada BTQ Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Izhar Syafawi dan Penerapan pada Ayat Pendek tanpa teks",
+      "prompt": "Ilustrasi konsep Izhar Syafawi dan Penerapan pada Ayat Pendek dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 2, tentang Izhar Syafawi dan Penerapan pada Ayat Pendek. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "btq-b2-s2-pg-01",
+      "indikator": "Menyebutkan 26 huruf Izhar Syafawi, cara membacanya dengan jelas, dan membedakan 3 hukum mim sukun.",
+      "soal": "Jumlah huruf hijaiyah yang termasuk huruf bacaan Izhar Syafawi adalah ....",
+      "pilihan": {
+        "A": "6 huruf tenggorokan",
+        "B": "4 huruf YANMU",
+        "C": "26 huruf (selain Mim dan Ba)",
+        "D": "15 huruf samar"
+      },
+      "kunci": "C",
+      "pembahasan": "Dari 28 huruf hijaiyah, selain Mim (Idgham Mimi) dan Ba (Ikhfa Syafawi), 26 huruf sisanya adalah Izhar Syafawi.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-02",
+      "indikator": "Menyebutkan 26 huruf Izhar Syafawi, cara membacanya dengan jelas, dan membedakan 3 hukum mim sukun.",
+      "soal": "Pada petikan Q.S. Al-Fatihah di atas, lafal \"an’amta\" (أَنْعَمْتَ) harus dibaca secara ....",
+      "bacaan": {
+        "judul": "Petikan Q.S. Al-Fatihah Ayat 7",
+        "teks": "Perhatikan bacaan berikut: \"Shiraathalladziina an’amta ‘alaihim ghairil maghdhuubi ‘alaihim wa ladh-dhaalliin\" (أَنْعَمْتَ عَلَيْهِمْ غَيْرِ). Pada kata an’amta, mim sukun bertemu Ta (ت)."
+      },
+      "pilihan": {
+        "A": "Dipantulkan keras (Qalqalah)",
+        "B": "Diubah menjadi huruf Ba (Iqlab)",
+        "C": "Jelas di bibir tanpa dengung (Izhar Syafawi)",
+        "D": "Samar dengan dengung lama (Ikhfa Syafawi)"
+      },
+      "kunci": "C",
+      "pembahasan": "Mim sukun bertemu Ta (ت) adalah hukum Izhar Syafawi sehingga wajib dibaca jelas tanpa dengung.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Izhar Syafawi dan Penerapan pada Ayat Pendek. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب. Mereka juga berlatih melalui contoh nyata, yaitu Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas).."
+      },
+      "pilihan": {
+        "A": "Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب.",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+      "soal": "Perhatikan tabel di atas! Pasangan huruf pertemuan (total 28) yang benar untuk \"Ikhfa Syafawi\" adalah ....",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "1 huruf: ب (Ba)",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Ikhfa Syafawi\", kolom Huruf Pertemuan (Total 28) menunjukkan: 1 huruf: ب (Ba).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+      "soal": "Perhatikan tabel di atas! Pasangan huruf pertemuan (total 28) yang benar untuk \"Idgham Mimi (Mitslain)\" adalah ....",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "1 huruf: م (Mim)",
+        "C": "26 huruf selain م dan ب",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Idgham Mimi (Mitslain)\", kolom Huruf Pertemuan (Total 28) menunjukkan: 1 huruf: م (Mim).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+      "soal": "Amati tabel di atas! Nama Hukum manakah yang paling sesuai dengan keterangan \"JELAS di bibir TANPA dengung\"?",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Idgham Mimi (Mitslain)",
+        "B": "Semua pilihan salah",
+        "C": "Tidak termasuk materi",
+        "D": "Izhar Syafawi"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"JELAS di bibir TANPA dengung\" pada tabel tersebut merujuk pada Izhar Syafawi.",
+      "level": "sulit"
+    },
+    {
+      "id": "btq-b2-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Izhar Syafawi dan Penerapan pada Ayat Pendek untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Izhar Syafawi dan Penerapan pada Ayat Pendek berikut."
+      },
+      "pilihan": {
+        "A": "Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", misalnya: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung)..",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Izhar Syafawi dan Penerapan pada Ayat Pendek untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Izhar Syafawi dan Penerapan pada Ayat Pendek berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Cara membaca Izhar Syafawi: jelas dan terang di bibir tanpa dengung.",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" mengingatkan poin penting: Cara membaca Izhar Syafawi: jelas dan terang di bibir tanpa dengung.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-09",
+      "indikator": "Memahami kosakata inti pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Dalam materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", arti dari istilah \"Izhar Syafawi\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Izhar Syafawi\" berarti: Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-10",
+      "indikator": "Memahami kosakata inti pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Dalam materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", arti dari istilah \"26 Huruf Sisa\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Izhar paling ketat saat mim sukun bertemu Wau (و) dan Fa (ف)",
+        "B": "Seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب)",
+        "C": "Surah-surah pendek di juz 30 sebagai bahan latihan tajwid",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"26 Huruf Sisa\" berarti: Seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب).",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Dalam materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", arti dari istilah \"Tanpa Dengung\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Suara dimatikan tegas di bibir tanpa ditahan 2 harakat",
+        "D": "Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Tanpa Dengung\" berarti: Suara dimatikan tegas di bibir tanpa ditahan 2 harakat.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-12",
+      "indikator": "Memahami kosakata inti pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Dalam materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", arti dari istilah \"Asyaddul Izhar\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Suara dimatikan tegas di bibir tanpa ditahan 2 harakat",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Izhar paling ketat saat mim sukun bertemu Wau (و) dan Fa (ف)",
+        "D": "Surah-surah pendek di juz 30 sebagai bahan latihan tajwid"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Asyaddul Izhar\" berarti: Izhar paling ketat saat mim sukun bertemu Wau (و) dan Fa (ف).",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-13",
+      "indikator": "Memahami kosakata inti pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Dalam materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", arti dari istilah \"Surah Juz Amma\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Suara dimatikan tegas di bibir tanpa ditahan 2 harakat",
+        "D": "Surah-surah pendek di juz 30 sebagai bahan latihan tajwid"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Surah Juz Amma\" berarti: Surah-surah pendek di juz 30 sebagai bahan latihan tajwid.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b2-s2-pg-14",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Izhar Syafawi",
+        "B": "26 Huruf Sisa",
+        "C": "Tanpa Dengung",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Izhar Syafawi\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-15",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Izhar Syafawi",
+        "B": "Asyaddul Izhar",
+        "C": "Catatan",
+        "D": "26 Huruf Sisa"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"26 Huruf Sisa\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-16",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Suara dimatikan tegas di bibir tanpa ditahan 2 harakat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tanpa Dengung",
+        "B": "Catatan",
+        "C": "Asyaddul Izhar",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tanpa Dengung\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-17",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Izhar paling ketat saat mim sukun bertemu Wau (و) dan Fa (ف)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Surah Juz Amma",
+        "B": "Ringkasan",
+        "C": "Izhar Syafawi",
+        "D": "Asyaddul Izhar"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Asyaddul Izhar\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Surah-surah pendek di juz 30 sebagai bahan latihan tajwid\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Izhar Syafawi",
+        "C": "Tanpa Dengung",
+        "D": "Surah Juz Amma"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Surah Juz Amma\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-19",
+      "indikator": "Membaca informasi tabel pada Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Perhatikan tabel \"Peta Lengkap 3 Hukum Mim Sukun (مْ)\" di atas! Data pada kolom huruf pertemuan (total 28) untuk \"Izhar Syafawi\" adalah ....",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "1 huruf: م (Mim)",
+        "C": "26 huruf selain م dan ب",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Peta Lengkap 3 Hukum Mim Sukun (مْ), Izhar Syafawi memiliki huruf pertemuan (total 28): 26 huruf selain م dan ب.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b2-s2-pg-20",
+      "indikator": "Menjelaskan pengertian Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Izhar Syafawi dan Penerapan pada Ayat Pendek\"?",
+      "pilihan": {
+        "A": "Izhar Syafawi adalah hukum bacaan apabila mim sukun (مْ) bertemu salah satu dari 26 huruf hijaiyah selain Mim (م) dan Ba (ب), dan cara membacanya harus JELAS di bibir tanpa dengung.",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengertian utamanya adalah: Izhar Syafawi adalah hukum bacaan apabila mim sukun (مْ) bertemu salah satu dari 26 huruf hijaiyah selain Mim (م) dan Ba (ب), dan cara membacanya harus JELAS di bibir tanpa dengung.",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "btq-b2-s2-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali pengertian dari \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Izhar Syafawi adalah hukum bacaan apabila mim sukun (مْ) bertemu salah satu dari 26 huruf hijaiyah selain Mim (م) dan Ba (ب), dan cara membacanya harus JELAS di bibir tanpa dengung.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "btq-b2-s2-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung). 2. Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas). 3. Izhar Syafawi (مْ + و): عَلَيْهِمْ وَلَا الضَّالِّيْنَ (‘alaihim wa ladh-dhaalliin — sangat jelas tanpa dengung).",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "btq-b2-s2-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Izhar Syafawi dan Penerapan pada Ayat Pendek\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب. 2. Cara membaca Izhar Syafawi: jelas dan terang di bibir tanpa dengung. 3. Contoh Izhar Syafawi: أَنْعَمْتَ (an’amta), اَلْحَمْدُ (alhamdu), لَكُمْ دِيْنُكُمْ (lakum diinukum).",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "btq-b2-s2-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Saat mim sukun bertemu Wau (و) atau Fa (ف), suara harus tetap sangat jelas tanpa dengung. 5. Perbedaan utama: Ikhfa Syafawi & Idgham Mimi didengungkan; Izhar Syafawi tidak didengungkan. 6. Total huruf Izhar Syafawi adalah 26 huruf.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "btq-b2-s2-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Izhar Syafawi, (b) 26 Huruf Sisa, dan (c) Tanpa Dengung!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Izhar Syafawi: Mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung. (b) 26 Huruf Sisa: Seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب). (c) Tanpa Dengung: Suara dimatikan tegas di bibir tanpa ditahan 2 harakat.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "btq-b2-s2-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Tuliskan kembali rangkuman materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Izhar Syafawi berlaku ketika مْ bertemu 26 huruf selain م dan ب. Bacaan Izhar Syafawi harus jelas dan tidak boleh didengungkan.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "btq-b2-s2-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Asyaddul Izhar\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Wau dan Fa sangat dekat tempat keluarnya dengan Mim.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "btq-b2-s2-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Perhatikan tabel \"Peta Lengkap 3 Hukum Mim Sukun (مْ)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Ikhfa Syafawi: 1 huruf: ب (Ba); Idgham Mimi (Mitslain): 1 huruf: م (Mim)",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "btq-b2-s2-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Jika bertemu ب jadi Ikhfa Syafawi dan bertemu م jadi Idgham Mimi, bagaimana jika mim sukun bertemu 26 huruf hijaiyah lainnya?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Izhar Syafawi dan Penerapan pada Ayat Pendek, misalnya: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "btq-b2-s2-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Izhar Syafawi dan Penerapan pada Ayat Pendek untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Izhar Syafawi dan Penerapan pada Ayat Pendek berikut."
+      },
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Izhar Syafawi dan Penerapan pada Ayat Pendek, misalnya: Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas). dan Izhar Syafawi (مْ + و): عَلَيْهِمْ وَلَا الضَّالِّيْنَ (‘alaihim wa ladh-dhaalliin — sangat jelas tanpa dengung)..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}

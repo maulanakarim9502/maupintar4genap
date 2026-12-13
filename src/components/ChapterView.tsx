@@ -413,14 +413,26 @@ export function ChapterView({
             </div>
           </section>
 
-          {/* Educational AI Illustration */}
+          {/* Bacaan Inti (Artikel Singkat Gaya Modul) */}
+          {subData.bacaanInti && (
+            <section className="rounded-md border border-sky-300 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-4 space-y-1.5">
+              <div className="text-xs font-extrabold uppercase tracking-wide text-sky-900 dark:text-sky-300">
+                {subData.bacaanInti.judul || 'Bacaan Inti'}
+              </div>
+              <p className="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                {subData.bacaanInti.teks}
+              </p>
+            </section>
+          )}
+
+          {/* Educational AI Illustration (Small-Medium) */}
           {subData.gambar[0] && (
             <figure className="rounded-md border border-slate-200 dark:border-slate-700 bg-white p-3 text-center">
               <img
                 src={subData.gambar[0].file}
                 alt={subData.gambar[0].alt}
                 referrerPolicy="no-referrer"
-                className="mx-auto max-h-72 w-auto rounded object-contain"
+                className="mx-auto max-h-52 sm:max-h-56 w-auto rounded object-contain"
               />
               <figcaption className="mt-2 text-xs text-slate-600">
                 {subData.gambar[0].caption}
@@ -669,6 +681,51 @@ export function ChapterView({
                       Skor {u.skor}
                     </span>
                   </div>
+                  {u.bacaan && (
+                    <div className="rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1">
+                      {u.bacaan.judul && <div className="font-extrabold text-sky-900 dark:text-sky-300">{u.bacaan.judul}</div>}
+                      <p className="leading-relaxed">{u.bacaan.teks}</p>
+                    </div>
+                  )}
+                  {u.gambar && (
+                    <figure className="rounded border border-slate-200 dark:border-slate-700 bg-white p-2 text-center">
+                      <img
+                        src={u.gambar.file}
+                        alt={u.gambar.alt}
+                        referrerPolicy="no-referrer"
+                        className="mx-auto max-h-40 w-auto rounded object-contain"
+                      />
+                      {u.gambar.caption && (
+                        <figcaption className="mt-1 text-[11px] text-slate-600">{u.gambar.caption}</figcaption>
+                      )}
+                    </figure>
+                  )}
+                  {u.svgVisual && <SvgVisual config={u.svgVisual} compact />}
+                  {u.tabel && (
+                    <div className="overflow-x-auto rounded border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900">
+                      <div className="bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-extrabold text-slate-800 dark:text-slate-200">
+                        {u.tabel.judul}
+                      </div>
+                      <table className="w-full text-left text-xs border-collapse">
+                        <thead>
+                          <tr className="border-b border-slate-200 dark:border-slate-700">
+                            {u.tabel.kolom.map((c, ci) => (
+                              <th key={ci} className="px-2.5 py-1.5 font-bold text-slate-700 dark:text-slate-200">{c}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
+                          {u.tabel.baris.map((r, ri) => (
+                            <tr key={ri}>
+                              {r.map((cell, ci) => (
+                                <td key={ci} className="px-2.5 py-1.5 text-slate-700 dark:text-slate-300">{cell}</td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                   <div className="text-xs text-slate-500 dark:text-slate-400">
                     {u.tulisKembali ? 'Latihan tulis ulang hafalan' : 'Penerapan / penalaran'} · Ruang cetak:{' '}
                     {u.barisJawaban} baris

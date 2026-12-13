@@ -163,110 +163,272 @@
     },
     {
       "id": "ipas-b6-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+        "teks": "Bayangkan sebuah sekolah tanpa penjaga kebersihan atau tanpa guru—kegiatan belajar pasti terganggu. Begitu pula di kampung kita: dokter, guru, pedagang pasar, petani, hingga tukang sampah memiliki peran mulia masing-masing yang saling membantu. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" adalah: Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b6-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Manusia adalah makhluk sosial yang selalu membutuhkan orang lain dalam hidupnya. Mereka juga berlatih melalui contoh nyata, yaitu Di keluarga: orang tua membimbing dan mencari nafkah, anak menghormati orang tua serta membantu merapikan kamar.."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Manusia adalah makhluk sosial yang selalu membutuhkan orang lain dalam hidupnya.",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Manusia adalah makhluk sosial yang selalu membutuhkan orang lain dalam hidupnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b6-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
+      "soal": "Perhatikan tabel di atas! Pasangan peran yang benar untuk \"Sekolah\" adalah ....",
+      "tabel": {
+        "judul": "Peran dan Tanggung Jawab di Lingkungan Sekitar",
+        "kolom": [
+          "Lingkungan",
+          "Peran",
+          "Tugas Utama"
+        ],
+        "baris": [
+          [
+            "Sekolah",
+            "Siswa",
+            "Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas"
+          ],
+          [
+            "Sekolah",
+            "Guru & Tenaga Kependidikan",
+            "Mengajar, membimbing akhlak, menjaga keamanan sekolah"
+          ],
+          [
+            "Masyarakat",
+            "Ketua RT / RW",
+            "Melayani administrasi warga dan memimpin musyawarah desa"
+          ],
+          [
+            "Masyarakat",
+            "Warga / Anak-anak",
+            "Menjaga ketertiban, menghormati tetangga, ikut kerja bakti"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Ketua RT / RW",
+        "B": "Siswa",
+        "C": "Warga / Anak-anak",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Sekolah\", kolom Peran menunjukkan: Siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b6-s1-pg-05",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
+      "soal": "Amati tabel di atas! Lingkungan manakah yang paling sesuai dengan keterangan \"Menjaga ketertiban, menghormati tetangga, ikut kerja bakti\"?",
+      "tabel": {
+        "judul": "Peran dan Tanggung Jawab di Lingkungan Sekitar",
+        "kolom": [
+          "Lingkungan",
+          "Peran",
+          "Tugas Utama"
+        ],
+        "baris": [
+          [
+            "Sekolah",
+            "Siswa",
+            "Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas"
+          ],
+          [
+            "Sekolah",
+            "Guru & Tenaga Kependidikan",
+            "Mengajar, membimbing akhlak, menjaga keamanan sekolah"
+          ],
+          [
+            "Masyarakat",
+            "Ketua RT / RW",
+            "Melayani administrasi warga dan memimpin musyawarah desa"
+          ],
+          [
+            "Masyarakat",
+            "Warga / Anak-anak",
+            "Menjaga ketertiban, menghormati tetangga, ikut kerja bakti"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "Masyarakat",
+        "C": "Semua pilihan salah",
+        "D": "Sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Menjaga ketertiban, menghormati tetangga, ikut kerja bakti\" pada tabel tersebut merujuk pada Masyarakat.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-b6-s1-pg-06",
+      "indikator": "Mengamati gambar ilustrasi materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit.",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", misalnya: Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit..",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-b6-s1-pg-07",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat berikut."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Interaksi sosial adalah hubungan komunikasi timbal balik antarindividu atau kelompok."
+      },
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" mengingatkan poin penting: Interaksi sosial adalah hubungan komunikasi timbal balik antarindividu atau kelompok.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b6-s1-pg-08",
       "indikator": "Memahami kosakata inti pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Dalam materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", arti dari istilah \"Makhluk Sosial\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kemampuan merasakan dan peduli terhadap kesulitan orang lain",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Manusia selalu membutuhkan bantuan dan kerja sama orang lain"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Manusia selalu membutuhkan bantuan dan kerja sama orang lain",
+        "C": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Makhluk Sosial\" berarti: Manusia selalu membutuhkan bantuan dan kerja sama orang lain.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b6-s1-pg-03",
+      "id": "ipas-b6-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Dalam materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", arti dari istilah \"Peran\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih",
         "B": "Kemampuan merasakan dan peduli terhadap kesulitan orang lain",
-        "C": "Tugas dan kedudukan yang dijalankan seseorang di lingkungannya",
-        "D": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh"
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Tugas dan kedudukan yang dijalankan seseorang di lingkungannya"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Peran\" berarti: Tugas dan kedudukan yang dijalankan seseorang di lingkungannya.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b6-s1-pg-04",
+      "id": "ipas-b6-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Dalam materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", arti dari istilah \"Interaksi Sosial\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
-        "B": "Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kemampuan merasakan dan peduli terhadap kesulitan orang lain"
+        "A": "Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih",
+        "B": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
+        "C": "Tugas dan kedudukan yang dijalankan seseorang di lingkungannya",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Interaksi Sosial\" berarti: Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b6-s1-pg-05",
+      "id": "ipas-b6-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Dalam materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", arti dari istilah \"Tanggung Jawab\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih",
+        "B": "Kemampuan merasakan dan peduli terhadap kesulitan orang lain",
+        "C": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Tanggung Jawab\" berarti: Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b6-s1-pg-06",
+      "id": "ipas-b6-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Dalam materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\", arti dari istilah \"Empati\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tugas dan kedudukan yang dijalankan seseorang di lingkungannya",
-        "B": "Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh",
+        "A": "Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "C": "Kemampuan merasakan dan peduli terhadap kesulitan orang lain",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Empati\" berarti: Kemampuan merasakan dan peduli terhadap kesulitan orang lain.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b6-s1-pg-07",
+      "id": "ipas-b6-s1-pg-13",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Manusia selalu membutuhkan bantuan dan kerja sama orang lain\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Interaksi Sosial",
-        "B": "Empati",
-        "C": "Tanggung Jawab",
-        "D": "Makhluk Sosial"
+        "A": "Makhluk Sosial",
+        "B": "Tanggung Jawab",
+        "C": "Peran",
+        "D": "Empati"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Makhluk Sosial\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-08",
+      "id": "ipas-b6-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tugas dan kedudukan yang dijalankan seseorang di lingkungannya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Interaksi Sosial",
-        "B": "Peran",
-        "C": "Makhluk Sosial",
-        "D": "Ringkasan"
+        "A": "Empati",
+        "B": "Lampiran",
+        "C": "Tanggung Jawab",
+        "D": "Peran"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peran\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-09",
+      "id": "ipas-b6-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Hubungan timbal balik saling berkomunikasi antara dua orang atau lebih\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Lampiran",
-        "C": "Empati",
+        "A": "Lampiran",
+        "B": "Empati",
+        "C": "Ringkasan",
         "D": "Interaksi Sosial"
       },
       "kunci": "D",
@@ -274,157 +436,103 @@
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-10",
+      "id": "ipas-b6-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kesediaan melaksanakan tugas dan kewajiban dengan sungguh-sungguh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Tanggung Jawab",
-        "B": "Interaksi Sosial",
-        "C": "Ringkasan",
-        "D": "Empati"
+        "B": "Empati",
+        "C": "Interaksi Sosial",
+        "D": "Catatan"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tanggung Jawab\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-11",
+      "id": "ipas-b6-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kemampuan merasakan dan peduli terhadap kesulitan orang lain\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Interaksi Sosial",
-        "B": "Tanggung Jawab",
+        "B": "Catatan",
         "C": "Empati",
-        "D": "Lampiran"
+        "D": "Peran"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Empati\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-12",
+      "id": "ipas-b6-s1-pg-18",
       "indikator": "Membaca informasi tabel pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
-      "soal": "Berdasarkan tabel \"Peran dan Tanggung Jawab di Lingkungan Sekitar\", pasangan peran yang tepat untuk \"Sekolah\" adalah ....",
-      "pilihan": {
-        "A": "Guru & Tenaga Kependidikan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Siswa",
-        "D": "Warga / Anak-anak"
+      "soal": "Perhatikan tabel \"Peran dan Tanggung Jawab di Lingkungan Sekitar\" di atas! Data pada kolom peran untuk \"Masyarakat\" adalah ....",
+      "tabel": {
+        "judul": "Peran dan Tanggung Jawab di Lingkungan Sekitar",
+        "kolom": [
+          "Lingkungan",
+          "Peran",
+          "Tugas Utama"
+        ],
+        "baris": [
+          [
+            "Sekolah",
+            "Siswa",
+            "Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas"
+          ],
+          [
+            "Sekolah",
+            "Guru & Tenaga Kependidikan",
+            "Mengajar, membimbing akhlak, menjaga keamanan sekolah"
+          ],
+          [
+            "Masyarakat",
+            "Ketua RT / RW",
+            "Melayani administrasi warga dan memimpin musyawarah desa"
+          ],
+          [
+            "Masyarakat",
+            "Warga / Anak-anak",
+            "Menjaga ketertiban, menghormati tetangga, ikut kerja bakti"
+          ]
+        ]
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar, Sekolah memiliki peran: Siswa.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b6-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
-      "soal": "Berdasarkan tabel \"Peran dan Tanggung Jawab di Lingkungan Sekitar\", pasangan peran yang tepat untuk \"Masyarakat\" adalah ....",
       "pilihan": {
-        "A": "Ketua RT / RW",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Siswa"
+        "A": "Warga / Anak-anak",
+        "B": "Ketua RT / RW",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Guru & Tenaga Kependidikan"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar, Masyarakat memiliki peran: Ketua RT / RW.",
       "level": "sedang"
     },
     {
-      "id": "ipas-b6-s1-pg-14",
-      "indikator": "Menganalisis hubungan konsep pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
-      "soal": "Pada materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat, manakah lingkungan yang sesuai dengan tugas utama \"Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Tidak termasuk kategori",
-        "C": "Bentuk campuran lain",
-        "D": "Sekolah"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas\" merupakan bagian dari Sekolah.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b6-s1-pg-15",
-      "indikator": "Menganalisis hubungan konsep pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
-      "soal": "Pada materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat, manakah lingkungan yang sesuai dengan tugas utama \"Mengajar, membimbing akhlak, menjaga keamanan sekolah\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Masyarakat",
-        "C": "Bukan bagian tabel",
-        "D": "Sekolah"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Mengajar, membimbing akhlak, menjaga keamanan sekolah\" merupakan bagian dari Sekolah.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b6-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
-      "soal": "Pada materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat, manakah lingkungan yang sesuai dengan tugas utama \"Melayani administrasi warga dan memimpin musyawarah desa\"?",
-      "pilihan": {
-        "A": "Masyarakat",
-        "B": "Bentuk campuran lain",
-        "C": "Bukan bagian tabel",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Melayani administrasi warga dan memimpin musyawarah desa\" merupakan bagian dari Masyarakat.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b6-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Peran dan Tanggung Jawab di Lingkungan Sekitar",
-      "soal": "Pada materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat, manakah lingkungan yang sesuai dengan tugas utama \"Menjaga ketertiban, menghormati tetangga, ikut kerja bakti\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Sekolah",
-        "C": "Masyarakat",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Menjaga ketertiban, menghormati tetangga, ikut kerja bakti\" merupakan bagian dari Masyarakat.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b6-s1-pg-18",
+      "id": "ipas-b6-s1-pg-19",
       "indikator": "Menjelaskan pengertian Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\"?",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "B",
-      "pembahasan": "Pengertian utamanya adalah: Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok.",
-      "level": "mudah"
-    },
-    {
-      "id": "ipas-b6-s1-pg-19",
-      "indikator": "Menentukan contoh nyata Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
-      "soal": "Salah satu contoh penerapan materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" dalam kehidupan sehari-hari (pilihan 1) adalah ....",
-      "pilihan": {
-        "A": "Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok.",
+        "B": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "A",
-      "pembahasan": "\"Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit.\" merupakan contoh penerapan nyata dari Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat.",
+      "pembahasan": "Pengertian utamanya adalah: Peran sosial adalah tanggung jawab atau kedudukan seseorang dalam suatu kelompok (misalnya sebagai anak, siswa, ketua piket, atau warga masyarakat). Interaksi sosial adalah hubungan timbal balik saling menyapa, bekerja sama, dan berkomunikasi antarindividu atau kelompok.",
       "level": "mudah"
     },
     {
       "id": "ipas-b6-s1-pg-20",
       "indikator": "Menentukan contoh nyata Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
-      "soal": "Salah satu contoh penerapan materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" dalam kehidupan sehari-hari (pilihan 2) adalah ....",
+      "soal": "Salah satu contoh penerapan materi \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" dalam kehidupan sehari-hari (pilihan 1) adalah ....",
       "pilihan": {
         "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Di keluarga: orang tua membimbing dan mencari nafkah, anak menghormati orang tua serta membantu merapikan kamar.",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "B": "Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit.",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
-      "pembahasan": "\"Di keluarga: orang tua membimbing dan mencari nafkah, anak menghormati orang tua serta membantu merapikan kamar.\" merupakan contoh penerapan nyata dari Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat.",
+      "pembahasan": "\"Di sekolah: kepala sekolah memimpin sekolah, guru mendidik, siswa belajar tekun dan menaati tata tertib, petugas UKS menolong teman sakit.\" merupakan contoh penerapan nyata dari Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat.",
       "level": "mudah"
     }
   ],
@@ -502,7 +610,37 @@
     {
       "id": "ipas-b6-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Peran dan Tanggung Jawab di Lingkungan Sekitar\"!",
+      "soal": "Perhatikan tabel \"Peran dan Tanggung Jawab di Lingkungan Sekitar\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Peran dan Tanggung Jawab di Lingkungan Sekitar",
+        "kolom": [
+          "Lingkungan",
+          "Peran",
+          "Tugas Utama"
+        ],
+        "baris": [
+          [
+            "Sekolah",
+            "Siswa",
+            "Belajar sungguh-sungguh, disiplin, menjaga kebersihan kelas"
+          ],
+          [
+            "Sekolah",
+            "Guru & Tenaga Kependidikan",
+            "Mengajar, membimbing akhlak, menjaga keamanan sekolah"
+          ],
+          [
+            "Masyarakat",
+            "Ketua RT / RW",
+            "Melayani administrasi warga dan memimpin musyawarah desa"
+          ],
+          [
+            "Masyarakat",
+            "Warga / Anak-anak",
+            "Menjaga ketertiban, menghormati tetangga, ikut kerja bakti"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +661,11 @@
       "id": "ipas-b6-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

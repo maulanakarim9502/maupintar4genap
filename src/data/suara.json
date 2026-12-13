@@ -5,7 +5,7 @@
   "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, jeda singkat sebelum kata penting, tempo sedang, jelas, ramah, dan tidak kaku seperti robot.",
   "sambutan": [
     "Halo teman hebat! [ceria] Aku MauPintar, teman petualangan belajarmu di Dunia Belajar Kotak!",
-    "Di sini ada sembilan mata pelajaran lengkap kelas empat semester genap. [jeda] Yuk, kita belajar sambil menghafal, menulis ulang, dan mengerjakan ujian dengan jujur!"
+    "Di sini ada 12 mata pelajaran lengkap kelas empat semester genap, termasuk muatan lokal BTQ dan Bahasa Jawa. [jeda] Yuk, kita belajar sambil menghafal, menulis ulang, dan mengerjakan ujian dengan jujur!"
   ],
   "caraBelajar": [
     "Langkah satu: baca materi pelan-pelan dan dengarkan penjelasanku.",
@@ -16,7 +16,7 @@
     "Langkah enam: ulangi sampai kamu percaya diri. [semangat] Semangat terus ya, kamu pasti bisa!"
   ],
   "layar": {
-    "home": "Selamat datang di layar utama Dunia Belajar Kotak! [ceria] Pilih Mulai Belajar untuk menjelajahi sembilan mata pelajaran.",
+    "home": "Selamat datang di layar utama Dunia Belajar Kotak! [ceria] Pilih Mulai Belajar untuk menjelajahi 12 mata pelajaran.",
     "mapel": "Wah, pilih dunia mata pelajaran yang ingin kamu pelajari hari ini! [antusias] Perhatikan bar XP progresmu ya.",
     "bab": "Pilih peta bab dan kumpulkan tiga bintang di setiap sub bab! [ceria]",
     "materi": "Ayo baca kotak Pengertian, contoh nyata, dan Hafalkan poin pentingnya! [tenang] Kamu juga bisa menekan tombol Bacakan Materi.",
@@ -57,11 +57,13 @@
     "bahasa-indonesia-b8-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 8, tentang Paragraf Deduktif, Induktif, dan Campuran. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "matematika-b4-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 4, tentang Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "matematika-b4-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 4, tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
-    "matematika-b5-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Ciri-Ciri Segitiga, Segi Empat, dan Segi Banyak. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "matematika-b5-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "matematika-b5-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Komposisi dan Dekomposisi Bangun Datar. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "matematika-b6-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 6, tentang Membaca dan Membuat Piktogram (Diagram Gambar). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "matematika-b6-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 6, tentang Membaca dan Menyajikan Diagram Batang. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
-    "ipas-b5-s1": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 5, tentang Keanekaragaman Hayati dan Sejarah Khas Daerahku. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "matematika-b7-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "matematika-b7-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "ipas-b5-s1": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 5, tentang Keanekaragaman Hayati dan Sejarah Kerajaan Khas Daerahku. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "ipas-b5-s2": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 5, tentang Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "ipas-b6-s1": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 6, tentang Peran, Tugas, dan Interaksi Sosial di Sekolah serta Masyarakat. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "ipas-b6-s2": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 6, tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
@@ -104,8 +106,24 @@
     "bahasa-jawa-b6-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 6, tentang Cerita Rakyat Jawa Timur lan Unsur Intrinsik. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "bahasa-jawa-b6-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 6, tentang Maca lan Nulis Geguritan (Puisi Jawa). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "bahasa-jawa-b7-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
-    "bahasa-jawa-b7-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Panyigeg Wanda (h, r, ng, pangkon). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "bahasa-jawa-b7-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
     "bahasa-jawa-b8-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 8, tentang Basa Ngoko lan Basa Krama ing Pacelathon. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
-    "bahasa-jawa-b8-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 8, tentang Tata Krama, Panganan Sehat, lan Tembung Wuwuhan. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!"
+    "bahasa-jawa-b8-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 8, tentang Tata Krama, Panganan Sehat, lan Tembung Wuwuhan. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b1-s1": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 1, tentang Hukum Bacaan Izhar Halqi dan Iqlab. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b1-s2": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 1, tentang Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b2-s1": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 2, tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b2-s2": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 2, tentang Izhar Syafawi dan Penerapan pada Ayat Pendek. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b3-s1": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 3, tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b3-s2": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 3, tentang Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b4-s1": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 4, tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "btq-b4-s2": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 4, tentang Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-musik-b3-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 3, tentang Dinamika (Keras–Lembut) dan Tempo Lagu. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-musik-b3-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 3, tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-musik-b4-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 4, tentang Lagu Wajib Nasional dan Lagu Daerah Nusantara / Jawa Timur. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-musik-b4-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 4, tentang Bermain Ansambel Musik (Alat Melodis dan Ritmis). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-tari-b2-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 2, tentang Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-tari-b2-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 2, tentang Pola Lantai dan Level Gerak dalam Tari Kelompok. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-tari-b3-s1": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 3, tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+    "seni-tari-b3-s2": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 3, tentang Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!"
   }
 }

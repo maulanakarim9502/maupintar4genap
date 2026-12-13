@@ -177,255 +177,393 @@
     },
     {
       "id": "bahasa-indonesia-b6-s1-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Kalimat Efektif dan Majas Metafora",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Kalimat Efektif dan Majas Metafora\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Kalimat Efektif dan Majas Metafora",
+        "teks": "Kalimat efektif memiliki struktur jelas (minimal Subjek dan Predikat, dapat ditambah Objek dan Keterangan), tidak boros kata, tidak bermakna ganda (ambigu), dan menggunakan ejaan yang tepat. Dalam bacaan perjalanan seperti kisah keindahan alam Raja Ampat maupun Sungai Porong, kalimat efektif membuat pembaca mudah membayangkan suasana. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Efektif: \"Semua siswa mengikuti upacara.\" (Bukan: \"Para semua siswa-siswa mengikuti upacara.\")"
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kalimat efektif adalah kalimat yang disusun secara jelas, singkat, hemat kata, dan sesuai kaidah bahasa (minimal memiliki subjek dan predikat). Majas metafora adalah gaya bahasa yang membandingkan dua hal secara langsung tanpa kata \"seperti\"."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Kalimat Efektif dan Majas Metafora\" adalah: Kalimat efektif adalah kalimat yang disusun secara jelas, singkat, hemat kata, dan sesuai kaidah bahasa (minimal memiliki subjek dan predikat). Majas metafora adalah gaya bahasa yang membandingkan dua hal secara langsung tanpa kata \"seperti\".",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Kalimat Efektif dan Majas Metafora",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Kalimat Efektif dan Majas Metafora. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Kalimat efektif adalah kalimat yang singkat, padat, jelas, dan hemat kata. Mereka juga berlatih melalui contoh nyata, yaitu Efektif: \"Ayah pergi ke tambak bandeng.\" (Bukan: \"Ayah naik pergi menuju ke tambak bandeng.\")."
+      },
+      "pilihan": {
+        "A": "Kalimat efektif adalah kalimat yang singkat, padat, jelas, dan hemat kata.",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Kalimat efektif adalah kalimat yang singkat, padat, jelas, dan hemat kata.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
+      "soal": "Perhatikan tabel di atas! Pasangan kalimat efektif yang benar untuk \"Para siswa-siswa belajar di kelas.\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Kalimat Tidak Efektif dan Efektif",
+        "kolom": [
+          "Kalimat Tidak Efektif",
+          "Kalimat Efektif",
+          "Perbaikan"
+        ],
+        "baris": [
+          [
+            "Para siswa-siswa belajar di kelas.",
+            "Para siswa belajar di kelas.",
+            "Hapus pengulangan jamak"
+          ],
+          [
+            "Burung itu terbang naik ke atas.",
+            "Burung itu terbang ke atas.",
+            "Hapus kata boros \"naik\""
+          ],
+          [
+            "Dia sangat pintar sekali.",
+            "Dia sangat pintar.",
+            "Pilih satu: sangat atau sekali"
+          ],
+          [
+            "Demi untuk kesehatan, rajinlah olahraga.",
+            "Untuk kesehatan, rajinlah olahraga.",
+            "Hapus \"demi\" yang bermakna sama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Para siswa belajar di kelas.",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Para siswa-siswa belajar di kelas.\", kolom Kalimat Efektif menunjukkan: Para siswa belajar di kelas..",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
+      "soal": "Perhatikan tabel di atas! Pasangan kalimat efektif yang benar untuk \"Burung itu terbang naik ke atas.\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Kalimat Tidak Efektif dan Efektif",
+        "kolom": [
+          "Kalimat Tidak Efektif",
+          "Kalimat Efektif",
+          "Perbaikan"
+        ],
+        "baris": [
+          [
+            "Para siswa-siswa belajar di kelas.",
+            "Para siswa belajar di kelas.",
+            "Hapus pengulangan jamak"
+          ],
+          [
+            "Burung itu terbang naik ke atas.",
+            "Burung itu terbang ke atas.",
+            "Hapus kata boros \"naik\""
+          ],
+          [
+            "Dia sangat pintar sekali.",
+            "Dia sangat pintar.",
+            "Pilih satu: sangat atau sekali"
+          ],
+          [
+            "Demi untuk kesehatan, rajinlah olahraga.",
+            "Untuk kesehatan, rajinlah olahraga.",
+            "Hapus \"demi\" yang bermakna sama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Untuk kesehatan, rajinlah olahraga.",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Burung itu terbang ke atas.",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Burung itu terbang naik ke atas.\", kolom Kalimat Efektif menunjukkan: Burung itu terbang ke atas..",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
+      "soal": "Amati tabel di atas! Kalimat Tidak Efektif manakah yang paling sesuai dengan keterangan \"Hapus \"demi\" yang bermakna sama\"?",
+      "tabel": {
+        "judul": "Perbandingan Kalimat Tidak Efektif dan Efektif",
+        "kolom": [
+          "Kalimat Tidak Efektif",
+          "Kalimat Efektif",
+          "Perbaikan"
+        ],
+        "baris": [
+          [
+            "Para siswa-siswa belajar di kelas.",
+            "Para siswa belajar di kelas.",
+            "Hapus pengulangan jamak"
+          ],
+          [
+            "Burung itu terbang naik ke atas.",
+            "Burung itu terbang ke atas.",
+            "Hapus kata boros \"naik\""
+          ],
+          [
+            "Dia sangat pintar sekali.",
+            "Dia sangat pintar.",
+            "Pilih satu: sangat atau sekali"
+          ],
+          [
+            "Demi untuk kesehatan, rajinlah olahraga.",
+            "Untuk kesehatan, rajinlah olahraga.",
+            "Hapus \"demi\" yang bermakna sama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Burung itu terbang naik ke atas.",
+        "B": "Demi untuk kesehatan, rajinlah olahraga.",
+        "C": "Semua pilihan salah",
+        "D": "Dia sangat pintar sekali."
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Hapus \"demi\" yang bermakna sama\" pada tabel tersebut merujuk pada Demi untuk kesehatan, rajinlah olahraga..",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-08",
+      "indikator": "Mengamati gambar ilustrasi materi Kalimat Efektif dan Majas Metafora",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Kalimat Efektif dan Majas Metafora\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Kalimat Efektif dan Majas Metafora untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kalimat Efektif dan Majas Metafora berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Efektif: \"Semua siswa mengikuti upacara.\" (Bukan: \"Para semua siswa-siswa mengikuti upacara.\")",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Kalimat Efektif dan Majas Metafora\", misalnya: Efektif: \"Semua siswa mengikuti upacara.\" (Bukan: \"Para semua siswa-siswa mengikuti upacara.\").",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Kalimat Efektif dan Majas Metafora",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Kalimat Efektif dan Majas Metafora\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Kalimat Efektif dan Majas Metafora untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kalimat Efektif dan Majas Metafora berikut."
+      },
+      "pilihan": {
+        "A": "Syarat kalimat efektif: minimal ada Subjek (S) dan Predikat (P), tidak boros kata.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Kalimat Efektif dan Majas Metafora\" mengingatkan poin penting: Syarat kalimat efektif: minimal ada Subjek (S) dan Predikat (P), tidak boros kata.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Kalimat Efektif dan Majas Metafora",
       "soal": "Dalam materi \"Kalimat Efektif dan Majas Metafora\", arti dari istilah \"Kalimat Efektif\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Tindakan atau keadaan yang dilakukan subjek",
-        "D": "Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa"
+        "A": "Tidak mengulang kata yang maknanya sama (pleonasme)",
+        "B": "Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Pelaku atau pokok yang dibicarakan dalam kalimat"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Kalimat Efektif\" berarti: Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-04",
+      "id": "bahasa-indonesia-b6-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Kalimat Efektif dan Majas Metafora",
       "soal": "Dalam materi \"Kalimat Efektif dan Majas Metafora\", arti dari istilah \"Majas Metafora\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Perbandingan langsung suatu benda dengan hal lain yang punya sifat mirip",
-        "B": "Tidak mengulang kata yang maknanya sama (pleonasme)",
-        "C": "Tindakan atau keadaan yang dilakukan subjek",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Pelaku atau pokok yang dibicarakan dalam kalimat",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Perbandingan langsung suatu benda dengan hal lain yang punya sifat mirip"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"Majas Metafora\" berarti: Perbandingan langsung suatu benda dengan hal lain yang punya sifat mirip.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-05",
+      "id": "bahasa-indonesia-b6-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Kalimat Efektif dan Majas Metafora",
       "soal": "Dalam materi \"Kalimat Efektif dan Majas Metafora\", arti dari istilah \"Subjek (S)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Pelaku atau pokok yang dibicarakan dalam kalimat",
-        "C": "Tidak mengulang kata yang maknanya sama (pleonasme)",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Pelaku atau pokok yang dibicarakan dalam kalimat",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Subjek (S)\" berarti: Pelaku atau pokok yang dibicarakan dalam kalimat.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-06",
+      "id": "bahasa-indonesia-b6-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Kalimat Efektif dan Majas Metafora",
       "soal": "Dalam materi \"Kalimat Efektif dan Majas Metafora\", arti dari istilah \"Predikat (P)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tindakan atau keadaan yang dilakukan subjek",
-        "D": "Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa"
+        "A": "Tindakan atau keadaan yang dilakukan subjek",
+        "B": "Perbandingan langsung suatu benda dengan hal lain yang punya sifat mirip",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"Predikat (P)\" berarti: Tindakan atau keadaan yang dilakukan subjek.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-07",
+      "id": "bahasa-indonesia-b6-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Kalimat Efektif dan Majas Metafora",
       "soal": "Dalam materi \"Kalimat Efektif dan Majas Metafora\", arti dari istilah \"Hemat Kata\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Tidak mengulang kata yang maknanya sama (pleonasme)",
-        "C": "Pelaku atau pokok yang dibicarakan dalam kalimat",
+        "A": "Tidak mengulang kata yang maknanya sama (pleonasme)",
+        "B": "Pelaku atau pokok yang dibicarakan dalam kalimat",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Tindakan atau keadaan yang dilakukan subjek"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Hemat Kata\" berarti: Tidak mengulang kata yang maknanya sama (pleonasme).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-08",
+      "id": "bahasa-indonesia-b6-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kalimat yang jelas, hemat kata, dan tepat kaidah tata bahasa\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
+        "A": "Majas Metafora",
         "B": "Kalimat Efektif",
-        "C": "Ringkasan",
-        "D": "Catatan"
+        "C": "Subjek (S)",
+        "D": "Hemat Kata"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Efektif\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-09",
+      "id": "bahasa-indonesia-b6-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perbandingan langsung suatu benda dengan hal lain yang punya sifat mirip\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Majas Metafora",
-        "B": "Ringkasan",
-        "C": "Lampiran",
-        "D": "Catatan"
+        "A": "Kalimat Efektif",
+        "B": "Hemat Kata",
+        "C": "Ringkasan",
+        "D": "Majas Metafora"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Majas Metafora\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-10",
+      "id": "bahasa-indonesia-b6-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pelaku atau pokok yang dibicarakan dalam kalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Subjek (S)",
-        "C": "Predikat (P)",
-        "D": "Catatan"
+        "A": "Ringkasan",
+        "B": "Majas Metafora",
+        "C": "Subjek (S)",
+        "D": "Kalimat Efektif"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Subjek (S)\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-11",
+      "id": "bahasa-indonesia-b6-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tindakan atau keadaan yang dilakukan subjek\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Subjek (S)",
-        "B": "Lampiran",
-        "C": "Catatan",
-        "D": "Predikat (P)"
+        "A": "Kalimat Efektif",
+        "B": "Majas Metafora",
+        "C": "Predikat (P)",
+        "D": "Catatan"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Predikat (P)\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-12",
+      "id": "bahasa-indonesia-b6-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tidak mengulang kata yang maknanya sama (pleonasme)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kalimat Efektif",
+        "A": "Predikat (P)",
         "B": "Ringkasan",
         "C": "Hemat Kata",
-        "D": "Lampiran"
+        "D": "Kalimat Efektif"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Hemat Kata\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s1-pg-13",
+      "id": "bahasa-indonesia-b6-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Kalimat Efektif dan Majas Metafora",
-      "soal": "Berdasarkan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\", pasangan kalimat efektif yang tepat untuk \"Para siswa-siswa belajar di kelas.\" adalah ....",
+      "soal": "Perhatikan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\" di atas! Data pada kolom kalimat efektif untuk \"Dia sangat pintar sekali.\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Kalimat Tidak Efektif dan Efektif",
+        "kolom": [
+          "Kalimat Tidak Efektif",
+          "Kalimat Efektif",
+          "Perbaikan"
+        ],
+        "baris": [
+          [
+            "Para siswa-siswa belajar di kelas.",
+            "Para siswa belajar di kelas.",
+            "Hapus pengulangan jamak"
+          ],
+          [
+            "Burung itu terbang naik ke atas.",
+            "Burung itu terbang ke atas.",
+            "Hapus kata boros \"naik\""
+          ],
+          [
+            "Dia sangat pintar sekali.",
+            "Dia sangat pintar.",
+            "Pilih satu: sangat atau sekali"
+          ],
+          [
+            "Demi untuk kesehatan, rajinlah olahraga.",
+            "Untuk kesehatan, rajinlah olahraga.",
+            "Hapus \"demi\" yang bermakna sama"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Para siswa belajar di kelas.",
+        "A": "Dia sangat pintar.",
         "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Burung itu terbang ke atas.",
-        "D": "Dia sangat pintar."
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif, Para siswa-siswa belajar di kelas. memiliki kalimat efektif: Para siswa belajar di kelas..",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Kalimat Efektif dan Majas Metafora",
-      "soal": "Berdasarkan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\", pasangan kalimat efektif yang tepat untuk \"Burung itu terbang naik ke atas.\" adalah ....",
-      "pilihan": {
-        "A": "Burung itu terbang ke atas.",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Dia sangat pintar.",
-        "D": "Para siswa belajar di kelas."
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif, Burung itu terbang naik ke atas. memiliki kalimat efektif: Burung itu terbang ke atas..",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Kalimat Efektif dan Majas Metafora",
-      "soal": "Berdasarkan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\", pasangan kalimat efektif yang tepat untuk \"Dia sangat pintar sekali.\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Dia sangat pintar.",
-        "C": "Para siswa belajar di kelas.",
-        "D": "Burung itu terbang ke atas."
-      },
-      "kunci": "B",
       "pembahasan": "Pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif, Dia sangat pintar sekali. memiliki kalimat efektif: Dia sangat pintar..",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Kalimat Efektif dan Majas Metafora",
-      "soal": "Berdasarkan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\", pasangan kalimat efektif yang tepat untuk \"Demi untuk kesehatan, rajinlah olahraga.\" adalah ....",
-      "pilihan": {
-        "A": "Para siswa belajar di kelas.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Dia sangat pintar.",
-        "D": "Untuk kesehatan, rajinlah olahraga."
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif, Demi untuk kesehatan, rajinlah olahraga. memiliki kalimat efektif: Untuk kesehatan, rajinlah olahraga..",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
-      "soal": "Pada materi Kalimat Efektif dan Majas Metafora, manakah kalimat tidak efektif yang sesuai dengan perbaikan \"Hapus pengulangan jamak\"?",
-      "pilihan": {
-        "A": "Burung itu terbang naik ke atas.",
-        "B": "Tidak termasuk kategori",
-        "C": "Para siswa-siswa belajar di kelas.",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Hapus pengulangan jamak\" merupakan bagian dari Para siswa-siswa belajar di kelas..",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
-      "soal": "Pada materi Kalimat Efektif dan Majas Metafora, manakah kalimat tidak efektif yang sesuai dengan perbaikan \"Hapus kata boros \"naik\"\"?",
-      "pilihan": {
-        "A": "Para siswa-siswa belajar di kelas.",
-        "B": "Bentuk campuran lain",
-        "C": "Burung itu terbang naik ke atas.",
-        "D": "Dia sangat pintar sekali."
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Hapus kata boros \"naik\"\" merupakan bagian dari Burung itu terbang naik ke atas..",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
-      "soal": "Pada materi Kalimat Efektif dan Majas Metafora, manakah kalimat tidak efektif yang sesuai dengan perbaikan \"Pilih satu: sangat atau sekali\"?",
-      "pilihan": {
-        "A": "Para siswa-siswa belajar di kelas.",
-        "B": "Bentuk campuran lain",
-        "C": "Dia sangat pintar sekali.",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Pilih satu: sangat atau sekali\" merupakan bagian dari Dia sangat pintar sekali..",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Kalimat Tidak Efektif dan Efektif",
-      "soal": "Pada materi Kalimat Efektif dan Majas Metafora, manakah kalimat tidak efektif yang sesuai dengan perbaikan \"Hapus \"demi\" yang bermakna sama\"?",
-      "pilihan": {
-        "A": "Demi untuk kesehatan, rajinlah olahraga.",
-        "B": "Burung itu terbang naik ke atas.",
-        "C": "Para siswa-siswa belajar di kelas.",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Hapus \"demi\" yang bermakna sama\" merupakan bagian dari Demi untuk kesehatan, rajinlah olahraga..",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -502,7 +640,37 @@
     {
       "id": "bahasa-indonesia-b6-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Kalimat Efektif dan Majas Metafora",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\"!",
+      "soal": "Perhatikan tabel \"Perbandingan Kalimat Tidak Efektif dan Efektif\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perbandingan Kalimat Tidak Efektif dan Efektif",
+        "kolom": [
+          "Kalimat Tidak Efektif",
+          "Kalimat Efektif",
+          "Perbaikan"
+        ],
+        "baris": [
+          [
+            "Para siswa-siswa belajar di kelas.",
+            "Para siswa belajar di kelas.",
+            "Hapus pengulangan jamak"
+          ],
+          [
+            "Burung itu terbang naik ke atas.",
+            "Burung itu terbang ke atas.",
+            "Hapus kata boros \"naik\""
+          ],
+          [
+            "Dia sangat pintar sekali.",
+            "Dia sangat pintar.",
+            "Pilih satu: sangat atau sekali"
+          ],
+          [
+            "Demi untuk kesehatan, rajinlah olahraga.",
+            "Untuk kesehatan, rajinlah olahraga.",
+            "Hapus \"demi\" yang bermakna sama"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +691,11 @@
       "id": "bahasa-indonesia-b6-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Kalimat Efektif dan Majas Metafora",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Kalimat Efektif dan Majas Metafora\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Kalimat Efektif dan Majas Metafora untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kalimat Efektif dan Majas Metafora berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

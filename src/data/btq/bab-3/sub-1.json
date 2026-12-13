@@ -1,0 +1,680 @@
+{
+  "id": "btq-b3-s1",
+  "mapelSlug": "btq",
+  "mapel": "Baca Tulis Al-Qur’an (BTQ)",
+  "babNo": 3,
+  "babJudul": "Hukum Bacaan Qalqalah dan Tanda Waqaf",
+  "subBabNo": 1,
+  "subBabJudul": "Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik memahami huruf-huruf Qalqalah serta membedakan Qalqalah Sughra dan Kubra saat membaca Al-Qur’an."
+  ],
+  "atp": [
+    "Menyebutkan 5 huruf Qalqalah dan membedakan pantulan ringan (Sughra) dengan pantulan besar di akhir ayat/waqaf (Kubra)."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Muatan Lokal Baca Tulis Al-Qur’an (BTQ) SD/MI Kelas IV Semester Genap",
+      "penulis": "Tim Penyusun KKG PAI & Guru BTQ Kabupaten Sidoarjo",
+      "penerbit": "Dinas Pendidikan & KKG Sidoarjo · Modul SIBER",
+      "tahun": 2024,
+      "halaman": "43–53",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Mengapa bacaan \"Qul huwallahu ahad\" terdengar memantul di akhir huruf Dal?",
+    "Bagaimana cara mudah mengingat 5 huruf Qalqalah dengan kata \"Baju Di Toko\"?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Qalqalah",
+      "arti": "Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun",
+      "contohKalimat": "Huruf Qalqalah berjumlah tepat lima huruf."
+    },
+    {
+      "istilah": "Qalqalah Sughra",
+      "arti": "Pantulan ringan karena sukun asli di tengah kata atau kalimat",
+      "contohKalimat": "Sughra artinya kecil atau ringan."
+    },
+    {
+      "istilah": "Qalqalah Kubra",
+      "arti": "Pantulan kuat karena huruf Qalqalah disukunkan di akhir bacaan/waqaf",
+      "contohKalimat": "Kubra artinya besar atau kuat."
+    },
+    {
+      "istilah": "Sukun Asli",
+      "arti": "Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah",
+      "contohKalimat": "Sukun asli di tengah menandai Qalqalah Sughra."
+    },
+    {
+      "istilah": "Sukun Aridh (Waqaf)",
+      "arti": "Huruf hidup yang dimatikan sementara karena berhenti di akhir ayat",
+      "contohKalimat": "Waqaf pada huruf Qalqalah melahirkan Qalqalah Kubra."
+    }
+  ],
+  "pengertian": "Qalqalah adalah getaran atau pantulan suara saat membaca salah satu dari lima huruf Qalqalah (ق ط ب ج د) yang berharakat sukun asli maupun sukun karena waqaf (berhenti).",
+  "bacaanInti": {
+    "judul": "Jurus Jitu \"BAJU DI TOKO\" (ق ط ب ج د)",
+    "teks": "Agar hafal selamanya, ingat kalimat Indonesia: BA-JU DI TO-KO (Ba ب, Jim ج, Dal د, Tha ط, Qaf ق). Jika salah satu huruf ini mati ASLI di tengah kata atau kalimat, pantulannya ringan—disebut Qalqalah SUGHRA (kecil). Jika berada di akhir ayat atau tanda berhenti (waqaf), pantulannya lebih kuat dan mantap—disebut Qalqalah KUBRA (besar)!"
+  },
+  "contoh": [
+    "Qalqalah Sughra (sukun tengah kata): يَدْخُلُوْنَ (yad-khuluuna), لَمْ يَلِدْ وَلَمْ يُوْلَدْ (ketika dibaca lanjut pada yalid).",
+    "Qalqalah Sughra: يَجْعَلْ (yaj-‘al), أَبْصَارُ (ab-shaaru), أَطْعَمَهُمْ (ath-‘amahum).",
+    "Qalqalah Kubra (akhir ayat/waqaf): قُلْ هُوَ اللّٰهُ أَحَدٌ ← dibaca ahad(e) (Q.S. Al-Ikhlas: 1).",
+    "Qalqalah Kubra: قُلْ أَعُوْذُ بِرَبِّ الْفَلَقِ ← dibaca al-falaq(e) (Q.S. Al-Falaq: 1)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Membedakan Sughra dan Kubra Dalam Sekejap",
+      "paragraf": [
+        "Sughra = Kecil (di tengah jalan, pantulan ringan). Contoh pada Q.S. At-Tin ayat 4: لَقَدْ خَلَقْنَا (laqad khalaqnaa) memiliki dua Qalqalah Sughra: huruf دْ pada laqad dan قْ pada khalaqnaa!",
+        "Kubra = Besar (di ujung/tempat berhenti, pantulan lebih jelas). Contoh Q.S. Al-Ikhlas ayat 1–4 hampir seluruh ujung ayatnya berakhir huruf Dal (د) sehingga dibaca Qalqalah Kubra: ahad, shamad, yuulad, ahad!"
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Sebutkan dua contoh Qalqalah Kubra dari akhir ayat Q.S. Al-Falaq!",
+        "jawaban": "Ayat 1 berakhir huruf ق (al-falaq), ayat 2 berakhir huruf ق (khalaq), ayat 3 berakhir huruf ب (waqab), ayat 4–5 juga ق dan د (hasad)."
+      }
+    }
+  ],
+  "tabel": {
+    "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+    "kolom": [
+      "Jenis Qalqalah",
+      "Letak & Kondisi",
+      "Kekuatan Pantulan & Contoh"
+    ],
+    "baris": [
+      [
+        "Qalqalah Sughra",
+        "Sukun asli di tengah kata/kalimat",
+        "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+      ],
+      [
+        "Qalqalah Kubra",
+        "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+        "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+      ],
+      [
+        "5 Huruf Wajib Hafal",
+        "ق ط ب ج د",
+        "Singkatan mudah: BA-JU DI TO-KO"
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Qalqalah artinya memantul atau bergetar.",
+    "Lima huruf Qalqalah adalah Qaf (ق), Tha (ط), Ba (ب), Jim (ج), Dal (د) — \"Baju Di Toko\".",
+    "Qalqalah Sughra (kecil): huruf Qalqalah berharakat sukun asli di tengah kata/kalimat.",
+    "Qalqalah Kubra (besar): huruf Qalqalah di akhir kata/ayat yang dimatikan karena berhenti (waqaf).",
+    "Contoh Sughra: لَقَدْ خَلَقْنَا (laqad khalaqnaa).",
+    "Contoh Kubra: قُلْ هُوَ اللّٰهُ أَحَدٌ (ahad) dan بِرَبِّ الْفَلَقِ (al-falaq)."
+  ],
+  "tahukahKamu": "Banyak siswa menghafal 5 huruf Qalqalah memakai jembatan keledai \"Qutbujadin\" (قُطْبُ جَدٍّ) dalam kitab tajwid klasik maupun \"Baju Di Toko\" agar langsung ingat di kepala!",
+  "rangkuman": [
+    "Qalqalah adalah pantulan pada 5 huruf ق ط ب ج د saat bersukun.",
+    "Sughra memantul ringan di tengah; Kubra memantul kuat saat berhenti di akhir."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+      "caption": "Ilustrasi pendukung materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra pada BTQ Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra tanpa teks",
+      "prompt": "Ilustrasi konsep Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 3, tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "btq-b3-s1-pg-01",
+      "indikator": "Menyebutkan 5 huruf Qalqalah dan membedakan pantulan ringan (Sughra) dengan pantulan besar di akhir ayat/waqaf (Kubra).",
+      "soal": "Kelompok lima huruf Qalqalah yang tepat adalah ....",
+      "pilihan": {
+        "A": "ت ث س ش ص (Huruf desis dan lidah)",
+        "B": "ي ن م و ل (Ya, Nun, Mim, Wau, Lam)",
+        "C": "ق ط ب ج د (Qaf, Tha, Ba, Jim, Dal)",
+        "D": "ا ح خ ع غ هـ (Enam huruf tenggorokan)"
+      },
+      "kunci": "C",
+      "pembahasan": "Lima huruf Qalqalah disingkat \"Baju Di Toko\" / \"Qutbujadin\": ق ط ب ج د.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-02",
+      "indikator": "Menyebutkan 5 huruf Qalqalah dan membedakan pantulan ringan (Sughra) dengan pantulan besar di akhir ayat/waqaf (Kubra).",
+      "soal": "Berdasarkan bacaan di atas, pasangan jenis Qalqalah pada \"khalaqnaa\" dan akhir \"ahad\" secara berurutan adalah ....",
+      "bacaan": {
+        "judul": "Petikan Q.S. At-Tin Ayat 4 & Q.S. Al-Ikhlas Ayat 1",
+        "teks": "Dalam Q.S. At-Tin ayat 4 tertulis \"Laqad khalaqnal insaana...\" (لَقَدْ خَلَقْنَا). Sementara Q.S. Al-Ikhlas ayat 1 diakhiri kata \"ahad\" (أَحَدٌ) saat pembaca berhenti."
+      },
+      "pilihan": {
+        "A": "Iqlab dan Ikhfa Syafawi",
+        "B": "Qalqalah Sughra dan Qalqalah Kubra",
+        "C": "Qalqalah Kubra dan Qalqalah Sughra",
+        "D": "Izhar Halqi dan Idgham Mimi"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Khalaqnaa\" bersukun asli di tengah kata (Sughra); \"ahad\" di akhir ayat karena waqaf (Kubra).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Qalqalah artinya memantul atau bergetar. Mereka juga berlatih melalui contoh nyata, yaitu Qalqalah Sughra: يَجْعَلْ (yaj-‘al), أَبْصَارُ (ab-shaaru), أَطْعَمَهُمْ (ath-‘amahum).."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Qalqalah artinya memantul atau bergetar.",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Qalqalah artinya memantul atau bergetar.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Perhatikan tabel di atas! Pasangan letak & kondisi yang benar untuk \"Qalqalah Sughra\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+        "kolom": [
+          "Jenis Qalqalah",
+          "Letak & Kondisi",
+          "Kekuatan Pantulan & Contoh"
+        ],
+        "baris": [
+          [
+            "Qalqalah Sughra",
+            "Sukun asli di tengah kata/kalimat",
+            "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+          ],
+          [
+            "Qalqalah Kubra",
+            "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+            "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+          ],
+          [
+            "5 Huruf Wajib Hafal",
+            "ق ط ب ج د",
+            "Singkatan mudah: BA-JU DI TO-KO"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Sukun asli di tengah kata/kalimat",
+        "B": "ق ط ب ج د",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Berhenti (waqaf) di akhir ayat/tanda berhenti"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Qalqalah Sughra\", kolom Letak & Kondisi menunjukkan: Sukun asli di tengah kata/kalimat.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Perhatikan tabel di atas! Pasangan letak & kondisi yang benar untuk \"Qalqalah Kubra\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+        "kolom": [
+          "Jenis Qalqalah",
+          "Letak & Kondisi",
+          "Kekuatan Pantulan & Contoh"
+        ],
+        "baris": [
+          [
+            "Qalqalah Sughra",
+            "Sukun asli di tengah kata/kalimat",
+            "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+          ],
+          [
+            "Qalqalah Kubra",
+            "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+            "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+          ],
+          [
+            "5 Huruf Wajib Hafal",
+            "ق ط ب ج د",
+            "Singkatan mudah: BA-JU DI TO-KO"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Qalqalah Kubra\", kolom Letak & Kondisi menunjukkan: Berhenti (waqaf) di akhir ayat/tanda berhenti.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Amati tabel di atas! Jenis Qalqalah manakah yang paling sesuai dengan keterangan \"Singkatan mudah: BA-JU DI TO-KO\"?",
+      "tabel": {
+        "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+        "kolom": [
+          "Jenis Qalqalah",
+          "Letak & Kondisi",
+          "Kekuatan Pantulan & Contoh"
+        ],
+        "baris": [
+          [
+            "Qalqalah Sughra",
+            "Sukun asli di tengah kata/kalimat",
+            "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+          ],
+          [
+            "Qalqalah Kubra",
+            "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+            "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+          ],
+          [
+            "5 Huruf Wajib Hafal",
+            "ق ط ب ج د",
+            "Singkatan mudah: BA-JU DI TO-KO"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "5 Huruf Wajib Hafal",
+        "C": "Semua pilihan salah",
+        "D": "Qalqalah Sughra"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Singkatan mudah: BA-JU DI TO-KO\" pada tabel tersebut merujuk pada 5 Huruf Wajib Hafal.",
+      "level": "sulit"
+    },
+    {
+      "id": "btq-b3-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra berikut."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Qalqalah Sughra (sukun tengah kata): يَدْخُلُوْنَ (yad-khuluuna), لَمْ يَلِدْ وَلَمْ يُوْلَدْ (ketika dibaca lanjut pada yalid)."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", misalnya: Qalqalah Sughra (sukun tengah kata): يَدْخُلُوْنَ (yad-khuluuna), لَمْ يَلِدْ وَلَمْ يُوْلَدْ (ketika dibaca lanjut pada yalid)..",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra berikut."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Lima huruf Qalqalah adalah Qaf (ق), Tha (ط), Ba (ب), Jim (ج), Dal (د) — \"Baju Di Toko\".",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" mengingatkan poin penting: Lima huruf Qalqalah adalah Qaf (ق), Tha (ط), Ba (ب), Jim (ج), Dal (د) — \"Baju Di Toko\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-09",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Dalam materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", arti dari istilah \"Qalqalah\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun",
+        "B": "Huruf hidup yang dimatikan sementara karena berhenti di akhir ayat",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Qalqalah\" berarti: Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-10",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Dalam materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", arti dari istilah \"Qalqalah Sughra\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun",
+        "C": "Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah",
+        "D": "Pantulan ringan karena sukun asli di tengah kata atau kalimat"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Qalqalah Sughra\" berarti: Pantulan ringan karena sukun asli di tengah kata atau kalimat.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-11",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Dalam materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", arti dari istilah \"Qalqalah Kubra\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun",
+        "B": "Pantulan kuat karena huruf Qalqalah disukunkan di akhir bacaan/waqaf",
+        "C": "Pantulan ringan karena sukun asli di tengah kata atau kalimat",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Qalqalah Kubra\" berarti: Pantulan kuat karena huruf Qalqalah disukunkan di akhir bacaan/waqaf.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-12",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Dalam materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", arti dari istilah \"Sukun Asli\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Pantulan ringan karena sukun asli di tengah kata atau kalimat",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Sukun Asli\" berarti: Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-13",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Dalam materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\", arti dari istilah \"Sukun Aridh (Waqaf)\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Huruf hidup yang dimatikan sementara karena berhenti di akhir ayat"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Sukun Aridh (Waqaf)\" berarti: Huruf hidup yang dimatikan sementara karena berhenti di akhir ayat.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b3-s1-pg-14",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Qalqalah",
+        "B": "Sukun Asli",
+        "C": "Qalqalah Kubra",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Qalqalah\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-15",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pantulan ringan karena sukun asli di tengah kata atau kalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Qalqalah Sughra",
+        "B": "Catatan",
+        "C": "Qalqalah",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Qalqalah Sughra\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-16",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pantulan kuat karena huruf Qalqalah disukunkan di akhir bacaan/waqaf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Qalqalah Kubra",
+        "C": "Ringkasan",
+        "D": "Qalqalah"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Qalqalah Kubra\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-17",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tanda sukun (ـْ) yang sudah tertulis sejak awal pada huruf tengah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Qalqalah",
+        "C": "Sukun Asli",
+        "D": "Lampiran"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sukun Asli\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Huruf hidup yang dimatikan sementara karena berhenti di akhir ayat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Qalqalah Sughra",
+        "B": "Sukun Asli",
+        "C": "Sukun Aridh (Waqaf)",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sukun Aridh (Waqaf)\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-19",
+      "indikator": "Membaca informasi tabel pada Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Perhatikan tabel \"Perbandingan Qalqalah Sughra dan Qalqalah Kubra\" di atas! Data pada kolom letak & kondisi untuk \"5 Huruf Wajib Hafal\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+        "kolom": [
+          "Jenis Qalqalah",
+          "Letak & Kondisi",
+          "Kekuatan Pantulan & Contoh"
+        ],
+        "baris": [
+          [
+            "Qalqalah Sughra",
+            "Sukun asli di tengah kata/kalimat",
+            "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+          ],
+          [
+            "Qalqalah Kubra",
+            "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+            "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+          ],
+          [
+            "5 Huruf Wajib Hafal",
+            "ق ط ب ج د",
+            "Singkatan mudah: BA-JU DI TO-KO"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Sukun asli di tengah kata/kalimat",
+        "D": "ق ط ب ج د"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Perbandingan Qalqalah Sughra dan Qalqalah Kubra, 5 Huruf Wajib Hafal memiliki letak & kondisi: ق ط ب ج د.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b3-s1-pg-20",
+      "indikator": "Menjelaskan pengertian Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\"?",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Qalqalah adalah getaran atau pantulan suara saat membaca salah satu dari lima huruf Qalqalah (ق ط ب ج د) yang berharakat sukun asli maupun sukun karena waqaf (berhenti)."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Qalqalah adalah getaran atau pantulan suara saat membaca salah satu dari lima huruf Qalqalah (ق ط ب ج د) yang berharakat sukun asli maupun sukun karena waqaf (berhenti).",
+      "level": "mudah"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "btq-b3-s1-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali pengertian dari \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Qalqalah adalah getaran atau pantulan suara saat membaca salah satu dari lima huruf Qalqalah (ق ط ب ج د) yang berharakat sukun asli maupun sukun karena waqaf (berhenti).",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "btq-b3-s1-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Qalqalah Sughra (sukun tengah kata): يَدْخُلُوْنَ (yad-khuluuna), لَمْ يَلِدْ وَلَمْ يُوْلَدْ (ketika dibaca lanjut pada yalid). 2. Qalqalah Sughra: يَجْعَلْ (yaj-‘al), أَبْصَارُ (ab-shaaru), أَطْعَمَهُمْ (ath-‘amahum). 3. Qalqalah Kubra (akhir ayat/waqaf): قُلْ هُوَ اللّٰهُ أَحَدٌ ← dibaca ahad(e) (Q.S. Al-Ikhlas: 1).",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "btq-b3-s1-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Qalqalah artinya memantul atau bergetar. 2. Lima huruf Qalqalah adalah Qaf (ق), Tha (ط), Ba (ب), Jim (ج), Dal (د) — \"Baju Di Toko\". 3. Qalqalah Sughra (kecil): huruf Qalqalah berharakat sukun asli di tengah kata/kalimat.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "btq-b3-s1-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Qalqalah Kubra (besar): huruf Qalqalah di akhir kata/ayat yang dimatikan karena berhenti (waqaf). 5. Contoh Sughra: لَقَدْ خَلَقْنَا (laqad khalaqnaa). 6. Contoh Kubra: قُلْ هُوَ اللّٰهُ أَحَدٌ (ahad) dan بِرَبِّ الْفَلَقِ (al-falaq).",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "btq-b3-s1-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Qalqalah, (b) Qalqalah Sughra, dan (c) Qalqalah Kubra!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Qalqalah: Pantulan suara saat huruf ق ط ب ج د dibaca mati/sukun. (b) Qalqalah Sughra: Pantulan ringan karena sukun asli di tengah kata atau kalimat. (c) Qalqalah Kubra: Pantulan kuat karena huruf Qalqalah disukunkan di akhir bacaan/waqaf.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "btq-b3-s1-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Tuliskan kembali rangkuman materi \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Qalqalah adalah pantulan pada 5 huruf ق ط ب ج د saat bersukun. Sughra memantul ringan di tengah; Kubra memantul kuat saat berhenti di akhir.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "btq-b3-s1-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Sukun Asli\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Sukun asli di tengah menandai Qalqalah Sughra.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "btq-b3-s1-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Perhatikan tabel \"Perbandingan Qalqalah Sughra dan Qalqalah Kubra\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perbandingan Qalqalah Sughra dan Qalqalah Kubra",
+        "kolom": [
+          "Jenis Qalqalah",
+          "Letak & Kondisi",
+          "Kekuatan Pantulan & Contoh"
+        ],
+        "baris": [
+          [
+            "Qalqalah Sughra",
+            "Sukun asli di tengah kata/kalimat",
+            "Ringan/sedang — يَدْخُلُوْنَ / خَلَقْنَا"
+          ],
+          [
+            "Qalqalah Kubra",
+            "Berhenti (waqaf) di akhir ayat/tanda berhenti",
+            "Lebih kuat & jelas — أَحَدٌ / الْفَلَقِ"
+          ],
+          [
+            "5 Huruf Wajib Hafal",
+            "ق ط ب ج د",
+            "Singkatan mudah: BA-JU DI TO-KO"
+          ]
+        ]
+      },
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Qalqalah Sughra: Sukun asli di tengah kata/kalimat; Qalqalah Kubra: Berhenti (waqaf) di akhir ayat/tanda berhenti",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "btq-b3-s1-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mengapa bacaan \"Qul huwallahu ahad\" terdengar memantul di akhir huruf Dal?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra, misalnya: Qalqalah Sughra (sukun tengah kata): يَدْخُلُوْنَ (yad-khuluuna), لَمْ يَلِدْ وَلَمْ يُوْلَدْ (ketika dibaca lanjut pada yalid).",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "btq-b3-s1-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi materi Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra berikut."
+      },
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra, misalnya: Qalqalah Sughra: يَجْعَلْ (yaj-‘al), أَبْصَارُ (ab-shaaru), أَطْعَمَهُمْ (ath-‘amahum). dan Qalqalah Kubra (akhir ayat/waqaf): قُلْ هُوَ اللّٰهُ أَحَدٌ ← dibaca ahad(e) (Q.S. Al-Ikhlas: 1)..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}

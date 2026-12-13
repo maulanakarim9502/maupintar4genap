@@ -158,269 +158,437 @@
     },
     {
       "id": "pjok-b6-s2-pg-02",
-      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Gaya Dada\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+        "teks": "Ingat mantra mudah gaya dada: \"Tarik (lengan) – Napas (angkat kepala) – Tendang (kaki katak) – Luncur (badan lurus).\" Jangan terburu-buru; nikmati luncurannya sebentar! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Posisi badan telungkup lurus sejajar permukaan air (streamline)."
+      },
       "pilihan": {
-        "A": "Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Gerakan mengembalikan tangan/kaki ke posisi awal lurus",
-        "D": "Gaya renang seperti katak dengan dada menghadap permukaan air"
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Gaya Dada\" berarti: Gaya renang seperti katak dengan dada menghadap permukaan air.",
-      "level": "mudah"
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" adalah: Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada.",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-03",
-      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Streamline\" yang paling tepat adalah ....",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Gerak Dasar Renang Gaya Dada (Gaya Katak). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Renang gaya dada disebut juga gaya katak (bahasa Inggris: breaststroke). Mereka juga berlatih melalui contoh nyata, yaitu Gerakan kaki katak: tekuk lutut (tarik tumit), putar telapak kaki ke luar, tendang/dorong, lalu rapatkan lurus.."
+      },
       "pilihan": {
         "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan",
+        "B": "Renang gaya dada disebut juga gaya katak (bahasa Inggris: breaststroke).",
         "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Gerakan mengembalikan tangan/kaki ke posisi awal lurus"
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Streamline\" berarti: Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan.",
-      "level": "mudah"
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Renang gaya dada disebut juga gaya katak (bahasa Inggris: breaststroke).",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-04",
-      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Recovery\" yang paling tepat adalah ....",
+      "indikator": "Membaca dan menafsirkan data pada tabel Komponen Teknik Renang Gaya Dada",
+      "soal": "Perhatikan tabel di atas! Pasangan arah / posisi yang benar untuk \"Posisi Badan\" adalah ....",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Saat kaki menendang air ke belakang untuk melajukan badan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Gerakan mengembalikan tangan/kaki ke posisi awal lurus",
-        "D": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Tarik – buka – tendang – rapatkan",
+        "C": "Telungkup sejajar air",
+        "D": "Angkat dagu saat lengan menarik"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Recovery\" berarti: Gerakan mengembalikan tangan/kaki ke posisi awal lurus.",
-      "level": "mudah"
+      "pembahasan": "Pada baris tabel \"Posisi Badan\", kolom Arah / Posisi menunjukkan: Telungkup sejajar air.",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-05",
-      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Fase Dorongan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur",
-        "B": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Saat kaki menendang air ke belakang untuk melajukan badan"
+      "indikator": "Membaca dan menafsirkan data pada tabel Komponen Teknik Renang Gaya Dada",
+      "soal": "Perhatikan tabel di atas! Pasangan arah / posisi yang benar untuk \"Gerakan Kaki\" adalah ....",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Fase Dorongan\" berarti: Saat kaki menendang air ke belakang untuk melajukan badan.",
-      "level": "mudah"
-    },
-    {
-      "id": "pjok-b6-s2-pg-06",
-      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Koordinasi Gaya\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur",
-        "C": "Saat kaki menendang air ke belakang untuk melajukan badan",
-        "D": "Gerakan mengembalikan tangan/kaki ke posisi awal lurus"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Koordinasi Gaya\" berarti: Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur.",
-      "level": "mudah"
-    },
-    {
-      "id": "pjok-b6-s2-pg-07",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Gaya renang seperti katak dengan dada menghadap permukaan air\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Recovery",
-        "B": "Koordinasi Gaya",
-        "C": "Fase Dorongan",
-        "D": "Gaya Dada"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gaya Dada\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-08",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Recovery",
-        "B": "Streamline",
-        "C": "Catatan",
-        "D": "Fase Dorongan"
-      },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Streamline\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-09",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Gerakan mengembalikan tangan/kaki ke posisi awal lurus\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Recovery",
-        "B": "Streamline",
-        "C": "Gaya Dada",
-        "D": "Koordinasi Gaya"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Recovery\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-10",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Saat kaki menendang air ke belakang untuk melajukan badan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Fase Dorongan",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "Lampiran"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fase Dorongan\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-11",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Ringkasan",
-        "B": "Koordinasi Gaya",
-        "C": "Fase Dorongan",
-        "D": "Catatan"
-      },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Koordinasi Gaya\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-12",
-      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Berdasarkan tabel \"Komponen Teknik Renang Gaya Dada\", pasangan arah / posisi yang tepat untuk \"Posisi Badan\" adalah ....",
-      "pilihan": {
-        "A": "Telungkup sejajar air",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Posisi Badan memiliki arah / posisi: Telungkup sejajar air.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Berdasarkan tabel \"Komponen Teknik Renang Gaya Dada\", pasangan arah / posisi yang tepat untuk \"Gerakan Kaki\" adalah ....",
       "pilihan": {
         "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Lurus – buka samping – tarik bawah dada",
         "D": "Tarik – buka – tendang – rapatkan"
       },
       "kunci": "D",
-      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Gerakan Kaki memiliki arah / posisi: Tarik – buka – tendang – rapatkan.",
+      "pembahasan": "Pada baris tabel \"Gerakan Kaki\", kolom Arah / Posisi menunjukkan: Tarik – buka – tendang – rapatkan.",
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Berdasarkan tabel \"Komponen Teknik Renang Gaya Dada\", pasangan arah / posisi yang tepat untuk \"Gerakan Lengan\" adalah ....",
+      "id": "pjok-b6-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Komponen Teknik Renang Gaya Dada",
+      "soal": "Amati tabel di atas! Bagian Tubuh manakah yang paling sesuai dengan keterangan \"Buang napas saat wajah masuk air\"?",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Lurus – buka samping – tarik bawah dada",
-        "B": "Angkat dagu saat lengan menarik",
-        "C": "Tarik – buka – tendang – rapatkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Gerakan Kaki",
+        "B": "Pernapasan",
+        "C": "Tidak termasuk materi",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Buang napas saat wajah masuk air\" pada tabel tersebut merujuk pada Pernapasan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b6-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Gerak Dasar Renang Gaya Dada (Gaya Katak) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Gerak Dasar Renang Gaya Dada (Gaya Katak) berikut."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Posisi badan telungkup lurus sejajar permukaan air (streamline)."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", misalnya: Posisi badan telungkup lurus sejajar permukaan air (streamline)..",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Gerak Dasar Renang Gaya Dada (Gaya Katak) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Gerak Dasar Renang Gaya Dada (Gaya Katak) berikut."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Posisi badan gaya dada adalah telungkup (dada menghadap ke permukaan air).",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" mengingatkan poin penting: Posisi badan gaya dada adalah telungkup (dada menghadap ke permukaan air).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg-09",
+      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Gaya Dada\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Gaya renang seperti katak dengan dada menghadap permukaan air",
+        "B": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan",
+        "C": "Saat kaki menendang air ke belakang untuk melajukan badan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Gerakan Lengan memiliki arah / posisi: Lurus – buka samping – tarik bawah dada.",
+      "pembahasan": "Istilah \"Gaya Dada\" berarti: Gaya renang seperti katak dengan dada menghadap permukaan air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-10",
+      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Streamline\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Streamline\" berarti: Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Recovery\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Gerakan mengembalikan tangan/kaki ke posisi awal lurus",
+        "C": "Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur",
+        "D": "Saat kaki menendang air ke belakang untuk melajukan badan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Recovery\" berarti: Gerakan mengembalikan tangan/kaki ke posisi awal lurus.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-12",
+      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Fase Dorongan\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Saat kaki menendang air ke belakang untuk melajukan badan",
+        "B": "Gaya renang seperti katak dengan dada menghadap permukaan air",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Fase Dorongan\" berarti: Saat kaki menendang air ke belakang untuk melajukan badan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-13",
+      "indikator": "Memahami kosakata inti pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Dalam materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", arti dari istilah \"Koordinasi Gaya\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Koordinasi Gaya\" berarti: Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg-14",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Gaya renang seperti katak dengan dada menghadap permukaan air\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gaya Dada",
+        "B": "Recovery",
+        "C": "Lampiran",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gaya Dada\".",
       "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Berdasarkan tabel \"Komponen Teknik Renang Gaya Dada\", pasangan arah / posisi yang tepat untuk \"Pernapasan\" adalah ....",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Telungkup sejajar air",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Angkat dagu saat lengan menarik"
+        "A": "Ringkasan",
+        "B": "Koordinasi Gaya",
+        "C": "Catatan",
+        "D": "Streamline"
       },
       "kunci": "D",
-      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Pernapasan memiliki arah / posisi: Angkat dagu saat lengan menarik.",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Streamline\".",
       "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Komponen Teknik Renang Gaya Dada",
-      "soal": "Pada materi Gerak Dasar Renang Gaya Dada (Gaya Katak), manakah bagian tubuh yang sesuai dengan tips benar \"Lurus dan rileks (streamline)\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Gerakan mengembalikan tangan/kaki ke posisi awal lurus\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pernapasan",
-        "B": "Gerakan Kaki",
-        "C": "Posisi Badan",
-        "D": "Tidak termasuk kategori"
+        "A": "Streamline",
+        "B": "Ringkasan",
+        "C": "Recovery",
+        "D": "Gaya Dada"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Lurus dan rileks (streamline)\" merupakan bagian dari Posisi Badan.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Recovery\".",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Komponen Teknik Renang Gaya Dada",
-      "soal": "Pada materi Gerak Dasar Renang Gaya Dada (Gaya Katak), manakah bagian tubuh yang sesuai dengan tips benar \"Seperti kaki katak mendorong air\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Saat kaki menendang air ke belakang untuk melajukan badan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Gerakan Lengan",
-        "B": "Posisi Badan",
-        "C": "Gerakan Kaki",
-        "D": "Pernapasan"
+        "A": "Streamline",
+        "B": "Lampiran",
+        "C": "Fase Dorongan",
+        "D": "Catatan"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Seperti kaki katak mendorong air\" merupakan bagian dari Gerakan Kaki.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fase Dorongan\".",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Komponen Teknik Renang Gaya Dada",
-      "soal": "Pada materi Gerak Dasar Renang Gaya Dada (Gaya Katak), manakah bagian tubuh yang sesuai dengan tips benar \"Siku tetap tinggi, telapak mengayuh\"?",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perpaduan berurutan antara tarik tangan, napas, tendang kaki, dan luncur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Gerakan Lengan",
-        "B": "Gerakan Kaki",
-        "C": "Posisi Badan",
-        "D": "Bentuk campuran lain"
+        "A": "Koordinasi Gaya",
+        "B": "Ringkasan",
+        "C": "Catatan",
+        "D": "Lampiran"
       },
       "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Siku tetap tinggi, telapak mengayuh\" merupakan bagian dari Gerakan Lengan.",
-      "level": "sulit"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Koordinasi Gaya\".",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Komponen Teknik Renang Gaya Dada",
-      "soal": "Pada materi Gerak Dasar Renang Gaya Dada (Gaya Katak), manakah bagian tubuh yang sesuai dengan tips benar \"Buang napas saat wajah masuk air\"?",
+      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Perhatikan tabel \"Komponen Teknik Renang Gaya Dada\" di atas! Data pada kolom arah / posisi untuk \"Gerakan Lengan\" adalah ....",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Gerakan Lengan",
-        "C": "Pernapasan",
-        "D": "Bentuk campuran lain"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Lurus – buka samping – tarik bawah dada",
+        "D": "Tarik – buka – tendang – rapatkan"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Buang napas saat wajah masuk air\" merupakan bagian dari Pernapasan.",
-      "level": "sulit"
+      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Gerakan Lengan memiliki arah / posisi: Lurus – buka samping – tarik bawah dada.",
+      "level": "sedang"
     },
     {
       "id": "pjok-b6-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\"?",
+      "indikator": "Membaca informasi tabel pada Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "soal": "Perhatikan tabel \"Komponen Teknik Renang Gaya Dada\" di atas! Data pada kolom arah / posisi untuk \"Pernapasan\" adalah ....",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada.",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Angkat dagu saat lengan menarik",
+        "D": "Telungkup sejajar air"
       },
       "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Komponen Teknik Renang Gaya Dada, Pernapasan memiliki arah / posisi: Angkat dagu saat lengan menarik.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "pjok-b6-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Komponen Teknik Renang Gaya Dada\"!",
+      "soal": "Perhatikan tabel \"Komponen Teknik Renang Gaya Dada\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "pjok-b6-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Gerak Dasar Renang Gaya Dada (Gaya Katak)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Gerak Dasar Renang Gaya Dada (Gaya Katak) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Gerak Dasar Renang Gaya Dada (Gaya Katak) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

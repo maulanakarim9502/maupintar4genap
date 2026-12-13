@@ -158,82 +158,288 @@
     },
     {
       "id": "pjok-b7-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Latihan Kelenturan dan Kelincahan",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Latihan Kelenturan dan Kelincahan\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Latihan Kelenturan dan Kelincahan",
+        "teks": "Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu."
+      },
+      "pilihan": {
+        "A": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Latihan Kelenturan dan Kelincahan\" adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Latihan Kelenturan dan Kelincahan",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Latihan Kelenturan dan Kelincahan. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Mereka juga berlatih melalui contoh nyata, yaitu Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang benar untuk \"Kelenturan\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Sikap kapal terbang, jalan di garis lurus",
+        "C": "Duduk mencium lutut, sikap lilin/kayang ringan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Kelenturan\", kolom Contoh Latihan menunjukkan: Duduk mencium lutut, sikap lilin/kayang ringan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang benar untuk \"Kelincahan\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Lari zig-zag, shuttle run (bolak-balik)",
+        "D": "Sikap kapal terbang, jalan di garis lurus"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Kelincahan\", kolom Contoh Latihan menunjukkan: Lari zig-zag, shuttle run (bolak-balik).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Latihan Kelenturan dan Kelincahan",
+      "soal": "Amati tabel di atas! Unsur manakah yang paling sesuai dengan keterangan \"Menempuh jarak dalam waktu singkat\"?",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kecepatan",
+        "B": "Tidak termasuk materi",
+        "C": "Kategori lain di luar tabel",
+        "D": "Keseimbangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Menempuh jarak dalam waktu singkat\" pada tabel tersebut merujuk pada Kecepatan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b7-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Latihan Kelenturan dan Kelincahan",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Latihan Kelenturan dan Kelincahan\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kelenturan dan Kelincahan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Latihan Kelenturan dan Kelincahan\", misalnya: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu..",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Latihan Kelenturan dan Kelincahan",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Latihan Kelenturan dan Kelincahan\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kelenturan dan Kelincahan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot."
+      },
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Latihan Kelenturan dan Kelincahan\" mengingatkan poin penting: Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
       "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelenturan\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kemampuan sendi bergerak secara luas dan tidak kaku",
         "B": "Menarik otot perlahan selama 8–10 hitungan",
-        "C": "Lari bolak-balik cepat antara dua titik berjarak dekat",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Lari berbelok-belok melewati rintangan",
+        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Kelenturan\" berarti: Kemampuan sendi bergerak secara luas dan tidak kaku.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s2-pg-03",
+      "id": "pjok-b7-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
       "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelincahan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menarik otot perlahan selama 8–10 hitungan",
-        "B": "Kemampuan mengubah arah gerak secara cepat dan tepat",
-        "C": "Lari berbelok-belok melewati rintangan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Lari bolak-balik cepat antara dua titik berjarak dekat",
+        "B": "Lari berbelok-belok melewati rintangan",
+        "C": "Kemampuan mengubah arah gerak secara cepat dan tepat",
+        "D": "Menarik otot perlahan selama 8–10 hitungan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Kelincahan\" berarti: Kemampuan mengubah arah gerak secara cepat dan tepat.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s2-pg-04",
+      "id": "pjok-b7-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
       "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Shuttle Run\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lari berbelok-belok melewati rintangan",
-        "B": "Kemampuan sendi bergerak secara luas dan tidak kaku",
-        "C": "Lari bolak-balik cepat antara dua titik berjarak dekat",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kemampuan mengubah arah gerak secara cepat dan tepat",
+        "B": "Lari berbelok-belok melewati rintangan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Shuttle Run\" berarti: Lari bolak-balik cepat antara dua titik berjarak dekat.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s2-pg-05",
+      "id": "pjok-b7-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
       "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Lari Zig-Zag\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lari bolak-balik cepat antara dua titik berjarak dekat",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Lari berbelok-belok melewati rintangan",
+        "A": "Menarik otot perlahan selama 8–10 hitungan",
+        "B": "Lari berbelok-belok melewati rintangan",
+        "C": "Lari bolak-balik cepat antara dua titik berjarak dekat",
         "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Lari Zig-Zag\" berarti: Lari berbelok-belok melewati rintangan.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s2-pg-06",
+      "id": "pjok-b7-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
       "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Peregangan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menarik otot perlahan selama 8–10 hitungan",
-        "B": "Lari berbelok-belok melewati rintangan",
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Kemampuan mengubah arah gerak secara cepat dan tepat",
         "C": "Kemampuan sendi bergerak secara luas dan tidak kaku",
-        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
+        "D": "Menarik otot perlahan selama 8–10 hitungan"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"Peregangan\" berarti: Menarik otot perlahan selama 8–10 hitungan.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s2-pg-07",
+      "id": "pjok-b7-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kemampuan sendi bergerak secara luas dan tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Kelincahan",
-        "B": "Lampiran",
-        "C": "Ringkasan",
+        "B": "Peregangan",
+        "C": "Lampiran",
         "D": "Kelenturan"
       },
       "kunci": "D",
@@ -241,186 +447,148 @@
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-08",
+      "id": "pjok-b7-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kemampuan mengubah arah gerak secara cepat dan tepat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kelenturan",
-        "B": "Lampiran",
-        "C": "Catatan",
-        "D": "Kelincahan"
+        "A": "Shuttle Run",
+        "B": "Ringkasan",
+        "C": "Kelincahan",
+        "D": "Catatan"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelincahan\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-09",
+      "id": "pjok-b7-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lari bolak-balik cepat antara dua titik berjarak dekat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Shuttle Run",
-        "B": "Lari Zig-Zag",
-        "C": "Ringkasan",
-        "D": "Peregangan"
+        "A": "Peregangan",
+        "B": "Kelincahan",
+        "C": "Shuttle Run",
+        "D": "Lari Zig-Zag"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Shuttle Run\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-10",
+      "id": "pjok-b7-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lari berbelok-belok melewati rintangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Shuttle Run",
-        "B": "Kelenturan",
-        "C": "Lari Zig-Zag",
-        "D": "Peregangan"
+        "A": "Kelenturan",
+        "B": "Lari Zig-Zag",
+        "C": "Ringkasan",
+        "D": "Kelincahan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Lari Zig-Zag\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-11",
+      "id": "pjok-b7-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Menarik otot perlahan selama 8–10 hitungan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lari Zig-Zag",
-        "B": "Lampiran",
-        "C": "Catatan",
-        "D": "Peregangan"
+        "A": "Peregangan",
+        "B": "Shuttle Run",
+        "C": "Kelenturan",
+        "D": "Kelincahan"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peregangan\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-12",
+      "id": "pjok-b7-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\", pasangan contoh latihan yang tepat untuk \"Kelenturan\" adalah ....",
+      "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di atas! Data pada kolom contoh latihan untuk \"Keseimbangan\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Duduk mencium lutut, sikap lilin/kayang ringan",
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Sikap kapal terbang, jalan di garis lurus",
         "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Sikap kapal terbang, jalan di garis lurus"
+        "D": "Duduk mencium lutut, sikap lilin/kayang ringan"
       },
       "kunci": "B",
-      "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Kelenturan memiliki contoh latihan: Duduk mencium lutut, sikap lilin/kayang ringan.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\", pasangan contoh latihan yang tepat untuk \"Kelincahan\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Duduk mencium lutut, sikap lilin/kayang ringan",
-        "C": "Sikap kapal terbang, jalan di garis lurus",
-        "D": "Lari zig-zag, shuttle run (bolak-balik)"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Kelincahan memiliki contoh latihan: Lari zig-zag, shuttle run (bolak-balik).",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\", pasangan contoh latihan yang tepat untuk \"Keseimbangan\" adalah ....",
-      "pilihan": {
-        "A": "Duduk mencium lutut, sikap lilin/kayang ringan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Sikap kapal terbang, jalan di garis lurus"
-      },
-      "kunci": "D",
       "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Keseimbangan memiliki contoh latihan: Sikap kapal terbang, jalan di garis lurus.",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s2-pg-15",
+      "id": "pjok-b7-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\", pasangan contoh latihan yang tepat untuk \"Kecepatan\" adalah ....",
-      "pilihan": {
-        "A": "Duduk mencium lutut, sikap lilin/kayang ringan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Lari cepat jarak pendek (sprint 30 m)",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di atas! Data pada kolom contoh latihan untuk \"Kecepatan\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
       },
-      "kunci": "C",
+      "pilihan": {
+        "A": "Lari cepat jarak pendek (sprint 30 m)",
+        "B": "Sikap kapal terbang, jalan di garis lurus",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Duduk mencium lutut, sikap lilin/kayang ringan"
+      },
+      "kunci": "A",
       "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Kecepatan memiliki contoh latihan: Lari cepat jarak pendek (sprint 30 m).",
       "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Pada materi Latihan Kelenturan dan Kelincahan, manakah unsur yang sesuai dengan manfaat \"Sendi lentur, mengurangi risiko cedera\"?",
-      "pilihan": {
-        "A": "Keseimbangan",
-        "B": "Tidak termasuk kategori",
-        "C": "Kelenturan",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Sendi lentur, mengurangi risiko cedera\" merupakan bagian dari Kelenturan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Pada materi Latihan Kelenturan dan Kelincahan, manakah unsur yang sesuai dengan manfaat \"Cepat berbelok tanpa mudah jatuh\"?",
-      "pilihan": {
-        "A": "Keseimbangan",
-        "B": "Kelincahan",
-        "C": "Bentuk campuran lain",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Cepat berbelok tanpa mudah jatuh\" merupakan bagian dari Kelincahan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Pada materi Latihan Kelenturan dan Kelincahan, manakah unsur yang sesuai dengan manfaat \"Tubuh stabil saat berdiri & bergerak\"?",
-      "pilihan": {
-        "A": "Keseimbangan",
-        "B": "Kelincahan",
-        "C": "Bukan bagian tabel",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Tubuh stabil saat berdiri & bergerak\" merupakan bagian dari Keseimbangan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Pada materi Latihan Kelenturan dan Kelincahan, manakah unsur yang sesuai dengan manfaat \"Menempuh jarak dalam waktu singkat\"?",
-      "pilihan": {
-        "A": "Kelincahan",
-        "B": "Kecepatan",
-        "C": "Kelenturan",
-        "D": "Keseimbangan"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Menempuh jarak dalam waktu singkat\" merupakan bagian dari Kecepatan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Latihan Kelenturan dan Kelincahan",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Latihan Kelenturan dan Kelincahan\"?",
-      "pilihan": {
-        "A": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah"
-      },
-      "kunci": "A",
-      "pembahasan": "Pengertian utamanya adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "pjok-b7-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\"!",
+      "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "pjok-b7-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Latihan Kelenturan dan Kelincahan\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kelenturan dan Kelincahan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

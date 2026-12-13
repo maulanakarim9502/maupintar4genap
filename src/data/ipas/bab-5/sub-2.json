@@ -163,269 +163,437 @@
     },
     {
       "id": "ipas-b5-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+        "teks": "Alam memberi petunjuk pekerjaan bagi manusia. Wilayah pesisir air payau seperti Kecamatan Jabon, Sedati, dan Sidoarjo sangat cocok untuk tambak ikan bandeng dan udang. Tanah sawah dataran rendah di Porong subur untuk padi dan tebu, sedangkan kreativitas warga Tanggulangin melahirkan industri kerajinan kulit terkenal. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" adalah: Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b5-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Bentang alam suatu daerah memengaruhi jenis mata pencaharian penduduknya. Mereka juga berlatih melalui contoh nyata, yaitu Sentra ekonomi kreatif lokal: perajin tas, koper, dan sepatu kulit di Kecamatan Tanggulangin.."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Bentang alam suatu daerah memengaruhi jenis mata pencaharian penduduknya.",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Bentang alam suatu daerah memengaruhi jenis mata pencaharian penduduknya.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b5-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
+      "soal": "Perhatikan tabel di atas! Pasangan ciri utama yang benar untuk \"Pesisir & Tambak\" adalah ....",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Air payau, dekat muara/laut"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Pesisir & Tambak\", kolom Ciri Utama menunjukkan: Air payau, dekat muara/laut.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b5-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
+      "soal": "Perhatikan tabel di atas! Pasangan ciri utama yang benar untuk \"Dataran Rendah\" adalah ....",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Landai & tanah subur (0–200 mdpl)",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Air payau, dekat muara/laut"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Dataran Rendah\", kolom Ciri Utama menunjukkan: Landai & tanah subur (0–200 mdpl).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b5-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Hubungan Bentang Alam dan Mata Pencaharian",
+      "soal": "Amati tabel di atas! Bentang Alam manakah yang paling sesuai dengan keterangan \"Guru, dokter, pegawai, sopir, pedagang\"?",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Perkotaan",
+        "B": "Kategori lain di luar tabel",
+        "C": "Dataran Tinggi",
+        "D": "Dataran Rendah"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Guru, dokter, pegawai, sopir, pedagang\" pada tabel tersebut merujuk pada Perkotaan.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-b5-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", misalnya: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis..",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-b5-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "SDA dapat diperbarui: ikan, tumbuhan, air, angin; SDA tidak dapat diperbarui: minyak bumi, batu bara, logam.",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" mengingatkan poin penting: SDA dapat diperbarui: ikan, tumbuhan, air, angin; SDA tidak dapat diperbarui: minyak bumi, batu bara, logam.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b5-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Dalam materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", arti dari istilah \"Mata Pencaharian\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk",
-        "C": "Kolam budidaya pesisir berisi campuran air tawar sungai dan air laut",
-        "D": "Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup",
+        "C": "Wilayah daratan landai berketinggian 0–200 mdpl",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Mata Pencaharian\" berarti: Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b5-s2-pg-03",
+      "id": "ipas-b5-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Dalam materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", arti dari istilah \"Tambak Air Payau\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wilayah daratan landai berketinggian 0–200 mdpl",
+        "A": "Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat",
         "B": "Kolam budidaya pesisir berisi campuran air tawar sungai dan air laut",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup"
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Tambak Air Payau\" berarti: Kolam budidaya pesisir berisi campuran air tawar sungai dan air laut.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b5-s2-pg-04",
+      "id": "ipas-b5-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Dalam materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", arti dari istilah \"SDA Dapat Diperbarui\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Wilayah daratan landai berketinggian 0–200 mdpl"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"SDA Dapat Diperbarui\" berarti: Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b5-s2-pg-05",
+      "id": "ipas-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Dalam materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", arti dari istilah \"SDA Tidak Dapat Diperbarui\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kolam budidaya pesisir berisi campuran air tawar sungai dan air laut",
         "C": "Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "D": "Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"SDA Tidak Dapat Diperbarui\" berarti: Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b5-s2-pg-06",
+      "id": "ipas-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Dalam materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", arti dari istilah \"Dataran Rendah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wilayah daratan landai berketinggian 0–200 mdpl",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Wilayah daratan landai berketinggian 0–200 mdpl",
+        "D": "Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"Dataran Rendah\" berarti: Wilayah daratan landai berketinggian 0–200 mdpl.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b5-s2-pg-07",
+      "id": "ipas-b5-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pekerjaan utama penduduk untuk memenuhi kebutuhan hidup\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Tambak Air Payau",
-        "C": "Mata Pencaharian",
-        "D": "SDA Tidak Dapat Diperbarui"
+        "A": "SDA Dapat Diperbarui",
+        "B": "Ringkasan",
+        "C": "Lampiran",
+        "D": "Mata Pencaharian"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mata Pencaharian\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-08",
+      "id": "ipas-b5-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kolam budidaya pesisir berisi campuran air tawar sungai dan air laut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Dataran Rendah",
-        "B": "Ringkasan",
-        "C": "Tambak Air Payau",
-        "D": "Catatan"
+        "A": "Tambak Air Payau",
+        "B": "SDA Tidak Dapat Diperbarui",
+        "C": "Lampiran",
+        "D": "SDA Dapat Diperbarui"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tambak Air Payau\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-09",
+      "id": "ipas-b5-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "SDA Dapat Diperbarui",
-        "C": "Mata Pencaharian",
-        "D": "Ringkasan"
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "Lampiran",
+        "D": "SDA Dapat Diperbarui"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"SDA Dapat Diperbarui\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-10",
+      "id": "ipas-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kekayaan alam yang sangat terbatas dan butuh jutaan tahun untuk terbentuk\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "SDA Dapat Diperbarui",
-        "B": "SDA Tidak Dapat Diperbarui",
-        "C": "Dataran Rendah",
-        "D": "Ringkasan"
+        "A": "Dataran Rendah",
+        "B": "Tambak Air Payau",
+        "C": "SDA Tidak Dapat Diperbarui",
+        "D": "Lampiran"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"SDA Tidak Dapat Diperbarui\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-11",
+      "id": "ipas-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Wilayah daratan landai berketinggian 0–200 mdpl\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "SDA Dapat Diperbarui",
-        "B": "Dataran Rendah",
-        "C": "SDA Tidak Dapat Diperbarui",
+        "B": "Ringkasan",
+        "C": "Dataran Rendah",
         "D": "Lampiran"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dataran Rendah\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-12",
+      "id": "ipas-b5-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Berdasarkan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\", pasangan ciri utama yang tepat untuk \"Pesisir & Tambak\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Landai & tanah subur (0–200 mdpl)",
-        "D": "Air payau, dekat muara/laut"
+      "soal": "Perhatikan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\" di atas! Data pada kolom ciri utama untuk \"Dataran Tinggi\" adalah ....",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Hubungan Bentang Alam dan Mata Pencaharian, Pesisir & Tambak memiliki ciri utama: Air payau, dekat muara/laut.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b5-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Berdasarkan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\", pasangan ciri utama yang tepat untuk \"Dataran Rendah\" adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Landai & tanah subur (0–200 mdpl)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Udara sejuk (>500 mdpl)",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Pusat jasa & perkantoran",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Hubungan Bentang Alam dan Mata Pencaharian, Dataran Rendah memiliki ciri utama: Landai & tanah subur (0–200 mdpl).",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b5-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Berdasarkan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\", pasangan ciri utama yang tepat untuk \"Dataran Tinggi\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Air payau, dekat muara/laut",
-        "D": "Udara sejuk (>500 mdpl)"
-      },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pada tabel Hubungan Bentang Alam dan Mata Pencaharian, Dataran Tinggi memiliki ciri utama: Udara sejuk (>500 mdpl).",
       "level": "sedang"
     },
     {
-      "id": "ipas-b5-s2-pg-15",
+      "id": "ipas-b5-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Berdasarkan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\", pasangan ciri utama yang tepat untuk \"Perkotaan\" adalah ....",
+      "soal": "Perhatikan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\" di atas! Data pada kolom ciri utama untuk \"Perkotaan\" adalah ....",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Pusat jasa & perkantoran",
-        "B": "Air payau, dekat muara/laut",
-        "C": "Landai & tanah subur (0–200 mdpl)",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Hubungan Bentang Alam dan Mata Pencaharian, Perkotaan memiliki ciri utama: Pusat jasa & perkantoran.",
       "level": "sedang"
-    },
-    {
-      "id": "ipas-b5-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
-      "soal": "Pada materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, manakah bentang alam yang sesuai dengan contoh mata pencaharian \"Petambak bandeng/udang, nelayan, pembuat garam\"?",
-      "pilihan": {
-        "A": "Dataran Tinggi",
-        "B": "Bukan bagian tabel",
-        "C": "Perkotaan",
-        "D": "Pesisir & Tambak"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Petambak bandeng/udang, nelayan, pembuat garam\" merupakan bagian dari Pesisir & Tambak.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b5-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
-      "soal": "Pada materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, manakah bentang alam yang sesuai dengan contoh mata pencaharian \"Petani padi, pedagang, pekerja industri, perajin kulit\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Pesisir & Tambak",
-        "C": "Dataran Rendah",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Petani padi, pedagang, pekerja industri, perajin kulit\" merupakan bagian dari Dataran Rendah.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b5-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
-      "soal": "Pada materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, manakah bentang alam yang sesuai dengan contoh mata pencaharian \"Petani teh/sayur/buah, peternak sapi perah\"?",
-      "pilihan": {
-        "A": "Pesisir & Tambak",
-        "B": "Dataran Rendah",
-        "C": "Dataran Tinggi",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Petani teh/sayur/buah, peternak sapi perah\" merupakan bagian dari Dataran Tinggi.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b5-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Hubungan Bentang Alam dan Mata Pencaharian",
-      "soal": "Pada materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, manakah bentang alam yang sesuai dengan contoh mata pencaharian \"Guru, dokter, pegawai, sopir, pedagang\"?",
-      "pilihan": {
-        "A": "Perkotaan",
-        "B": "Bentuk campuran lain",
-        "C": "Bukan bagian tabel",
-        "D": "Dataran Tinggi"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Guru, dokter, pegawai, sopir, pedagang\" merupakan bagian dari Perkotaan.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b5-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\"?",
-      "pilihan": {
-        "A": "Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya.",
-        "B": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD"
-      },
-      "kunci": "A",
-      "pembahasan": "Pengertian utamanya adalah: Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -502,7 +670,37 @@
     {
       "id": "ipas-b5-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Hubungan Bentang Alam dan Mata Pencaharian\"!",
+      "soal": "Perhatikan tabel \"Hubungan Bentang Alam dan Mata Pencaharian\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +721,11 @@
       "id": "ipas-b5-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

@@ -163,109 +163,315 @@
     },
     {
       "id": "pjok-b5-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Variasi Gerak Langkah Kaki Berirama",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Variasi Gerak Langkah Kaki Berirama\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Variasi Gerak Langkah Kaki Berirama",
+        "teks": "Senam irama memadukan keserasian gerak otot dengan irama ketukan (birama 2/4, 3/4, atau 4/4). Setiap sesi olahraga selalu dibagi menjadi tiga tahap berurutan: (1) Pemanasan untuk menyiapkan suhu otot dan kelenturan sendi sehingga mencegah cedera, (2) Gerakan inti dengan langkah dinamis (looppas, bijtrekpas, zijpas), dan (3) Pendinginan untuk menormalkan napas serta detak jantung. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Variasi Gerak Langkah Kaki Berirama\" adalah: Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Variasi Gerak Langkah Kaki Berirama",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Variasi Gerak Langkah Kaki Berirama. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Gerak berirama adalah gerakan teratur yang mengikuti irama musik, tepukan, atau hitungan. Mereka juga berlatih melalui contoh nyata, yaitu Langkah rapat (bijtrekpas): melangkah lalu merapatkan kaki belakang di samping kaki depan.."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Gerak berirama adalah gerakan teratur yang mengikuti irama musik, tepukan, atau hitungan.",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Gerak berirama adalah gerakan teratur yang mengikuti irama musik, tepukan, atau hitungan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Langkah Kaki Gerak Berirama",
+      "soal": "Perhatikan tabel di atas! Pasangan istilah yang benar untuk \"Langkah biasa\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Zijpas",
+        "D": "Looppas"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Langkah biasa\", kolom Istilah menunjukkan: Looppas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Langkah Kaki Gerak Berirama",
+      "soal": "Perhatikan tabel di atas! Pasangan istilah yang benar untuk \"Langkah rapat\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bijtrekpas",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Looppas",
+        "D": "Zijpas"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Langkah rapat\", kolom Istilah menunjukkan: Bijtrekpas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Jenis Langkah Kaki Gerak Berirama",
+      "soal": "Amati tabel di atas! Nama Langkah manakah yang paling sesuai dengan keterangan \"Melangkah cepat ke depan berirama\"?",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Langkah biasa",
+        "B": "Langkah samping",
+        "C": "Semua pilihan salah",
+        "D": "Langkah depan"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"Melangkah cepat ke depan berirama\" pada tabel tersebut merujuk pada Langkah depan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b5-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Variasi Gerak Langkah Kaki Berirama",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Variasi Gerak Langkah Kaki Berirama\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Variasi Gerak Langkah Kaki Berirama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Variasi Gerak Langkah Kaki Berirama berikut."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Variasi Gerak Langkah Kaki Berirama\", misalnya: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu..",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Variasi Gerak Langkah Kaki Berirama",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Variasi Gerak Langkah Kaki Berirama\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Variasi Gerak Langkah Kaki Berirama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Variasi Gerak Langkah Kaki Berirama berikut."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Unsur utama gerak berirama: kelenturan, keseimbangan, ketepatan irama, dan keluwesan.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Variasi Gerak Langkah Kaki Berirama\" mengingatkan poin penting: Unsur utama gerak berirama: kelenturan, keseimbangan, ketepatan irama, dan keluwesan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Variasi Gerak Langkah Kaki Berirama",
       "soal": "Dalam materi \"Variasi Gerak Langkah Kaki Berirama\", arti dari istilah \"Gerak Berirama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Langkah rapat (kaki belakang merapat ke kaki depan)",
-        "B": "Gerakan senam yang selaras dengan ketukan atau irama musik",
-        "C": "Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Bunyi teratur pengiring gerakan senam (musik/hitungan)",
+        "C": "Langkah biasa dalam senam irama",
+        "D": "Gerakan senam yang selaras dengan ketukan atau irama musik"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Gerak Berirama\" berarti: Gerakan senam yang selaras dengan ketukan atau irama musik.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b5-s1-pg-03",
+      "id": "pjok-b5-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Variasi Gerak Langkah Kaki Berirama",
       "soal": "Dalam materi \"Variasi Gerak Langkah Kaki Berirama\", arti dari istilah \"Looppas\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Langkah rapat (kaki belakang merapat ke kaki depan)",
         "B": "Langkah biasa dalam senam irama",
-        "C": "Langkah rapat (kaki belakang merapat ke kaki depan)",
-        "D": "Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku"
+        "C": "Gerakan senam yang selaras dengan ketukan atau irama musik",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Looppas\" berarti: Langkah biasa dalam senam irama.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b5-s1-pg-04",
+      "id": "pjok-b5-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Variasi Gerak Langkah Kaki Berirama",
       "soal": "Dalam materi \"Variasi Gerak Langkah Kaki Berirama\", arti dari istilah \"Bijtrekpas\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Langkah rapat (kaki belakang merapat ke kaki depan)"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Langkah biasa dalam senam irama",
+        "C": "Langkah rapat (kaki belakang merapat ke kaki depan)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Istilah \"Bijtrekpas\" berarti: Langkah rapat (kaki belakang merapat ke kaki depan).",
       "level": "mudah"
     },
     {
-      "id": "pjok-b5-s1-pg-05",
+      "id": "pjok-b5-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Variasi Gerak Langkah Kaki Berirama",
       "soal": "Dalam materi \"Variasi Gerak Langkah Kaki Berirama\", arti dari istilah \"Mengeper\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku",
-        "B": "Langkah rapat (kaki belakang merapat ke kaki depan)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Langkah biasa dalam senam irama"
+        "A": "Langkah biasa dalam senam irama",
+        "B": "Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Mengeper\" berarti: Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b5-s1-pg-06",
+      "id": "pjok-b5-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Variasi Gerak Langkah Kaki Berirama",
       "soal": "Dalam materi \"Variasi Gerak Langkah Kaki Berirama\", arti dari istilah \"Irama / Ketukan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Langkah rapat (kaki belakang merapat ke kaki depan)",
-        "B": "Langkah biasa dalam senam irama",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Bunyi teratur pengiring gerakan senam (musik/hitungan)"
+        "A": "Bunyi teratur pengiring gerakan senam (musik/hitungan)",
+        "B": "Langkah rapat (kaki belakang merapat ke kaki depan)",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Irama / Ketukan\" berarti: Bunyi teratur pengiring gerakan senam (musik/hitungan).",
       "level": "mudah"
     },
     {
-      "id": "pjok-b5-s1-pg-07",
+      "id": "pjok-b5-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Gerakan senam yang selaras dengan ketukan atau irama musik\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Looppas",
-        "B": "Ringkasan",
-        "C": "Gerak Berirama",
+        "A": "Gerak Berirama",
+        "B": "Bijtrekpas",
+        "C": "Lampiran",
         "D": "Mengeper"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gerak Berirama\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-08",
+      "id": "pjok-b5-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Langkah biasa dalam senam irama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Irama / Ketukan",
-        "B": "Lampiran",
-        "C": "Looppas",
-        "D": "Ringkasan"
+        "A": "Looppas",
+        "B": "Mengeper",
+        "C": "Bijtrekpas",
+        "D": "Irama / Ketukan"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Looppas\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-09",
+      "id": "pjok-b5-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Langkah rapat (kaki belakang merapat ke kaki depan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Ringkasan",
+        "A": "Gerak Berirama",
+        "B": "Irama / Ketukan",
         "C": "Looppas",
         "D": "Bijtrekpas"
       },
@@ -274,158 +480,120 @@
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-10",
+      "id": "pjok-b5-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lutut sedikit ditekuk elastis saat mendarat agar tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Bijtrekpas",
-        "B": "Mengeper",
-        "C": "Gerak Berirama",
-        "D": "Looppas"
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "Mengeper",
+        "D": "Irama / Ketukan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mengeper\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-11",
+      "id": "pjok-b5-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bunyi teratur pengiring gerakan senam (musik/hitungan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Bijtrekpas",
-        "B": "Looppas",
-        "C": "Irama / Ketukan",
-        "D": "Lampiran"
+        "B": "Irama / Ketukan",
+        "C": "Ringkasan",
+        "D": "Catatan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Irama / Ketukan\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-12",
+      "id": "pjok-b5-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Berdasarkan tabel \"Jenis Langkah Kaki Gerak Berirama\", pasangan istilah yang tepat untuk \"Langkah biasa\" adalah ....",
-      "pilihan": {
-        "A": "Galoppas",
-        "B": "Looppas",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Jenis Langkah Kaki Gerak Berirama\" di atas! Data pada kolom istilah untuk \"Langkah samping\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Jenis Langkah Kaki Gerak Berirama, Langkah biasa memiliki istilah: Looppas.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Berdasarkan tabel \"Jenis Langkah Kaki Gerak Berirama\", pasangan istilah yang tepat untuk \"Langkah rapat\" adalah ....",
-      "pilihan": {
-        "A": "Bijtrekpas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Galoppas",
-        "D": "Zijpas"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Jenis Langkah Kaki Gerak Berirama, Langkah rapat memiliki istilah: Bijtrekpas.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Berdasarkan tabel \"Jenis Langkah Kaki Gerak Berirama\", pasangan istilah yang tepat untuk \"Langkah samping\" adalah ....",
       "pilihan": {
         "A": "Zijpas",
         "B": "Bijtrekpas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Looppas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Jenis Langkah Kaki Gerak Berirama, Langkah samping memiliki istilah: Zijpas.",
       "level": "sedang"
     },
     {
-      "id": "pjok-b5-s1-pg-15",
+      "id": "pjok-b5-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Berdasarkan tabel \"Jenis Langkah Kaki Gerak Berirama\", pasangan istilah yang tepat untuk \"Langkah depan\" adalah ....",
-      "pilihan": {
-        "A": "Galoppas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Bijtrekpas"
+      "soal": "Perhatikan tabel \"Jenis Langkah Kaki Gerak Berirama\" di atas! Data pada kolom istilah untuk \"Langkah depan\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
       },
-      "kunci": "A",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Galoppas",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
       "pembahasan": "Pada tabel Jenis Langkah Kaki Gerak Berirama, Langkah depan memiliki istilah: Galoppas.",
       "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Langkah Kaki Gerak Berirama",
-      "soal": "Pada materi Variasi Gerak Langkah Kaki Berirama, manakah nama langkah yang sesuai dengan ciri gerakan \"Melangkah alami bergantian kanan–kiri\"?",
-      "pilihan": {
-        "A": "Langkah depan",
-        "B": "Langkah rapat",
-        "C": "Langkah samping",
-        "D": "Langkah biasa"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Melangkah alami bergantian kanan–kiri\" merupakan bagian dari Langkah biasa.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b5-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Langkah Kaki Gerak Berirama",
-      "soal": "Pada materi Variasi Gerak Langkah Kaki Berirama, manakah nama langkah yang sesuai dengan ciri gerakan \"Kaki belakang melangkah merapat ke kaki depan\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Tidak termasuk kategori",
-        "C": "Langkah rapat",
-        "D": "Langkah samping"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Kaki belakang melangkah merapat ke kaki depan\" merupakan bagian dari Langkah rapat.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b5-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Langkah Kaki Gerak Berirama",
-      "soal": "Pada materi Variasi Gerak Langkah Kaki Berirama, manakah nama langkah yang sesuai dengan ciri gerakan \"Bergeser ke kanan dan ke kiri secara teratur\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Langkah samping",
-        "C": "Tidak termasuk kategori",
-        "D": "Langkah biasa"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Bergeser ke kanan dan ke kiri secara teratur\" merupakan bagian dari Langkah samping.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b5-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Langkah Kaki Gerak Berirama",
-      "soal": "Pada materi Variasi Gerak Langkah Kaki Berirama, manakah nama langkah yang sesuai dengan ciri gerakan \"Melangkah cepat ke depan berirama\"?",
-      "pilihan": {
-        "A": "Langkah depan",
-        "B": "Bukan bagian tabel",
-        "C": "Langkah samping",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Melangkah cepat ke depan berirama\" merupakan bagian dari Langkah depan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b5-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Variasi Gerak Langkah Kaki Berirama\"?",
-      "pilihan": {
-        "A": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan.",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -502,7 +670,37 @@
     {
       "id": "pjok-b5-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Variasi Gerak Langkah Kaki Berirama",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Jenis Langkah Kaki Gerak Berirama\"!",
+      "soal": "Perhatikan tabel \"Jenis Langkah Kaki Gerak Berirama\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +721,11 @@
       "id": "pjok-b5-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Variasi Gerak Langkah Kaki Berirama",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Variasi Gerak Langkah Kaki Berirama\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Variasi Gerak Langkah Kaki Berirama untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Variasi Gerak Langkah Kaki Berirama berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

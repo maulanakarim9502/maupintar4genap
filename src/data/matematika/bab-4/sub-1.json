@@ -159,54 +159,78 @@
   "pilgan": [
     {
       "id": "matematika-b4-s1-pg-01",
-      "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
-      "soal": "Sebuah persegi memiliki panjang sisi 9 cm. Luas persegi tersebut adalah ....",
+      "indikator": "Menghitung luas bangun dari gambar petak persegi satuan",
+      "soal": "Perhatikan gambar petak persegi satuan di atas! Luas seluruh bidang berpetak pada diagram tersebut adalah ....",
+      "svgVisual": {
+        "jenis": "grid-luas",
+        "judul": "Petak Persegi Satuan Bidang ABCD (1 petak = 1 cm²)",
+        "keterangan": "Amati gambar diagram di atas dengan teliti.",
+        "data": {
+          "cols": 6,
+          "rows": 4,
+          "unit": "cm²"
+        }
+      },
       "pilihan": {
-        "A": "18 cm²",
-        "B": "36 cm²",
-        "C": "72 cm²",
-        "D": "81 cm²"
+        "A": "10 cm² (6 + 4)",
+        "B": "20 cm²",
+        "C": "28 cm²",
+        "D": "24 cm² (6 kolom × 4 baris)"
       },
       "kunci": "D",
-      "pembahasan": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm².",
+      "pembahasan": "Terdapat 6 petak ke samping dan 4 petak ke bawah, sehingga luasnya = 6 × 4 = 24 cm².",
       "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-02",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
-      "soal": "Buku gambar Rina berbentuk persegi panjang dengan panjang 12 cm dan lebar 7 cm. Luasnya adalah ....",
+      "soal": "Sebuah persegi memiliki panjang sisi 9 cm. Luas persegi tersebut adalah ....",
       "pilihan": {
-        "A": "74 cm²",
-        "B": "96 cm²",
-        "C": "84 cm²",
-        "D": "38 cm²"
+        "A": "36 cm²",
+        "B": "72 cm²",
+        "C": "81 cm²",
+        "D": "18 cm²"
       },
       "kunci": "C",
-      "pembahasan": "Luas = p × l = 12 × 7 = 84 cm².",
+      "pembahasan": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm².",
       "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-03",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
-      "soal": "Suatu bidang terdiri atas 10 persegi satuan utuh dan 4 buah setengah persegi satuan. Total luas bidang itu adalah ....",
+      "soal": "Buku gambar Rina berbentuk persegi panjang dengan panjang 12 cm dan lebar 7 cm. Luasnya adalah ....",
       "pilihan": {
-        "A": "16 persegi satuan",
-        "B": "12 persegi satuan",
-        "C": "14 persegi satuan",
-        "D": "11 persegi satuan"
+        "A": "96 cm²",
+        "B": "84 cm²",
+        "C": "38 cm²",
+        "D": "74 cm²"
       },
       "kunci": "B",
-      "pembahasan": "4 setengah persegi = 2 persegi utuh. Jadi 10 + 2 = 12 persegi satuan.",
-      "level": "sedang"
+      "pembahasan": "Luas = p × l = 12 × 7 = 84 cm².",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-04",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
+      "soal": "Suatu bidang terdiri atas 10 persegi satuan utuh dan 4 buah setengah persegi satuan. Total luas bidang itu adalah ....",
+      "pilihan": {
+        "A": "14 persegi satuan",
+        "B": "11 persegi satuan",
+        "C": "16 persegi satuan",
+        "D": "12 persegi satuan"
+      },
+      "kunci": "D",
+      "pembahasan": "4 setengah persegi = 2 persegi utuh. Jadi 10 + 2 = 12 persegi satuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b4-s1-pg-05",
+      "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
       "soal": "Luas sebuah persegi panjang adalah 72 cm². Jika panjangnya 9 cm, maka lebarnya adalah ....",
       "pilihan": {
-        "A": "6 cm",
-        "B": "7 cm",
-        "C": "9 cm",
+        "A": "7 cm",
+        "B": "9 cm",
+        "C": "6 cm",
         "D": "8 cm"
       },
       "kunci": "D",
@@ -214,27 +238,27 @@
       "level": "sulit"
     },
     {
-      "id": "matematika-b4-s1-pg-05",
+      "id": "matematika-b4-s1-pg-06",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
       "soal": "Petak taman sekolah di Porong berbentuk persegi dengan luas 64 m². Panjang sisi taman itu adalah ....",
       "pilihan": {
-        "A": "16 m",
-        "B": "32 m",
-        "C": "6 m",
-        "D": "8 m"
+        "A": "8 m",
+        "B": "6 m",
+        "C": "32 m",
+        "D": "16 m"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Karena 8 × 8 = 64, maka panjang sisi persegi adalah 8 m.",
       "level": "sulit"
     },
     {
-      "id": "matematika-b4-s1-pg-06",
+      "id": "matematika-b4-s1-pg-07",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
       "soal": "Satuan luas baku yang paling tepat untuk mengukur luas ruang kelas 4 adalah ....",
       "pilihan": {
         "A": "m² (meter persegi)",
-        "B": "cm² (sentimeter persegi)",
-        "C": "kilogram",
+        "B": "kilogram",
+        "C": "cm² (sentimeter persegi)",
         "D": "liter"
       },
       "kunci": "A",
@@ -242,199 +266,288 @@
       "level": "mudah"
     },
     {
-      "id": "matematika-b4-s1-pg-07",
+      "id": "matematika-b4-s1-pg-08",
       "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
       "soal": "Pak Hasan memiliki kolam bibit ikan panjang 15 m dan lebar 6 m. Luas kolam tersebut adalah ....",
       "pilihan": {
-        "A": "90 m²",
-        "B": "96 m²",
-        "C": "42 m²",
-        "D": "80 m²"
+        "A": "96 m²",
+        "B": "80 m²",
+        "C": "90 m²",
+        "D": "42 m²"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Luas = 15 × 6 = 90 m².",
       "level": "sedang"
     },
     {
-      "id": "matematika-b4-s1-pg-08",
-      "indikator": "Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang).",
-      "soal": "Sebuah bingkai foto panjangnya 20 cm dan lebarnya 15 cm. Luas bingkai tersebut adalah ....",
-      "pilihan": {
-        "A": "350 cm²",
-        "B": "250 cm²",
-        "C": "300 cm²",
-        "D": "70 cm²"
+      "id": "matematika-b4-s1-pg-09",
+      "indikator": "Menemukan informasi utama dari teks bacaan Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+        "teks": "Untuk menghitung luas pada petak persegi satuan, hitung jumlah kotak penuh di dalamnya. Jika ada dua segitiga setengah kotak, gabungkan menjadi 1 persegi satuan utuh. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan."
       },
-      "kunci": "C",
-      "pembahasan": "Luas = 20 × 15 = 300 cm².",
+      "pilihan": {
+        "A": "Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²).",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\" adalah: Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²).",
       "level": "sedang"
     },
     {
-      "id": "matematika-b4-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Luas\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Besarnya daerah permukaan yang ditempati suatu bangun datar",
-        "B": "Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Luas\" berarti: Besarnya daerah permukaan yang ditempati suatu bangun datar.",
-      "level": "mudah"
-    },
-    {
       "id": "matematika-b4-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Persegi Satuan\" yang paling tepat adalah ....",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Luas adalah besarnya daerah permukaan di dalam suatu bangun datar. Mereka juga berlatih melalui contoh nyata, yaitu Luas persegi panjang dengan panjang 8 cm dan lebar 5 cm adalah 8 × 5 = 40 cm².."
+      },
       "pilihan": {
         "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kotak persegi berukuran sama yang dipakai mengukur luas",
-        "D": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)"
+        "C": "Luas adalah besarnya daerah permukaan di dalam suatu bangun datar.",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Persegi Satuan\" berarti: Kotak persegi berukuran sama yang dipakai mengukur luas.",
-      "level": "mudah"
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Luas adalah besarnya daerah permukaan di dalam suatu bangun datar.",
+      "level": "sedang"
     },
     {
       "id": "matematika-b4-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"cm² (Sentimeter Persegi)\" yang paling tepat adalah ....",
+      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Rumus dan Satuan Luas Kelas 4",
+      "soal": "Perhatikan tabel di atas! Pasangan rumus / nilai yang benar untuk \"Persegi\" adalah ....",
+      "tabel": {
+        "judul": "Ringkasan Rumus dan Satuan Luas Kelas 4",
+        "kolom": [
+          "Bangun / Satuan",
+          "Rumus / Nilai",
+          "Contoh Hitungan"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "L = sisi × sisi",
+            "s = 7 cm → L = 7 × 7 = 49 cm²"
+          ],
+          [
+            "Persegi Panjang",
+            "L = panjang × lebar",
+            "p = 9 cm, l = 4 cm → L = 36 cm²"
+          ],
+          [
+            "Dua setengah petak",
+            "½ + ½ = 1 persegi satuan",
+            "6 petak utuh + 2 setengah = 7 satuan"
+          ],
+          [
+            "Hubungan m² dan cm²",
+            "1 m² = 10.000 cm²",
+            "2 m² = 20.000 cm²"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)",
-        "D": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "L = sisi × sisi",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"cm² (Sentimeter Persegi)\" berarti: Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas).",
-      "level": "mudah"
+      "pembahasan": "Pada baris tabel \"Persegi\", kolom Rumus / Nilai menunjukkan: L = sisi × sisi.",
+      "level": "sedang"
     },
     {
       "id": "matematika-b4-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"m² (Meter Persegi)\" yang paling tepat adalah ....",
+      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Rumus dan Satuan Luas Kelas 4",
+      "soal": "Perhatikan tabel di atas! Pasangan rumus / nilai yang benar untuk \"Persegi Panjang\" adalah ....",
+      "tabel": {
+        "judul": "Ringkasan Rumus dan Satuan Luas Kelas 4",
+        "kolom": [
+          "Bangun / Satuan",
+          "Rumus / Nilai",
+          "Contoh Hitungan"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "L = sisi × sisi",
+            "s = 7 cm → L = 7 × 7 = 49 cm²"
+          ],
+          [
+            "Persegi Panjang",
+            "L = panjang × lebar",
+            "p = 9 cm, l = 4 cm → L = 36 cm²"
+          ],
+          [
+            "Dua setengah petak",
+            "½ + ½ = 1 persegi satuan",
+            "6 petak utuh + 2 setengah = 7 satuan"
+          ],
+          [
+            "Hubungan m² dan cm²",
+            "1 m² = 10.000 cm²",
+            "2 m² = 20.000 cm²"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)",
-        "D": "Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)"
+        "A": "L = panjang × lebar",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "½ + ½ = 1 persegi satuan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"m² (Meter Persegi)\" berarti: Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman).",
-      "level": "mudah"
+      "pembahasan": "Pada baris tabel \"Persegi Panjang\", kolom Rumus / Nilai menunjukkan: L = panjang × lebar.",
+      "level": "sedang"
     },
     {
       "id": "matematika-b4-s1-pg-13",
-      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Satuan Tidak Baku\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Ringkasan Rumus dan Satuan Luas Kelas 4",
+      "soal": "Amati tabel di atas! Bangun / Satuan manakah yang paling sesuai dengan keterangan \"2 m² = 20.000 cm²\"?",
+      "tabel": {
+        "judul": "Ringkasan Rumus dan Satuan Luas Kelas 4",
+        "kolom": [
+          "Bangun / Satuan",
+          "Rumus / Nilai",
+          "Contoh Hitungan"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "L = sisi × sisi",
+            "s = 7 cm → L = 7 × 7 = 49 cm²"
+          ],
+          [
+            "Persegi Panjang",
+            "L = panjang × lebar",
+            "p = 9 cm, l = 4 cm → L = 36 cm²"
+          ],
+          [
+            "Dua setengah petak",
+            "½ + ½ = 1 persegi satuan",
+            "6 petak utuh + 2 setengah = 7 satuan"
+          ],
+          [
+            "Hubungan m² dan cm²",
+            "1 m² = 10.000 cm²",
+            "2 m² = 20.000 cm²"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)",
-        "D": "Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)"
+        "A": "Persegi Panjang",
+        "B": "Persegi",
+        "C": "Kategori lain di luar tabel",
+        "D": "Hubungan m² dan cm²"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Satuan Tidak Baku\" berarti: Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin).",
-      "level": "mudah"
+      "pembahasan": "Keterangan \"2 m² = 20.000 cm²\" pada tabel tersebut merujuk pada Hubungan m² dan cm².",
+      "level": "sulit"
     },
     {
       "id": "matematika-b4-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Besarnya daerah permukaan yang ditempati suatu bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²) berikut."
+      },
       "pilihan": {
-        "A": "Catatan",
-        "B": "Luas",
-        "C": "cm² (Sentimeter Persegi)",
-        "D": "Lampiran"
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Satuan tidak baku luas contohnya ubin, kertas origami, dan kartu persegi.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Luas\".",
+      "pembahasan": "Ilustrasi dan materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\" mengingatkan poin penting: Satuan tidak baku luas contohnya ubin, kertas origami, dan kartu persegi.",
       "level": "sedang"
     },
     {
       "id": "matematika-b4-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kotak persegi berukuran sama yang dipakai mengukur luas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Luas\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "m² (Meter Persegi)",
-        "B": "Lampiran",
-        "C": "Catatan",
-        "D": "Persegi Satuan"
+        "A": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)",
+        "B": "Kotak persegi berukuran sama yang dipakai mengukur luas",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Besarnya daerah permukaan yang ditempati suatu bangun datar"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Persegi Satuan\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Luas\" berarti: Besarnya daerah permukaan yang ditempati suatu bangun datar.",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Persegi Satuan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "cm² (Sentimeter Persegi)",
-        "C": "Persegi Satuan",
-        "D": "Luas"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kotak persegi berukuran sama yang dipakai mengukur luas",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"cm² (Sentimeter Persegi)\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Persegi Satuan\" berarti: Kotak persegi berukuran sama yang dipakai mengukur luas.",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"cm² (Sentimeter Persegi)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "cm² (Sentimeter Persegi)",
-        "B": "m² (Meter Persegi)",
-        "C": "Lampiran",
-        "D": "Ringkasan"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"m² (Meter Persegi)\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"cm² (Sentimeter Persegi)\" berarti: Satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas).",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-18",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"m² (Meter Persegi)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Catatan",
-        "C": "Satuan Tidak Baku",
-        "D": "cm² (Sentimeter Persegi)"
+        "A": "Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman)",
+        "D": "Kotak persegi berukuran sama yang dipakai mengukur luas"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Satuan Tidak Baku\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"m² (Meter Persegi)\" berarti: Satuan baku luas untuk benda besar (ruang kelas, tambak, halaman).",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-19",
-      "indikator": "Membaca informasi tabel pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Berdasarkan tabel \"Ringkasan Rumus dan Satuan Luas Kelas 4\", pasangan rumus / nilai yang tepat untuk \"Persegi\" adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "soal": "Dalam materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", arti dari istilah \"Satuan Tidak Baku\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "L = sisi × sisi",
-        "B": "½ + ½ = 1 persegi satuan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "1 m² = 10.000 cm²"
+        "A": "Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin)",
+        "B": "Besarnya daerah permukaan yang ditempati suatu bangun datar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Ringkasan Rumus dan Satuan Luas Kelas 4, Persegi memiliki rumus / nilai: L = sisi × sisi.",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Satuan Tidak Baku\" berarti: Satuan ukur yang hasilnya bisa berbeda-beda (kertas, buku, ubin).",
+      "level": "mudah"
     },
     {
       "id": "matematika-b4-s1-pg-20",
-      "indikator": "Membaca informasi tabel pada Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Berdasarkan tabel \"Ringkasan Rumus dan Satuan Luas Kelas 4\", pasangan rumus / nilai yang tepat untuk \"Persegi Panjang\" adalah ....",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Besarnya daerah permukaan yang ditempati suatu bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "L = panjang × lebar",
-        "C": "L = sisi × sisi",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Lampiran",
+        "B": "Luas",
+        "C": "Catatan",
+        "D": "cm² (Sentimeter Persegi)"
       },
       "kunci": "B",
-      "pembahasan": "Pada tabel Ringkasan Rumus dan Satuan Luas Kelas 4, Persegi Panjang memiliki rumus / nilai: L = panjang × lebar.",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Luas\".",
       "level": "sedang"
     }
   ],
@@ -512,7 +625,37 @@
     {
       "id": "matematika-b4-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Ringkasan Rumus dan Satuan Luas Kelas 4\"!",
+      "soal": "Perhatikan tabel \"Ringkasan Rumus dan Satuan Luas Kelas 4\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Ringkasan Rumus dan Satuan Luas Kelas 4",
+        "kolom": [
+          "Bangun / Satuan",
+          "Rumus / Nilai",
+          "Contoh Hitungan"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "L = sisi × sisi",
+            "s = 7 cm → L = 7 × 7 = 49 cm²"
+          ],
+          [
+            "Persegi Panjang",
+            "L = panjang × lebar",
+            "p = 9 cm, l = 4 cm → L = 36 cm²"
+          ],
+          [
+            "Dua setengah petak",
+            "½ + ½ = 1 persegi satuan",
+            "6 petak utuh + 2 setengah = 7 satuan"
+          ],
+          [
+            "Hubungan m² dan cm²",
+            "1 m² = 10.000 cm²",
+            "2 m² = 20.000 cm²"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -533,6 +676,11 @@
       "id": "matematika-b4-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

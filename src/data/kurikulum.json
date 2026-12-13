@@ -437,7 +437,7 @@
       "warnaBlok": "#D97706",
       "warnaAksen": "#B45309",
       "opsional": false,
-      "deskripsi": "Pengukuran luas dan volume (baku & tidak baku), ciri segitiga, segi empat, dan segi banyak, komposisi bangun, piktogram, dan diagram batang.",
+      "deskripsi": "Pengukuran luas & volume, keliling dan ciri bangun datar, komposisi bangun, piktogram, diagram batang, serta penguatan pecahan senilai dan bilangan desimal.",
       "bukuUtama": "Matematika untuk SD/MI Kelas IV",
       "bab": [
         {
@@ -485,10 +485,10 @@
             {
               "id": "matematika-b5-s1",
               "subBabNo": 1,
-              "subBabJudul": "Ciri-Ciri Segitiga, Segi Empat, dan Segi Banyak",
+              "subBabJudul": "Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
               "halaman": "139–160",
-              "cp": "Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak).",
-              "atp": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan berdasarkan panjang sisi dan besar sudutnya.",
+              "cp": "Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak) dan menghitung kelilingnya.",
+              "atp": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan serta menghitung keliling persegi, persegi panjang, dan segitiga.",
               "jumlahPilgan": 20,
               "jumlahUraian": 10,
               "verifikasi": true,
@@ -541,6 +541,40 @@
               "dataPath": "matematika/bab-6/sub-2.json"
             }
           ]
+        },
+        {
+          "babNo": 7,
+          "babJudul": "Pecahan dan Bilangan Desimal (Penguatan Vol. 2 / SIBER)",
+          "ikon": "pie-chart",
+          "deskripsi": "Penguatan materi SIBER Kelas IV Semester Genap: pecahan senilai, membandingkan pecahan, penjumlahan/pengurangan berpenyebut sama, serta konversi desimal dan persen.",
+          "halaman": "207–240",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-b7-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+              "halaman": "207–223",
+              "cp": "Peserta didik memahami pecahan senilai, membandingkan pecahan, serta melakukan penjumlahan dan pengurangan pecahan berpenyebut sama.",
+              "atp": "Menentukan pecahan senilai, memberi tanda perbandingan (<, >, =), dan menghitung penjumlahan/pengurangan pecahan berpenyebut sama.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-7/sub-1.json"
+            },
+            {
+              "id": "matematika-b7-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+              "halaman": "224–240",
+              "cp": "Peserta didik memahami pecahan desimal persepuluhan dan perseratusan serta menghubungkannya dengan konsep persen (%).",
+              "atp": "Mengubah pecahan biasa berpenyebut 10/100 menjadi desimal dan persen serta menyelesaikan soal cerita belanja.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "matematika/bab-7/sub-2.json"
+            }
+          ]
         }
       ]
     },
@@ -566,10 +600,10 @@
             {
               "id": "ipas-b5-s1",
               "subBabNo": 1,
-              "subBabJudul": "Keanekaragaman Hayati dan Sejarah Khas Daerahku",
+              "subBabJudul": "Keanekaragaman Hayati dan Sejarah Kerajaan Khas Daerahku",
               "halaman": "115–130",
               "cp": "Peserta didik mengenal sejarah, peninggalan bersejarah, dan keanekaragaman hayati khas daerah tempat tinggalnya.",
-              "atp": "Menyebutkan flora/fauna khas daerah serta peninggalan sejarah Nusantara dan lokal Sidoarjo seperti Candi Pari di Porong.",
+              "atp": "Menyebutkan flora/fauna khas daerah serta peninggalan sejarah kerajaan Nusantara (Kutai, Sriwijaya, Majapahit, Demak) dan lokal Sidoarjo seperti Candi Pari di Porong.",
               "jumlahPilgan": 20,
               "jumlahUraian": 10,
               "verifikasi": true,
@@ -1344,10 +1378,10 @@
             {
               "id": "bahasa-jawa-b7-s2",
               "subBabNo": 2,
-              "subBabJudul": "Sandhangan Panyigeg Wanda (h, r, ng, pangkon)",
+              "subBabJudul": "Sandhangan Panyigeg Wanda lan Sandhangan Wyanjana",
               "halaman": "130–138",
-              "cp": "Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata).",
-              "atp": "Membedakan wignyan (-h), layar (-r), cecak (-ng), dan pangkon dalam kata sederhana.",
+              "cp": "Peserta didik mengenal sandhangan panyigeg wanda (sigeg/huruf mati akhir suku kata) dan sandhangan wyanjana (cakra, keret, pengkal).",
+              "atp": "Membedakan wignyan (-h), layar (-r), cecak (-ng), pangkon, sarta cakra (-ra-), keret (-re-), lan pengkal (-ya-).",
               "jumlahPilgan": 20,
               "jumlahUraian": 10,
               "verifikasi": true,
@@ -1386,6 +1420,318 @@
               "jumlahUraian": 10,
               "verifikasi": true,
               "dataPath": "bahasa-jawa/bab-8/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "btq",
+      "nama": "Baca Tulis Al-Qur’an (BTQ)",
+      "namaPendek": "BTQ",
+      "ikon": "book-open",
+      "warnaBlok": "#0F766E",
+      "warnaAksen": "#115E59",
+      "opsional": false,
+      "agama": "islam",
+      "deskripsi": "Mulok BTQ SD/MI Sidoarjo Semester Genap: Hukum Nun Sukun & Tanwin, Hukum Mim Sukun, Qalqalah & Tanda Waqaf, serta Kaidah Menulis & Menyambung Huruf Al-Qur’an.",
+      "bukuUtama": "Buku Panduan Muatan Lokal Baca Tulis Al-Qur’an (BTQ) SD/MI Kelas IV Semester Genap",
+      "bab": [
+        {
+          "babNo": 1,
+          "babJudul": "Hukum Bacaan Nun Sukun (نْ) dan Tanwin (ـً ـٍ ـٌ)",
+          "ikon": "book",
+          "deskripsi": "Mengenal serta membedakan Izhar Halqi, Iqlab, Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi dengan bacaan tartil.",
+          "halaman": "1–24",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "btq-b1-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Hukum Bacaan Izhar Halqi dan Iqlab",
+              "halaman": "1–12",
+              "cp": "Peserta didik mampu membaca ayat Al-Qur’an yang mengandung hukum bacaan Izhar Halqi dan Iqlab secara tepat dan tartil.",
+              "atp": "Menyebutkan pengertian, jumlah huruf, cara membaca, dan contoh Izhar Halqi serta Iqlab.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-1/sub-1.json"
+            },
+            {
+              "id": "btq-b1-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+              "halaman": "13–24",
+              "cp": "Peserta didik memahami perbedaan Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi dalam Al-Qur’an.",
+              "atp": "Mengelompokkan huruf Idgham (ي ن م و dan ل ر) serta 15 huruf Ikhfa Haqiqi dengan contoh lafal.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-1/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 2,
+          "babJudul": "Hukum Bacaan Mim Sukun (مْ)",
+          "ikon": "layers",
+          "deskripsi": "Memahami tiga hukum bacaan mim sukun: Ikhfa Syafawi, Idgham Mimi (Mitslain), dan Izhar Syafawi.",
+          "halaman": "25–42",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "btq-b2-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+              "halaman": "25–33",
+              "cp": "Peserta didik memahami hukum bacaan Ikhfa Syafawi dan Idgham Mimi serta mempraktikkannya.",
+              "atp": "Membedakan Ikhfa Syafawi (مْ + ب) dan Idgham Mimi/Mitslain (مْ + م) dalam bacaan ayat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-2/sub-1.json"
+            },
+            {
+              "id": "btq-b2-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Izhar Syafawi dan Penerapan pada Ayat Pendek",
+              "halaman": "34–42",
+              "cp": "Peserta didik memahami hukum Izhar Syafawi serta mengidentifikasi seluruh hukum mim sukun dalam surah pendek.",
+              "atp": "Menyebutkan 26 huruf Izhar Syafawi, cara membacanya dengan jelas, dan membedakan 3 hukum mim sukun.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-2/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 3,
+          "babJudul": "Hukum Bacaan Qalqalah dan Tanda Waqaf",
+          "ikon": "volume",
+          "deskripsi": "Membedakan Qalqalah Sughra dan Kubra (5 huruf Baju Di Toko) serta mengenal tanda berhenti (Waqaf) dalam mushaf Al-Qur’an.",
+          "halaman": "43–64",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "btq-b3-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Hukum Bacaan Qalqalah Sughra dan Qalqalah Kubra",
+              "halaman": "43–53",
+              "cp": "Peserta didik memahami huruf-huruf Qalqalah serta membedakan Qalqalah Sughra dan Kubra saat membaca Al-Qur’an.",
+              "atp": "Menyebutkan 5 huruf Qalqalah dan membedakan pantulan ringan (Sughra) dengan pantulan besar di akhir ayat/waqaf (Kubra).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-3/sub-1.json"
+            },
+            {
+              "id": "btq-b3-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+              "halaman": "54–64",
+              "cp": "Peserta didik mengenal arti tanda-tanda waqaf utama dan mampu berhenti atau melanjutkan bacaan dengan tepat.",
+              "atp": "Membedakan tanda waqaf wajib berhenti (م), dilarang berhenti (لا), boleh berhenti/lanjut (ج), lebih utama berhenti (قلى), dan lebih utama lanjut (صلى).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-3/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "babJudul": "Kaidah Menulis Huruf dan Ayat Al-Qur’an (Khat/Imla’)",
+          "ikon": "pen",
+          "deskripsi": "Kaidah menyambung huruf hijaiyah (posisi awal, tengah, akhir), 6 huruf pemisah, serta praktik menyalin ayat pendek dengan rapi.",
+          "halaman": "65–88",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "btq-b4-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+              "halaman": "65–76",
+              "cp": "Peserta didik memahami aturan menulis huruf hijaiyah dari kanan ke kiri serta membedakan huruf yang dapat disambung dan huruf pemisah.",
+              "atp": "Menyebutkan 6 huruf pemisah (ا د ذ ر ز و) dan bentuk perubahan huruf saat di awal, tengah, serta akhir kata.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-4/sub-1.json"
+            },
+            {
+              "id": "btq-b4-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+              "halaman": "77–88",
+              "cp": "Peserta didik terampil menyalin dan merangkai ayat pendek Al-Qur’an secara lengkap beserta harakat yang benar.",
+              "atp": "Menyalin kalimat Bismillah, Q.S. Al-Ikhlas, dan Q.S. An-Nasr dengan tanda baca, harakat, dan pemisahan kata yang benar.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "btq/bab-4/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seni-musik",
+      "nama": "Seni dan Budaya (Seni Musik)",
+      "namaPendek": "Seni Musik",
+      "ikon": "music",
+      "warnaBlok": "#BE185D",
+      "warnaAksen": "#9D174D",
+      "opsional": true,
+      "deskripsi": "SIBI Seni Musik SD Kelas IV Unit 3 & 4: Dinamika keras–lembut, tempo lagu, birama 2/4–3/4–4/4 & dirigen, lagu daerah Nusantara/Jawa Timur, dan ansambel musik kreatif.",
+      "bukuUtama": "Buku Panduan Guru Seni Musik untuk SD Kelas IV",
+      "bab": [
+        {
+          "babNo": 3,
+          "babJudul": "Unit 3: Dinamika, Tempo, Ketukan, dan Menjadi Dirigen",
+          "ikon": "music",
+          "deskripsi": "Memahami keras-lembutnya suara (dinamika), cepat-lambatnya lagu (tempo), serta pola gerak dirigen pada birama 2/4, 3/4, dan 4/4.",
+          "halaman": "97–144",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-musik-b3-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Dinamika (Keras–Lembut) dan Tempo Lagu",
+              "halaman": "97–118",
+              "cp": "Peserta didik memahami dan mempraktikkan unsur ekspresi musik berupa dinamika dan tempo saat bernyanyi.",
+              "atp": "Membedakan tanda dinamika (f, mf, p) serta jenis tempo lambat (Largo), sedang (Moderato), dan cepat (Allegro).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-musik/bab-3/sub-1.json"
+            },
+            {
+              "id": "seni-musik-b3-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+              "halaman": "119–144",
+              "cp": "Peserta didik mengenal tanda birama dan mempraktikkan pola ayunan tangan dirigen untuk memimpin nyanyian bersama.",
+              "atp": "Menjelaskan arti tanda birama 2/4, 3/4, 4/4 dan gerakan tangan dirigen sesuai jumlah ketukan.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-musik/bab-3/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "babJudul": "Unit 4: Lagu Daerah Nusantara dan Ansambel Musik Kreatif",
+          "ikon": "sparkles",
+          "deskripsi": "Menyanyikan lagu wajib serta lagu daerah Jawa Timur & Nusantara, dan memainkan musik ansambel dengan alat ritmis serta melodis.",
+          "halaman": "145–190",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-musik-b4-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Lagu Wajib Nasional dan Lagu Daerah Nusantara / Jawa Timur",
+              "halaman": "145–167",
+              "cp": "Peserta didik mengenal perbedaan lagu wajib nasional dan lagu daerah Nusantara serta menyanyikannya sesuai artikulasi dan rasa.",
+              "atp": "Menyebutkan judul lagu daerah Jawa Timur serta asal daerah lagu Nusantara dan makna liriknya.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-musik/bab-4/sub-1.json"
+            },
+            {
+              "id": "seni-musik-b4-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+              "halaman": "168–190",
+              "cp": "Peserta didik memahami jenis ansambel serta membedakan fungsi alat musik ritmis, melodis, dan harmonis dalam permainan kelompok.",
+              "atp": "Mengelompokkan alat musik ritmis (kendang, marakas, tamborin) dan melodis (pianika, rekorder, angklung) serta kekompakan ansambel.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-musik/bab-4/sub-2.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seni-tari",
+      "nama": "Seni dan Budaya (Seni Tari)",
+      "namaPendek": "Seni Tari",
+      "ikon": "sparkles",
+      "warnaBlok": "#0EA5E9",
+      "warnaAksen": "#0369A1",
+      "opsional": true,
+      "deskripsi": "SIBI Seni Tari SD Kelas IV Unit 2 & 3: Tari bertema permainan tradisional, pola lantai & level gerak, unsur utama tari (Wiraga-Wirama-Wirasa), serta tari Jawa Timur & Sidoarjo.",
+      "bukuUtama": "Buku Panduan Guru Seni Tari untuk SD Kelas IV",
+      "bab": [
+        {
+          "babNo": 2,
+          "babJudul": "Unit 2: Tari Bertema Permainan Tradisional",
+          "ikon": "users",
+          "deskripsi": "Mengubah gerak permainan tradisional (Gobak Sodor, Cublak-Cublak Suweng) menjadi gerak tari bermakna serta mengenal pola lantai dan level gerak.",
+          "halaman": "53–104",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-tari-b2-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+              "halaman": "53–78",
+              "cp": "Peserta didik mengidentifikasi dan merangkai gerak permainan tradisional menjadi gerak tari sederhana yang indah.",
+              "atp": "Menyebutkan contoh permainan tradisional Jawa Timur serta konsep tenaga, ruang, dan waktu (TRW) dalam gerak tari.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-tari/bab-2/sub-1.json"
+            },
+            {
+              "id": "seni-tari-b2-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Pola Lantai dan Level Gerak dalam Tari Kelompok",
+              "halaman": "79–104",
+              "cp": "Peserta didik memahami berbagai bentuk pola lantai garis lurus dan garis lengkung serta tingkatan level gerak tari.",
+              "atp": "Membedakan pola lantai vertikal, horizontal, diagonal, melingkar, serta level tinggi, sedang, dan rendah.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-tari/bab-2/sub-2.json"
+            }
+          ]
+        },
+        {
+          "babNo": 3,
+          "babJudul": "Unit 3: Tari Bertema Cerita Rakyat dan Tari Tradisional Daerah",
+          "ikon": "theater",
+          "deskripsi": "Ekspresi tokoh cerita rakyat lewat 3 unsur tari (Wiraga, Wirama, Wirasa) serta mengenal properti dan tarian khas Jawa Timur dan Sidoarjo.",
+          "halaman": "105–158",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-tari-b3-s1",
+              "subBabNo": 1,
+              "subBabJudul": "Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+              "halaman": "105–131",
+              "cp": "Peserta didik memahami tiga unsur pokok keindahan tari (Wiraga, Wirama, Wirasa) dalam mengekspresikan karakter cerita rakyat.",
+              "atp": "Membedakan arti Wiraga, Wirama, dan Wirasa serta menerapkannya untuk menirukan watak tokoh cerita rakyat.",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-tari/bab-3/sub-1.json"
+            },
+            {
+              "id": "seni-tari-b3-s2",
+              "subBabNo": 2,
+              "subBabJudul": "Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+              "halaman": "132–158",
+              "cp": "Peserta didik mengenal unsur pendukung tari (properti, tata busana, tata rias) serta tarian tradisional kebanggaan Jawa Timur dan Sidoarjo.",
+              "atp": "Menyebutkan fungsi properti tari serta ciri khas Tari Remo (Jawa Timur) dan Tari Banjar Kemuning (Sidoarjo).",
+              "jumlahPilgan": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true,
+              "dataPath": "seni-tari/bab-3/sub-2.json"
             }
           ]
         }

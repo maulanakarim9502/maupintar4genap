@@ -4,11 +4,17 @@ import { compileSubBab, MODEL_TTS } from './helpers.mjs';
 import { SUBJECTS_PART_1 } from './subjects-part1.mjs';
 import { SUBJECTS_PART_2 } from './subjects-part2.mjs';
 import { SUBJECTS_PART_3 } from './subjects-part3.mjs';
+import { SUBJECTS_PART_4 } from './subjects-part4.mjs';
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, 'src', 'data');
 
-const ALL_SUBJECTS = [...SUBJECTS_PART_1, ...SUBJECTS_PART_2, ...SUBJECTS_PART_3];
+const ALL_SUBJECTS = [
+  ...SUBJECTS_PART_1,
+  ...SUBJECTS_PART_2,
+  ...SUBJECTS_PART_3,
+  ...SUBJECTS_PART_4,
+];
 
 fs.rmSync(DATA_DIR, { recursive: true, force: true });
 fs.mkdirSync(DATA_DIR, { recursive: true });
@@ -103,7 +109,7 @@ const suara = {
     'Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, jeda singkat sebelum kata penting, tempo sedang, jelas, ramah, dan tidak kaku seperti robot.',
   sambutan: [
     'Halo teman hebat! [ceria] Aku MauPintar, teman petualangan belajarmu di Dunia Belajar Kotak!',
-    'Di sini ada sembilan mata pelajaran lengkap kelas empat semester genap. [jeda] Yuk, kita belajar sambil menghafal, menulis ulang, dan mengerjakan ujian dengan jujur!',
+    `Di sini ada ${ALL_SUBJECTS.length} mata pelajaran lengkap kelas empat semester genap, termasuk muatan lokal BTQ dan Bahasa Jawa. [jeda] Yuk, kita belajar sambil menghafal, menulis ulang, dan mengerjakan ujian dengan jujur!`,
   ],
   caraBelajar: [
     'Langkah satu: baca materi pelan-pelan dan dengarkan penjelasanku.',
@@ -114,7 +120,7 @@ const suara = {
     'Langkah enam: ulangi sampai kamu percaya diri. [semangat] Semangat terus ya, kamu pasti bisa!',
   ],
   layar: {
-    home: 'Selamat datang di layar utama Dunia Belajar Kotak! [ceria] Pilih Mulai Belajar untuk menjelajahi sembilan mata pelajaran.',
+    home: `Selamat datang di layar utama Dunia Belajar Kotak! [ceria] Pilih Mulai Belajar untuk menjelajahi ${ALL_SUBJECTS.length} mata pelajaran.`,
     mapel: 'Wah, pilih dunia mata pelajaran yang ingin kamu pelajari hari ini! [antusias] Perhatikan bar XP progresmu ya.',
     bab: 'Pilih peta bab dan kumpulkan tiga bintang di setiap sub bab! [ceria]',
     materi: 'Ayo baca kotak Pengertian, contoh nyata, dan Hafalkan poin pentingnya! [tenang] Kamu juga bisa menekan tombol Bacakan Materi.',

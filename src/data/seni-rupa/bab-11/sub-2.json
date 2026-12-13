@@ -162,269 +162,437 @@
     },
     {
       "id": "seni-rupa-b11-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+        "teks": "Biasakan membuat pola garis dengan pensil tipis lebih dulu. Setelah yakin kolom Senin–Sabtu muat dan hurufnya rata, baru tebalkan garis dengan spidol halus lalu hapus garis bantu pensil yang berlebih. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing).",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" adalah: Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing).",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Urutan membuat jadwal pelajaran: ukur margin → sketsa tabel pensil → tebalkan & tulis mapel → hias bingkai → finishing. Mereka juga berlatih melalui contoh nyata, yaitu Mengukur 6 kolom hari (Senin–Sabtu) secara rata memakai penggaris 30 cm.."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Urutan membuat jadwal pelajaran: ukur margin → sketsa tabel pensil → tebalkan & tulis mapel → hias bingkai → finishing."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Urutan membuat jadwal pelajaran: ukur margin → sketsa tabel pensil → tebalkan & tulis mapel → hias bingkai → finishing.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
+      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang benar untuk \"1. Pengukuran\" adalah ....",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Menulis jadwal mapel + kode warna/ikon kecil",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Menentukan margin bingkai dan ukuran 6 kolom hari"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"1. Pengukuran\", kolom Kegiatan menunjukkan: Menentukan margin bingkai dan ukuran 6 kolom hari.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
+      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang benar untuk \"2. Judul & Kolom\" adalah ....",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Menghias bingkai motif lokal & melaminasi/menempel",
+        "D": "Menulis judul tebal dan membuat grid rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"2. Judul & Kolom\", kolom Kegiatan menunjukkan: Menulis judul tebal dan membuat grid rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Tahapan Membuat Jadwal Pelajaran Hias",
+      "soal": "Amati tabel di atas! Tahap manakah yang paling sesuai dengan keterangan \"Krayon, kertas origami, lem\"?",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "2. Judul & Kolom",
+        "C": "4. Hias & Finishing",
+        "D": "Semua pilihan salah"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"Krayon, kertas origami, lem\" pada tabel tersebut merujuk pada 4. Hias & Finishing.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Jadwal Pelajaran Tema Daerah berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", misalnya: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang..",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Jadwal Pelajaran Tema Daerah berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Penggaris wajib dipakai saat membuat garis tabel dan batas tepi.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" mengingatkan poin penting: Penggaris wajib dipakai saat membuat garis tabel dan batas tepi.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-rupa-b11-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Dalam materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", arti dari istilah \"Sketsa Kolom\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Garis tipis pembagi baris dan kolom jadwal memakai pensil",
-        "C": "Gambar mungil penanda arti atau mata pelajaran",
-        "D": "Teknik menempel potongan kertas warna atau pita pada bingkai"
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Sketsa Kolom\" berarti: Garis tipis pembagi baris dan kolom jadwal memakai pensil.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-03",
+      "id": "seni-rupa-b11-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Dalam materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", arti dari istilah \"Komposisi Seimbang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Teknik menempel potongan kertas warna atau pita pada bingkai",
-        "B": "Garis tipis pembagi baris dan kolom jadwal memakai pensil",
+        "A": "Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional",
+        "B": "Teknik menempel potongan kertas warna atau pita pada bingkai",
         "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional"
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Komposisi Seimbang\" berarti: Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-04",
+      "id": "seni-rupa-b11-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Dalam materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", arti dari istilah \"Ikon / Simbol\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Gambar mungil penanda arti atau mata pelajaran"
+        "A": "Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional",
+        "B": "Garis tipis pembagi baris dan kolom jadwal memakai pensil",
+        "C": "Gambar mungil penanda arti atau mata pelajaran",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Istilah \"Ikon / Simbol\" berarti: Gambar mungil penanda arti atau mata pelajaran.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-05",
+      "id": "seni-rupa-b11-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Dalam materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", arti dari istilah \"Kolase\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Teknik menempel potongan kertas warna atau pita pada bingkai",
         "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal",
-        "D": "Teknik menempel potongan kertas warna atau pita pada bingkai"
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Kolase\" berarti: Teknik menempel potongan kertas warna atau pita pada bingkai.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-06",
+      "id": "seni-rupa-b11-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Dalam materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", arti dari istilah \"Finishing\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Gambar mungil penanda arti atau mata pelajaran",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal",
+        "C": "Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional",
         "D": "Garis tipis pembagi baris dan kolom jadwal memakai pensil"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Finishing\" berarti: Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal.",
       "level": "mudah"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-07",
+      "id": "seni-rupa-b11-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Garis tipis pembagi baris dan kolom jadwal memakai pensil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
+        "A": "Sketsa Kolom",
         "B": "Ringkasan",
-        "C": "Sketsa Kolom",
-        "D": "Finishing"
+        "C": "Kolase",
+        "D": "Lampiran"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sketsa Kolom\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-08",
+      "id": "seni-rupa-b11-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Penempatan hiasan kanan–kiri dan atas–bawah yang proporsional\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ikon / Simbol",
-        "B": "Kolase",
-        "C": "Komposisi Seimbang",
-        "D": "Finishing"
+        "B": "Komposisi Seimbang",
+        "C": "Ringkasan",
+        "D": "Catatan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Komposisi Seimbang\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-09",
+      "id": "seni-rupa-b11-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Gambar mungil penanda arti atau mata pelajaran\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sketsa Kolom",
-        "B": "Ikon / Simbol",
+        "A": "Ikon / Simbol",
+        "B": "Finishing",
         "C": "Lampiran",
-        "D": "Finishing"
+        "D": "Komposisi Seimbang"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ikon / Simbol\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-10",
+      "id": "seni-rupa-b11-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Teknik menempel potongan kertas warna atau pita pada bingkai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kolase",
-        "B": "Catatan",
-        "C": "Komposisi Seimbang",
-        "D": "Ringkasan"
+        "A": "Finishing",
+        "B": "Kolase",
+        "C": "Ikon / Simbol",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kolase\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-11",
+      "id": "seni-rupa-b11-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Penghapusan bekas pensil dan pengecekan ulang ejaan jadwal\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Komposisi Seimbang",
-        "B": "Sketsa Kolom",
-        "C": "Finishing",
-        "D": "Ikon / Simbol"
+        "A": "Finishing",
+        "B": "Komposisi Seimbang",
+        "C": "Sketsa Kolom",
+        "D": "Kolase"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Finishing\".",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-12",
+      "id": "seni-rupa-b11-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Berdasarkan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\", pasangan kegiatan yang tepat untuk \"1. Pengukuran\" adalah ....",
-      "pilihan": {
-        "A": "Menentukan margin bingkai dan ukuran 6 kolom hari",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Menghias bingkai motif lokal & melaminasi/menempel",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\" di atas! Data pada kolom kegiatan untuk \"3. Isi & Ikon\" adalah ....",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Tahapan Membuat Jadwal Pelajaran Hias, 1. Pengukuran memiliki kegiatan: Menentukan margin bingkai dan ukuran 6 kolom hari.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Berdasarkan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\", pasangan kegiatan yang tepat untuk \"2. Judul & Kolom\" adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Menulis judul tebal dan membuat grid rapi",
-        "C": "Menulis jadwal mapel + kode warna/ikon kecil",
-        "D": "Menentukan margin bingkai dan ukuran 6 kolom hari"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Menulis judul tebal dan membuat grid rapi",
+        "D": "Menulis jadwal mapel + kode warna/ikon kecil"
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Tahapan Membuat Jadwal Pelajaran Hias, 2. Judul & Kolom memiliki kegiatan: Menulis judul tebal dan membuat grid rapi.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Berdasarkan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\", pasangan kegiatan yang tepat untuk \"3. Isi & Ikon\" adalah ....",
-      "pilihan": {
-        "A": "Menulis jadwal mapel + kode warna/ikon kecil",
-        "B": "Menulis judul tebal dan membuat grid rapi",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Menentukan margin bingkai dan ukuran 6 kolom hari"
-      },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Pada tabel Tahapan Membuat Jadwal Pelajaran Hias, 3. Isi & Ikon memiliki kegiatan: Menulis jadwal mapel + kode warna/ikon kecil.",
       "level": "sedang"
     },
     {
-      "id": "seni-rupa-b11-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Berdasarkan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\", pasangan kegiatan yang tepat untuk \"4. Hias & Finishing\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Menghias bingkai motif lokal & melaminasi/menempel",
-        "C": "Menulis judul tebal dan membuat grid rapi",
-        "D": "Menulis jadwal mapel + kode warna/ikon kecil"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Tahapan Membuat Jadwal Pelajaran Hias, 4. Hias & Finishing memiliki kegiatan: Menghias bingkai motif lokal & melaminasi/menempel.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
-      "soal": "Pada materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah, manakah tahap yang sesuai dengan alat utama \"Penggaris, pensil\"?",
-      "pilihan": {
-        "A": "1. Pengukuran",
-        "B": "3. Isi & Ikon",
-        "C": "4. Hias & Finishing",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Penggaris, pensil\" merupakan bagian dari 1. Pengukuran.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
-      "soal": "Pada materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah, manakah tahap yang sesuai dengan alat utama \"Spidol hitam halus, penggaris\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "2. Judul & Kolom",
-        "C": "Bentuk campuran lain",
-        "D": "3. Isi & Ikon"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Spidol hitam halus, penggaris\" merupakan bagian dari 2. Judul & Kolom.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
-      "soal": "Pada materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah, manakah tahap yang sesuai dengan alat utama \"Pulpen, pensil warna\"?",
-      "pilihan": {
-        "A": "3. Isi & Ikon",
-        "B": "4. Hias & Finishing",
-        "C": "Bentuk campuran lain",
-        "D": "1. Pengukuran"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Pulpen, pensil warna\" merupakan bagian dari 3. Isi & Ikon.",
-      "level": "sulit"
-    },
-    {
-      "id": "seni-rupa-b11-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tahapan Membuat Jadwal Pelajaran Hias",
-      "soal": "Pada materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah, manakah tahap yang sesuai dengan alat utama \"Krayon, kertas origami, lem\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "2. Judul & Kolom",
-        "C": "1. Pengukuran",
-        "D": "4. Hias & Finishing"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Krayon, kertas origami, lem\" merupakan bagian dari 4. Hias & Finishing.",
-      "level": "sulit"
-    },
-    {
       "id": "seni-rupa-b11-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\"?",
+      "indikator": "Membaca informasi tabel pada Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "soal": "Perhatikan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\" di atas! Data pada kolom kegiatan untuk \"4. Hias & Finishing\" adalah ....",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing).",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Menghias bingkai motif lokal & melaminasi/menempel",
+        "D": "Menulis judul tebal dan membuat grid rapi"
       },
       "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing).",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Tahapan Membuat Jadwal Pelajaran Hias, 4. Hias & Finishing memiliki kegiatan: Menghias bingkai motif lokal & melaminasi/menempel.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -501,7 +669,37 @@
     {
       "id": "seni-rupa-b11-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Tahapan Membuat Jadwal Pelajaran Hias\"!",
+      "soal": "Perhatikan tabel \"Tahapan Membuat Jadwal Pelajaran Hias\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -522,6 +720,11 @@
       "id": "seni-rupa-b11-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Merancang dan Menghias Jadwal Pelajaran Tema Daerah berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

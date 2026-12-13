@@ -72,6 +72,10 @@
     }
   ],
   "pengertian": "Menjadi pahlawan lingkungan berarti bertindak nyata menjaga bumi lewat 3R dan hemat energi sekaligus bijak dalam kegiatan ekonomi: mendahulukan kebutuhan (primer–sekunder–tersier) di atas keinginan dan memahami peran produksi, distribusi, serta konsumsi yang bertanggung jawab.",
+  "bacaanInti": {
+    "judul": "Bijak Berekonomi di Koperasi Sekolah & Pasar Porong",
+    "teks": "Dalam pelajaran ekonomi IPAS SIBER, setiap orang memiliki tiga tingkat kebutuhan: PRIMER (pokok: pangan, sandang, papan), SEKUNDER (pelengkap: buku, sepatu, sepeda), dan TERSIER (mewah). Agar tidak boros dan tidak menambah sampah plastik, buatlah skala prioritas sebelum berbelanja dan pilih produk lokal Sidoarjo dengan tas kain sendiri!"
+  },
   "contoh": [
     "Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle).",
     "Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong.",
@@ -136,7 +140,7 @@
   ],
   "gambar": [
     {
-      "file": "/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg",
+      "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
       "caption": "Ilustrasi pendukung materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan pada IPAS Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
       "alt": "Ilustrasi kartun ramah anak tentang Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan tanpa teks",
       "prompt": "Ilustrasi konsep Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
@@ -177,255 +181,393 @@
     },
     {
       "id": "ipas-b8-s2-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bijak Berekonomi di Koperasi Sekolah & Pasar Porong",
+        "teks": "Dalam pelajaran ekonomi IPAS SIBER, setiap orang memiliki tiga tingkat kebutuhan: PRIMER (pokok: pangan, sandang, papan), SEKUNDER (pelengkap: buku, sepatu, sepeda), dan TERSIER (mewah). Agar tidak boros dan tidak menambah sampah plastik, buatlah skala prioritas sebelum berbelanja dan pilih produk lokal Sidoarjo dengan tas kain sendiri!"
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Menjadi pahlawan lingkungan berarti bertindak nyata menjaga bumi lewat 3R dan hemat energi sekaligus bijak dalam kegiatan ekonomi: mendahulukan kebutuhan (primer–sekunder–tersier) di atas keinginan dan memahami peran produksi, distribusi, serta konsumsi yang bertanggung jawab.",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" adalah: Menjadi pahlawan lingkungan berarti bertindak nyata menjaga bumi lewat 3R dan hemat energi sekaligus bijak dalam kegiatan ekonomi: mendahulukan kebutuhan (primer–sekunder–tersier) di atas keinginan dan memahami peran produksi, distribusi, serta konsumsi yang bertanggung jawab.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s2-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Aksi Pahlawan Lingkungan menerapkan 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang). Mereka juga berlatih melalui contoh nyata, yaitu Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong.."
+      },
+      "pilihan": {
+        "A": "Aksi Pahlawan Lingkungan menerapkan 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang).",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Aksi Pahlawan Lingkungan menerapkan 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+      "soal": "Perhatikan tabel di atas! Pasangan jenis / pelaku yang benar untuk \"Kebutuhan Primer\" adalah ....",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Pangan, Sandang, Papan",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Kebutuhan Primer\", kolom Jenis / Pelaku menunjukkan: Pangan, Sandang, Papan.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+      "soal": "Perhatikan tabel di atas! Pasangan jenis / pelaku yang benar untuk \"Kebutuhan Sekunder & Tersier\" adalah ....",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Pelengkap & barang mewah",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Kebutuhan Sekunder & Tersier\", kolom Jenis / Pelaku menunjukkan: Pelengkap & barang mewah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s2-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+      "soal": "Amati tabel di atas! Konsep manakah yang paling sesuai dengan keterangan \"Pedagang Pasar Porong; pembeli bawa tas kain sendiri\"?",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Distribusi & Konsumsi",
+        "B": "Semua pilihan salah",
+        "C": "Kebutuhan Primer",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Pedagang Pasar Porong; pembeli bawa tas kain sendiri\" pada tabel tersebut merujuk pada Distribusi & Konsumsi.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-b8-s2-pg-08",
+      "indikator": "Mengamati gambar ilustrasi materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan berikut."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle)."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", misalnya: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle)..",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-b8-s2-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kebutuhan PRIMER (pokok): pangan (makan), sandang (pakaian), papan (rumah).",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" mengingatkan poin penting: Kebutuhan PRIMER (pokok): pangan (makan), sandang (pakaian), papan (rumah).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b8-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Dalam materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", arti dari istilah \"3R (Reduce, Reuse, Recycle)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas",
-        "C": "Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "C": "Memakai barang/makanan secukupnya tanpa menyisakan sampah berlebih",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"3R (Reduce, Reuse, Recycle)\" berarti: Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s2-pg-04",
+      "id": "ipas-b8-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Dalam materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", arti dari istilah \"Primer, Sekunder, Tersier\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor)",
+        "D": "Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"Primer, Sekunder, Tersier\" berarti: Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s2-pg-05",
+      "id": "ipas-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Dalam materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", arti dari istilah \"Skala Prioritas\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas",
-        "C": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "B": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
+        "C": "Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Skala Prioritas\" berarti: Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s2-pg-06",
+      "id": "ipas-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Dalam materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", arti dari istilah \"Produksi & Distribusi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor)",
-        "B": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"Produksi & Distribusi\" berarti: Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor).",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s2-pg-07",
+      "id": "ipas-b8-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Dalam materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", arti dari istilah \"Konsumsi Bijak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Memakai barang/makanan secukupnya tanpa menyisakan sampah berlebih",
-        "B": "Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor)",
+        "B": "Memakai barang/makanan secukupnya tanpa menyisakan sampah berlebih",
+        "C": "Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas",
         "D": "Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Konsumsi Bijak\" berarti: Memakai barang/makanan secukupnya tanpa menyisakan sampah berlebih.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b8-s2-pg-08",
+      "id": "ipas-b8-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Skala Prioritas",
-        "C": "Primer, Sekunder, Tersier",
-        "D": "3R (Reduce, Reuse, Recycle)"
+        "A": "Lampiran",
+        "B": "3R (Reduce, Reuse, Recycle)",
+        "C": "Konsumsi Bijak",
+        "D": "Skala Prioritas"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"3R (Reduce, Reuse, Recycle)\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s2-pg-09",
+      "id": "ipas-b8-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "3R (Reduce, Reuse, Recycle)",
-        "B": "Ringkasan",
-        "C": "Primer, Sekunder, Tersier",
-        "D": "Konsumsi Bijak"
+        "A": "Ringkasan",
+        "B": "Produksi & Distribusi",
+        "C": "Skala Prioritas",
+        "D": "Primer, Sekunder, Tersier"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Primer, Sekunder, Tersier\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s2-pg-10",
+      "id": "ipas-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Urutan pemenuhan kebutuhan dari yang paling penting dan mendesak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Primer, Sekunder, Tersier",
-        "B": "Skala Prioritas",
-        "C": "Konsumsi Bijak",
-        "D": "Lampiran"
+        "A": "3R (Reduce, Reuse, Recycle)",
+        "B": "Lampiran",
+        "C": "Skala Prioritas",
+        "D": "Catatan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Skala Prioritas\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s2-pg-11",
+      "id": "ipas-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kegiatan membuat barang/jasa (produsen) dan menyalurkannya (distributor)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Skala Prioritas",
-        "B": "Lampiran",
+        "A": "Produksi & Distribusi",
+        "B": "Catatan",
         "C": "Ringkasan",
-        "D": "Produksi & Distribusi"
+        "D": "Skala Prioritas"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Produksi & Distribusi\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s2-pg-12",
+      "id": "ipas-b8-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Memakai barang/makanan secukupnya tanpa menyisakan sampah berlebih\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Konsumsi Bijak",
+        "A": "Konsumsi Bijak",
+        "B": "Catatan",
         "C": "Ringkasan",
-        "D": "Skala Prioritas"
+        "D": "Primer, Sekunder, Tersier"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Konsumsi Bijak\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b8-s2-pg-13",
+      "id": "ipas-b8-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "Berdasarkan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\", pasangan jenis / pelaku yang tepat untuk \"Kebutuhan Primer\" adalah ....",
-      "pilihan": {
-        "A": "Pelengkap & barang mewah",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Pangan, Sandang, Papan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\" di atas! Data pada kolom jenis / pelaku untuk \"Produksi\" adalah ....",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi, Kebutuhan Primer memiliki jenis / pelaku: Pangan, Sandang, Papan.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "Berdasarkan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\", pasangan jenis / pelaku yang tepat untuk \"Kebutuhan Sekunder & Tersier\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Pelengkap & barang mewah",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Produsen (pembuat)"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi, Kebutuhan Sekunder & Tersier memiliki jenis / pelaku: Pelengkap & barang mewah.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "Berdasarkan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\", pasangan jenis / pelaku yang tepat untuk \"Produksi\" adalah ....",
       "pilihan": {
         "A": "Distributor & Konsumen",
-        "B": "Produsen (pembuat)",
-        "C": "Pelengkap & barang mewah",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Produsen (pembuat)",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi, Produksi memiliki jenis / pelaku: Produsen (pembuat).",
       "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s2-pg-16",
-      "indikator": "Membaca informasi tabel pada Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "Berdasarkan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\", pasangan jenis / pelaku yang tepat untuk \"Distribusi & Konsumsi\" adalah ....",
-      "pilihan": {
-        "A": "Produsen (pembuat)",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Pelengkap & barang mewah",
-        "D": "Distributor & Konsumen"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi, Distribusi & Konsumsi memiliki jenis / pelaku: Distributor & Konsumen.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b8-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
-      "soal": "Pada materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, manakah konsep yang sesuai dengan contoh nyata ramah lingkungan \"Makanan bergizi lokal, seragam sekolah, rumah sehat\"?",
-      "pilihan": {
-        "A": "Distribusi & Konsumsi",
-        "B": "Tidak termasuk kategori",
-        "C": "Kebutuhan Primer",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Makanan bergizi lokal, seragam sekolah, rumah sehat\" merupakan bagian dari Kebutuhan Primer.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
-      "soal": "Pada materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, manakah konsep yang sesuai dengan contoh nyata ramah lingkungan \"Sepeda, tas sekolah; perhiasan/mobil mewah\"?",
-      "pilihan": {
-        "A": "Kebutuhan Sekunder & Tersier",
-        "B": "Bentuk campuran lain",
-        "C": "Kebutuhan Primer",
-        "D": "Distribusi & Konsumsi"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Sepeda, tas sekolah; perhiasan/mobil mewah\" merupakan bagian dari Kebutuhan Sekunder & Tersier.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
-      "soal": "Pada materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, manakah konsep yang sesuai dengan contoh nyata ramah lingkungan \"Perajin tas Tanggulangin, petambak bandeng\"?",
-      "pilihan": {
-        "A": "Produksi",
-        "B": "Bukan bagian tabel",
-        "C": "Kebutuhan Primer",
-        "D": "Distribusi & Konsumsi"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Perajin tas Tanggulangin, petambak bandeng\" merupakan bagian dari Produksi.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b8-s2-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
-      "soal": "Pada materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, manakah konsep yang sesuai dengan contoh nyata ramah lingkungan \"Pedagang Pasar Porong; pembeli bawa tas kain sendiri\"?",
-      "pilihan": {
-        "A": "Kebutuhan Sekunder & Tersier",
-        "B": "Bentuk campuran lain",
-        "C": "Distribusi & Konsumsi",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Pedagang Pasar Porong; pembeli bawa tas kain sendiri\" merupakan bagian dari Distribusi & Konsumsi.",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -502,7 +644,37 @@
     {
       "id": "ipas-b8-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\"!",
+      "soal": "Perhatikan tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +695,11 @@
       "id": "ipas-b8-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

@@ -163,40 +163,261 @@
     },
     {
       "id": "bahasa-inggris-b9-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Daily Activities (Kegiatan Sehari-Hari)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Daily Activities (Kegiatan Sehari-Hari)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Daily Activities (Kegiatan Sehari-Hari)",
+        "teks": "Gunakan \"in the morning\" (pagi), \"in the afternoon\" (siang/sore), \"in the evening\" (petang/malam awal), dan \"at night\" (malam hari). Untuk menyebut jam spesifik, selalu gunakan kata depan \"at\" (contoh: at six o’clock). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa I get up at five o’clock in the morning."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night).",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Daily Activities (Kegiatan Sehari-Hari)\" adalah: Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Daily Activities (Kegiatan Sehari-Hari)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Daily Activities (Kegiatan Sehari-Hari). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: get up = bangun tidur; go to bed = tidur. Mereka juga berlatih melalui contoh nyata, yaitu I take a bath and brush my teeth.."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "get up = bangun tidur; go to bed = tidur.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: get up = bangun tidur; go to bed = tidur.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kosakata Daily Activities",
+      "soal": "Perhatikan tabel di atas! Pasangan arti indonesia yang benar untuk \"Get up & pray\" adalah ....",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Berangkat ke sekolah",
+        "C": "Mengerjakan PR",
+        "D": "Bangun tidur & berdoa/salat"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Get up & pray\", kolom Arti Indonesia menunjukkan: Bangun tidur & berdoa/salat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kosakata Daily Activities",
+      "soal": "Perhatikan tabel di atas! Pasangan arti indonesia yang benar untuk \"Take a bath\" adalah ....",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Bangun tidur & berdoa/salat",
+        "D": "Mandi"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Take a bath\", kolom Arti Indonesia menunjukkan: Mandi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Kosakata Daily Activities",
+      "soal": "Amati tabel di atas! Bahasa Inggris manakah yang paling sesuai dengan keterangan \"In the afternoon\"?",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Water the flowers",
+        "B": "Go to school",
+        "C": "Semua pilihan salah",
+        "D": "Take a bath"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"In the afternoon\" pada tabel tersebut merujuk pada Water the flowers.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Daily Activities (Kegiatan Sehari-Hari)",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Daily Activities (Kegiatan Sehari-Hari)\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Daily Activities (Kegiatan Sehari-Hari) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Daily Activities (Kegiatan Sehari-Hari) berikut."
+      },
+      "pilihan": {
+        "A": "I get up at five o’clock in the morning.",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Daily Activities (Kegiatan Sehari-Hari)\", misalnya: I get up at five o’clock in the morning..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Daily Activities (Kegiatan Sehari-Hari)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Daily Activities (Kegiatan Sehari-Hari)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Daily Activities (Kegiatan Sehari-Hari) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Daily Activities (Kegiatan Sehari-Hari) berikut."
+      },
+      "pilihan": {
+        "A": "take a bath = mandi; brush my teeth = menggosok gigi.",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Daily Activities (Kegiatan Sehari-Hari)\" mengingatkan poin penting: take a bath = mandi; brush my teeth = menggosok gigi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Dalam materi \"Daily Activities (Kegiatan Sehari-Hari)\", arti dari istilah \"get up / wake up\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sarapan pagi",
-        "B": "Pergi tidur",
-        "C": "Bangun tidur",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Bangun tidur",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Makan siang / makan malam"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"get up / wake up\" berarti: Bangun tidur.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-03",
+      "id": "bahasa-inggris-b9-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Dalam materi \"Daily Activities (Kegiatan Sehari-Hari)\", arti dari istilah \"take a bath\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Makan siang / makan malam",
+        "A": "Makan siang / makan malam",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "C": "Mandi",
-        "D": "Bangun tidur"
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"take a bath\" berarti: Mandi.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-04",
+      "id": "bahasa-inggris-b9-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Dalam materi \"Daily Activities (Kegiatan Sehari-Hari)\", arti dari istilah \"have breakfast\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Bangun tidur",
-        "C": "Makan siang / makan malam",
+        "A": "Mandi",
+        "B": "Pergi tidur",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "D": "Sarapan pagi"
       },
       "kunci": "D",
@@ -204,13 +425,13 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-05",
+      "id": "bahasa-inggris-b9-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Dalam materi \"Daily Activities (Kegiatan Sehari-Hari)\", arti dari istilah \"have lunch / dinner\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Bangun tidur",
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Sarapan pagi",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Makan siang / makan malam"
       },
       "kunci": "D",
@@ -218,83 +439,83 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-06",
+      "id": "bahasa-inggris-b9-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Dalam materi \"Daily Activities (Kegiatan Sehari-Hari)\", arti dari istilah \"go to bed / sleep\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Pergi tidur",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Mandi",
-        "D": "Sarapan pagi"
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Bangun tidur",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"go to bed / sleep\" berarti: Pergi tidur.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-07",
+      "id": "bahasa-inggris-b9-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bangun tidur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "get up / wake up",
-        "B": "Lampiran",
+        "A": "have breakfast",
+        "B": "get up / wake up",
         "C": "Catatan",
         "D": "go to bed / sleep"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"get up / wake up\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-08",
+      "id": "bahasa-inggris-b9-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Mandi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "take a bath",
-        "B": "Catatan",
-        "C": "have breakfast",
-        "D": "go to bed / sleep"
+        "A": "get up / wake up",
+        "B": "take a bath",
+        "C": "Ringkasan",
+        "D": "have breakfast"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"take a bath\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-09",
+      "id": "bahasa-inggris-b9-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sarapan pagi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "have breakfast",
-        "C": "Lampiran",
-        "D": "take a bath"
+        "A": "have lunch / dinner",
+        "B": "Catatan",
+        "C": "have breakfast",
+        "D": "get up / wake up"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"have breakfast\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-10",
+      "id": "bahasa-inggris-b9-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Makan siang / makan malam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "get up / wake up",
-        "C": "have lunch / dinner",
-        "D": "Ringkasan"
+        "A": "Catatan",
+        "B": "have lunch / dinner",
+        "C": "Ringkasan",
+        "D": "take a bath"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"have lunch / dinner\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-11",
+      "id": "bahasa-inggris-b9-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pergi tidur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Lampiran",
-        "C": "get up / wake up",
+        "A": "Catatan",
+        "B": "take a bath",
+        "C": "have breakfast",
         "D": "go to bed / sleep"
       },
       "kunci": "D",
@@ -302,130 +523,102 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-12",
+      "id": "bahasa-inggris-b9-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Berdasarkan tabel \"Kosakata Daily Activities\", pasangan arti indonesia yang tepat untuk \"Get up & pray\" adalah ....",
-      "pilihan": {
-        "A": "Menyiram bunga",
-        "B": "Mandi",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Bangun tidur & berdoa/salat"
+      "soal": "Perhatikan tabel \"Kosakata Daily Activities\" di atas! Data pada kolom arti indonesia untuk \"Go to school\" adalah ....",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Kosakata Daily Activities, Get up & pray memiliki arti indonesia: Bangun tidur & berdoa/salat.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Berdasarkan tabel \"Kosakata Daily Activities\", pasangan arti indonesia yang tepat untuk \"Take a bath\" adalah ....",
       "pilihan": {
-        "A": "Mandi",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Bangun tidur & berdoa/salat",
-        "D": "Berangkat ke sekolah"
+        "A": "Berangkat ke sekolah",
+        "B": "Bangun tidur & berdoa/salat",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
-      "pembahasan": "Pada tabel Kosakata Daily Activities, Take a bath memiliki arti indonesia: Mandi.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Berdasarkan tabel \"Kosakata Daily Activities\", pasangan arti indonesia yang tepat untuk \"Go to school\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Berangkat ke sekolah",
-        "C": "Mengerjakan PR",
-        "D": "Mandi"
-      },
-      "kunci": "B",
       "pembahasan": "Pada tabel Kosakata Daily Activities, Go to school memiliki arti indonesia: Berangkat ke sekolah.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b9-s1-pg-15",
+      "id": "bahasa-inggris-b9-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Berdasarkan tabel \"Kosakata Daily Activities\", pasangan arti indonesia yang tepat untuk \"Do homework\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Mengerjakan PR",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Berangkat ke sekolah"
+      "soal": "Perhatikan tabel \"Kosakata Daily Activities\" di atas! Data pada kolom arti indonesia untuk \"Do homework\" adalah ....",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
       },
-      "kunci": "B",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Menyiram bunga",
+        "C": "Mengerjakan PR",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "C",
       "pembahasan": "Pada tabel Kosakata Daily Activities, Do homework memiliki arti indonesia: Mengerjakan PR.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Berdasarkan tabel \"Kosakata Daily Activities\", pasangan arti indonesia yang tepat untuk \"Water the flowers\" adalah ....",
-      "pilihan": {
-        "A": "Mengerjakan PR",
-        "B": "Bangun tidur & berdoa/salat",
-        "C": "Menyiram bunga",
-        "D": "Berangkat ke sekolah"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Kosakata Daily Activities, Water the flowers memiliki arti indonesia: Menyiram bunga.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kosakata Daily Activities",
-      "soal": "Pada materi Daily Activities (Kegiatan Sehari-Hari), manakah bahasa inggris yang sesuai dengan waktu umum \"In the morning\"?",
-      "pilihan": {
-        "A": "Water the flowers",
-        "B": "Get up & pray",
-        "C": "Tidak termasuk kategori",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"In the morning\" merupakan bagian dari Get up & pray.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kosakata Daily Activities",
-      "soal": "Pada materi Daily Activities (Kegiatan Sehari-Hari), manakah bahasa inggris yang sesuai dengan waktu umum \"Morning & afternoon\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Bentuk campuran lain",
-        "C": "Tidak termasuk kategori",
-        "D": "Take a bath"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Morning & afternoon\" merupakan bagian dari Take a bath.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kosakata Daily Activities",
-      "soal": "Pada materi Daily Activities (Kegiatan Sehari-Hari), manakah bahasa inggris yang sesuai dengan waktu umum \"In the evening\"?",
-      "pilihan": {
-        "A": "Do homework",
-        "B": "Go to school",
-        "C": "Get up & pray",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"In the evening\" merupakan bagian dari Do homework.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b9-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kosakata Daily Activities",
-      "soal": "Pada materi Daily Activities (Kegiatan Sehari-Hari), manakah bahasa inggris yang sesuai dengan waktu umum \"In the afternoon\"?",
-      "pilihan": {
-        "A": "Do homework",
-        "B": "Get up & pray",
-        "C": "Water the flowers",
-        "D": "Take a bath"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"In the afternoon\" merupakan bagian dari Water the flowers.",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -502,7 +695,42 @@
     {
       "id": "bahasa-inggris-b9-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Kosakata Daily Activities\"!",
+      "soal": "Perhatikan tabel \"Kosakata Daily Activities\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +751,11 @@
       "id": "bahasa-inggris-b9-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Daily Activities (Kegiatan Sehari-Hari)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Daily Activities (Kegiatan Sehari-Hari)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Daily Activities (Kegiatan Sehari-Hari) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Daily Activities (Kegiatan Sehari-Hari) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

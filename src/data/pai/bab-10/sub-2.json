@@ -159,269 +159,437 @@
     },
     {
       "id": "pai-b10-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Kerukunan dan Piagam Madinah",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Kerukunan dan Piagam Madinah\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Kerukunan dan Piagam Madinah",
+        "teks": "Penduduk Madinah sangat beragam, terdiri dari suku Aus, Khazraj, kaum Muhajirin, dan beberapa kabilah Yahudi. Agar tidak terjadi konflik, Nabi merumuskan Piagam Madinah. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Membuat kesepakatan kelas bersama wali kelas di awal semester agar semua tertib."
+      },
+      "pilihan": {
+        "A": "Piagam Madinah (Shahifah Madinah) adalah perjanjian tertulis yang dibuat Nabi Muhammad saw. bersama seluruh penduduk Madinah (muslim maupun nonmuslim) untuk hidup rukun, saling menghormati, dan menjaga keamanan kota bersama.",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Kerukunan dan Piagam Madinah\" adalah: Piagam Madinah (Shahifah Madinah) adalah perjanjian tertulis yang dibuat Nabi Muhammad saw. bersama seluruh penduduk Madinah (muslim maupun nonmuslim) untuk hidup rukun, saling menghormati, dan menjaga keamanan kota bersama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Kerukunan dan Piagam Madinah",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Kerukunan dan Piagam Madinah. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Piagam Madinah adalah perjanjian tertulis yang menyatukan seluruh warga Madinah. Mereka juga berlatih melalui contoh nyata, yaitu Menghormati tetangga atau teman yang berbeda agama saat mereka beribadah.."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Piagam Madinah adalah perjanjian tertulis yang menyatukan seluruh warga Madinah.",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Piagam Madinah adalah perjanjian tertulis yang menyatukan seluruh warga Madinah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Nilai Luhur Piagam Madinah",
+      "soal": "Perhatikan tabel di atas! Pasangan isi kesepakatan yang benar untuk \"Kebebasan beragama\" adalah ....",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Satu kesatuan warga yang saling bantu",
+        "B": "Hak setiap warga dilindungi",
+        "C": "Bebas beribadah sesuai keyakinan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Kebebasan beragama\", kolom Isi Kesepakatan menunjukkan: Bebas beribadah sesuai keyakinan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Nilai Luhur Piagam Madinah",
+      "soal": "Perhatikan tabel di atas! Pasangan isi kesepakatan yang benar untuk \"Persatuan\" adalah ....",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bebas beribadah sesuai keyakinan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Satu kesatuan warga yang saling bantu",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Persatuan\", kolom Isi Kesepakatan menunjukkan: Satu kesatuan warga yang saling bantu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Nilai Luhur Piagam Madinah",
+      "soal": "Amati tabel di atas! Nilai Piagam Madinah manakah yang paling sesuai dengan keterangan \"Saling menjaga barang & fasilitas sekolah\"?",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bela kota bersama",
+        "B": "Kebebasan beragama",
+        "C": "Semua pilihan salah",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Saling menjaga barang & fasilitas sekolah\" pada tabel tersebut merujuk pada Bela kota bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b10-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Kerukunan dan Piagam Madinah",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Kerukunan dan Piagam Madinah\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Kerukunan dan Piagam Madinah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kerukunan dan Piagam Madinah berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Membuat kesepakatan kelas bersama wali kelas di awal semester agar semua tertib.",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Kerukunan dan Piagam Madinah\", misalnya: Membuat kesepakatan kelas bersama wali kelas di awal semester agar semua tertib..",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Kerukunan dan Piagam Madinah",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Kerukunan dan Piagam Madinah\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Kerukunan dan Piagam Madinah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kerukunan dan Piagam Madinah berikut."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Piagam Madinah menjamin kebebasan beribadah bagi muslim dan nonmuslim.",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Kerukunan dan Piagam Madinah\" mengingatkan poin penting: Piagam Madinah menjamin kebebasan beribadah bagi muslim dan nonmuslim.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Kerukunan dan Piagam Madinah",
       "soal": "Dalam materi \"Kerukunan dan Piagam Madinah\", arti dari istilah \"Piagam Madinah\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Berdiskusi bersama untuk mencapai keputusan terbaik",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Sikap saling menghormati dan menghargai perbedaan"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Piagam Madinah\" berarti: Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s2-pg-03",
+      "id": "pai-b10-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Kerukunan dan Piagam Madinah",
       "soal": "Dalam materi \"Kerukunan dan Piagam Madinah\", arti dari istilah \"Toleransi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Tanggung jawab seluruh warga melindungi tempat tinggalnya",
         "B": "Sikap saling menghormati dan menghargai perbedaan",
-        "C": "Berdiskusi bersama untuk mencapai keputusan terbaik",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Toleransi\" berarti: Sikap saling menghormati dan menghargai perbedaan.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s2-pg-04",
+      "id": "pai-b10-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Kerukunan dan Piagam Madinah",
       "soal": "Dalam materi \"Kerukunan dan Piagam Madinah\", arti dari istilah \"Musyawarah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Memberikan hak kepada setiap orang sesuai porsinya",
-        "C": "Berdiskusi bersama untuk mencapai keputusan terbaik",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah",
+        "B": "Tanggung jawab seluruh warga melindungi tempat tinggalnya",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Berdiskusi bersama untuk mencapai keputusan terbaik"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Musyawarah\" berarti: Berdiskusi bersama untuk mencapai keputusan terbaik.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s2-pg-05",
+      "id": "pai-b10-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Kerukunan dan Piagam Madinah",
       "soal": "Dalam materi \"Kerukunan dan Piagam Madinah\", arti dari istilah \"Keamanan Bersama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Berdiskusi bersama untuk mencapai keputusan terbaik",
-        "C": "Tanggung jawab seluruh warga melindungi tempat tinggalnya",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Tanggung jawab seluruh warga melindungi tempat tinggalnya",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Keamanan Bersama\" berarti: Tanggung jawab seluruh warga melindungi tempat tinggalnya.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s2-pg-06",
+      "id": "pai-b10-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Kerukunan dan Piagam Madinah",
       "soal": "Dalam materi \"Kerukunan dan Piagam Madinah\", arti dari istilah \"Adil\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Memberikan hak kepada setiap orang sesuai porsinya",
         "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Sikap saling menghormati dan menghargai perbedaan"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Adil\" berarti: Memberikan hak kepada setiap orang sesuai porsinya.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s2-pg-07",
+      "id": "pai-b10-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perjanjian tertulis pertama yang mengatur kerukunan warga Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Piagam Madinah",
-        "C": "Toleransi",
-        "D": "Keamanan Bersama"
+        "A": "Ringkasan",
+        "B": "Musyawarah",
+        "C": "Piagam Madinah",
+        "D": "Adil"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piagam Madinah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-08",
+      "id": "pai-b10-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sikap saling menghormati dan menghargai perbedaan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Adil",
-        "C": "Toleransi",
-        "D": "Ringkasan"
+        "A": "Catatan",
+        "B": "Piagam Madinah",
+        "C": "Adil",
+        "D": "Toleransi"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Toleransi\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-09",
+      "id": "pai-b10-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Berdiskusi bersama untuk mencapai keputusan terbaik\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Musyawarah",
-        "B": "Toleransi",
-        "C": "Lampiran",
-        "D": "Catatan"
+        "A": "Catatan",
+        "B": "Adil",
+        "C": "Toleransi",
+        "D": "Musyawarah"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Musyawarah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-10",
+      "id": "pai-b10-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tanggung jawab seluruh warga melindungi tempat tinggalnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Keamanan Bersama",
-        "C": "Piagam Madinah",
-        "D": "Catatan"
+        "A": "Piagam Madinah",
+        "B": "Toleransi",
+        "C": "Catatan",
+        "D": "Keamanan Bersama"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keamanan Bersama\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-11",
+      "id": "pai-b10-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Memberikan hak kepada setiap orang sesuai porsinya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Piagam Madinah",
-        "B": "Lampiran",
-        "C": "Ringkasan",
-        "D": "Adil"
+        "A": "Keamanan Bersama",
+        "B": "Adil",
+        "C": "Piagam Madinah",
+        "D": "Toleransi"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Adil\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-12",
+      "id": "pai-b10-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Kerukunan dan Piagam Madinah",
-      "soal": "Berdasarkan tabel \"Nilai Luhur Piagam Madinah\", pasangan isi kesepakatan yang tepat untuk \"Kebebasan beragama\" adalah ....",
-      "pilihan": {
-        "A": "Hak setiap warga dilindungi",
-        "B": "Bebas beribadah sesuai keyakinan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      "soal": "Perhatikan tabel \"Nilai Luhur Piagam Madinah\" di atas! Data pada kolom isi kesepakatan untuk \"Keadilan hukum\" adalah ....",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Nilai Luhur Piagam Madinah, Kebebasan beragama memiliki isi kesepakatan: Bebas beribadah sesuai keyakinan.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Kerukunan dan Piagam Madinah",
-      "soal": "Berdasarkan tabel \"Nilai Luhur Piagam Madinah\", pasangan isi kesepakatan yang tepat untuk \"Persatuan\" adalah ....",
       "pilihan": {
         "A": "Satu kesatuan warga yang saling bantu",
-        "B": "Hak setiap warga dilindungi",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Nilai Luhur Piagam Madinah, Persatuan memiliki isi kesepakatan: Satu kesatuan warga yang saling bantu.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Kerukunan dan Piagam Madinah",
-      "soal": "Berdasarkan tabel \"Nilai Luhur Piagam Madinah\", pasangan isi kesepakatan yang tepat untuk \"Keadilan hukum\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "C": "Hak setiap warga dilindungi",
-        "D": "Bebas beribadah sesuai keyakinan"
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Nilai Luhur Piagam Madinah, Keadilan hukum memiliki isi kesepakatan: Hak setiap warga dilindungi.",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Kerukunan dan Piagam Madinah",
-      "soal": "Berdasarkan tabel \"Nilai Luhur Piagam Madinah\", pasangan isi kesepakatan yang tepat untuk \"Bela kota bersama\" adalah ....",
-      "pilihan": {
-        "A": "Hak setiap warga dilindungi",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Bebas beribadah sesuai keyakinan",
-        "D": "Saling menjaga keamanan lingkungan"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Nilai Luhur Piagam Madinah, Bela kota bersama memiliki isi kesepakatan: Saling menjaga keamanan lingkungan.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Nilai Luhur Piagam Madinah",
-      "soal": "Pada materi Kerukunan dan Piagam Madinah, manakah nilai piagam madinah yang sesuai dengan penerapan di sekolah \"Tidak mengganggu teman yang berdoa\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Tidak termasuk kategori",
-        "C": "Bela kota bersama",
-        "D": "Kebebasan beragama"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Tidak mengganggu teman yang berdoa\" merupakan bagian dari Kebebasan beragama.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Nilai Luhur Piagam Madinah",
-      "soal": "Pada materi Kerukunan dan Piagam Madinah, manakah nilai piagam madinah yang sesuai dengan penerapan di sekolah \"Bermain bersama tanpa pilih-pilih suku\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Keadilan hukum",
-        "C": "Bela kota bersama",
-        "D": "Persatuan"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Bermain bersama tanpa pilih-pilih suku\" merupakan bagian dari Persatuan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Nilai Luhur Piagam Madinah",
-      "soal": "Pada materi Kerukunan dan Piagam Madinah, manakah nilai piagam madinah yang sesuai dengan penerapan di sekolah \"Aturan kelas berlaku bagi semua siswa\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Keadilan hukum",
-        "C": "Bela kota bersama",
-        "D": "Kebebasan beragama"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Aturan kelas berlaku bagi semua siswa\" merupakan bagian dari Keadilan hukum.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Nilai Luhur Piagam Madinah",
-      "soal": "Pada materi Kerukunan dan Piagam Madinah, manakah nilai piagam madinah yang sesuai dengan penerapan di sekolah \"Saling menjaga barang & fasilitas sekolah\"?",
-      "pilihan": {
-        "A": "Persatuan",
-        "B": "Tidak termasuk kategori",
-        "C": "Bela kota bersama",
-        "D": "Kebebasan beragama"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Saling menjaga barang & fasilitas sekolah\" merupakan bagian dari Bela kota bersama.",
-      "level": "sulit"
-    },
-    {
       "id": "pai-b10-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Kerukunan dan Piagam Madinah",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Kerukunan dan Piagam Madinah\"?",
+      "indikator": "Membaca informasi tabel pada Kerukunan dan Piagam Madinah",
+      "soal": "Perhatikan tabel \"Nilai Luhur Piagam Madinah\" di atas! Data pada kolom isi kesepakatan untuk \"Bela kota bersama\" adalah ....",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Piagam Madinah (Shahifah Madinah) adalah perjanjian tertulis yang dibuat Nabi Muhammad saw. bersama seluruh penduduk Madinah (muslim maupun nonmuslim) untuk hidup rukun, saling menghormati, dan menjaga keamanan kota bersama.",
-        "B": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "C": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Saling menjaga keamanan lingkungan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Satu kesatuan warga yang saling bantu",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "A",
-      "pembahasan": "Pengertian utamanya adalah: Piagam Madinah (Shahifah Madinah) adalah perjanjian tertulis yang dibuat Nabi Muhammad saw. bersama seluruh penduduk Madinah (muslim maupun nonmuslim) untuk hidup rukun, saling menghormati, dan menjaga keamanan kota bersama.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Nilai Luhur Piagam Madinah, Bela kota bersama memiliki isi kesepakatan: Saling menjaga keamanan lingkungan.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -498,7 +666,37 @@
     {
       "id": "pai-b10-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Kerukunan dan Piagam Madinah",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Nilai Luhur Piagam Madinah\"!",
+      "soal": "Perhatikan tabel \"Nilai Luhur Piagam Madinah\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Nilai Luhur Piagam Madinah",
+        "kolom": [
+          "Nilai Piagam Madinah",
+          "Isi Kesepakatan",
+          "Penerapan di Sekolah"
+        ],
+        "baris": [
+          [
+            "Kebebasan beragama",
+            "Bebas beribadah sesuai keyakinan",
+            "Tidak mengganggu teman yang berdoa"
+          ],
+          [
+            "Persatuan",
+            "Satu kesatuan warga yang saling bantu",
+            "Bermain bersama tanpa pilih-pilih suku"
+          ],
+          [
+            "Keadilan hukum",
+            "Hak setiap warga dilindungi",
+            "Aturan kelas berlaku bagi semua siswa"
+          ],
+          [
+            "Bela kota bersama",
+            "Saling menjaga keamanan lingkungan",
+            "Saling menjaga barang & fasilitas sekolah"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -519,6 +717,11 @@
       "id": "pai-b10-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Kerukunan dan Piagam Madinah",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Kerukunan dan Piagam Madinah\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Kerukunan dan Piagam Madinah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kerukunan dan Piagam Madinah berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

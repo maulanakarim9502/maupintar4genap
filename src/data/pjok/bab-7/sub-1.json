@@ -158,68 +158,274 @@
     },
     {
       "id": "pjok-b7-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Latihan Kekuatan dan Daya Tahan Otot",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Latihan Kekuatan dan Daya Tahan Otot\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Latihan Kekuatan dan Daya Tahan Otot",
+        "teks": "Untuk anak usia 9–10 tahun, latihan dilakukan dengan beban tubuh sendiri secara bertahap dan menyenangkan (misalnya 5–10 ulangan), jangan memaksakan diri jika terasa sakit. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Kekuatan otot lengan dan bahu: push-up (bisa bertumpu lutut untuk anak SD) dan gerobak dorong."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari dengan semangat tanpa mengalami kelelahan yang berarti, serta masih memiliki cadangan tenaga untuk kegiatan lain.",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Latihan Kekuatan dan Daya Tahan Otot\" adalah: Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari dengan semangat tanpa mengalami kelelahan yang berarti, serta masih memiliki cadangan tenaga untuk kegiatan lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Latihan Kekuatan dan Daya Tahan Otot",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Latihan Kekuatan dan Daya Tahan Otot. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Kebugaran jasmani adalah kemampuan tubuh beraktivitas tanpa mudah lelah. Mereka juga berlatih melalui contoh nyata, yaitu Kekuatan otot perut: sit-up (baring duduk).."
+      },
+      "pilihan": {
+        "A": "Kebugaran jasmani adalah kemampuan tubuh beraktivitas tanpa mudah lelah.",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Kebugaran jasmani adalah kemampuan tubuh beraktivitas tanpa mudah lelah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Latihan dan Otot yang Dilatih",
+      "soal": "Perhatikan tabel di atas! Pasangan bagian otot utama yang benar untuk \"Push-up / Gerobak dorong\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Otot punggung",
+        "C": "Otot perut",
+        "D": "Lengan, bahu, dada"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Push-up / Gerobak dorong\", kolom Bagian Otot Utama menunjukkan: Lengan, bahu, dada.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Latihan dan Otot yang Dilatih",
+      "soal": "Perhatikan tabel di atas! Pasangan bagian otot utama yang benar untuk \"Sit-up (baring duduk)\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Jantung, paru-paru, kaki",
+        "B": "Otot punggung",
+        "C": "Otot perut",
+        "D": "Lengan, bahu, dada"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Sit-up (baring duduk)\", kolom Bagian Otot Utama menunjukkan: Otot perut.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Jenis Latihan dan Otot yang Dilatih",
+      "soal": "Amati tabel di atas! Nama Latihan manakah yang paling sesuai dengan keterangan \"Daya tahan jantung-paru\"?",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Joging / Lompat tali",
+        "B": "Sit-up (baring duduk)",
+        "C": "Tidak termasuk materi",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Daya tahan jantung-paru\" pada tabel tersebut merujuk pada Joging / Lompat tali.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b7-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Latihan Kekuatan dan Daya Tahan Otot",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Latihan Kekuatan dan Daya Tahan Otot\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kekuatan dan Daya Tahan Otot untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kekuatan dan Daya Tahan Otot berikut."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Kekuatan otot lengan dan bahu: push-up (bisa bertumpu lutut untuk anak SD) dan gerobak dorong.",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Latihan Kekuatan dan Daya Tahan Otot\", misalnya: Kekuatan otot lengan dan bahu: push-up (bisa bertumpu lutut untuk anak SD) dan gerobak dorong..",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Latihan Kekuatan dan Daya Tahan Otot",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Latihan Kekuatan dan Daya Tahan Otot\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kekuatan dan Daya Tahan Otot untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kekuatan dan Daya Tahan Otot berikut."
+      },
+      "pilihan": {
+        "A": "Push-up dan berjalan gerobak dorong melatih kekuatan otot lengan.",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Latihan Kekuatan dan Daya Tahan Otot\" mengingatkan poin penting: Push-up dan berjalan gerobak dorong melatih kekuatan otot lengan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Dalam materi \"Latihan Kekuatan dan Daya Tahan Otot\", arti dari istilah \"Kebugaran Jasmani\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
-        "B": "Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan",
+        "A": "Latihan baring duduk untuk melatih otot perut",
+        "B": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
         "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah"
+        "D": "Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Kebugaran Jasmani\" berarti: Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s1-pg-03",
+      "id": "pjok-b7-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Dalam materi \"Latihan Kekuatan dan Daya Tahan Otot\", arti dari istilah \"Kekuatan Otot\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kemampuan otot menahan atau mengangkat beban",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
-        "D": "Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kemampuan otot menahan atau mengangkat beban",
+        "C": "Latihan baring duduk untuk melatih otot perut",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Kekuatan Otot\" berarti: Kemampuan otot menahan atau mengangkat beban.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s1-pg-04",
+      "id": "pjok-b7-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Dalam materi \"Latihan Kekuatan dan Daya Tahan Otot\", arti dari istilah \"Daya Tahan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kemampuan otot menahan atau mengangkat beban",
-        "B": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah",
+        "C": "Latihan baring duduk untuk melatih otot perut",
+        "D": "Latihan telungkup mendorong tubuh naik turun dengan tangan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Daya Tahan\" berarti: Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s1-pg-05",
+      "id": "pjok-b7-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Dalam materi \"Latihan Kekuatan dan Daya Tahan Otot\", arti dari istilah \"Push-up\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah",
-        "C": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
-        "D": "Latihan baring duduk untuk melatih otot perut"
+        "A": "Latihan telungkup mendorong tubuh naik turun dengan tangan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"Push-up\" berarti: Latihan telungkup mendorong tubuh naik turun dengan tangan.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s1-pg-06",
+      "id": "pjok-b7-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Dalam materi \"Latihan Kekuatan dan Daya Tahan Otot\", arti dari istilah \"Sit-up\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Latihan baring duduk untuk melatih otot perut",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan",
         "D": "Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah"
       },
       "kunci": "A",
@@ -227,200 +433,162 @@
       "level": "mudah"
     },
     {
-      "id": "pjok-b7-s1-pg-07",
+      "id": "pjok-b7-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kesanggupan tubuh beraktivitas tanpa kelelahan berlebihan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sit-up",
+        "A": "Lampiran",
         "B": "Daya Tahan",
-        "C": "Kebugaran Jasmani",
-        "D": "Ringkasan"
+        "C": "Catatan",
+        "D": "Kebugaran Jasmani"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kebugaran Jasmani\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-08",
+      "id": "pjok-b7-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kemampuan otot menahan atau mengangkat beban\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kekuatan Otot",
-        "B": "Daya Tahan",
-        "C": "Sit-up",
-        "D": "Ringkasan"
+        "A": "Daya Tahan",
+        "B": "Kebugaran Jasmani",
+        "C": "Kekuatan Otot",
+        "D": "Catatan"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kekuatan Otot\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-09",
+      "id": "pjok-b7-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kemampuan tubuh bekerja dalam waktu cukup lama tanpa lelah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Sit-up",
-        "C": "Catatan",
-        "D": "Daya Tahan"
+        "A": "Lampiran",
+        "B": "Daya Tahan",
+        "C": "Kekuatan Otot",
+        "D": "Kebugaran Jasmani"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Daya Tahan\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-10",
+      "id": "pjok-b7-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Latihan telungkup mendorong tubuh naik turun dengan tangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Push-up",
-        "C": "Sit-up",
+        "A": "Daya Tahan",
+        "B": "Kekuatan Otot",
+        "C": "Push-up",
         "D": "Ringkasan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Push-up\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-11",
+      "id": "pjok-b7-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Latihan baring duduk untuk melatih otot perut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Daya Tahan",
-        "B": "Sit-up",
-        "C": "Ringkasan",
-        "D": "Push-up"
+        "A": "Ringkasan",
+        "B": "Kekuatan Otot",
+        "C": "Kebugaran Jasmani",
+        "D": "Sit-up"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sit-up\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-12",
+      "id": "pjok-b7-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Berdasarkan tabel \"Jenis Latihan dan Otot yang Dilatih\", pasangan bagian otot utama yang tepat untuk \"Push-up / Gerobak dorong\" adalah ....",
+      "soal": "Perhatikan tabel \"Jenis Latihan dan Otot yang Dilatih\" di atas! Data pada kolom bagian otot utama untuk \"Back-up\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Lengan, bahu, dada",
-        "B": "Otot perut",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Otot punggung",
         "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "D": "Lengan, bahu, dada"
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Jenis Latihan dan Otot yang Dilatih, Push-up / Gerobak dorong memiliki bagian otot utama: Lengan, bahu, dada.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Berdasarkan tabel \"Jenis Latihan dan Otot yang Dilatih\", pasangan bagian otot utama yang tepat untuk \"Sit-up (baring duduk)\" adalah ....",
-      "pilihan": {
-        "A": "Otot perut",
-        "B": "Jantung, paru-paru, kaki",
-        "C": "Lengan, bahu, dada",
-        "D": "Otot punggung"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Jenis Latihan dan Otot yang Dilatih, Sit-up (baring duduk) memiliki bagian otot utama: Otot perut.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Berdasarkan tabel \"Jenis Latihan dan Otot yang Dilatih\", pasangan bagian otot utama yang tepat untuk \"Back-up\" adalah ....",
-      "pilihan": {
-        "A": "Otot perut",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Jantung, paru-paru, kaki",
-        "D": "Otot punggung"
-      },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Pada tabel Jenis Latihan dan Otot yang Dilatih, Back-up memiliki bagian otot utama: Otot punggung.",
       "level": "sedang"
     },
     {
-      "id": "pjok-b7-s1-pg-15",
+      "id": "pjok-b7-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Berdasarkan tabel \"Jenis Latihan dan Otot yang Dilatih\", pasangan bagian otot utama yang tepat untuk \"Joging / Lompat tali\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Jantung, paru-paru, kaki",
-        "D": "Lengan, bahu, dada"
+      "soal": "Perhatikan tabel \"Jenis Latihan dan Otot yang Dilatih\" di atas! Data pada kolom bagian otot utama untuk \"Joging / Lompat tali\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
       },
-      "kunci": "C",
+      "pilihan": {
+        "A": "Otot punggung",
+        "B": "Otot perut",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Jantung, paru-paru, kaki"
+      },
+      "kunci": "D",
       "pembahasan": "Pada tabel Jenis Latihan dan Otot yang Dilatih, Joging / Lompat tali memiliki bagian otot utama: Jantung, paru-paru, kaki.",
       "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Latihan dan Otot yang Dilatih",
-      "soal": "Pada materi Latihan Kekuatan dan Daya Tahan Otot, manakah nama latihan yang sesuai dengan unsur kebugaran \"Kekuatan otot lengan\"?",
-      "pilihan": {
-        "A": "Back-up",
-        "B": "Push-up / Gerobak dorong",
-        "C": "Sit-up (baring duduk)",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Kekuatan otot lengan\" merupakan bagian dari Push-up / Gerobak dorong.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Latihan dan Otot yang Dilatih",
-      "soal": "Pada materi Latihan Kekuatan dan Daya Tahan Otot, manakah nama latihan yang sesuai dengan unsur kebugaran \"Kekuatan otot perut\"?",
-      "pilihan": {
-        "A": "Back-up",
-        "B": "Push-up / Gerobak dorong",
-        "C": "Sit-up (baring duduk)",
-        "D": "Joging / Lompat tali"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Kekuatan otot perut\" merupakan bagian dari Sit-up (baring duduk).",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Latihan dan Otot yang Dilatih",
-      "soal": "Pada materi Latihan Kekuatan dan Daya Tahan Otot, manakah nama latihan yang sesuai dengan unsur kebugaran \"Kekuatan otot punggung\"?",
-      "pilihan": {
-        "A": "Sit-up (baring duduk)",
-        "B": "Bentuk campuran lain",
-        "C": "Joging / Lompat tali",
-        "D": "Back-up"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Kekuatan otot punggung\" merupakan bagian dari Back-up.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Latihan dan Otot yang Dilatih",
-      "soal": "Pada materi Latihan Kekuatan dan Daya Tahan Otot, manakah nama latihan yang sesuai dengan unsur kebugaran \"Daya tahan jantung-paru\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Joging / Lompat tali",
-        "C": "Sit-up (baring duduk)",
-        "D": "Push-up / Gerobak dorong"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Daya tahan jantung-paru\" merupakan bagian dari Joging / Lompat tali.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b7-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Latihan Kekuatan dan Daya Tahan Otot\"?",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "C": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "D": "Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari dengan semangat tanpa mengalami kelelahan yang berarti, serta masih memiliki cadangan tenaga untuk kegiatan lain."
-      },
-      "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Kebugaran jasmani adalah kemampuan tubuh melakukan aktivitas sehari-hari dengan semangat tanpa mengalami kelelahan yang berarti, serta masih memiliki cadangan tenaga untuk kegiatan lain.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "pjok-b7-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kekuatan dan Daya Tahan Otot",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Jenis Latihan dan Otot yang Dilatih\"!",
+      "soal": "Perhatikan tabel \"Jenis Latihan dan Otot yang Dilatih\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Jenis Latihan dan Otot yang Dilatih",
+        "kolom": [
+          "Nama Latihan",
+          "Bagian Otot Utama",
+          "Unsur Kebugaran"
+        ],
+        "baris": [
+          [
+            "Push-up / Gerobak dorong",
+            "Lengan, bahu, dada",
+            "Kekuatan otot lengan"
+          ],
+          [
+            "Sit-up (baring duduk)",
+            "Otot perut",
+            "Kekuatan otot perut"
+          ],
+          [
+            "Back-up",
+            "Otot punggung",
+            "Kekuatan otot punggung"
+          ],
+          [
+            "Joging / Lompat tali",
+            "Jantung, paru-paru, kaki",
+            "Daya tahan jantung-paru"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "pjok-b7-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kekuatan dan Daya Tahan Otot",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Latihan Kekuatan dan Daya Tahan Otot\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Latihan Kekuatan dan Daya Tahan Otot untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Latihan Kekuatan dan Daya Tahan Otot berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

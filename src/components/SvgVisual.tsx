@@ -1,19 +1,24 @@
 import type { SvgVisualConfig } from '../types';
 
-export function SvgVisual({ config }: { config: SvgVisualConfig }) {
+export function SvgVisual({ config, compact = false }: { config: SvgVisualConfig; compact?: boolean }) {
   return (
-    <figure className="my-5 rounded border border-slate-300 dark:border-slate-700 bg-white p-4 text-slate-900 print-avoid-break">
-      <div className="mb-2 text-sm font-bold text-slate-800">{config.judul}</div>
-      <div className="flex justify-center overflow-x-auto py-2">
+    <figure
+      className={`${
+        compact ? 'my-2.5 p-2.5' : 'my-5 p-4'
+      } rounded border border-slate-300 dark:border-slate-700 bg-white text-slate-900 print-avoid-break`}
+    >
+      <div className={`${compact ? 'mb-1.5 text-xs' : 'mb-2 text-sm'} font-bold text-slate-800`}>{config.judul}</div>
+      <div className={`flex justify-center overflow-x-auto ${compact ? 'py-1' : 'py-2'}`}>
         {config.jenis === 'grid-luas' && <GridLuasSvg data={config.data} />}
         {config.jenis === 'kubus-volume' && <KubusVolumeSvg />}
         {config.jenis === 'bangun-datar' && <BangunDatarSvg />}
         {config.jenis === 'piktogram' && <PiktogramSvg data={config.data} />}
         {config.jenis === 'diagram-batang' && <DiagramBatangSvg data={config.data} />}
         {config.jenis === 'jam-analog' && <JamAnalogSvg data={config.data} />}
+        {config.jenis === 'pecahan' && <PecahanSvg data={config.data} />}
       </div>
-      <figcaption className="mt-2 text-center text-xs text-slate-600">
-        {config.keterangan} (Diagram vektor presisi — bukan gambar AI).
+      <figcaption className={`${compact ? 'mt-1 text-[11px]' : 'mt-2 text-xs'} text-center text-slate-600`}>
+        {config.keterangan} (Diagram vektor presisi).
       </figcaption>
     </figure>
   );
@@ -276,3 +281,48 @@ function JamAnalogSvg({ data }: { data: Record<string, unknown> }) {
     </div>
   );
 }
+
+function PecahanSvg({ data }: { data: Record<string, unknown> }) {
+  const items = (data.items as Array<{ label?: string; num: number; den: number; color?: string }>) || [
+    { label: '1/2', num: 1, den: 2, color: '#059669' },
+    { label: '2/4', num: 2, den: 4, color: '#0284c7' },
+    { label: '4/8', num: 4, den: 8, color: '#d97706' },
+  ];
+  const barW = 240;
+  const barH = 28;
+  const rowH = 44;
+  const padL = 78;
+  const w = padL + barW + 20;
+  const h = items.length * rowH + 14;
+  return (
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} className="max-w-full h-auto" role="img" aria-label="Diagram pita pecahan">
+      {items.map((item, r) => {
+        const y = 10 + r * rowH;
+        const den = Math.max(1, Number(item.den || 2));
+        const num = Math.max(0, Math.min(den, Number(item.num || 0)));
+        const segW = barW / den;
+        const fill = item.color || '#059669';
+        return (
+          <g key={r}>
+            <text x={padL - 10} y={y + 19} textAnchor="end" fontSize="13" fontWeight="700" fontFamily="IBM Plex Mono, monospace" fill="#0f172a">
+              {item.label || `${num}/${den}`}
+            </text>
+            {Array.from({ length: den }).map((_, i) => (
+              <rect
+                key={i}
+                x={padL + i * segW}
+                y={y}
+                width={segW}
+                height={barH}
+                fill={i < num ? fill : '#f1f5f9'}
+                stroke="#0f172a"
+                strokeWidth="1.4"
+              />
+            ))}
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+

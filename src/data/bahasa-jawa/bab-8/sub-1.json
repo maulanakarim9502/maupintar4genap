@@ -72,6 +72,10 @@
     }
   ],
   "pengertian": "Unggah-ungguh basa yaiku tata krama utawa aturan sopan santun nggunakake basa Jawa miturut sapa sing diajak guneman. Sing pokok ana loro: basa Ngoko (akrab/sapantaran) lan basa Krama (alus/ngajeni wong luwih tuwa).",
+  "bacaanInti": {
+    "judul": "Pacelathon Pamit Sekolah (Basa Krama Alus)",
+    "teks": "Raka: \"Bu, nyuwun pangapunten, kula sampun nedha sekulipun. Ibu sampun dhahar?\" Ibu: \"Sampun, Le. Kowe budhal jam pira?\" Raka: \"Kula nyuwun pamit badhe bidhal sekolah samenika, Bu. Assalamu’alaikum.\" — Elinga: \"dhahar\" lan \"tindak\" mung kanggo wong tuwa/guru, dene kanggo awake dhewe nganggo \"nedha\" lan \"bidhal/kesah\"."
+  },
   "contoh": [
     "Ngoko (marang kanca): \"Kowe wis mangan, ta?\"",
     "Krama alus (marang ibu/guru): \"Panjenengan sampun dhahar, Bu?\"",
@@ -168,82 +172,318 @@
     },
     {
       "id": "bahasa-jawa-b8-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Basa Ngoko lan Basa Krama ing Pacelathon",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Basa Ngoko lan Basa Krama ing Pacelathon\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Pacelathon Pamit Sekolah (Basa Krama Alus)",
+        "teks": "Raka: \"Bu, nyuwun pangapunten, kula sampun nedha sekulipun. Ibu sampun dhahar?\" Ibu: \"Sampun, Le. Kowe budhal jam pira?\" Raka: \"Kula nyuwun pamit badhe bidhal sekolah samenika, Bu. Assalamu’alaikum.\" — Elinga: \"dhahar\" lan \"tindak\" mung kanggo wong tuwa/guru, dene kanggo awake dhewe nganggo \"nedha\" lan \"bidhal/kesah\"."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Unggah-ungguh basa yaiku tata krama utawa aturan sopan santun nggunakake basa Jawa miturut sapa sing diajak guneman. Sing pokok ana loro: basa Ngoko (akrab/sapantaran) lan basa Krama (alus/ngajeni wong luwih tuwa).",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Basa Ngoko lan Basa Krama ing Pacelathon\" adalah: Unggah-ungguh basa yaiku tata krama utawa aturan sopan santun nggunakake basa Jawa miturut sapa sing diajak guneman. Sing pokok ana loro: basa Ngoko (akrab/sapantaran) lan basa Krama (alus/ngajeni wong luwih tuwa).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Basa Ngoko lan Basa Krama ing Pacelathon",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Basa Ngoko lan Basa Krama ing Pacelathon. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Basa Ngoko dienggo marang kanca sapantaran utawa wong sing luwih enom. Mereka juga berlatih melalui contoh nyata, yaitu Krama alus (marang ibu/guru): \"Panjenengan sampun dhahar, Bu?\"."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Basa Ngoko dienggo marang kanca sapantaran utawa wong sing luwih enom.",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Basa Ngoko dienggo marang kanca sapantaran utawa wong sing luwih enom.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+      "soal": "Perhatikan tabel di atas! Pasangan krama lugu (awake dhewe) yang benar untuk \"Mangan (makan)\" adalah ....",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kesah / bidhal",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kula / Sampeyan",
+        "D": "Nedha"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Mangan (makan)\", kolom Krama Lugu (Awake Dhewe) menunjukkan: Nedha.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+      "soal": "Perhatikan tabel di atas! Pasangan krama lugu (awake dhewe) yang benar untuk \"Turu (tidur)\" adalah ....",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tilem",
+        "B": "Kula / Sampeyan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Nedha"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Turu (tidur)\", kolom Krama Lugu (Awake Dhewe) menunjukkan: Tilem.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+      "soal": "Amati tabel di atas! Ngoko (Kanca) manakah yang paling sesuai dengan keterangan \"Dalem / Panjenengan\"?",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar tabel",
+        "B": "Aku / Kowe",
+        "C": "Ngombe (minum)",
+        "D": "Semua pilihan salah"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Dalem / Panjenengan\" pada tabel tersebut merujuk pada Aku / Kowe.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Basa Ngoko lan Basa Krama ing Pacelathon",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Basa Ngoko lan Basa Krama ing Pacelathon\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Basa Ngoko lan Basa Krama ing Pacelathon untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Basa Ngoko lan Basa Krama ing Pacelathon berikut."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Ngoko (marang kanca): \"Kowe wis mangan, ta?\""
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Basa Ngoko lan Basa Krama ing Pacelathon\", misalnya: Ngoko (marang kanca): \"Kowe wis mangan, ta?\".",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Basa Ngoko lan Basa Krama ing Pacelathon",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Basa Ngoko lan Basa Krama ing Pacelathon untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Basa Ngoko lan Basa Krama ing Pacelathon berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Basa Krama Alus dienggo marang wong tuwa, guru, simbah, lan wong anyar.",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Basa Ngoko lan Basa Krama ing Pacelathon\" mengingatkan poin penting: Basa Krama Alus dienggo marang wong tuwa, guru, simbah, lan wong anyar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b8-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Dalam materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", arti dari istilah \"Unggah-Ungguh\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Dialog utawa omong-omongan antarane wong loro utawa luwih",
         "B": "Tata krama lan sopan santun ing basa sarta tumindak",
         "C": "Basa paling sopan kanggo ngajeni wong tuwa lan guru",
-        "D": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa"
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Unggah-Ungguh\" berarti: Tata krama lan sopan santun ing basa sarta tumindak.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-03",
+      "id": "bahasa-jawa-b8-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Dalam materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", arti dari istilah \"Basa Ngoko\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa",
-        "B": "Basa akrab kanggo kanca sapantaran utawa wong luwih enom",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Basa akrab kanggo kanca sapantaran utawa wong luwih enom",
+        "B": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Basa paling sopan kanggo ngajeni wong tuwa lan guru"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Basa Ngoko\" berarti: Basa akrab kanggo kanca sapantaran utawa wong luwih enom.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-04",
+      "id": "bahasa-jawa-b8-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Dalam materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", arti dari istilah \"Basa Krama Alus\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa",
-        "B": "Tata krama lan sopan santun ing basa sarta tumindak",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Basa paling sopan kanggo ngajeni wong tuwa lan guru"
+        "A": "Basa paling sopan kanggo ngajeni wong tuwa lan guru",
+        "B": "Basa akrab kanggo kanca sapantaran utawa wong luwih enom",
+        "C": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Basa Krama Alus\" berarti: Basa paling sopan kanggo ngajeni wong tuwa lan guru.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-05",
+      "id": "bahasa-jawa-b8-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Dalam materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", arti dari istilah \"Pacelathon\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dialog utawa omong-omongan antarane wong loro utawa luwih",
+        "A": "Tata krama lan sopan santun ing basa sarta tumindak",
         "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tata krama lan sopan santun ing basa sarta tumindak",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Dialog utawa omong-omongan antarane wong loro utawa luwih",
+        "D": "Basa paling sopan kanggo ngajeni wong tuwa lan guru"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"Pacelathon\" berarti: Dialog utawa omong-omongan antarane wong loro utawa luwih.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-06",
+      "id": "bahasa-jawa-b8-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Dalam materi \"Basa Ngoko lan Basa Krama ing Pacelathon\", arti dari istilah \"Krama Inggil\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Basa akrab kanggo kanca sapantaran utawa wong luwih enom",
         "B": "Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Krama Inggil\" berarti: Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-07",
+      "id": "bahasa-jawa-b8-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tata krama lan sopan santun ing basa sarta tumindak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Basa Krama Alus",
-        "B": "Ringkasan",
-        "C": "Lampiran",
+        "B": "Krama Inggil",
+        "C": "Basa Ngoko",
         "D": "Unggah-Ungguh"
       },
       "kunci": "D",
@@ -251,97 +491,109 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-08",
+      "id": "bahasa-jawa-b8-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Basa akrab kanggo kanca sapantaran utawa wong luwih enom\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Unggah-Ungguh",
+        "A": "Lampiran",
         "B": "Basa Krama Alus",
         "C": "Basa Ngoko",
-        "D": "Krama Inggil"
+        "D": "Ringkasan"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Basa Ngoko\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-09",
+      "id": "bahasa-jawa-b8-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Basa paling sopan kanggo ngajeni wong tuwa lan guru\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Basa Krama Alus",
+        "A": "Basa Krama Alus",
+        "B": "Pacelathon",
         "C": "Ringkasan",
         "D": "Krama Inggil"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Basa Krama Alus\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-10",
+      "id": "bahasa-jawa-b8-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Dialog utawa omong-omongan antarane wong loro utawa luwih\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pacelathon",
-        "B": "Ringkasan",
-        "C": "Krama Inggil",
-        "D": "Basa Krama Alus"
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "Pacelathon",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pacelathon\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-11",
+      "id": "bahasa-jawa-b8-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tembung alus khusus kanggo ngajeni wong liya sing luwih tuwa\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Krama Inggil",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "Lampiran"
+        "B": "Ringkasan",
+        "C": "Lampiran",
+        "D": "Pacelathon"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Krama Inggil\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-12",
+      "id": "bahasa-jawa-b8-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Mangan (makan)\" adalah ....",
+      "soal": "Perhatikan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\" di atas! Data pada kolom krama lugu (awake dhewe) untuk \"Lunga (pergi)\" adalah ....",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kula / Sampeyan",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Nginum",
         "C": "Nedha",
-        "D": "Tilem"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil, Mangan (makan) memiliki krama lugu (awake dhewe): Nedha.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Turu (tidur)\" adalah ....",
-      "pilihan": {
-        "A": "Nedha",
-        "B": "Tilem",
-        "C": "Kula / Sampeyan",
-        "D": "Tumbas"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil, Turu (tidur) memiliki krama lugu (awake dhewe): Tilem.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Lunga (pergi)\" adalah ....",
-      "pilihan": {
-        "A": "Nedha",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "D": "Kesah / bidhal"
       },
       "kunci": "D",
@@ -349,88 +601,58 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b8-s1-pg-15",
+      "id": "bahasa-jawa-b8-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Tuku (beli)\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Tilem",
-        "C": "Tumbas",
-        "D": "Nginum"
+      "soal": "Perhatikan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\" di atas! Data pada kolom krama lugu (awake dhewe) untuk \"Tuku (beli)\" adalah ....",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
       },
-      "kunci": "C",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kesah / bidhal",
+        "D": "Tumbas"
+      },
+      "kunci": "D",
       "pembahasan": "Pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil, Tuku (beli) memiliki krama lugu (awake dhewe): Tumbas.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Ngombe (minum)\" adalah ....",
-      "pilihan": {
-        "A": "Nginum",
-        "B": "Kula / Sampeyan",
-        "C": "Kesah / bidhal",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil, Ngombe (minum) memiliki krama lugu (awake dhewe): Nginum.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-17",
-      "indikator": "Membaca informasi tabel pada Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Berdasarkan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\", pasangan krama lugu (awake dhewe) yang tepat untuk \"Aku / Kowe\" adalah ....",
-      "pilihan": {
-        "A": "Nginum",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kula / Sampeyan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil, Aku / Kowe memiliki krama lugu (awake dhewe): Kula / Sampeyan.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
-      "soal": "Pada materi Basa Ngoko lan Basa Krama ing Pacelathon, manakah ngoko (kanca) yang sesuai dengan krama inggil (wong tuwa/guru) \"Dhahar\"?",
-      "pilihan": {
-        "A": "Mangan (makan)",
-        "B": "Tidak termasuk kategori",
-        "C": "Bentuk campuran lain",
-        "D": "Tuku (beli)"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Dhahar\" merupakan bagian dari Mangan (makan).",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
-      "soal": "Pada materi Basa Ngoko lan Basa Krama ing Pacelathon, manakah ngoko (kanca) yang sesuai dengan krama inggil (wong tuwa/guru) \"Sare\"?",
-      "pilihan": {
-        "A": "Mangan (makan)",
-        "B": "Aku / Kowe",
-        "C": "Tidak termasuk kategori",
-        "D": "Turu (tidur)"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Sare\" merupakan bagian dari Turu (tidur).",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-jawa-b8-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
-      "soal": "Pada materi Basa Ngoko lan Basa Krama ing Pacelathon, manakah ngoko (kanca) yang sesuai dengan krama inggil (wong tuwa/guru) \"Tindak\"?",
-      "pilihan": {
-        "A": "Ngombe (minum)",
-        "B": "Tuku (beli)",
-        "C": "Aku / Kowe",
-        "D": "Lunga (pergi)"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Tindak\" merupakan bagian dari Lunga (pergi).",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -507,7 +729,47 @@
     {
       "id": "bahasa-jawa-b8-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Basa Ngoko lan Basa Krama ing Pacelathon",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\"!",
+      "soal": "Perhatikan tabel \"Kamus Mini Ngoko – Krama Lugu – Krama Inggil\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Kamus Mini Ngoko – Krama Lugu – Krama Inggil",
+        "kolom": [
+          "Ngoko (Kanca)",
+          "Krama Lugu (Awake Dhewe)",
+          "Krama Inggil (Wong Tuwa/Guru)"
+        ],
+        "baris": [
+          [
+            "Mangan (makan)",
+            "Nedha",
+            "Dhahar"
+          ],
+          [
+            "Turu (tidur)",
+            "Tilem",
+            "Sare"
+          ],
+          [
+            "Lunga (pergi)",
+            "Kesah / bidhal",
+            "Tindak"
+          ],
+          [
+            "Tuku (beli)",
+            "Tumbas",
+            "Mundhut"
+          ],
+          [
+            "Ngombe (minum)",
+            "Nginum",
+            "Ngunjuk"
+          ],
+          [
+            "Aku / Kowe",
+            "Kula / Sampeyan",
+            "Dalem / Panjenengan"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -528,6 +790,11 @@
       "id": "bahasa-jawa-b8-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Basa Ngoko lan Basa Krama ing Pacelathon",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Basa Ngoko lan Basa Krama ing Pacelathon\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Basa Ngoko lan Basa Krama ing Pacelathon untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Basa Ngoko lan Basa Krama ing Pacelathon berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

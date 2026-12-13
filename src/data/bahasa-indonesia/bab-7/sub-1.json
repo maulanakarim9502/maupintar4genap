@@ -159,40 +159,246 @@
     },
     {
       "id": "bahasa-indonesia-b7-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Rima dalam Lagu dan Syair",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Rima dalam Lagu dan Syair\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Rima dalam Lagu dan Syair",
+        "teks": "Untuk menentukan rima, perhatikan suku kata terakhir di setiap baris! Jika bunyi akhirnya sama semua disebut rima terus (a-a-a-a). Jika baris 1 sama dengan baris 3 dan baris 2 sama dengan baris 4 disebut rima silang (a-b-a-b). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama.",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Rima dalam Lagu dan Syair\" adalah: Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Rima dalam Lagu dan Syair",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Rima dalam Lagu dan Syair. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Rima adalah persamaan bunyi pada akhir larik puisi, pantun, syair, atau lagu. Mereka juga berlatih melalui contoh nyata, yaitu Pola rima silang (a-b-a-b) pada pantun: \"Jalan-jalan ke Kota Sidoarjo / Membeli bandeng dan juga roti / Ayo belajar janganlah bodoh / Agar tercapai cita di hati.\" (o-i-o-i).."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Rima adalah persamaan bunyi pada akhir larik puisi, pantun, syair, atau lagu.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Rima adalah persamaan bunyi pada akhir larik puisi, pantun, syair, atau lagu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Pola Rima Sederhana",
+      "soal": "Perhatikan tabel di atas! Pasangan kode pola yang benar untuk \"Rima terus (sama)\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "a-b-a-b",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "a-a-a-a"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Rima terus (sama)\", kolom Kode Pola menunjukkan: a-a-a-a.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Jenis Pola Rima Sederhana",
+      "soal": "Perhatikan tabel di atas! Pasangan kode pola yang benar untuk \"Rima silang\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "a-b-a-b",
+        "C": "a-a-a-a",
+        "D": "a-b-b-a"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Rima silang\", kolom Kode Pola menunjukkan: a-b-a-b.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Jenis Pola Rima Sederhana",
+      "soal": "Amati tabel di atas! Nama Pola Rima manakah yang paling sesuai dengan keterangan \"-la, -ri, -ri, -la\"?",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Rima terus (sama)",
+        "B": "Tidak termasuk materi",
+        "C": "Semua pilihan salah",
+        "D": "Rima peluk"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"-la, -ri, -ri, -la\" pada tabel tersebut merujuk pada Rima peluk.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Rima dalam Lagu dan Syair",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Rima dalam Lagu dan Syair\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Rima dalam Lagu dan Syair untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Rima dalam Lagu dan Syair berikut."
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Rima dalam Lagu dan Syair\", misalnya: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Rima dalam Lagu dan Syair",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Rima dalam Lagu dan Syair\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Rima dalam Lagu dan Syair untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Rima dalam Lagu dan Syair berikut."
+      },
+      "pilihan": {
+        "A": "Pantun memiliki 4 baris dengan pola rima silang (a-b-a-b).",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Rima dalam Lagu dan Syair\" mengingatkan poin penting: Pantun memiliki 4 baris dengan pola rima silang (a-b-a-b).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Rima dalam Lagu dan Syair",
       "soal": "Dalam materi \"Rima dalam Lagu dan Syair\", arti dari istilah \"Rima\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Persamaan bunyi di akhir baris puisi, pantun, atau lagu",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga"
+        "A": "Persamaan bunyi di akhir baris puisi, pantun, atau lagu",
+        "B": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga",
+        "C": "Baris 1 dan 2 pantun sebagai pengantar bunyi/rima",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Rima\" berarti: Persamaan bunyi di akhir baris puisi, pantun, atau lagu.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-03",
+      "id": "bahasa-indonesia-b7-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Rima dalam Lagu dan Syair",
       "soal": "Dalam materi \"Rima dalam Lagu dan Syair\", arti dari istilah \"Pantun\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)",
-        "C": "Puisi lama 4 baris bersajak a-a-a-a yang semuanya berupa isi",
+        "A": "Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)",
+        "B": "Persamaan bunyi di akhir baris puisi, pantun, atau lagu",
+        "C": "Baris 1 dan 2 pantun sebagai pengantar bunyi/rima",
         "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Pantun\" berarti: Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-04",
+      "id": "bahasa-indonesia-b7-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Rima dalam Lagu dan Syair",
       "soal": "Dalam materi \"Rima dalam Lagu dan Syair\", arti dari istilah \"Syair\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)",
-        "B": "Persamaan bunyi di akhir baris puisi, pantun, atau lagu",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga",
+        "C": "Persamaan bunyi di akhir baris puisi, pantun, atau lagu",
         "D": "Puisi lama 4 baris bersajak a-a-a-a yang semuanya berupa isi"
       },
       "kunci": "D",
@@ -200,97 +406,97 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-05",
+      "id": "bahasa-indonesia-b7-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Rima dalam Lagu dan Syair",
       "soal": "Dalam materi \"Rima dalam Lagu dan Syair\", arti dari istilah \"Sampiran\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga",
-        "B": "Baris 1 dan 2 pantun sebagai pengantar bunyi/rima",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "D": "Baris 1 dan 2 pantun sebagai pengantar bunyi/rima"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Sampiran\" berarti: Baris 1 dan 2 pantun sebagai pengantar bunyi/rima.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-06",
+      "id": "bahasa-indonesia-b7-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Rima dalam Lagu dan Syair",
       "soal": "Dalam materi \"Rima dalam Lagu dan Syair\", arti dari istilah \"Nenek Moyang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Baris 1 dan 2 pantun sebagai pengantar bunyi/rima",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)",
+        "C": "Leluhur atau generasi terdahulu suatu bangsa atau keluarga",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Istilah \"Nenek Moyang\" berarti: Leluhur atau generasi terdahulu suatu bangsa atau keluarga.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-07",
+      "id": "bahasa-indonesia-b7-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Persamaan bunyi di akhir baris puisi, pantun, atau lagu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Nenek Moyang",
-        "B": "Syair",
+        "A": "Lampiran",
+        "B": "Pantun",
         "C": "Rima",
-        "D": "Ringkasan"
+        "D": "Catatan"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Rima\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-08",
+      "id": "bahasa-indonesia-b7-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pantun",
-        "B": "Nenek Moyang",
-        "C": "Sampiran",
-        "D": "Syair"
+        "A": "Catatan",
+        "B": "Pantun",
+        "C": "Rima",
+        "D": "Sampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pantun\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-09",
+      "id": "bahasa-indonesia-b7-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Puisi lama 4 baris bersajak a-a-a-a yang semuanya berupa isi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Syair",
-        "B": "Nenek Moyang",
+        "A": "Lampiran",
+        "B": "Syair",
         "C": "Ringkasan",
         "D": "Sampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Syair\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-10",
+      "id": "bahasa-indonesia-b7-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Baris 1 dan 2 pantun sebagai pengantar bunyi/rima\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Sampiran",
-        "B": "Rima",
-        "C": "Syair",
-        "D": "Lampiran"
+        "B": "Lampiran",
+        "C": "Pantun",
+        "D": "Ringkasan"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sampiran\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-11",
+      "id": "bahasa-indonesia-b7-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Leluhur atau generasi terdahulu suatu bangsa atau keluarga\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sampiran",
-        "B": "Ringkasan",
-        "C": "Rima",
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "Syair",
         "D": "Nenek Moyang"
       },
       "kunci": "D",
@@ -298,130 +504,92 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-12",
+      "id": "bahasa-indonesia-b7-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Rima dalam Lagu dan Syair",
-      "soal": "Berdasarkan tabel \"Jenis Pola Rima Sederhana\", pasangan kode pola yang tepat untuk \"Rima terus (sama)\" adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "a-b-b-a",
-        "D": "a-a-a-a"
+      "soal": "Perhatikan tabel \"Jenis Pola Rima Sederhana\" di atas! Data pada kolom kode pola untuk \"Rima pasangan\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Jenis Pola Rima Sederhana, Rima terus (sama) memiliki kode pola: a-a-a-a.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Rima dalam Lagu dan Syair",
-      "soal": "Berdasarkan tabel \"Jenis Pola Rima Sederhana\", pasangan kode pola yang tepat untuk \"Rima silang\" adalah ....",
       "pilihan": {
-        "A": "a-b-b-a",
-        "B": "a-a-b-b",
-        "C": "a-b-a-b",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "a-a-b-b",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "a-a-a-a",
+        "D": "a-b-b-a"
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Jenis Pola Rima Sederhana, Rima silang memiliki kode pola: a-b-a-b.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Rima dalam Lagu dan Syair",
-      "soal": "Berdasarkan tabel \"Jenis Pola Rima Sederhana\", pasangan kode pola yang tepat untuk \"Rima pasangan\" adalah ....",
-      "pilihan": {
-        "A": "a-b-a-b",
-        "B": "a-a-a-a",
-        "C": "a-a-b-b",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Pada tabel Jenis Pola Rima Sederhana, Rima pasangan memiliki kode pola: a-a-b-b.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b7-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Rima dalam Lagu dan Syair",
-      "soal": "Berdasarkan tabel \"Jenis Pola Rima Sederhana\", pasangan kode pola yang tepat untuk \"Rima peluk\" adalah ....",
-      "pilihan": {
-        "A": "a-a-a-a",
-        "B": "a-b-b-a",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "a-a-b-b"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Jenis Pola Rima Sederhana, Rima peluk memiliki kode pola: a-b-b-a.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Pola Rima Sederhana",
-      "soal": "Pada materi Rima dalam Lagu dan Syair, manakah nama pola rima yang sesuai dengan contoh bunyi akhir baris 1–4 \"-an, -an, -an, -an\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Rima terus (sama)",
-        "C": "Tidak termasuk kategori",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"-an, -an, -an, -an\" merupakan bagian dari Rima terus (sama).",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Pola Rima Sederhana",
-      "soal": "Pada materi Rima dalam Lagu dan Syair, manakah nama pola rima yang sesuai dengan contoh bunyi akhir baris 1–4 \"-ra, -ti, -ra, -ti\"?",
-      "pilihan": {
-        "A": "Rima silang",
-        "B": "Rima pasangan",
-        "C": "Bentuk campuran lain",
-        "D": "Rima peluk"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"-ra, -ti, -ra, -ti\" merupakan bagian dari Rima silang.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Pola Rima Sederhana",
-      "soal": "Pada materi Rima dalam Lagu dan Syair, manakah nama pola rima yang sesuai dengan contoh bunyi akhir baris 1–4 \"-ku, -ku, -mu, -mu\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Bukan bagian tabel",
-        "C": "Rima peluk",
-        "D": "Rima pasangan"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"-ku, -ku, -mu, -mu\" merupakan bagian dari Rima pasangan.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Jenis Pola Rima Sederhana",
-      "soal": "Pada materi Rima dalam Lagu dan Syair, manakah nama pola rima yang sesuai dengan contoh bunyi akhir baris 1–4 \"-la, -ri, -ri, -la\"?",
-      "pilihan": {
-        "A": "Rima peluk",
-        "B": "Rima pasangan",
-        "C": "Bukan bagian tabel",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"-la, -ri, -ri, -la\" merupakan bagian dari Rima peluk.",
-      "level": "sulit"
-    },
-    {
       "id": "bahasa-indonesia-b7-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Rima dalam Lagu dan Syair",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Rima dalam Lagu dan Syair\"?",
+      "indikator": "Membaca informasi tabel pada Rima dalam Lagu dan Syair",
+      "soal": "Perhatikan tabel \"Jenis Pola Rima Sederhana\" di atas! Data pada kolom kode pola untuk \"Rima peluk\" adalah ....",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "C": "Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama.",
-        "D": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja"
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "a-b-b-a",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Jenis Pola Rima Sederhana, Rima peluk memiliki kode pola: a-b-b-a.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -498,7 +666,37 @@
     {
       "id": "bahasa-indonesia-b7-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Rima dalam Lagu dan Syair",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Jenis Pola Rima Sederhana\"!",
+      "soal": "Perhatikan tabel \"Jenis Pola Rima Sederhana\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -519,6 +717,11 @@
       "id": "bahasa-indonesia-b7-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Rima dalam Lagu dan Syair",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Rima dalam Lagu dan Syair\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Rima dalam Lagu dan Syair untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Rima dalam Lagu dan Syair berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

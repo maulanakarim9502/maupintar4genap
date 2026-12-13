@@ -168,82 +168,303 @@
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Pitutur luhur Gambuh ngelingake kita: aja nganti nduweni kebiasaan ala sing dibiarake terus-terusan tanpa gelem dinasihati, amarga yen wis kadaluwarsa lan dadi pakulinan, bakal angel didandani lan ngrusak awake dhewe. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Sekar = tembang/kembang; catur = papat (4) utawa omongan."
+      },
+      "pilihan": {
+        "A": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" adalah: Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pitutur Luhur lan Nggancarake Tembang Gambuh. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Mereka juga berlatih melalui contoh nyata, yaitu Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tegese Tembung ing Tembang Gambuh",
+      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang benar untuk \"Sekar\" adalah ....",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Dadi pakulinan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Tembang / kembang",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Sekar\", kolom Teges (Basa Jawa) menunjukkan: Tembang / kembang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tegese Tembung ing Tembang Gambuh",
+      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang benar untuk \"Kalantur\" adalah ....",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Dadi pakulinan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebacut / keladuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Kalantur\", kolom Teges (Basa Jawa) menunjukkan: Kebacut / keladuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Tegese Tembung ing Tembang Gambuh",
+      "soal": "Amati tabel di atas! Tembung Kawi/Jawa manakah yang paling sesuai dengan keterangan \"Buruk / tidak baik\"?",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kalantur",
+        "B": "Awon",
+        "C": "Semua pilihan salah",
+        "D": "Katula-tula"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Buruk / tidak baik\" pada tabel tersebut merujuk pada Awon.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Sekar = tembang/kembang; catur = papat (4) utawa omongan."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", misalnya: Sekar = tembang/kembang; catur = papat (4) utawa omongan..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
+      },
+      "pilihan": {
+        "A": "Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" mengingatkan poin penting: Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Sekar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tembang utawa kembang (bunga)",
-        "B": "Ala utawa elek (buruk)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Papat (4) / cinatur = dicritakake"
+        "A": "Papat (4) / cinatur = dicritakake",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Tembang utawa kembang (bunga)",
+        "D": "Pitutur utawa nasihat"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"Sekar\" berarti: Tembang utawa kembang (bunga).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-03",
+      "id": "bahasa-jawa-b5-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Catur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tumindak utawa tingkah laku",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "B": "Papat (4) / cinatur = dicritakake",
-        "C": "Ala utawa elek (buruk)",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Ala utawa elek (buruk)"
       },
       "kunci": "B",
       "pembahasan": "Istilah \"Catur\" berarti: Papat (4) / cinatur = dicritakake.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-04",
+      "id": "bahasa-jawa-b5-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Polah\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Pitutur utawa nasihat",
-        "B": "Tembang utawa kembang (bunga)",
+        "B": "Papat (4) / cinatur = dicritakake",
         "C": "Tumindak utawa tingkah laku",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Polah\" berarti: Tumindak utawa tingkah laku.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-05",
+      "id": "bahasa-jawa-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Tutur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Tumindak utawa tingkah laku",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Pitutur utawa nasihat"
+        "A": "Pitutur utawa nasihat",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Papat (4) / cinatur = dicritakake",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Tutur\" berarti: Pitutur utawa nasihat.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-06",
+      "id": "bahasa-jawa-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Awon\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tumindak utawa tingkah laku",
-        "B": "Ala utawa elek (buruk)",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Papat (4) / cinatur = dicritakake"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Papat (4) / cinatur = dicritakake",
+        "C": "Ala utawa elek (buruk)",
+        "D": "Tumindak utawa tingkah laku"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Awon\" berarti: Ala utawa elek (buruk).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-07",
+      "id": "bahasa-jawa-b5-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tembang utawa kembang (bunga)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Lampiran",
-        "B": "Tutur",
-        "C": "Ringkasan",
+        "B": "Awon",
+        "C": "Catatan",
         "D": "Sekar"
       },
       "kunci": "D",
@@ -251,186 +472,158 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-08",
+      "id": "bahasa-jawa-b5-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Papat (4) / cinatur = dicritakake\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Catur",
-        "B": "Catatan",
-        "C": "Polah",
-        "D": "Lampiran"
+        "B": "Tutur",
+        "C": "Catatan",
+        "D": "Ringkasan"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Catur\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-09",
+      "id": "bahasa-jawa-b5-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tumindak utawa tingkah laku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catur",
-        "B": "Sekar",
-        "C": "Polah",
-        "D": "Ringkasan"
+        "A": "Awon",
+        "B": "Catur",
+        "C": "Sekar",
+        "D": "Polah"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Polah\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-10",
+      "id": "bahasa-jawa-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pitutur utawa nasihat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Awon",
+        "A": "Catatan",
         "B": "Tutur",
-        "C": "Lampiran",
-        "D": "Catatan"
+        "C": "Polah",
+        "D": "Catur"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tutur\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-11",
+      "id": "bahasa-jawa-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Ala utawa elek (buruk)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Polah",
-        "C": "Awon",
-        "D": "Catur"
+        "A": "Sekar",
+        "B": "Catur",
+        "C": "Polah",
+        "D": "Awon"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Awon\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-12",
+      "id": "bahasa-jawa-b5-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan tabel \"Tegese Tembung ing Tembang Gambuh\", pasangan teges (basa jawa) yang tepat untuk \"Sekar\" adalah ....",
-      "pilihan": {
-        "A": "Tembang / kembang",
-        "B": "Dadi pakulinan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Ala / elek"
+      "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Data pada kolom teges (basa jawa) untuk \"Katula-tula\" adalah ....",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Sekar memiliki teges (basa jawa): Tembang / kembang.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan tabel \"Tegese Tembung ing Tembang Gambuh\", pasangan teges (basa jawa) yang tepat untuk \"Kalantur\" adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Tembang / kembang",
-        "C": "Kebacut / keladuk",
-        "D": "Rekasa / cilaka"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Rekasa / cilaka",
+        "C": "Ala / elek",
+        "D": "Tembang / kembang"
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Kalantur memiliki teges (basa jawa): Kebacut / keladuk.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan tabel \"Tegese Tembung ing Tembang Gambuh\", pasangan teges (basa jawa) yang tepat untuk \"Katula-tula\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Ala / elek",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Rekasa / cilaka"
-      },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Katula-tula memiliki teges (basa jawa): Rekasa / cilaka.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan tabel \"Tegese Tembung ing Tembang Gambuh\", pasangan teges (basa jawa) yang tepat untuk \"Kapatuh\" adalah ....",
-      "pilihan": {
-        "A": "Dadi pakulinan",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Rekasa / cilaka",
-        "D": "Kebacut / keladuk"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Kapatuh memiliki teges (basa jawa): Dadi pakulinan.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-16",
-      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan tabel \"Tegese Tembung ing Tembang Gambuh\", pasangan teges (basa jawa) yang tepat untuk \"Awon\" adalah ....",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tembang / kembang",
-        "D": "Ala / elek"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Awon memiliki teges (basa jawa): Ala / elek.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh, manakah tembung kawi/jawa yang sesuai dengan arti indonesia \"Lagu / bunga\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Sekar",
-        "C": "Kalantur",
-        "D": "Katula-tula"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Lagu / bunga\" merupakan bagian dari Sekar.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh, manakah tembung kawi/jawa yang sesuai dengan arti indonesia \"Terlanjur / berlebihan\"?",
-      "pilihan": {
-        "A": "Sekar",
-        "B": "Awon",
-        "C": "Kapatuh",
-        "D": "Kalantur"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Terlanjur / berlebihan\" merupakan bagian dari Kalantur.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh, manakah tembung kawi/jawa yang sesuai dengan arti indonesia \"Menderita / celaka\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Katula-tula",
-        "C": "Bukan bagian tabel",
-        "D": "Kapatuh"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Menderita / celaka\" merupakan bagian dari Katula-tula.",
-      "level": "sulit"
-    },
-    {
       "id": "bahasa-jawa-b5-s2-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh, manakah tembung kawi/jawa yang sesuai dengan arti indonesia \"Menjadi kebiasaan\"?",
+      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Data pada kolom teges (basa jawa) untuk \"Kapatuh\" adalah ....",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Sekar",
-        "C": "Kapatuh",
-        "D": "Bukan bagian tabel"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Dadi pakulinan",
+        "D": "Tembang / kembang"
       },
       "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Menjadi kebiasaan\" merupakan bagian dari Kapatuh.",
-      "level": "sulit"
+      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Kapatuh memiliki teges (basa jawa): Dadi pakulinan.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -507,7 +700,42 @@
     {
       "id": "bahasa-jawa-b5-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Tegese Tembung ing Tembang Gambuh\"!",
+      "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -528,6 +756,11 @@
       "id": "bahasa-jawa-b5-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

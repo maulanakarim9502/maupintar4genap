@@ -174,81 +174,312 @@
   "pilgan": [
     {
       "id": "matematika-b6-s2-pg-01",
-      "indikator": "Membaca nilai tertinggi, terendah, selisih, dan jumlah total pada diagram batang tegak dan mendatar.",
-      "soal": "Dari data ekstrakurikuler (Pramuka 20, Futsal 16, Tari 12, Melukis 8), jumlah seluruh siswa kelas 4 tersebut adalah ....",
+      "indikator": "Menghitung selisih data dari gambar diagram batang",
+      "soal": "Amati diagram batang di atas! Selisih jumlah siswa yang mengikuti ekstrakurikuler terbanyak (Pramuka) dan paling sedikit (Melukis) adalah ....",
+      "svgVisual": {
+        "jenis": "diagram-batang",
+        "judul": "Diagram Batang Ekstrakurikuler Kelas 4",
+        "keterangan": "Amati gambar diagram di atas dengan teliti.",
+        "data": {
+          "max": 20,
+          "bars": [
+            {
+              "label": "Pramuka",
+              "value": 20,
+              "color": "#2E7D32"
+            },
+            {
+              "label": "Futsal",
+              "value": 16,
+              "color": "#0284C7"
+            },
+            {
+              "label": "Tari",
+              "value": 12,
+              "color": "#D97706"
+            },
+            {
+              "label": "Melukis",
+              "value": 8,
+              "color": "#B91C1C"
+            }
+          ]
+        }
+      },
       "pilihan": {
-        "A": "56 siswa",
-        "B": "52 siswa",
-        "C": "48 siswa",
-        "D": "60 siswa"
+        "A": "12 siswa",
+        "B": "10 siswa",
+        "C": "8 siswa",
+        "D": "28 siswa"
       },
       "kunci": "A",
-      "pembahasan": "20 + 16 + 12 + 8 = 56 siswa.",
+      "pembahasan": "Pramuka = 20 siswa, Melukis = 8 siswa. Selisihnya = 20 − 8 = 12 siswa.",
       "level": "sedang"
     },
     {
       "id": "matematika-b6-s2-pg-02",
       "indikator": "Membaca nilai tertinggi, terendah, selisih, dan jumlah total pada diagram batang tegak dan mendatar.",
-      "soal": "Skala bilangan pada sumbu tegak diagram batang sebaiknya selalu dimulai dari angka ....",
+      "soal": "Dari data ekstrakurikuler (Pramuka 20, Futsal 16, Tari 12, Melukis 8), jumlah seluruh siswa kelas 4 tersebut adalah ....",
       "pilihan": {
-        "A": "5",
-        "B": "1",
-        "C": "0",
-        "D": "10"
+        "A": "52 siswa",
+        "B": "48 siswa",
+        "C": "56 siswa",
+        "D": "60 siswa"
       },
       "kunci": "C",
+      "pembahasan": "20 + 16 + 12 + 8 = 56 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-03",
+      "indikator": "Membaca nilai tertinggi, terendah, selisih, dan jumlah total pada diagram batang tegak dan mendatar.",
+      "soal": "Skala bilangan pada sumbu tegak diagram batang sebaiknya selalu dimulai dari angka ....",
+      "pilihan": {
+        "A": "0",
+        "B": "5",
+        "C": "1",
+        "D": "10"
+      },
+      "kunci": "A",
       "pembahasan": "Memulai dari 0 membuat perbandingan tinggi setiap batang akurat dan jujur.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-03",
+      "id": "matematika-b6-s2-pg-04",
+      "indikator": "Menemukan informasi utama dari teks bacaan Membaca dan Menyajikan Diagram Batang",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Membaca dan Menyajikan Diagram Batang\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Membaca dan Menyajikan Diagram Batang",
+        "teks": "Berikan judul diagram yang jelas. Buat sumbu mendatar dan sumbu tegak dengan label. Pastikan lebar semua batang sama, jarak antarbatang sama, dan skala angka dimulai dari 0 dengan loncatan teratur (misalnya 0, 5, 10, 15, 20). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Diagram batang hobi siswa kelas 4 SD di Kecamatan Porong."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Diagram batang adalah grafik penyajian data berbentuk persegi panjang (batang) tegak atau mendatar yang lebarnya sama, sedangkan tinggi/panjangnya menunjukkan banyaknya data.",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Membaca dan Menyajikan Diagram Batang\" adalah: Diagram batang adalah grafik penyajian data berbentuk persegi panjang (batang) tegak atau mendatar yang lebarnya sama, sedangkan tinggi/panjangnya menunjukkan banyaknya data.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-05",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Membaca dan Menyajikan Diagram Batang",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Membaca dan Menyajikan Diagram Batang. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Diagram batang menampilkan data dengan batang persegi panjang berlebar sama. Mereka juga berlatih melalui contoh nyata, yaitu Diagram batang hasil penjualan tas kulit Tanggulangin per bulan.."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Diagram batang menampilkan data dengan batang persegi panjang berlebar sama.",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Diagram batang menampilkan data dengan batang persegi panjang berlebar sama.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Data Ekstrakurikuler Siswa Kelas 4",
+      "soal": "Perhatikan tabel di atas! Pasangan jumlah siswa yang benar untuk \"Pramuka\" adalah ....",
+      "tabel": {
+        "judul": "Data Ekstrakurikuler Siswa Kelas 4",
+        "kolom": [
+          "Ekstrakurikuler",
+          "Jumlah Siswa",
+          "Keterangan"
+        ],
+        "baris": [
+          [
+            "Pramuka",
+            "20 siswa",
+            "Terbanyak (batang tertinggi)"
+          ],
+          [
+            "Tari Daerah",
+            "12 siswa",
+            "Sedang"
+          ],
+          [
+            "Futsal",
+            "16 siswa",
+            "Urutan kedua"
+          ],
+          [
+            "Melukis",
+            "8 siswa",
+            "Paling sedikit (batang terpendek)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "12 siswa",
+        "C": "16 siswa",
+        "D": "20 siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Pramuka\", kolom Jumlah Siswa menunjukkan: 20 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-07",
+      "indikator": "Membaca dan menafsirkan data pada tabel Data Ekstrakurikuler Siswa Kelas 4",
+      "soal": "Perhatikan tabel di atas! Pasangan jumlah siswa yang benar untuk \"Tari Daerah\" adalah ....",
+      "tabel": {
+        "judul": "Data Ekstrakurikuler Siswa Kelas 4",
+        "kolom": [
+          "Ekstrakurikuler",
+          "Jumlah Siswa",
+          "Keterangan"
+        ],
+        "baris": [
+          [
+            "Pramuka",
+            "20 siswa",
+            "Terbanyak (batang tertinggi)"
+          ],
+          [
+            "Tari Daerah",
+            "12 siswa",
+            "Sedang"
+          ],
+          [
+            "Futsal",
+            "16 siswa",
+            "Urutan kedua"
+          ],
+          [
+            "Melukis",
+            "8 siswa",
+            "Paling sedikit (batang terpendek)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "8 siswa",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "16 siswa",
+        "D": "12 siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Tari Daerah\", kolom Jumlah Siswa menunjukkan: 12 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-08",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Data Ekstrakurikuler Siswa Kelas 4",
+      "soal": "Amati tabel di atas! Ekstrakurikuler manakah yang paling sesuai dengan keterangan \"Paling sedikit (batang terpendek)\"?",
+      "tabel": {
+        "judul": "Data Ekstrakurikuler Siswa Kelas 4",
+        "kolom": [
+          "Ekstrakurikuler",
+          "Jumlah Siswa",
+          "Keterangan"
+        ],
+        "baris": [
+          [
+            "Pramuka",
+            "20 siswa",
+            "Terbanyak (batang tertinggi)"
+          ],
+          [
+            "Tari Daerah",
+            "12 siswa",
+            "Sedang"
+          ],
+          [
+            "Futsal",
+            "16 siswa",
+            "Urutan kedua"
+          ],
+          [
+            "Melukis",
+            "8 siswa",
+            "Paling sedikit (batang terpendek)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Melukis",
+        "B": "Futsal",
+        "C": "Tari Daerah",
+        "D": "Pramuka"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Paling sedikit (batang terpendek)\" pada tabel tersebut merujuk pada Melukis.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b6-s2-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Membaca dan Menyajikan Diagram Batang",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Membaca dan Menyajikan Diagram Batang\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Membaca dan Menyajikan Diagram Batang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membaca dan Menyajikan Diagram Batang berikut."
+      },
+      "pilihan": {
+        "A": "Ada dua jenis: diagram batang tegak (vertikal) dan mendatar (horizontal).",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Membaca dan Menyajikan Diagram Batang\" mengingatkan poin penting: Ada dua jenis: diagram batang tegak (vertikal) dan mendatar (horizontal).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Membaca dan Menyajikan Diagram Batang",
       "soal": "Dalam materi \"Membaca dan Menyajikan Diagram Batang\", arti dari istilah \"Diagram Batang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Garis vertikal (samping kiri) pada diagram batang"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Diagram Batang\" berarti: Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-04",
+      "id": "matematika-b6-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Membaca dan Menyajikan Diagram Batang",
       "soal": "Dalam materi \"Membaca dan Menyajikan Diagram Batang\", arti dari istilah \"Sumbu Mendatar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Garis horizontal (bawah) pada diagram batang",
-        "C": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
+        "A": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
+        "B": "Banyaknya kemunculan atau jumlah suatu data",
+        "C": "Garis horizontal (bawah) pada diagram batang",
         "D": "Garis vertikal (samping kiri) pada diagram batang"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Sumbu Mendatar\" berarti: Garis horizontal (bawah) pada diagram batang.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-05",
+      "id": "matematika-b6-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Membaca dan Menyajikan Diagram Batang",
       "soal": "Dalam materi \"Membaca dan Menyajikan Diagram Batang\", arti dari istilah \"Sumbu Tegak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Garis vertikal (samping kiri) pada diagram batang",
-        "C": "Banyaknya kemunculan atau jumlah suatu data",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Banyaknya kemunculan atau jumlah suatu data",
+        "B": "Garis horizontal (bawah) pada diagram batang",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Garis vertikal (samping kiri) pada diagram batang"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Sumbu Tegak\" berarti: Garis vertikal (samping kiri) pada diagram batang.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-06",
+      "id": "matematika-b6-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Membaca dan Menyajikan Diagram Batang",
       "soal": "Dalam materi \"Membaca dan Menyajikan Diagram Batang\", arti dari istilah \"Frekuensi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Data yang memiliki batang paling tinggi (jumlah terbanyak)",
+        "A": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Banyaknya kemunculan atau jumlah suatu data"
       },
@@ -257,200 +488,132 @@
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-07",
+      "id": "matematika-b6-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Membaca dan Menyajikan Diagram Batang",
       "soal": "Dalam materi \"Membaca dan Menyajikan Diagram Batang\", arti dari istilah \"Modus / Terbanyak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Banyaknya kemunculan atau jumlah suatu data",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Data yang memiliki batang paling tinggi (jumlah terbanyak)"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Data yang memiliki batang paling tinggi (jumlah terbanyak)",
+        "C": "Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Modus / Terbanyak\" berarti: Data yang memiliki batang paling tinggi (jumlah terbanyak).",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s2-pg-08",
+      "id": "matematika-b6-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Penyajian data berupa batang persegi panjang dengan tinggi sesuai frekuensi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Diagram Batang",
-        "B": "Ringkasan",
-        "C": "Lampiran",
-        "D": "Modus / Terbanyak"
+        "B": "Catatan",
+        "C": "Frekuensi",
+        "D": "Sumbu Tegak"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Diagram Batang\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s2-pg-09",
+      "id": "matematika-b6-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Garis horizontal (bawah) pada diagram batang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sumbu Mendatar",
-        "B": "Sumbu Tegak",
-        "C": "Ringkasan",
-        "D": "Diagram Batang"
+        "A": "Sumbu Tegak",
+        "B": "Diagram Batang",
+        "C": "Sumbu Mendatar",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sumbu Mendatar\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s2-pg-10",
+      "id": "matematika-b6-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Garis vertikal (samping kiri) pada diagram batang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Sumbu Tegak",
-        "C": "Frekuensi",
-        "D": "Diagram Batang"
+        "A": "Sumbu Mendatar",
+        "B": "Modus / Terbanyak",
+        "C": "Sumbu Tegak",
+        "D": "Lampiran"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sumbu Tegak\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s2-pg-11",
+      "id": "matematika-b6-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Banyaknya kemunculan atau jumlah suatu data\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sumbu Mendatar",
-        "B": "Modus / Terbanyak",
-        "C": "Frekuensi",
-        "D": "Lampiran"
+        "A": "Sumbu Tegak",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Frekuensi"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Frekuensi\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s2-pg-12",
+      "id": "matematika-b6-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Data yang memiliki batang paling tinggi (jumlah terbanyak)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Diagram Batang",
-        "B": "Sumbu Mendatar",
-        "C": "Frekuensi",
-        "D": "Modus / Terbanyak"
+        "A": "Frekuensi",
+        "B": "Sumbu Tegak",
+        "C": "Modus / Terbanyak",
+        "D": "Sumbu Mendatar"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Modus / Terbanyak\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s2-pg-13",
+      "id": "matematika-b6-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Membaca dan Menyajikan Diagram Batang",
-      "soal": "Berdasarkan tabel \"Data Ekstrakurikuler Siswa Kelas 4\", pasangan jumlah siswa yang tepat untuk \"Pramuka\" adalah ....",
-      "pilihan": {
-        "A": "12 siswa",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "20 siswa"
+      "soal": "Perhatikan tabel \"Data Ekstrakurikuler Siswa Kelas 4\" di atas! Data pada kolom jumlah siswa untuk \"Futsal\" adalah ....",
+      "tabel": {
+        "judul": "Data Ekstrakurikuler Siswa Kelas 4",
+        "kolom": [
+          "Ekstrakurikuler",
+          "Jumlah Siswa",
+          "Keterangan"
+        ],
+        "baris": [
+          [
+            "Pramuka",
+            "20 siswa",
+            "Terbanyak (batang tertinggi)"
+          ],
+          [
+            "Tari Daerah",
+            "12 siswa",
+            "Sedang"
+          ],
+          [
+            "Futsal",
+            "16 siswa",
+            "Urutan kedua"
+          ],
+          [
+            "Melukis",
+            "8 siswa",
+            "Paling sedikit (batang terpendek)"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Data Ekstrakurikuler Siswa Kelas 4, Pramuka memiliki jumlah siswa: 20 siswa.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Membaca dan Menyajikan Diagram Batang",
-      "soal": "Berdasarkan tabel \"Data Ekstrakurikuler Siswa Kelas 4\", pasangan jumlah siswa yang tepat untuk \"Tari Daerah\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "12 siswa",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "20 siswa"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Data Ekstrakurikuler Siswa Kelas 4, Tari Daerah memiliki jumlah siswa: 12 siswa.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Membaca dan Menyajikan Diagram Batang",
-      "soal": "Berdasarkan tabel \"Data Ekstrakurikuler Siswa Kelas 4\", pasangan jumlah siswa yang tepat untuk \"Futsal\" adalah ....",
-      "pilihan": {
-        "A": "16 siswa",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "20 siswa",
-        "D": "12 siswa"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Data Ekstrakurikuler Siswa Kelas 4, Futsal memiliki jumlah siswa: 16 siswa.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s2-pg-16",
-      "indikator": "Membaca informasi tabel pada Membaca dan Menyajikan Diagram Batang",
-      "soal": "Berdasarkan tabel \"Data Ekstrakurikuler Siswa Kelas 4\", pasangan jumlah siswa yang tepat untuk \"Melukis\" adalah ....",
       "pilihan": {
         "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "B": "16 siswa",
-        "C": "8 siswa",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Data Ekstrakurikuler Siswa Kelas 4, Melukis memiliki jumlah siswa: 8 siswa.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Data Ekstrakurikuler Siswa Kelas 4",
-      "soal": "Pada materi Membaca dan Menyajikan Diagram Batang, manakah ekstrakurikuler yang sesuai dengan keterangan \"Terbanyak (batang tertinggi)\"?",
-      "pilihan": {
-        "A": "Tari Daerah",
-        "B": "Futsal",
-        "C": "Pramuka",
-        "D": "Melukis"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Terbanyak (batang tertinggi)\" merupakan bagian dari Pramuka.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Data Ekstrakurikuler Siswa Kelas 4",
-      "soal": "Pada materi Membaca dan Menyajikan Diagram Batang, manakah ekstrakurikuler yang sesuai dengan keterangan \"Sedang\"?",
-      "pilihan": {
-        "A": "Pramuka",
-        "B": "Futsal",
-        "C": "Tidak termasuk kategori",
-        "D": "Tari Daerah"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Sedang\" merupakan bagian dari Tari Daerah.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Data Ekstrakurikuler Siswa Kelas 4",
-      "soal": "Pada materi Membaca dan Menyajikan Diagram Batang, manakah ekstrakurikuler yang sesuai dengan keterangan \"Urutan kedua\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Melukis",
-        "C": "Futsal",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Urutan kedua\" merupakan bagian dari Futsal.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s2-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Data Ekstrakurikuler Siswa Kelas 4",
-      "soal": "Pada materi Membaca dan Menyajikan Diagram Batang, manakah ekstrakurikuler yang sesuai dengan keterangan \"Paling sedikit (batang terpendek)\"?",
-      "pilihan": {
-        "A": "Pramuka",
-        "B": "Melukis",
-        "C": "Tidak termasuk kategori",
-        "D": "Futsal"
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
       "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Paling sedikit (batang terpendek)\" merupakan bagian dari Melukis.",
-      "level": "sulit"
+      "pembahasan": "Pada tabel Data Ekstrakurikuler Siswa Kelas 4, Futsal memiliki jumlah siswa: 16 siswa.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -527,7 +690,37 @@
     {
       "id": "matematika-b6-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Membaca dan Menyajikan Diagram Batang",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Data Ekstrakurikuler Siswa Kelas 4\"!",
+      "soal": "Perhatikan tabel \"Data Ekstrakurikuler Siswa Kelas 4\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Data Ekstrakurikuler Siswa Kelas 4",
+        "kolom": [
+          "Ekstrakurikuler",
+          "Jumlah Siswa",
+          "Keterangan"
+        ],
+        "baris": [
+          [
+            "Pramuka",
+            "20 siswa",
+            "Terbanyak (batang tertinggi)"
+          ],
+          [
+            "Tari Daerah",
+            "12 siswa",
+            "Sedang"
+          ],
+          [
+            "Futsal",
+            "16 siswa",
+            "Urutan kedua"
+          ],
+          [
+            "Melukis",
+            "8 siswa",
+            "Paling sedikit (batang terpendek)"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -548,6 +741,11 @@
       "id": "matematika-b6-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Membaca dan Menyajikan Diagram Batang",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membaca dan Menyajikan Diagram Batang\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Membaca dan Menyajikan Diagram Batang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membaca dan Menyajikan Diagram Batang berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

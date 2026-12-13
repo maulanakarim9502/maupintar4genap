@@ -35,8 +35,26 @@ export interface TabelMateri {
   baris: string[][];
 }
 
+export interface QuestionBacaan {
+  judul?: string;
+  teks: string;
+}
+
+export interface QuestionGambar {
+  file: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface SvgVisualConfig {
-  jenis: 'grid-luas' | 'kubus-volume' | 'bangun-datar' | 'diagram-batang' | 'jam-analog' | 'piktogram';
+  jenis:
+    | 'grid-luas'
+    | 'kubus-volume'
+    | 'bangun-datar'
+    | 'diagram-batang'
+    | 'jam-analog'
+    | 'piktogram'
+    | 'pecahan';
   judul: string;
   keterangan: string;
   data: Record<string, unknown>;
@@ -56,6 +74,10 @@ export interface PilganItem {
   id: string;
   indikator: string;
   soal: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
   pilihan: Record<ChoiceKey, string>;
   kunci: ChoiceKey;
   pembahasan: string;
@@ -66,6 +88,10 @@ export interface PublicPilganItem {
   id: string;
   indikator: string;
   soal: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
   pilihan: Record<ChoiceKey, string>;
   level: QuestionLevel;
 }
@@ -74,6 +100,10 @@ export interface UraianItem {
   id: string;
   indikator: string;
   soal: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
   skor: number;
   barisJawaban: number;
   tulisKembali: boolean;
@@ -85,6 +115,10 @@ export interface PublicUraianItem {
   id: string;
   indikator: string;
   soal: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
   skor: number;
   barisJawaban: number;
   tulisKembali: boolean;
@@ -106,6 +140,7 @@ export interface SubBabData {
   pemantik: string[];
   kosakata: KosakataItem[];
   pengertian: string;
+  bacaanInti?: QuestionBacaan;
   contoh: string[];
   penjelasan: MateriSection[];
   tabel: TabelMateri;
@@ -230,6 +265,10 @@ export interface ActiveExamSession {
 export interface GradedQuestionDetail {
   id: string;
   soal: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
   pilihan: Record<ChoiceKey, string>;
   jawabanSiswa: ChoiceKey | null;
   kunci: ChoiceKey;

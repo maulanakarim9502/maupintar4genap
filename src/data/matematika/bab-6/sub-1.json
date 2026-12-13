@@ -199,255 +199,414 @@
     },
     {
       "id": "matematika-b6-s1-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Membaca dan Membuat Piktogram (Diagram Gambar)\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Membaca dan Membuat Piktogram (Diagram Gambar)",
+        "teks": "SELALU periksa keterangan skala di bawah piktogram terlebih dahulu! Jangan langsung menghitung banyaknya gambar saja jika 1 gambar mewakili 2, 5, atau 10 satuan. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala.",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\" adalah: Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Membaca dan Membuat Piktogram (Diagram Gambar). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Piktogram disebut juga diagram gambar karena menyajikan data dengan simbol gambar. Mereka juga berlatih melalui contoh nyata, yaitu Jika hari Senin ada 3 gambar ikan, artinya panen 3 × 10 = 30 kg.."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Piktogram disebut juga diagram gambar karena menyajikan data dengan simbol gambar.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Piktogram disebut juga diagram gambar karena menyajikan data dengan simbol gambar.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+      "soal": "Perhatikan tabel di atas! Pasangan banyak gambar ikan yang benar untuk \"Senin\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "4 gambar",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Senin\", kolom Banyak Gambar Ikan menunjukkan: 4 gambar.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+      "soal": "Perhatikan tabel di atas! Pasangan banyak gambar ikan yang benar untuk \"Selasa\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "3 gambar",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "6 gambar"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Selasa\", kolom Banyak Gambar Ikan menunjukkan: 6 gambar.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+      "soal": "Amati tabel di atas! Hari manakah yang paling sesuai dengan keterangan \"5 × 5 = 25 kg\"?",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Senin",
+        "B": "Rabu",
+        "C": "Kamis",
+        "D": "Selasa"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"5 × 5 = 25 kg\" pada tabel tersebut merujuk pada Kamis.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b6-s1-pg-08",
+      "indikator": "Membaca diagram visual Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "soal": "Perhatikan gambar diagram pada materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\" di atas! Kesimpulan atau penjelasan yang sesuai dengan diagram tersebut adalah ....",
+      "svgVisual": {
+        "jenis": "piktogram",
+        "judul": "Piktogram Panen Ikan Bandeng (1 simbol = 5 kg)",
+        "keterangan": "Amati gambar diagram di atas dengan teliti.",
+        "data": {
+          "scale": 5,
+          "rows": [
+            [
+              "Senin",
+              4
+            ],
+            [
+              "Selasa",
+              6
+            ],
+            [
+              "Rabu",
+              3
+            ],
+            [
+              "Kamis",
+              5
+            ]
+          ]
+        }
+      },
+      "pilihan": {
+        "A": "Senin 20 kg, Selasa 30 kg, Rabu 15 kg, Kamis 25 kg. Total = 90 kg.",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Diagram di atas menggambarkan: Senin 20 kg, Selasa 30 kg, Rabu 15 kg, Kamis 25 kg. Total = 90 kg..",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Membaca dan Membuat Piktogram (Diagram Gambar) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membaca dan Membuat Piktogram (Diagram Gambar) berikut."
+      },
+      "pilihan": {
+        "A": "Langkah pertama membaca piktogram adalah melihat keterangan skala (nilai 1 gambar).",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\" mengingatkan poin penting: Langkah pertama membaca piktogram adalah melihat keterangan skala (nilai 1 gambar).",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Dalam materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", arti dari istilah \"Data\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Garis pencacah data berkelompok lima-lima saat menghitung",
+        "A": "Garis pencacah data berkelompok lima-lima saat menghitung",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "C": "Keterangan atau fakta nyata hasil pengamatan/pengukuran",
-        "D": "Nilai jumlah yang diwakili oleh satu gambar simbol"
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Data\" berarti: Keterangan atau fakta nyata hasil pengamatan/pengukuran.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s1-pg-04",
+      "id": "matematika-b6-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Dalam materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", arti dari istilah \"Piktogram\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Diagram yang menyajikan data menggunakan gambar/simbol",
-        "D": "Keterangan atau fakta nyata hasil pengamatan/pengukuran"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Nilai jumlah yang diwakili oleh satu gambar simbol",
+        "C": "Garis pencacah data berkelompok lima-lima saat menghitung",
+        "D": "Diagram yang menyajikan data menggunakan gambar/simbol"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Piktogram\" berarti: Diagram yang menyajikan data menggunakan gambar/simbol.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s1-pg-05",
+      "id": "matematika-b6-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Dalam materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", arti dari istilah \"Skala / Keterangan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Nilai jumlah yang diwakili oleh satu gambar simbol",
+        "A": "Hasil pengurangan nilai terbesar dengan nilai yang lebih kecil",
+        "B": "Diagram yang menyajikan data menggunakan gambar/simbol",
         "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "D": "Nilai jumlah yang diwakili oleh satu gambar simbol"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"Skala / Keterangan\" berarti: Nilai jumlah yang diwakili oleh satu gambar simbol.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s1-pg-06",
+      "id": "matematika-b6-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Dalam materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", arti dari istilah \"Turus\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Nilai jumlah yang diwakili oleh satu gambar simbol",
-        "C": "Keterangan atau fakta nyata hasil pengamatan/pengukuran",
-        "D": "Garis pencacah data berkelompok lima-lima saat menghitung"
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Garis pencacah data berkelompok lima-lima saat menghitung",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Turus\" berarti: Garis pencacah data berkelompok lima-lima saat menghitung.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s1-pg-07",
+      "id": "matematika-b6-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Dalam materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", arti dari istilah \"Selisih\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Garis pencacah data berkelompok lima-lima saat menghitung",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Hasil pengurangan nilai terbesar dengan nilai yang lebih kecil",
-        "D": "Diagram yang menyajikan data menggunakan gambar/simbol"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Keterangan atau fakta nyata hasil pengamatan/pengukuran",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Hasil pengurangan nilai terbesar dengan nilai yang lebih kecil"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Selisih\" berarti: Hasil pengurangan nilai terbesar dengan nilai yang lebih kecil.",
       "level": "mudah"
     },
     {
-      "id": "matematika-b6-s1-pg-08",
+      "id": "matematika-b6-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Keterangan atau fakta nyata hasil pengamatan/pengukuran\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Data",
-        "B": "Skala / Keterangan",
-        "C": "Selisih",
-        "D": "Ringkasan"
+        "A": "Ringkasan",
+        "B": "Data",
+        "C": "Skala / Keterangan",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Data\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s1-pg-09",
+      "id": "matematika-b6-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Diagram yang menyajikan data menggunakan gambar/simbol\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Piktogram",
-        "B": "Turus",
-        "C": "Selisih",
+        "A": "Selisih",
+        "B": "Piktogram",
+        "C": "Ringkasan",
         "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piktogram\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s1-pg-10",
+      "id": "matematika-b6-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Nilai jumlah yang diwakili oleh satu gambar simbol\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Turus",
-        "B": "Lampiran",
-        "C": "Skala / Keterangan",
-        "D": "Data"
+        "A": "Skala / Keterangan",
+        "B": "Data",
+        "C": "Turus",
+        "D": "Selisih"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Skala / Keterangan\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s1-pg-11",
+      "id": "matematika-b6-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Garis pencacah data berkelompok lima-lima saat menghitung\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Piktogram",
-        "C": "Skala / Keterangan",
-        "D": "Turus"
+        "A": "Turus",
+        "B": "Data",
+        "C": "Piktogram",
+        "D": "Selisih"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Turus\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s1-pg-12",
+      "id": "matematika-b6-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Hasil pengurangan nilai terbesar dengan nilai yang lebih kecil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Piktogram",
-        "B": "Catatan",
-        "C": "Turus",
-        "D": "Selisih"
+        "A": "Catatan",
+        "B": "Turus",
+        "C": "Selisih",
+        "D": "Piktogram"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Selisih\".",
       "level": "sedang"
     },
     {
-      "id": "matematika-b6-s1-pg-13",
+      "id": "matematika-b6-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "Berdasarkan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\", pasangan banyak gambar ikan yang tepat untuk \"Senin\" adalah ....",
-      "pilihan": {
-        "A": "6 gambar",
-        "B": "4 gambar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "3 gambar"
+      "soal": "Perhatikan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\" di atas! Data pada kolom banyak gambar ikan untuk \"Rabu\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg), Senin memiliki banyak gambar ikan: 4 gambar.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "Berdasarkan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\", pasangan banyak gambar ikan yang tepat untuk \"Selasa\" adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "6 gambar"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg), Selasa memiliki banyak gambar ikan: 6 gambar.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "Berdasarkan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\", pasangan banyak gambar ikan yang tepat untuk \"Rabu\" adalah ....",
-      "pilihan": {
-        "A": "6 gambar",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "B": "3 gambar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "5 gambar",
+        "D": "4 gambar"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg), Rabu memiliki banyak gambar ikan: 3 gambar.",
       "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "Berdasarkan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\", pasangan banyak gambar ikan yang tepat untuk \"Kamis\" adalah ....",
-      "pilihan": {
-        "A": "4 gambar",
-        "B": "5 gambar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "6 gambar"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg), Kamis memiliki banyak gambar ikan: 5 gambar.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b6-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
-      "soal": "Pada materi Membaca dan Membuat Piktogram (Diagram Gambar), manakah hari yang sesuai dengan hasil panen (kg) \"4 × 5 = 20 kg\"?",
-      "pilihan": {
-        "A": "Senin",
-        "B": "Kamis",
-        "C": "Bentuk campuran lain",
-        "D": "Rabu"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"4 × 5 = 20 kg\" merupakan bagian dari Senin.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
-      "soal": "Pada materi Membaca dan Membuat Piktogram (Diagram Gambar), manakah hari yang sesuai dengan hasil panen (kg) \"6 × 5 = 30 kg\"?",
-      "pilihan": {
-        "A": "Selasa",
-        "B": "Bentuk campuran lain",
-        "C": "Tidak termasuk kategori",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"6 × 5 = 30 kg\" merupakan bagian dari Selasa.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
-      "soal": "Pada materi Membaca dan Membuat Piktogram (Diagram Gambar), manakah hari yang sesuai dengan hasil panen (kg) \"3 × 5 = 15 kg\"?",
-      "pilihan": {
-        "A": "Senin",
-        "B": "Bentuk campuran lain",
-        "C": "Rabu",
-        "D": "Selasa"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"3 × 5 = 15 kg\" merupakan bagian dari Rabu.",
-      "level": "sulit"
-    },
-    {
-      "id": "matematika-b6-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
-      "soal": "Pada materi Membaca dan Membuat Piktogram (Diagram Gambar), manakah hari yang sesuai dengan hasil panen (kg) \"5 × 5 = 25 kg\"?",
-      "pilihan": {
-        "A": "Selasa",
-        "B": "Kamis",
-        "C": "Bukan bagian tabel",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"5 × 5 = 25 kg\" merupakan bagian dari Kamis.",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -524,7 +683,37 @@
     {
       "id": "matematika-b6-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\"!",
+      "soal": "Perhatikan tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -545,6 +734,11 @@
       "id": "matematika-b6-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Membaca dan Membuat Piktogram (Diagram Gambar)",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membaca dan Membuat Piktogram (Diagram Gambar)\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi materi Membaca dan Membuat Piktogram (Diagram Gambar) untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membaca dan Membuat Piktogram (Diagram Gambar) berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

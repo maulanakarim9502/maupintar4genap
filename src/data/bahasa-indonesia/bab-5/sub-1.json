@@ -72,6 +72,10 @@
     }
   ],
   "pengertian": "Fabel adalah cerita fiksi dengan tokoh hewan yang berperilaku seperti manusia untuk menyampaikan pesan moral. Dalam penulisan nilai uang rupiah sesuai EYD V, lambang \"Rp\" ditulis tanpa titik dan tanpa spasi di depan angka.",
+  "bacaanInti": {
+    "judul": "Fabel Koperasi Hutan: Dari Barter ke Uang Rupiah",
+    "teks": "Dalam fabel \"Ditukar dengan Apa?\", hewan-hewan hutan awalnya menukar hasil kebun secara langsung (barter). Namun Kelinci kesulitan karena wortelnya belum tentu disukai Beruang yang mencari ikan. Sejak memakai uang sebagai alat tukar sah, jual beli jadi adil. Kini di Indonesia kita memakai Rupiah dan menuliskannya rapi sesuai EYD V: Rp tanpa titik dan tanpa spasi, contohnya Rp15.000,00."
+  },
   "contoh": [
     "Penulisan benar: Rp5.000,00 (bukan Rp. 5.000,-).",
     "Harga sebungkus kerupuk udang khas Sidoarjo adalah Rp15.000,00 (lima belas ribu rupiah).",
@@ -136,7 +140,7 @@
   ],
   "gambar": [
     {
-      "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+      "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
       "caption": "Ilustrasi pendukung materi Cerita Fabel, Barter, dan Penulisan Nilai Uang pada Bhs. Indonesia Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
       "alt": "Ilustrasi kartun ramah anak tentang Cerita Fabel, Barter, dan Penulisan Nilai Uang tanpa teks",
       "prompt": "Ilustrasi konsep Cerita Fabel, Barter, dan Penulisan Nilai Uang dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
@@ -177,25 +181,231 @@
     },
     {
       "id": "bahasa-indonesia-b5-s1-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Cerita Fabel, Barter, dan Penulisan Nilai Uang",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Fabel Koperasi Hutan: Dari Barter ke Uang Rupiah",
+        "teks": "Dalam fabel \"Ditukar dengan Apa?\", hewan-hewan hutan awalnya menukar hasil kebun secara langsung (barter). Namun Kelinci kesulitan karena wortelnya belum tentu disukai Beruang yang mencari ikan. Sejak memakai uang sebagai alat tukar sah, jual beli jadi adil. Kini di Indonesia kita memakai Rupiah dan menuliskannya rapi sesuai EYD V: Rp tanpa titik dan tanpa spasi, contohnya Rp15.000,00."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Fabel adalah cerita fiksi dengan tokoh hewan yang berperilaku seperti manusia untuk menyampaikan pesan moral. Dalam penulisan nilai uang rupiah sesuai EYD V, lambang \"Rp\" ditulis tanpa titik dan tanpa spasi di depan angka.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\" adalah: Fabel adalah cerita fiksi dengan tokoh hewan yang berperilaku seperti manusia untuk menyampaikan pesan moral. Dalam penulisan nilai uang rupiah sesuai EYD V, lambang \"Rp\" ditulis tanpa titik dan tanpa spasi di depan angka.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Cerita Fabel, Barter, dan Penulisan Nilai Uang",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Cerita Fabel, Barter, dan Penulisan Nilai Uang. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Fabel adalah cerita fiksi dengan tokoh hewan yang memiliki pesan moral (amanat). Mereka juga berlatih melalui contoh nyata, yaitu Harga sebungkus kerupuk udang khas Sidoarjo adalah Rp15.000,00 (lima belas ribu rupiah).."
+      },
+      "pilihan": {
+        "A": "Fabel adalah cerita fiksi dengan tokoh hewan yang memiliki pesan moral (amanat).",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Fabel adalah cerita fiksi dengan tokoh hewan yang memiliki pesan moral (amanat).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
+      "soal": "Perhatikan tabel di atas! Pasangan benar (eyd v) yang benar untuk \"Rp. 2.000,-\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penulisan Nilai Uang Sesuai EYD V",
+        "kolom": [
+          "Salah",
+          "Benar (EYD V)",
+          "Dibaca dengan Huruf"
+        ],
+        "baris": [
+          [
+            "Rp. 2.000,-",
+            "Rp2.000,00",
+            "Dua ribu rupiah"
+          ],
+          [
+            "Rp 10.500",
+            "Rp10.500,00",
+            "Sepuluh ribu lima ratus rupiah"
+          ],
+          [
+            "rp.25000",
+            "Rp25.000,00",
+            "Dua puluh lima ribu rupiah"
+          ],
+          [
+            "Rp. 100.000",
+            "Rp100.000,00",
+            "Seratus ribu rupiah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Rp2.000,00",
+        "D": "Rp100.000,00"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Rp. 2.000,-\", kolom Benar (EYD V) menunjukkan: Rp2.000,00.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
+      "soal": "Perhatikan tabel di atas! Pasangan benar (eyd v) yang benar untuk \"Rp 10.500\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penulisan Nilai Uang Sesuai EYD V",
+        "kolom": [
+          "Salah",
+          "Benar (EYD V)",
+          "Dibaca dengan Huruf"
+        ],
+        "baris": [
+          [
+            "Rp. 2.000,-",
+            "Rp2.000,00",
+            "Dua ribu rupiah"
+          ],
+          [
+            "Rp 10.500",
+            "Rp10.500,00",
+            "Sepuluh ribu lima ratus rupiah"
+          ],
+          [
+            "rp.25000",
+            "Rp25.000,00",
+            "Dua puluh lima ribu rupiah"
+          ],
+          [
+            "Rp. 100.000",
+            "Rp100.000,00",
+            "Seratus ribu rupiah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Rp25.000,00",
+        "C": "Rp10.500,00",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Rp 10.500\", kolom Benar (EYD V) menunjukkan: Rp10.500,00.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
+      "soal": "Amati tabel di atas! Salah manakah yang paling sesuai dengan keterangan \"Seratus ribu rupiah\"?",
+      "tabel": {
+        "judul": "Contoh Penulisan Nilai Uang Sesuai EYD V",
+        "kolom": [
+          "Salah",
+          "Benar (EYD V)",
+          "Dibaca dengan Huruf"
+        ],
+        "baris": [
+          [
+            "Rp. 2.000,-",
+            "Rp2.000,00",
+            "Dua ribu rupiah"
+          ],
+          [
+            "Rp 10.500",
+            "Rp10.500,00",
+            "Sepuluh ribu lima ratus rupiah"
+          ],
+          [
+            "rp.25000",
+            "Rp25.000,00",
+            "Dua puluh lima ribu rupiah"
+          ],
+          [
+            "Rp. 100.000",
+            "Rp100.000,00",
+            "Seratus ribu rupiah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Rp. 2.000,-",
+        "B": "Rp. 100.000",
+        "C": "Rp 10.500",
+        "D": "rp.25000"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Seratus ribu rupiah\" pada tabel tersebut merujuk pada Rp. 100.000.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-08",
+      "indikator": "Mengamati gambar ilustrasi materi Cerita Fabel, Barter, dan Penulisan Nilai Uang",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Cerita Fabel, Barter, dan Penulisan Nilai Uang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Cerita Fabel, Barter, dan Penulisan Nilai Uang berikut."
+      },
+      "pilihan": {
+        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Penulisan benar: Rp5.000,00 (bukan Rp. 5.000,-)."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", misalnya: Penulisan benar: Rp5.000,00 (bukan Rp. 5.000,-)..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Cerita Fabel, Barter, dan Penulisan Nilai Uang",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Cerita Fabel, Barter, dan Penulisan Nilai Uang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Cerita Fabel, Barter, dan Penulisan Nilai Uang berikut."
+      },
+      "pilihan": {
+        "A": "Barter adalah tukar-menukar barang dengan barang sebelum uang diciptakan.",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\" mengingatkan poin penting: Barter adalah tukar-menukar barang dengan barang sebelum uang diciptakan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Dalam materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", arti dari istilah \"Fabel\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Pesan moral atau pelajaran baik yang disampaikan cerita",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cerita rekaan dengan tokoh binatang yang membawa amanat",
-        "D": "Nilai angka yang tertera pada uang atau barang"
+        "B": "Cerita rekaan dengan tokoh binatang yang membawa amanat",
+        "C": "Nilai angka yang tertera pada uang atau barang",
+        "D": "Kegiatan tukar-menukar barang secara langsung tanpa uang"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Fabel\" berarti: Cerita rekaan dengan tokoh binatang yang membawa amanat.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-04",
+      "id": "bahasa-indonesia-b5-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Dalam materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", arti dari istilah \"Barter\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kegiatan tukar-menukar barang secara langsung tanpa uang",
-        "B": "Pesan moral atau pelajaran baik yang disampaikan cerita",
+        "B": "Nilai angka yang tertera pada uang atau barang",
         "C": "Cerita rekaan dengan tokoh binatang yang membawa amanat",
         "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
@@ -204,228 +414,160 @@
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-05",
+      "id": "bahasa-indonesia-b5-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Dalam materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", arti dari istilah \"Amanat\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Nilai angka yang tertera pada uang atau barang",
         "C": "Pesan moral atau pelajaran baik yang disampaikan cerita",
-        "D": "Cerita rekaan dengan tokoh binatang yang membawa amanat"
+        "D": "Penyajian informasi dengan perpaduan teks singkat dan gambar"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Amanat\" berarti: Pesan moral atau pelajaran baik yang disampaikan cerita.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-06",
+      "id": "bahasa-indonesia-b5-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Dalam materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", arti dari istilah \"Infografik\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Penyajian informasi dengan perpaduan teks singkat dan gambar",
-        "D": "Kegiatan tukar-menukar barang secara langsung tanpa uang"
+        "A": "Nilai angka yang tertera pada uang atau barang",
+        "B": "Kegiatan tukar-menukar barang secara langsung tanpa uang",
+        "C": "Cerita rekaan dengan tokoh binatang yang membawa amanat",
+        "D": "Penyajian informasi dengan perpaduan teks singkat dan gambar"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Infografik\" berarti: Penyajian informasi dengan perpaduan teks singkat dan gambar.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-07",
+      "id": "bahasa-indonesia-b5-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Dalam materi \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\", arti dari istilah \"Nominal\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penyajian informasi dengan perpaduan teks singkat dan gambar",
-        "B": "Nilai angka yang tertera pada uang atau barang",
-        "C": "Pesan moral atau pelajaran baik yang disampaikan cerita",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Nilai angka yang tertera pada uang atau barang",
+        "B": "Penyajian informasi dengan perpaduan teks singkat dan gambar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Nominal\" berarti: Nilai angka yang tertera pada uang atau barang.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-08",
+      "id": "bahasa-indonesia-b5-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Cerita rekaan dengan tokoh binatang yang membawa amanat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Barter",
-        "B": "Nominal",
-        "C": "Catatan",
-        "D": "Fabel"
+        "A": "Ringkasan",
+        "B": "Fabel",
+        "C": "Nominal",
+        "D": "Catatan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fabel\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-09",
+      "id": "bahasa-indonesia-b5-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kegiatan tukar-menukar barang secara langsung tanpa uang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Barter",
-        "B": "Lampiran",
-        "C": "Fabel",
-        "D": "Ringkasan"
+        "B": "Fabel",
+        "C": "Catatan",
+        "D": "Nominal"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Barter\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-10",
+      "id": "bahasa-indonesia-b5-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pesan moral atau pelajaran baik yang disampaikan cerita\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Infografik",
-        "B": "Amanat",
-        "C": "Barter",
-        "D": "Ringkasan"
+        "A": "Nominal",
+        "B": "Barter",
+        "C": "Lampiran",
+        "D": "Amanat"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Amanat\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-11",
+      "id": "bahasa-indonesia-b5-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Penyajian informasi dengan perpaduan teks singkat dan gambar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Infografik",
-        "B": "Nominal",
-        "C": "Fabel",
-        "D": "Lampiran"
+        "A": "Amanat",
+        "B": "Infografik",
+        "C": "Lampiran",
+        "D": "Barter"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Infografik\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-12",
+      "id": "bahasa-indonesia-b5-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Nilai angka yang tertera pada uang atau barang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Amanat",
-        "B": "Infografik",
-        "C": "Nominal",
-        "D": "Catatan"
+        "A": "Fabel",
+        "B": "Ringkasan",
+        "C": "Barter",
+        "D": "Nominal"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Nominal\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b5-s1-pg-13",
+      "id": "bahasa-indonesia-b5-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
-      "soal": "Berdasarkan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\", pasangan benar (eyd v) yang tepat untuk \"Rp. 2.000,-\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Rp25.000,00",
-        "C": "Rp100.000,00",
-        "D": "Rp2.000,00"
+      "soal": "Perhatikan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\" di atas! Data pada kolom benar (eyd v) untuk \"rp.25000\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Penulisan Nilai Uang Sesuai EYD V",
+        "kolom": [
+          "Salah",
+          "Benar (EYD V)",
+          "Dibaca dengan Huruf"
+        ],
+        "baris": [
+          [
+            "Rp. 2.000,-",
+            "Rp2.000,00",
+            "Dua ribu rupiah"
+          ],
+          [
+            "Rp 10.500",
+            "Rp10.500,00",
+            "Sepuluh ribu lima ratus rupiah"
+          ],
+          [
+            "rp.25000",
+            "Rp25.000,00",
+            "Dua puluh lima ribu rupiah"
+          ],
+          [
+            "Rp. 100.000",
+            "Rp100.000,00",
+            "Seratus ribu rupiah"
+          ]
+        ]
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V, Rp. 2.000,- memiliki benar (eyd v): Rp2.000,00.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
-      "soal": "Berdasarkan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\", pasangan benar (eyd v) yang tepat untuk \"Rp 10.500\" adalah ....",
       "pilihan": {
-        "A": "Rp10.500,00",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Rp25.000,00"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V, Rp 10.500 memiliki benar (eyd v): Rp10.500,00.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
-      "soal": "Berdasarkan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\", pasangan benar (eyd v) yang tepat untuk \"rp.25000\" adalah ....",
-      "pilihan": {
-        "A": "Rp100.000,00",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Rp25.000,00",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Rp10.500,00"
+        "C": "Rp10.500,00",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V, rp.25000 memiliki benar (eyd v): Rp25.000,00.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-16",
-      "indikator": "Membaca informasi tabel pada Cerita Fabel, Barter, dan Penulisan Nilai Uang",
-      "soal": "Berdasarkan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\", pasangan benar (eyd v) yang tepat untuk \"Rp. 100.000\" adalah ....",
-      "pilihan": {
-        "A": "Rp100.000,00",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V, Rp. 100.000 memiliki benar (eyd v): Rp100.000,00.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
-      "soal": "Pada materi Cerita Fabel, Barter, dan Penulisan Nilai Uang, manakah salah yang sesuai dengan dibaca dengan huruf \"Dua ribu rupiah\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Bukan bagian tabel",
-        "C": "Tidak termasuk kategori",
-        "D": "Rp. 2.000,-"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Dua ribu rupiah\" merupakan bagian dari Rp. 2.000,-.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
-      "soal": "Pada materi Cerita Fabel, Barter, dan Penulisan Nilai Uang, manakah salah yang sesuai dengan dibaca dengan huruf \"Sepuluh ribu lima ratus rupiah\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Rp 10.500",
-        "C": "Rp. 2.000,-",
-        "D": "rp.25000"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Sepuluh ribu lima ratus rupiah\" merupakan bagian dari Rp 10.500.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
-      "soal": "Pada materi Cerita Fabel, Barter, dan Penulisan Nilai Uang, manakah salah yang sesuai dengan dibaca dengan huruf \"Dua puluh lima ribu rupiah\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Tidak termasuk kategori",
-        "C": "Bukan bagian tabel",
-        "D": "rp.25000"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Dua puluh lima ribu rupiah\" merupakan bagian dari rp.25000.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s1-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Penulisan Nilai Uang Sesuai EYD V",
-      "soal": "Pada materi Cerita Fabel, Barter, dan Penulisan Nilai Uang, manakah salah yang sesuai dengan dibaca dengan huruf \"Seratus ribu rupiah\"?",
-      "pilihan": {
-        "A": "Rp 10.500",
-        "B": "Rp. 100.000",
-        "C": "Tidak termasuk kategori",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Seratus ribu rupiah\" merupakan bagian dari Rp. 100.000.",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -502,7 +644,37 @@
     {
       "id": "bahasa-indonesia-b5-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Cerita Fabel, Barter, dan Penulisan Nilai Uang",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\"!",
+      "soal": "Perhatikan tabel \"Contoh Penulisan Nilai Uang Sesuai EYD V\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Contoh Penulisan Nilai Uang Sesuai EYD V",
+        "kolom": [
+          "Salah",
+          "Benar (EYD V)",
+          "Dibaca dengan Huruf"
+        ],
+        "baris": [
+          [
+            "Rp. 2.000,-",
+            "Rp2.000,00",
+            "Dua ribu rupiah"
+          ],
+          [
+            "Rp 10.500",
+            "Rp10.500,00",
+            "Sepuluh ribu lima ratus rupiah"
+          ],
+          [
+            "rp.25000",
+            "Rp25.000,00",
+            "Dua puluh lima ribu rupiah"
+          ],
+          [
+            "Rp. 100.000",
+            "Rp100.000,00",
+            "Seratus ribu rupiah"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +695,11 @@
       "id": "bahasa-indonesia-b5-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Cerita Fabel, Barter, dan Penulisan Nilai Uang",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Cerita Fabel, Barter, dan Penulisan Nilai Uang\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi materi Cerita Fabel, Barter, dan Penulisan Nilai Uang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Cerita Fabel, Barter, dan Penulisan Nilai Uang berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

@@ -165,54 +165,260 @@
     },
     {
       "id": "pai-b10-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+        "teks": "Masjid Nabawi dibangun secara gotong royong oleh Nabi dan para sahabat di atas tanah milik dua anak yatim (Sahl dan Suhail) yang dibeli secara sah oleh Nabi. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar.",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" adalah: Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Nama lama Kota Madinah sebelum hijrah adalah Yatsrib. Mereka juga berlatih melalui contoh nyata, yaitu Memakmurkan masjid atau musala sekitar rumah untuk salat berjamaah dan mengaji.."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Nama lama Kota Madinah sebelum hijrah adalah Yatsrib.",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Nama lama Kota Madinah sebelum hijrah adalah Yatsrib.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Langkah Awal Nabi Membangun Madinah",
+      "soal": "Perhatikan tabel di atas! Pasangan pihak terlibat yang benar untuk \"Membangun Masjid Quba\" adalah ....",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Nabi dan sahabat saat singgah",
+        "B": "Pedagang Madinah",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kaum Muhajirin & kaum Ansar"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Membangun Masjid Quba\", kolom Pihak Terlibat menunjukkan: Nabi dan sahabat saat singgah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Langkah Awal Nabi Membangun Madinah",
+      "soal": "Perhatikan tabel di atas! Pasangan pihak terlibat yang benar untuk \"Membangun Masjid Nabawi\" adalah ....",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kaum Muhajirin & kaum Ansar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Muhajirin dan Ansar bergotong royong"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Membangun Masjid Nabawi\", kolom Pihak Terlibat menunjukkan: Muhajirin dan Ansar bergotong royong.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Langkah Awal Nabi Membangun Madinah",
+      "soal": "Amati tabel di atas! Langkah Nabi manakah yang paling sesuai dengan keterangan \"Kejujuran dan kemandirian ekonomi\"?",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Semua pilihan salah",
+        "B": "Membangun Masjid Quba",
+        "C": "Membangun Masjid Nabawi",
+        "D": "Membangun pasar yang jujur"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"Kejujuran dan kemandirian ekonomi\" pada tabel tersebut merujuk pada Membangun pasar yang jujur.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b10-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", misalnya: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama..",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar berikut."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Masjid pertama yang dibangun saat perjalanan hijrah adalah Masjid Quba.",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" mengingatkan poin penting: Masjid pertama yang dibangun saat perjalanan hijrah adalah Masjid Quba.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Dalam materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", arti dari istilah \"Hijrah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penduduk asli Madinah yang menolong kaum Muhajirin",
-        "B": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah",
-        "C": "Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Penduduk asli Madinah yang menolong kaum Muhajirin",
+        "D": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"Hijrah\" berarti: Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s1-pg-03",
+      "id": "pai-b10-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Dalam materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", arti dari istilah \"Muhajirin\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kaum muslim Makkah yang berhijrah menuju Madinah",
-        "C": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah",
+        "C": "Kaum muslim Makkah yang berhijrah menuju Madinah",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Muhajirin\" berarti: Kaum muslim Makkah yang berhijrah menuju Madinah.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s1-pg-04",
+      "id": "pai-b10-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Dalam materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", arti dari istilah \"Ansar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Penduduk asli Madinah yang menolong kaum Muhajirin",
-        "B": "Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Penduduk asli Madinah yang menolong kaum Muhajirin",
+        "C": "Nama lama Kota Madinah sebelum Nabi hijrah",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Ansar\" berarti: Penduduk asli Madinah yang menolong kaum Muhajirin.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s1-pg-05",
+      "id": "pai-b10-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Dalam materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", arti dari istilah \"Masjid Nabawi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah",
+        "C": "Nama lama Kota Madinah sebelum Nabi hijrah",
         "D": "Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah"
       },
       "kunci": "D",
@@ -220,214 +426,176 @@
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s1-pg-06",
+      "id": "pai-b10-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Dalam materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", arti dari istilah \"Yatsrib\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kaum muslim Makkah yang berhijrah menuju Madinah",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Nama lama Kota Madinah sebelum Nabi hijrah"
+        "B": "Nama lama Kota Madinah sebelum Nabi hijrah",
+        "C": "Penduduk asli Madinah yang menolong kaum Muhajirin",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Yatsrib\" berarti: Nama lama Kota Madinah sebelum Nabi hijrah.",
       "level": "mudah"
     },
     {
-      "id": "pai-b10-s1-pg-07",
+      "id": "pai-b10-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Masjid Nabawi",
-        "B": "Ringkasan",
-        "C": "Catatan",
-        "D": "Hijrah"
+        "A": "Muhajirin",
+        "B": "Lampiran",
+        "C": "Hijrah",
+        "D": "Masjid Nabawi"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Hijrah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-08",
+      "id": "pai-b10-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kaum muslim Makkah yang berhijrah menuju Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Yatsrib",
-        "B": "Muhajirin",
-        "C": "Catatan",
-        "D": "Masjid Nabawi"
+        "A": "Muhajirin",
+        "B": "Ringkasan",
+        "C": "Yatsrib",
+        "D": "Lampiran"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Muhajirin\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-09",
+      "id": "pai-b10-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Penduduk asli Madinah yang menolong kaum Muhajirin\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ansar",
-        "B": "Hijrah",
-        "C": "Lampiran",
-        "D": "Catatan"
+        "B": "Muhajirin",
+        "C": "Hijrah",
+        "D": "Yatsrib"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ansar\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-10",
+      "id": "pai-b10-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Masjid yang dibangun Nabi Muhammad saw. di Kota Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Masjid Nabawi",
-        "D": "Muhajirin"
+        "A": "Masjid Nabawi",
+        "B": "Catatan",
+        "C": "Hijrah",
+        "D": "Yatsrib"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Masjid Nabawi\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-11",
+      "id": "pai-b10-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Nama lama Kota Madinah sebelum Nabi hijrah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ansar",
-        "B": "Yatsrib",
-        "C": "Masjid Nabawi",
-        "D": "Ringkasan"
+        "A": "Hijrah",
+        "B": "Lampiran",
+        "C": "Yatsrib",
+        "D": "Ansar"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Yatsrib\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-12",
+      "id": "pai-b10-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Berdasarkan tabel \"Langkah Awal Nabi Membangun Madinah\", pasangan pihak terlibat yang tepat untuk \"Membangun Masjid Quba\" adalah ....",
+      "soal": "Perhatikan tabel \"Langkah Awal Nabi Membangun Madinah\" di atas! Data pada kolom pihak terlibat untuk \"Mempersaudarakan umat\" adalah ....",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Muhajirin dan Ansar bergotong royong",
+        "A": "Muhajirin dan Ansar bergotong royong",
+        "B": "Nabi dan sahabat saat singgah",
         "C": "Pedagang Madinah",
-        "D": "Nabi dan sahabat saat singgah"
+        "D": "Kaum Muhajirin & kaum Ansar"
       },
       "kunci": "D",
-      "pembahasan": "Pada tabel Langkah Awal Nabi Membangun Madinah, Membangun Masjid Quba memiliki pihak terlibat: Nabi dan sahabat saat singgah.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Berdasarkan tabel \"Langkah Awal Nabi Membangun Madinah\", pasangan pihak terlibat yang tepat untuk \"Membangun Masjid Nabawi\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Muhajirin dan Ansar bergotong royong",
-        "C": "Pedagang Madinah",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Langkah Awal Nabi Membangun Madinah, Membangun Masjid Nabawi memiliki pihak terlibat: Muhajirin dan Ansar bergotong royong.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Berdasarkan tabel \"Langkah Awal Nabi Membangun Madinah\", pasangan pihak terlibat yang tepat untuk \"Mempersaudarakan umat\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Pedagang Madinah",
-        "C": "Kaum Muhajirin & kaum Ansar",
-        "D": "Nabi dan sahabat saat singgah"
-      },
-      "kunci": "C",
       "pembahasan": "Pada tabel Langkah Awal Nabi Membangun Madinah, Mempersaudarakan umat memiliki pihak terlibat: Kaum Muhajirin & kaum Ansar.",
       "level": "sedang"
     },
     {
-      "id": "pai-b10-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Berdasarkan tabel \"Langkah Awal Nabi Membangun Madinah\", pasangan pihak terlibat yang tepat untuk \"Membangun pasar yang jujur\" adalah ....",
-      "pilihan": {
-        "A": "Pedagang Madinah",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Muhajirin dan Ansar bergotong royong",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Langkah Awal Nabi Membangun Madinah, Membangun pasar yang jujur memiliki pihak terlibat: Pedagang Madinah.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b10-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Langkah Awal Nabi Membangun Madinah",
-      "soal": "Pada materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, manakah langkah nabi yang sesuai dengan nilai teladan \"Mendahulukan ibadah\"?",
-      "pilihan": {
-        "A": "Membangun Masjid Quba",
-        "B": "Bukan bagian tabel",
-        "C": "Bentuk campuran lain",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Mendahulukan ibadah\" merupakan bagian dari Membangun Masjid Quba.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Langkah Awal Nabi Membangun Madinah",
-      "soal": "Pada materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, manakah langkah nabi yang sesuai dengan nilai teladan \"Kerja sama dan persatuan\"?",
-      "pilihan": {
-        "A": "Membangun Masjid Nabawi",
-        "B": "Membangun Masjid Quba",
-        "C": "Mempersaudarakan umat",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Kerja sama dan persatuan\" merupakan bagian dari Membangun Masjid Nabawi.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Langkah Awal Nabi Membangun Madinah",
-      "soal": "Pada materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, manakah langkah nabi yang sesuai dengan nilai teladan \"Kasih sayang dan suka berbagi\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Membangun Masjid Quba",
-        "C": "Mempersaudarakan umat",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Kasih sayang dan suka berbagi\" merupakan bagian dari Mempersaudarakan umat.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b10-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Langkah Awal Nabi Membangun Madinah",
-      "soal": "Pada materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, manakah langkah nabi yang sesuai dengan nilai teladan \"Kejujuran dan kemandirian ekonomi\"?",
-      "pilihan": {
-        "A": "Membangun Masjid Quba",
-        "B": "Mempersaudarakan umat",
-        "C": "Bukan bagian tabel",
-        "D": "Membangun pasar yang jujur"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Kejujuran dan kemandirian ekonomi\" merupakan bagian dari Membangun pasar yang jujur.",
-      "level": "sulit"
-    },
-    {
       "id": "pai-b10-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\"?",
+      "indikator": "Membaca informasi tabel pada Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "soal": "Perhatikan tabel \"Langkah Awal Nabi Membangun Madinah\" di atas! Data pada kolom pihak terlibat untuk \"Membangun pasar yang jujur\" adalah ....",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar.",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Pedagang Madinah",
+        "C": "Nabi dan sahabat saat singgah",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "B",
-      "pembahasan": "Pengertian utamanya adalah: Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Langkah Awal Nabi Membangun Madinah, Membangun pasar yang jujur memiliki pihak terlibat: Pedagang Madinah.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -504,7 +672,37 @@
     {
       "id": "pai-b10-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Langkah Awal Nabi Membangun Madinah\"!",
+      "soal": "Perhatikan tabel \"Langkah Awal Nabi Membangun Madinah\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -525,6 +723,11 @@
       "id": "pai-b10-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

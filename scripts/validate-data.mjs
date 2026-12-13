@@ -66,12 +66,34 @@ for (const mapel of kurikulum.mapel) {
             mErr++;
           }
           seenSoal.add(norm);
+          if (q.gambar?.file) {
+            const qImgPath = path.join(ROOT, q.gambar.file.replace(/^\//, ''));
+            if (!fs.existsSync(qImgPath)) {
+              errors.push(`[Q_GAMBAR_FILE] ${q.id}: missing file ${q.gambar.file}`);
+              mErr++;
+            }
+          }
         }
         for (const k of ['A', 'B', 'C', 'D']) {
           if (keyDist[k] < 3 || keyDist[k] > 7) {
             errors.push(`[PG_DIST] ${sub.id}: key ${k} count = ${keyDist[k]} (expected 3..7)`);
             mErr++;
           }
+        }
+        const bacaanCount = d.pilgan.filter((q) => Boolean(q.bacaan)).length;
+        const tabelCount = d.pilgan.filter((q) => Boolean(q.tabel)).length;
+        const visualCount = d.pilgan.filter((q) => Boolean(q.gambar || q.svgVisual)).length;
+        if (bacaanCount < 2) {
+          errors.push(`[PG_BACAAN] ${sub.id}: minimal 2 soal berbasis teks bacaan (ditemukan ${bacaanCount})`);
+          mErr++;
+        }
+        if (tabelCount < 2) {
+          errors.push(`[PG_TABEL] ${sub.id}: minimal 2 soal berbasis tabel (ditemukan ${tabelCount})`);
+          mErr++;
+        }
+        if (visualCount < 1) {
+          errors.push(`[PG_VISUAL] ${sub.id}: minimal 1 soal berbasis gambar/SVG (ditemukan ${visualCount})`);
+          mErr++;
         }
       }
 
@@ -90,6 +112,15 @@ for (const mapel of kurikulum.mapel) {
         if (tk < 6) {
           errors.push(`[UR_TK] ${sub.id}: tulisKembali = ${tk} (expected >= 6)`);
           mErr++;
+        }
+        for (const u of d.uraian) {
+          if (u.gambar?.file) {
+            const uImgPath = path.join(ROOT, u.gambar.file.replace(/^\//, ''));
+            if (!fs.existsSync(uImgPath)) {
+              errors.push(`[U_GAMBAR_FILE] ${u.id}: missing file ${u.gambar.file}`);
+              mErr++;
+            }
+          }
         }
       }
 

@@ -38,6 +38,10 @@ export const SUBJECTS_PART_1 = [
               'Mengapa manusia disebut makhluk yang diciptakan dalam bentuk sebaik-baiknya?',
             ],
             pengertian: 'Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh.',
+            bacaanInti: {
+              judul: 'Ringkasan Cepat Q.S. At-Tin (Surah ke-95, 8 Ayat)',
+              teks: 'Dalam Q.S. At-Tin, Allah bersumpah dengan 4 hal mulia: buah tin, buah zaitun, Bukit Sinai (tempat Nabi Musa menerima wahyu), dan Kota Makkah yang aman. Inti pesannya: manusia diciptakan paling sempurna (ahsani taqwim), tetapi derajatnya bisa jatuh jika melupakan iman. Hanya orang beriman dan beramal saleh yang mendapat pahala tanpa putus di sisi Allah Hakim Yang Paling Adil.',
+            },
             contoh: [
               'Membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong.',
               'Bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat.',
@@ -347,6 +351,10 @@ export const SUBJECTS_PART_1 = [
               'Mengapa seorang rasul tidak mungkin bersifat pembohong?',
             ],
             pengertian: 'Sifat wajib rasul adalah 4 sifat mulia yang pasti dimiliki setiap rasul (siddiq, amanah, tablig, fatanah), sedangkan sifat mustahil adalah 4 sifat tercela yang tidak mungkin ada pada diri rasul (kizib, khianat, kitman, baladah).',
+            bacaanInti: {
+              judul: 'Cara Cepat Hafal: S-A-T-F Lawan K-K-K-B',
+              teks: 'Agar langsung hafal di luar kepala: ingat singkatan S-A-T-F untuk Sifat Wajib (Siddiq = jujur, Amanah = dapat dipercaya, Tablig = menyampaikan, Fatanah = cerdas). Pasangan lawannya adalah K-K-K-B (Kizib = bohong, Khianat = curang, Kitman = menyembunyikan, Baladah = bodoh). Semua rasul juga punya 1 sifat jaiz: makan, minum, dan tidur seperti manusia biasa.',
+            },
             contoh: [
               'Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek.',
               'Amanah: Menyampaikan surat edaran dari sekolah di Porong kepada orang tua dengan utuh.',
@@ -364,8 +372,8 @@ export const SUBJECTS_PART_1 = [
               {
                 subjudul: 'Empat Sifat Wajib dan Lawannya',
                 paragraf: [
-                  'Setiap sifat wajib rasul memiliki pasangan sifat mustahil sebagai lawannya. Siddiq lawannya kizib, amanah lawannya khianat, tablig lawannya kitman, dan fatanah lawannya baladah.',
-                  'Selain itu, rasul memiliki satu sifat jaiz, yaitu a’radul basyariyah. Artinya rasul juga memiliki sifat manusia biasa seperti makan, minum, tidur, dan merasa lelah, namun tidak mengurangi kemuliaannya.',
+                  'Setiap sifat wajib rasul memiliki pasangan sifat mustahil sebagai lawannya: Siddiq ↔ Kizib, Amanah ↔ Khianat, Tablig ↔ Kitman, dan Fatanah ↔ Baladah.',
+                  'Selain itu, rasul memiliki satu sifat jaiz, yaitu a’radul basyariyah (bersifat manusiawi seperti makan, minum, tidur, dan merasa lelah) yang tidak mengurangi kemuliaan tugas kenabiannya.',
                 ],
               },
             ],
@@ -1095,6 +1103,10 @@ export const SUBJECTS_PART_1 = [
               'Jika kelasmu memilih ketua kelas lewat musyawarah, itu pengamalan sila ke berapa?',
             ],
             pengertian: 'Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.',
+            bacaanInti: {
+              judul: 'Cara Cepat Mengingat 5 Simbol & Inti Sila Pancasila',
+              teks: 'Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila.',
+            },
             contoh: [
               'Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.',
               'Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.',
@@ -1302,6 +1314,7 @@ export const SUBJECTS_PART_1 = [
           {
             subBabNo: 1,
             subBabJudul: 'Cerita Fabel, Barter, dan Penulisan Nilai Uang',
+            gambarFile: IMG.literasiUangKoperasi,
             halaman: '101–113',
             cp: 'Peserta didik memahami pesan dan informasi dari teks narasi fabel serta kaidah penulisan nilai mata uang.',
             atp: 'Menjelaskan isi fabel, konsep barter, dan menuliskan nilai uang rupiah sesuai EYD V.',
@@ -1310,6 +1323,10 @@ export const SUBJECTS_PART_1 = [
               'Apakah kamu tahu cara menulis "dua puluh lima ribu rupiah" dalam bentuk angka yang benar?',
             ],
             pengertian: 'Fabel adalah cerita fiksi dengan tokoh hewan yang berperilaku seperti manusia untuk menyampaikan pesan moral. Dalam penulisan nilai uang rupiah sesuai EYD V, lambang "Rp" ditulis tanpa titik dan tanpa spasi di depan angka.',
+            bacaanInti: {
+              judul: 'Fabel Koperasi Hutan: Dari Barter ke Uang Rupiah',
+              teks: 'Dalam fabel "Ditukar dengan Apa?", hewan-hewan hutan awalnya menukar hasil kebun secara langsung (barter). Namun Kelinci kesulitan karena wortelnya belum tentu disukai Beruang yang mencari ikan. Sejak memakai uang sebagai alat tukar sah, jual beli jadi adil. Kini di Indonesia kita memakai Rupiah dan menuliskannya rapi sesuai EYD V: Rp tanpa titik dan tanpa spasi, contohnya Rp15.000,00.',
+            },
             contoh: [
               'Penulisan benar: Rp5.000,00 (bukan Rp. 5.000,-).',
               'Harga sebungkus kerupuk udang khas Sidoarjo adalah Rp15.000,00 (lima belas ribu rupiah).',
@@ -1383,6 +1400,7 @@ export const SUBJECTS_PART_1 = [
           {
             subBabNo: 2,
             subBabJudul: 'Teks Prosedur dan Bijak Menabung',
+            gambarFile: IMG.literasiUangKoperasi,
             halaman: '114–126',
             cp: 'Peserta didik memahami dan menulis teks prosedur sederhana dengan bahasa yang runtut.',
             atp: 'Mengidentifikasi ciri, struktur, dan kata kerja perintah pada teks prosedur menabung.',
@@ -1391,8 +1409,12 @@ export const SUBJECTS_PART_1 = [
               'Mengapa langkah-langkah dalam resep masakan harus ditulis berurutan?',
             ],
             pengertian: 'Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.',
+            bacaanInti: {
+              judul: 'Prosedur Membuka Tabungan Pelajar di Koperasi Sekolah',
+              teks: '1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang!',
+            },
             contoh: [
-              'Langkah-langkah membuka rekening tabungan pelajar di bank.',
+              'Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.',
               'Petunjuk membuat celengan dari botol bekas di kelas 4.',
               'Resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo.',
               'Aturan mencuci tangan pakai sabun yang benar dalam 6 langkah.',
@@ -1429,7 +1451,7 @@ export const SUBJECTS_PART_1 = [
               'Ciri kebahasaan: menggunakan kalimat perintah (misalnya: siapkan, potong, masukkan).',
               'Langkah-langkah ditulis runtut memakai angka (1, 2, 3) atau kata urutan (lalu, kemudian).',
               'Menabung sebaiknya menyisihkan uang di awal, bukan menunggu sisa jika habis.',
-              'Keuntungan menabung di bank: lebih aman dan tercatat rapi di buku tabungan.',
+              'Keuntungan menabung di bank/koperasi: lebih aman dan tercatat rapi di buku tabungan.',
             ],
             tahukahKamu: 'Kebiasaan menyisihkan Rp2.000,00 setiap hari akan terkumpul Rp60.000,00 dalam sebulan dan lebih dari Rp700.000,00 dalam setahun!',
             rangkuman: [
@@ -1775,6 +1797,10 @@ export const SUBJECTS_PART_1 = [
               'Jika ada berita bahwa suatu minuman "paling enak sedunia", apakah itu fakta atau pendapat?',
             ],
             pengertian: 'Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain.',
+            bacaanInti: {
+              judul: 'Air Putih dan Ikan Bandeng untuk Anak Hebat',
+              teks: 'Tubuh manusia memerlukan sedikitnya 6–8 gelas air putih per hari agar tidak terkena dehidrasi, terutama saat cuaca terik di Sidoarjo. Selain minum cukup, ikan bandeng tambak mengandung protein tinggi yang membantu pertumbuhan tulang. Menurut Nanda, olahan otak-otak bandeng jauh lebih nikmat disantap selagi hangat bersama keluarga.',
+            },
             contoh: [
               'Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.',
               'Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak.',
@@ -1849,6 +1875,10 @@ export const SUBJECTS_PART_1 = [
               'Bagaimana cara membedakan kalimat utama dan kalimat penjelas?',
             ],
             pengertian: 'Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).',
+            bacaanInti: {
+              judul: 'Trik Cepat Deduktif vs Induktif: DE-pan vs IN-duk Akhir',
+              teks: 'Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata "Jadi," atau "Oleh karena itu,", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN.',
+            },
             contoh: [
               'Deduktif: "Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar."',
               'Induktif: "Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang."',

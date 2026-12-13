@@ -163,53 +163,259 @@
     },
     {
       "id": "pai-b9-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Ketentuan dan Tata Cara Salat Jumat",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Ketentuan dan Tata Cara Salat Jumat\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Ketentuan dan Tata Cara Salat Jumat",
+        "teks": "Salat Jumat hukumnya fardu ain (wajib dikerjakan setiap individu) bagi laki-laki muslim yang memenuhi syarat wajib: beragama Islam, balig (sudah cukup umur), berakal sehat, merdeka, sehat (tidak sakit berat), dan mukim (menetap, bukan musafir dalam perjalanan jauh). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong."
+      },
+      "pilihan": {
+        "A": "Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Ketentuan dan Tata Cara Salat Jumat\" adalah: Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Ketentuan dan Tata Cara Salat Jumat",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Ketentuan dan Tata Cara Salat Jumat. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Salat Jumat berjumlah 2 rakaat dan menggantikan Salat Zuhur di hari Jumat. Mereka juga berlatih melalui contoh nyata, yaitu Datang lebih awal ke masjid lalu melaksanakan salat sunah tahiyatul masjid.."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Salat Jumat berjumlah 2 rakaat dan menggantikan Salat Zuhur di hari Jumat."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Salat Jumat berjumlah 2 rakaat dan menggantikan Salat Zuhur di hari Jumat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
+      "soal": "Perhatikan tabel di atas! Pasangan salat jumat yang benar untuk \"Jumlah rakaat\" adalah ....",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Laki-laki muslim memenuhi syarat",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "2 rakaat"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Jumlah rakaat\", kolom Salat Jumat menunjukkan: 2 rakaat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
+      "soal": "Perhatikan tabel di atas! Pasangan salat jumat yang benar untuk \"Pelaksanaan\" adalah ....",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Wajib berjamaah",
+        "D": "2 rakaat"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Pelaksanaan\", kolom Salat Jumat menunjukkan: Wajib berjamaah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perbedaan Salat Jumat dan Salat Zuhur",
+      "soal": "Amati tabel di atas! Aspek manakah yang paling sesuai dengan keterangan \"Semua muslim (saat tidak Salat Jumat)\"?",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Semua pilihan salah",
+        "B": "Khotbah",
+        "C": "Kewajiban",
+        "D": "Tidak termasuk materi"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"Semua muslim (saat tidak Salat Jumat)\" pada tabel tersebut merujuk pada Kewajiban.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b9-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Ketentuan dan Tata Cara Salat Jumat",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Ketentuan dan Tata Cara Salat Jumat\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Ketentuan dan Tata Cara Salat Jumat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketentuan dan Tata Cara Salat Jumat berikut."
+      },
+      "pilihan": {
+        "A": "Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Ketentuan dan Tata Cara Salat Jumat\", misalnya: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong..",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Ketentuan dan Tata Cara Salat Jumat",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Ketentuan dan Tata Cara Salat Jumat\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Ketentuan dan Tata Cara Salat Jumat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketentuan dan Tata Cara Salat Jumat berikut."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Hukum Salat Jumat adalah fardu ain bagi laki-laki muslim yang memenuhi syarat."
+      },
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Ketentuan dan Tata Cara Salat Jumat\" mengingatkan poin penting: Hukum Salat Jumat adalah fardu ain bagi laki-laki muslim yang memenuhi syarat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Dalam materi \"Ketentuan dan Tata Cara Salat Jumat\", arti dari istilah \"Khatib\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Orang yang menyampaikan khotbah Jumat di mimbar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kewajiban bagi setiap muslim yang memenuhi syarat",
-        "D": "Melaksanakan salat bersama-sama dipimpin seorang imam"
+        "A": "Orang yang menetap di suatu tempat, bukan musafir",
+        "B": "Orang yang menyampaikan khotbah Jumat di mimbar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Istilah \"Khatib\" berarti: Orang yang menyampaikan khotbah Jumat di mimbar.",
       "level": "mudah"
     },
     {
-      "id": "pai-b9-s1-pg-03",
+      "id": "pai-b9-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Dalam materi \"Ketentuan dan Tata Cara Salat Jumat\", arti dari istilah \"Khotbah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Melaksanakan salat bersama-sama dipimpin seorang imam",
-        "D": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat"
+        "A": "Kewajiban bagi setiap muslim yang memenuhi syarat",
+        "B": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat",
+        "C": "Orang yang menetap di suatu tempat, bukan musafir",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"Khotbah\" berarti: Ceramah agama berisi nasihat takwa sebelum Salat Jumat.",
       "level": "mudah"
     },
     {
-      "id": "pai-b9-s1-pg-04",
+      "id": "pai-b9-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Dalam materi \"Ketentuan dan Tata Cara Salat Jumat\", arti dari istilah \"Fardu Ain\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Melaksanakan salat bersama-sama dipimpin seorang imam",
-        "B": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat",
-        "C": "Orang yang menyampaikan khotbah Jumat di mimbar",
-        "D": "Kewajiban bagi setiap muslim yang memenuhi syarat"
+        "A": "Kewajiban bagi setiap muslim yang memenuhi syarat",
+        "B": "Orang yang menetap di suatu tempat, bukan musafir",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Orang yang menyampaikan khotbah Jumat di mimbar"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Fardu Ain\" berarti: Kewajiban bagi setiap muslim yang memenuhi syarat.",
       "level": "mudah"
     },
     {
-      "id": "pai-b9-s1-pg-05",
+      "id": "pai-b9-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Dalam materi \"Ketentuan dan Tata Cara Salat Jumat\", arti dari istilah \"Mukim\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kewajiban bagi setiap muslim yang memenuhi syarat",
-        "B": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat",
+        "A": "Ceramah agama berisi nasihat takwa sebelum Salat Jumat",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Orang yang menetap di suatu tempat, bukan musafir",
         "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
@@ -218,69 +424,69 @@
       "level": "mudah"
     },
     {
-      "id": "pai-b9-s1-pg-06",
+      "id": "pai-b9-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Dalam materi \"Ketentuan dan Tata Cara Salat Jumat\", arti dari istilah \"Berjamaah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Orang yang menetap di suatu tempat, bukan musafir",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Melaksanakan salat bersama-sama dipimpin seorang imam",
-        "D": "Kewajiban bagi setiap muslim yang memenuhi syarat"
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Melaksanakan salat bersama-sama dipimpin seorang imam",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Istilah \"Berjamaah\" berarti: Melaksanakan salat bersama-sama dipimpin seorang imam.",
       "level": "mudah"
     },
     {
-      "id": "pai-b9-s1-pg-07",
+      "id": "pai-b9-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Orang yang menyampaikan khotbah Jumat di mimbar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Khatib",
+        "A": "Khotbah",
         "B": "Catatan",
-        "C": "Berjamaah",
-        "D": "Ringkasan"
+        "C": "Ringkasan",
+        "D": "Khatib"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Khatib\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-08",
+      "id": "pai-b9-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Ceramah agama berisi nasihat takwa sebelum Salat Jumat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Mukim",
-        "B": "Khatib",
-        "C": "Fardu Ain",
-        "D": "Khotbah"
+        "A": "Khotbah",
+        "B": "Lampiran",
+        "C": "Khatib",
+        "D": "Ringkasan"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Khotbah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-09",
+      "id": "pai-b9-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kewajiban bagi setiap muslim yang memenuhi syarat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Khotbah",
+        "A": "Mukim",
         "B": "Fardu Ain",
-        "C": "Berjamaah",
-        "D": "Catatan"
+        "C": "Lampiran",
+        "D": "Khatib"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Fardu Ain\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-10",
+      "id": "pai-b9-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Orang yang menetap di suatu tempat, bukan musafir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Fardu Ain",
+        "A": "Khotbah",
         "B": "Mukim",
-        "C": "Ringkasan",
+        "C": "Berjamaah",
         "D": "Lampiran"
       },
       "kunci": "B",
@@ -288,144 +494,106 @@
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-11",
+      "id": "pai-b9-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Melaksanakan salat bersama-sama dipimpin seorang imam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Berjamaah",
+        "A": "Khotbah",
         "B": "Fardu Ain",
-        "C": "Ringkasan",
-        "D": "Khatib"
+        "C": "Berjamaah",
+        "D": "Lampiran"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Berjamaah\".",
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-12",
+      "id": "pai-b9-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Berdasarkan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\", pasangan salat jumat yang tepat untuk \"Jumlah rakaat\" adalah ....",
+      "soal": "Perhatikan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\" di atas! Data pada kolom salat jumat untuk \"Khotbah\" adalah ....",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "2 rakaat",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "2 rakaat",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Didahului 2 khotbah",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "C",
-      "pembahasan": "Pada tabel Perbedaan Salat Jumat dan Salat Zuhur, Jumlah rakaat memiliki salat jumat: 2 rakaat.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b9-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Berdasarkan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\", pasangan salat jumat yang tepat untuk \"Pelaksanaan\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Wajib berjamaah",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Laki-laki muslim memenuhi syarat"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Perbedaan Salat Jumat dan Salat Zuhur, Pelaksanaan memiliki salat jumat: Wajib berjamaah.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b9-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Berdasarkan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\", pasangan salat jumat yang tepat untuk \"Khotbah\" adalah ....",
-      "pilihan": {
-        "A": "Wajib berjamaah",
-        "B": "2 rakaat",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Didahului 2 khotbah"
-      },
-      "kunci": "D",
       "pembahasan": "Pada tabel Perbedaan Salat Jumat dan Salat Zuhur, Khotbah memiliki salat jumat: Didahului 2 khotbah.",
       "level": "sedang"
     },
     {
-      "id": "pai-b9-s1-pg-15",
-      "indikator": "Membaca informasi tabel pada Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Berdasarkan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\", pasangan salat jumat yang tepat untuk \"Kewajiban\" adalah ....",
-      "pilihan": {
-        "A": "Laki-laki muslim memenuhi syarat",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "2 rakaat",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Perbedaan Salat Jumat dan Salat Zuhur, Kewajiban memiliki salat jumat: Laki-laki muslim memenuhi syarat.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b9-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
-      "soal": "Pada materi Ketentuan dan Tata Cara Salat Jumat, manakah aspek yang sesuai dengan salat zuhur \"4 rakaat\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Jumlah rakaat",
-        "C": "Tidak termasuk kategori",
-        "D": "Pelaksanaan"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"4 rakaat\" merupakan bagian dari Jumlah rakaat.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b9-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
-      "soal": "Pada materi Ketentuan dan Tata Cara Salat Jumat, manakah aspek yang sesuai dengan salat zuhur \"Boleh berjamaah atau sendiri\"?",
-      "pilihan": {
-        "A": "Khotbah",
-        "B": "Pelaksanaan",
-        "C": "Jumlah rakaat",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Boleh berjamaah atau sendiri\" merupakan bagian dari Pelaksanaan.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b9-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
-      "soal": "Pada materi Ketentuan dan Tata Cara Salat Jumat, manakah aspek yang sesuai dengan salat zuhur \"Tanpa khotbah\"?",
-      "pilihan": {
-        "A": "Bukan bagian tabel",
-        "B": "Pelaksanaan",
-        "C": "Khotbah",
-        "D": "Jumlah rakaat"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Tanpa khotbah\" merupakan bagian dari Khotbah.",
-      "level": "sulit"
-    },
-    {
-      "id": "pai-b9-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perbedaan Salat Jumat dan Salat Zuhur",
-      "soal": "Pada materi Ketentuan dan Tata Cara Salat Jumat, manakah aspek yang sesuai dengan salat zuhur \"Semua muslim (saat tidak Salat Jumat)\"?",
-      "pilihan": {
-        "A": "Khotbah",
-        "B": "Tidak termasuk kategori",
-        "C": "Kewajiban",
-        "D": "Pelaksanaan"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Semua muslim (saat tidak Salat Jumat)\" merupakan bagian dari Kewajiban.",
-      "level": "sulit"
-    },
-    {
       "id": "pai-b9-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Ketentuan dan Tata Cara Salat Jumat\"?",
+      "indikator": "Membaca informasi tabel pada Ketentuan dan Tata Cara Salat Jumat",
+      "soal": "Perhatikan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\" di atas! Data pada kolom salat jumat untuk \"Kewajiban\" adalah ....",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD",
-        "D": "Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah."
+        "A": "2 rakaat",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Wajib berjamaah",
+        "D": "Laki-laki muslim memenuhi syarat"
       },
       "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah.",
-      "level": "mudah"
+      "pembahasan": "Pada tabel Perbedaan Salat Jumat dan Salat Zuhur, Kewajiban memiliki salat jumat: Laki-laki muslim memenuhi syarat.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -502,7 +670,37 @@
     {
       "id": "pai-b9-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perbedaan Salat Jumat dan Salat Zuhur\"!",
+      "soal": "Perhatikan tabel \"Perbedaan Salat Jumat dan Salat Zuhur\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -523,6 +721,11 @@
       "id": "pai-b9-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Ketentuan dan Tata Cara Salat Jumat",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Ketentuan dan Tata Cara Salat Jumat\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi materi Ketentuan dan Tata Cara Salat Jumat untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketentuan dan Tata Cara Salat Jumat berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

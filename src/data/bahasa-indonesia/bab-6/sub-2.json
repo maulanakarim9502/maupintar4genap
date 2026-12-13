@@ -164,138 +164,359 @@
     },
     {
       "id": "bahasa-indonesia-b6-s2-pg-02",
-      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"ADiKSiMBa\" yang paling tepat adalah ....",
+      "indikator": "Menemukan informasi utama dari teks bacaan Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Laporan Perjalanan dan Menulis Puisi Alam\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Laporan Perjalanan dan Menulis Puisi Alam",
+        "teks": "Laporan perjalanan harus faktual (benar-benar terjadi), menyebut nama tempat, tanggal kunjungan, peserta, dan hal menarik yang diamati. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Laporan kunjungan belajar kelas 4 ke Candi Pari di Kecamatan Porong."
+      },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Pilihan kata yang tepat dan indah dalam puisi",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana"
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Laporan perjalanan adalah tulisan yang menceritakan pengalaman mengunjungi suatu tempat secara runtut berdasarkan fakta. Puisi adalah karya sastra berbentuk bait dan larik dengan pilihan kata indah untuk mengungkapkan perasaan."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"ADiKSiMBa\" berarti: Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.",
-      "level": "mudah"
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Laporan Perjalanan dan Menulis Puisi Alam\" adalah: Laporan perjalanan adalah tulisan yang menceritakan pengalaman mengunjungi suatu tempat secara runtut berdasarkan fakta. Puisi adalah karya sastra berbentuk bait dan larik dengan pilihan kata indah untuk mengungkapkan perasaan.",
+      "level": "sedang"
     },
     {
       "id": "bahasa-indonesia-b6-s2-pg-03",
-      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Bait\" yang paling tepat adalah ....",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Laporan Perjalanan dan Menulis Puisi Alam. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Laporan perjalanan berisi cerita pengalaman nyata saat mengunjungi suatu tempat. Mereka juga berlatih melalui contoh nyata, yaitu Menyusun pertanyaan laporan dengan rumus ADiKSiMBa (Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana).."
+      },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Satu baris kalimat atau frasa di dalam puisi",
-        "D": "Kumpulan beberapa baris (larik) dalam satu kesatuan puisi"
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Laporan perjalanan berisi cerita pengalaman nyata saat mengunjungi suatu tempat."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Bait\" berarti: Kumpulan beberapa baris (larik) dalam satu kesatuan puisi.",
-      "level": "mudah"
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Laporan perjalanan berisi cerita pengalaman nyata saat mengunjungi suatu tempat.",
+      "level": "sedang"
     },
     {
       "id": "bahasa-indonesia-b6-s2-pg-04",
-      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Larik\" yang paling tepat adalah ....",
+      "indikator": "Membaca dan menafsirkan data pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
+      "soal": "Perhatikan tabel di atas! Pasangan hal yang dijelaskan yang benar untuk \"Apa\" adalah ....",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
+      },
       "pilihan": {
         "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Satu baris kalimat atau frasa di dalam puisi",
+        "B": "Nama kegiatan atau objek",
         "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Apa\", kolom Hal yang Dijelaskan menunjukkan: Nama kegiatan atau objek.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
+      "soal": "Perhatikan tabel di atas! Pasangan hal yang dijelaskan yang benar untuk \"Di mana\" adalah ....",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Nama kegiatan atau objek",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Tujuan dan jalannya kegiatan",
+        "D": "Lokasi tempat dikunjungi"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Di mana\", kolom Hal yang Dijelaskan menunjukkan: Lokasi tempat dikunjungi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
+      "soal": "Amati tabel di atas! Kata Tanya manakah yang paling sesuai dengan keterangan \"Belajar sejarah lokal; mengamati dan mencatat\"?",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "Siapa",
+        "C": "Mengapa & Bagaimana",
+        "D": "Apa"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan \"Belajar sejarah lokal; mengamati dan mencatat\" pada tabel tersebut merujuk pada Mengapa & Bagaimana.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Laporan Perjalanan dan Menulis Puisi Alam\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Laporan Perjalanan dan Menulis Puisi Alam untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Laporan Perjalanan dan Menulis Puisi Alam berikut."
+      },
+      "pilihan": {
+        "A": "Laporan kunjungan belajar kelas 4 ke Candi Pari di Kecamatan Porong.",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Laporan Perjalanan dan Menulis Puisi Alam\", misalnya: Laporan kunjungan belajar kelas 4 ke Candi Pari di Kecamatan Porong..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Laporan Perjalanan dan Menulis Puisi Alam\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Laporan Perjalanan dan Menulis Puisi Alam untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Laporan Perjalanan dan Menulis Puisi Alam berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "ADiKSiMBa: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Laporan Perjalanan dan Menulis Puisi Alam\" mengingatkan poin penting: ADiKSiMBa: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-09",
+      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"ADiKSiMBa\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Pilihan kata yang tepat dan indah dalam puisi"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"ADiKSiMBa\" berarti: Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-10",
+      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Bait\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kumpulan beberapa baris (larik) dalam satu kesatuan puisi",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Satu baris kalimat atau frasa di dalam puisi"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Bait\" berarti: Kumpulan beberapa baris (larik) dalam satu kesatuan puisi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-indonesia-b6-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Larik\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Satu baris kalimat atau frasa di dalam puisi",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Pilihan kata yang tepat dan indah dalam puisi",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
       "pembahasan": "Istilah \"Larik\" berarti: Satu baris kalimat atau frasa di dalam puisi.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-05",
+      "id": "bahasa-indonesia-b6-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
       "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Diksi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tinggi rendah dan naik turunnya nada suara saat membaca",
-        "B": "Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana",
-        "C": "Kumpulan beberapa baris (larik) dalam satu kesatuan puisi",
-        "D": "Pilihan kata yang tepat dan indah dalam puisi"
+        "A": "Pilihan kata yang tepat dan indah dalam puisi",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Tinggi rendah dan naik turunnya nada suara saat membaca",
+        "D": "Kumpulan beberapa baris (larik) dalam satu kesatuan puisi"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Istilah \"Diksi\" berarti: Pilihan kata yang tepat dan indah dalam puisi.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-06",
+      "id": "bahasa-indonesia-b6-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Laporan Perjalanan dan Menulis Puisi Alam",
       "soal": "Dalam materi \"Laporan Perjalanan dan Menulis Puisi Alam\", arti dari istilah \"Intonasi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Satu baris kalimat atau frasa di dalam puisi",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "C": "Tinggi rendah dan naik turunnya nada suara saat membaca",
-        "D": "Satu baris kalimat atau frasa di dalam puisi"
+        "D": "Kumpulan beberapa baris (larik) dalam satu kesatuan puisi"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Intonasi\" berarti: Tinggi rendah dan naik turunnya nada suara saat membaca.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-07",
+      "id": "bahasa-indonesia-b6-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Singkatan kata tanya: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "ADiKSiMBa",
-        "B": "Larik",
-        "C": "Diksi",
-        "D": "Lampiran"
+        "A": "Lampiran",
+        "B": "Catatan",
+        "C": "Intonasi",
+        "D": "ADiKSiMBa"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"ADiKSiMBa\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-08",
+      "id": "bahasa-indonesia-b6-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kumpulan beberapa baris (larik) dalam satu kesatuan puisi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Diksi",
-        "B": "Bait",
-        "C": "Lampiran",
-        "D": "Intonasi"
+        "B": "Lampiran",
+        "C": "Bait",
+        "D": "Catatan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bait\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-09",
+      "id": "bahasa-indonesia-b6-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Satu baris kalimat atau frasa di dalam puisi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Larik",
-        "C": "Intonasi",
-        "D": "ADiKSiMBa"
+        "A": "Larik",
+        "B": "ADiKSiMBa",
+        "C": "Lampiran",
+        "D": "Intonasi"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Larik\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-10",
+      "id": "bahasa-indonesia-b6-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Pilihan kata yang tepat dan indah dalam puisi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Catatan",
         "B": "Diksi",
-        "C": "Ringkasan",
-        "D": "Intonasi"
+        "C": "Intonasi",
+        "D": "Lampiran"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Diksi\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-11",
+      "id": "bahasa-indonesia-b6-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tinggi rendah dan naik turunnya nada suara saat membaca\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Intonasi",
-        "B": "Catatan",
-        "C": "Bait",
+        "B": "Ringkasan",
+        "C": "Lampiran",
         "D": "Diksi"
       },
       "kunci": "A",
@@ -303,130 +524,102 @@
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-12",
+      "id": "bahasa-indonesia-b6-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Berdasarkan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\", pasangan hal yang dijelaskan yang tepat untuk \"Apa\" adalah ....",
-      "pilihan": {
-        "A": "Nama kegiatan atau objek",
-        "B": "Waktu pelaksanaan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Tujuan dan jalannya kegiatan"
+      "soal": "Perhatikan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\" di atas! Data pada kolom hal yang dijelaskan untuk \"Kapan\" adalah ....",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Apa memiliki hal yang dijelaskan: Nama kegiatan atau objek.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Berdasarkan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\", pasangan hal yang dijelaskan yang tepat untuk \"Di mana\" adalah ....",
       "pilihan": {
-        "A": "Peserta kegiatan",
-        "B": "Waktu pelaksanaan",
-        "C": "Lokasi tempat dikunjungi",
+        "A": "Lokasi tempat dikunjungi",
+        "B": "Nama kegiatan atau objek",
+        "C": "Waktu pelaksanaan",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
       "kunci": "C",
-      "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Di mana memiliki hal yang dijelaskan: Lokasi tempat dikunjungi.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Berdasarkan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\", pasangan hal yang dijelaskan yang tepat untuk \"Kapan\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tujuan dan jalannya kegiatan",
-        "D": "Waktu pelaksanaan"
-      },
-      "kunci": "D",
       "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Kapan memiliki hal yang dijelaskan: Waktu pelaksanaan.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-indonesia-b6-s2-pg-15",
-      "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Berdasarkan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\", pasangan hal yang dijelaskan yang tepat untuk \"Siapa\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Peserta kegiatan",
-        "D": "Waktu pelaksanaan"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Siapa memiliki hal yang dijelaskan: Peserta kegiatan.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-16",
-      "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Berdasarkan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\", pasangan hal yang dijelaskan yang tepat untuk \"Mengapa & Bagaimana\" adalah ....",
-      "pilihan": {
-        "A": "Tujuan dan jalannya kegiatan",
-        "B": "Peserta kegiatan",
-        "C": "Nama kegiatan atau objek",
-        "D": "Waktu pelaksanaan"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Mengapa & Bagaimana memiliki hal yang dijelaskan: Tujuan dan jalannya kegiatan.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
-      "soal": "Pada materi Laporan Perjalanan dan Menulis Puisi Alam, manakah kata tanya yang sesuai dengan contoh (wisata candi pari) \"Kunjungan belajar ke Candi Pari\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Apa",
-        "C": "Kapan",
-        "D": "Bentuk campuran lain"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Kunjungan belajar ke Candi Pari\" merupakan bagian dari Apa.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
-      "soal": "Pada materi Laporan Perjalanan dan Menulis Puisi Alam, manakah kata tanya yang sesuai dengan contoh (wisata candi pari) \"Desa Candi Pari, Kec. Porong, Sidoarjo\"?",
-      "pilihan": {
-        "A": "Di mana",
-        "B": "Kapan",
-        "C": "Mengapa & Bagaimana",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Desa Candi Pari, Kec. Porong, Sidoarjo\" merupakan bagian dari Di mana.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-indonesia-b6-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
-      "soal": "Pada materi Laporan Perjalanan dan Menulis Puisi Alam, manakah kata tanya yang sesuai dengan contoh (wisata candi pari) \"Sabtu pagi pukul 08.00 WIB\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Bukan bagian tabel",
-        "C": "Kapan",
-        "D": "Apa"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Sabtu pagi pukul 08.00 WIB\" merupakan bagian dari Kapan.",
-      "level": "sulit"
-    },
-    {
       "id": "bahasa-indonesia-b6-s2-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan",
-      "soal": "Pada materi Laporan Perjalanan dan Menulis Puisi Alam, manakah kata tanya yang sesuai dengan contoh (wisata candi pari) \"Siswa kelas 4 dan wali kelas\"?",
+      "indikator": "Membaca informasi tabel pada Laporan Perjalanan dan Menulis Puisi Alam",
+      "soal": "Perhatikan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\" di atas! Data pada kolom hal yang dijelaskan untuk \"Siapa\" adalah ....",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Apa",
-        "B": "Bentuk campuran lain",
-        "C": "Tidak termasuk kategori",
-        "D": "Siapa"
+        "A": "Lokasi tempat dikunjungi",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Peserta kegiatan"
       },
       "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Siswa kelas 4 dan wali kelas\" merupakan bagian dari Siapa.",
-      "level": "sulit"
+      "pembahasan": "Pada tabel Panduan ADiKSiMBa untuk Laporan Perjalanan, Siapa memiliki hal yang dijelaskan: Peserta kegiatan.",
+      "level": "sedang"
     }
   ],
   "uraian": [
@@ -503,7 +696,42 @@
     {
       "id": "bahasa-indonesia-b6-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Laporan Perjalanan dan Menulis Puisi Alam",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\"!",
+      "soal": "Perhatikan tabel \"Panduan ADiKSiMBa untuk Laporan Perjalanan\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Panduan ADiKSiMBa untuk Laporan Perjalanan",
+        "kolom": [
+          "Kata Tanya",
+          "Hal yang Dijelaskan",
+          "Contoh (Wisata Candi Pari)"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "Nama kegiatan atau objek",
+            "Kunjungan belajar ke Candi Pari"
+          ],
+          [
+            "Di mana",
+            "Lokasi tempat dikunjungi",
+            "Desa Candi Pari, Kec. Porong, Sidoarjo"
+          ],
+          [
+            "Kapan",
+            "Waktu pelaksanaan",
+            "Sabtu pagi pukul 08.00 WIB"
+          ],
+          [
+            "Siapa",
+            "Peserta kegiatan",
+            "Siswa kelas 4 dan wali kelas"
+          ],
+          [
+            "Mengapa & Bagaimana",
+            "Tujuan dan jalannya kegiatan",
+            "Belajar sejarah lokal; mengamati dan mencatat"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -524,6 +752,11 @@
       "id": "bahasa-indonesia-b6-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Laporan Perjalanan dan Menulis Puisi Alam",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Laporan Perjalanan dan Menulis Puisi Alam\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi materi Laporan Perjalanan dan Menulis Puisi Alam untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Laporan Perjalanan dan Menulis Puisi Alam berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

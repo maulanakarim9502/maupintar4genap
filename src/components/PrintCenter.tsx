@@ -587,6 +587,12 @@ export function PrintCenter({
                       ))}
                     </ol>
 
+                    {item.bacaanInti && (
+                      <div className="print-avoid-break" style={{ border: '1px solid #444', padding: '5pt 8pt', margin: '5pt 0', backgroundColor: '#fafafa' }}>
+                        <strong>{item.bacaanInti.judul || 'BACAAN INTI'}:</strong> {item.bacaanInti.teks}
+                      </div>
+                    )}
+
                     {item.penjelasan.map((sec, i) => (
                       <div key={i} style={{ marginBottom: '6pt' }}>
                         <h3>{sec.subjudul}</h3>
@@ -646,12 +652,12 @@ export function PrintCenter({
                     {item.svgVisual && <SvgVisual config={item.svgVisual} />}
 
                     {item.gambar[0] && (
-                      <figure style={{ textAlign: 'center', margin: '8pt 0' }}>
+                      <figure style={{ textAlign: 'center', margin: '6pt 0' }}>
                         <img
                           src={item.gambar[0].file}
                           alt={item.gambar[0].alt}
                           referrerPolicy="no-referrer"
-                          style={{ maxWidth: '75%', height: 'auto', margin: '0 auto', border: '1px solid #888' }}
+                          style={{ maxWidth: '52%', maxHeight: '45mm', objectFit: 'contain', height: 'auto', margin: '0 auto', border: '1px solid #888' }}
                         />
                         <figcaption style={{ fontSize: '9pt', marginTop: '3pt' }}>
                           {item.gambar[0].caption}
@@ -691,6 +697,43 @@ export function PrintCenter({
                     <p><em>Pilihlah satu jawaban yang paling benar (A, B, C, atau D)!</em></p>
                     {item.pilgan.map((q, qi) => (
                       <div key={q.id} className="print-avoid-break" style={{ marginBottom: '7pt' }}>
+                        {q.bacaan && (
+                          <div style={{ border: '1px solid #555', padding: '4pt 7pt', marginBottom: '3pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                            {q.bacaan.judul && <div><strong>{q.bacaan.judul}</strong></div>}
+                            <div>{q.bacaan.teks}</div>
+                          </div>
+                        )}
+                        {q.gambar && (
+                          <div style={{ textAlign: 'center', margin: '3pt 0' }}>
+                            <img
+                              src={q.gambar.file}
+                              alt={q.gambar.alt}
+                              referrerPolicy="no-referrer"
+                              style={{ maxWidth: '42%', maxHeight: '32mm', objectFit: 'contain', margin: '0 auto', border: '1px solid #888' }}
+                            />
+                          </div>
+                        )}
+                        {q.svgVisual && <SvgVisual config={q.svgVisual} compact />}
+                        {q.tabel && (
+                          <table style={{ margin: '3pt 0', fontSize: '9pt' }}>
+                            <thead>
+                              <tr>
+                                {q.tabel.kolom.map((col, ci) => (
+                                  <th key={ci}>{col}</th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {q.tabel.baris.map((row, ri) => (
+                                <tr key={ri}>
+                                  {row.map((cell, ci) => (
+                                    <td key={ci}>{cell}</td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        )}
                         <div>
                           <strong>{qi + 1}.</strong> {q.soal}
                         </div>
@@ -713,6 +756,43 @@ export function PrintCenter({
                     <p><em>Tutup materi terlebih dahulu, lalu jawablah pertanyaan berikut dengan menulis ulang memakai bahasamu sendiri!</em></p>
                     {item.uraian.map((u, ui) => (
                       <div key={u.id} className="print-avoid-break" style={{ marginBottom: '8pt' }}>
+                        {u.bacaan && (
+                          <div style={{ border: '1px solid #555', padding: '4pt 7pt', marginBottom: '3pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                            {u.bacaan.judul && <div><strong>{u.bacaan.judul}</strong></div>}
+                            <div>{u.bacaan.teks}</div>
+                          </div>
+                        )}
+                        {u.gambar && (
+                          <div style={{ textAlign: 'center', margin: '3pt 0' }}>
+                            <img
+                              src={u.gambar.file}
+                              alt={u.gambar.alt}
+                              referrerPolicy="no-referrer"
+                              style={{ maxWidth: '42%', maxHeight: '32mm', objectFit: 'contain', margin: '0 auto', border: '1px solid #888' }}
+                            />
+                          </div>
+                        )}
+                        {u.svgVisual && <SvgVisual config={u.svgVisual} compact />}
+                        {u.tabel && (
+                          <table style={{ margin: '3pt 0', fontSize: '9pt' }}>
+                            <thead>
+                              <tr>
+                                {u.tabel.kolom.map((col, ci) => (
+                                  <th key={ci}>{col}</th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {u.tabel.baris.map((row, ri) => (
+                                <tr key={ri}>
+                                  {row.map((cell, ci) => (
+                                    <td key={ci}>{cell}</td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        )}
                         <div>
                           <strong>{ui + 1}.</strong> {u.soal} <span style={{ fontSize: '9.5pt' }}>(Skor: {u.skor})</span>
                         </div>

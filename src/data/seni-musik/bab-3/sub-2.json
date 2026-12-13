@@ -1,0 +1,678 @@
+{
+  "id": "seni-musik-b3-s2",
+  "mapelSlug": "seni-musik",
+  "mapel": "Seni dan Budaya (Seni Musik)",
+  "babNo": 3,
+  "babJudul": "Unit 3: Dinamika, Tempo, Ketukan, dan Menjadi Dirigen",
+  "subBabNo": 2,
+  "subBabJudul": "Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik mengenal tanda birama dan mempraktikkan pola ayunan tangan dirigen untuk memimpin nyanyian bersama."
+  ],
+  "atp": [
+    "Menjelaskan arti tanda birama 2/4, 3/4, 4/4 dan gerakan tangan dirigen sesuai jumlah ketukan."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Musik untuk SD Kelas IV",
+      "penulis": "A.M. Susilo Pratomo dan Ayu Tresna Yunita",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "119–144",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Mengapa saat upacara hari Senin di sekolah ada seorang teman berdiri di depan mengayunkan tangan?",
+    "Apa perbedaan jumlah ketukan setiap ruas pada lagu \"Indonesia Raya\" (4/4) dan \"Burung Kakaktua\" (3/4)?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Birama",
+      "arti": "Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu",
+      "contohKalimat": "Garis tegak pemisah antar-ruas disebut garis birama."
+    },
+    {
+      "istilah": "Dirigen",
+      "arti": "Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah",
+      "contohKalimat": "Dirigen upacara harus hafal ketukan lagu Indonesia Raya."
+    },
+    {
+      "istilah": "Birama 2/4",
+      "arti": "Setiap satu birama terdiri atas 2 ketukan seperempat",
+      "contohKalimat": "Ketukan baris-berbaris biasanya berbirama 2/4."
+    },
+    {
+      "istilah": "Birama 3/4",
+      "arti": "Setiap satu birama terdiri atas 3 ketukan (pola segitiga)",
+      "contohKalimat": "Lagu \"Burung Kakaktua\" berbirama 3/4."
+    },
+    {
+      "istilah": "Birama 4/4",
+      "arti": "Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)",
+      "contohKalimat": "Sebagian besar lagu wajib Indonesia berbirama 4/4."
+    }
+  ],
+  "pengertian": "Birama adalah banyaknya ketukan teratur dalam setiap satu ruas (bar) musik, misalnya 2/4, 3/4, dan 4/4. Dirigen (konduktor) adalah pemimpin paduan suara atau orkestra yang mengatur tempo, masuknya suara, dan dinamika lewat gerakan tangan.",
+  "bacaanInti": {
+    "judul": "Tugas Penting Dirigen di Upacara Sekolah",
+    "teks": "Setiap Senin pagi saat upacara di halaman SD Kecamatan Porong, petugas dirigen berdiri menghadap seluruh peserta upacara. Angka atas pada tanda birama menunjukkan jumlah ketukan per ruas: 2/4 (2 ketukan, gerak tangan turun–naik), 3/4 (3 ketukan, pola segitiga turun–kanan–atas), dan 4/4 (4 ketukan, pola turun–kiri–kanan–atas)!"
+  },
+  "contoh": [
+    "Birama 2/4 (2 ketukan/birama): lagu \"Hari Merdeka\", \"Cicak di Dinding\", gerak dirigen turun–naik.",
+    "Birama 3/4 (3 ketukan/birama): lagu \"Burung Kakaktua\", \"Desaku\", \"Tanah Airku\".",
+    "Birama 4/4 (4 ketukan/birama): lagu \"Indonesia Raya\", \"Bagimu Negeri\", \"Rek Ayo Rek\".",
+    "Gerak dirigen selalu diawali aba-aba persiapan (in-take/upbeat) agar penyanyi mulai serempak."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Aturan Wajib Ketukan Pertama dan Arah Tangan Dirigen",
+      "paragraf": [
+        "Ingat selalu aturan dasar birama: KETUKAN PERTAMA selalu bergerak TURUN lurus ke bawah sebagai aksen terkuat! Lalu ketukan TERAKHIR selalu bergerak NAIK kembali ke atas bersiap masuk ke birama berikutnya.",
+        "• Pola 2/4: (1) Turun – (2) Naik.",
+        "• Pola 3/4 (Segitiga): (1) Turun – (2) Samping luar (kanan) – (3) Naik serong ke tengah atas.",
+        "• Pola 4/4: (1) Turun – (2) Masuk ke kiri – (3) Keluar ke kanan – (4) Naik ke atas."
+      ]
+    }
+  ],
+  "tabel": {
+    "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+    "kolom": [
+      "Birama",
+      "Jumlah Ketukan",
+      "Arah Gerak Dirigen & Contoh Lagu"
+    ],
+    "baris": [
+      [
+        "2/4",
+        "2 ketukan per birama",
+        "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+      ],
+      [
+        "3/4",
+        "3 ketukan per birama",
+        "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+      ],
+      [
+        "4/4",
+        "4 ketukan per birama",
+        "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Birama adalah jumlah ketukan berulang teratur di setiap ruas lagu.",
+    "Dirigen adalah orang yang memimpin nyanyian bersama atau orkestra dengan isyarat tangan.",
+    "Birama 2/4 memiliki 2 ketukan per birama (contoh: \"Hari Merdeka\").",
+    "Birama 3/4 memiliki 3 ketukan per birama membentuk pola segitiga (contoh: \"Burung Kakaktua\").",
+    "Birama 4/4 memiliki 4 ketukan per birama (contoh: \"Indonesia Raya\").",
+    "Ketukan ke-1 pada semua pola dirigen selalu mengayun ke bawah."
+  ],
+  "tahukahKamu": "Pada lagu kebangsaan \"Indonesia Raya\" (4/4), nada pembuka \"In-do-ne-sia...\" dimulai pada ketukan lemah ke-4 sebelum jatuh ke ketukan kuat ke-1!",
+  "rangkuman": [
+    "Tanda birama menentukan jumlah ketukan tiap ruas (2, 3, atau 4 ketukan).",
+    "Dirigen membantu seluruh peserta menyanyi tepat waktu, kompak, dan bersemangat."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+      "caption": "Ilustrasi pendukung materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen pada Seni Musik Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen tanpa teks",
+      "prompt": "Ilustrasi konsep Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 3, tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "seni-musik-b3-s2-pg-01",
+      "indikator": "Menjelaskan arti tanda birama 2/4, 3/4, 4/4 dan gerakan tangan dirigen sesuai jumlah ketukan.",
+      "soal": "Pada tanda birama 3/4, gerakan tangan dirigen untuk memimpin lagu \"Burung Kakaktua\" membentuk pola ....",
+      "pilihan": {
+        "A": "Lingkaran penuh tanpa berhenti",
+        "B": "Segitiga (1 turun, 2 ke samping kanan, 3 kembali naik)",
+        "C": "Hanya naik turun satu ketukan",
+        "D": "Tangan diam lurus di samping badan"
+      },
+      "kunci": "B",
+      "pembahasan": "Birama 3/4 memiliki 3 ketukan sehingga lintasan tangan dirigen membentuk pola segitiga.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-02",
+      "indikator": "Menjelaskan arti tanda birama 2/4, 3/4, 4/4 dan gerakan tangan dirigen sesuai jumlah ketukan.",
+      "soal": "Lagu kebangsaan \"Indonesia Raya\" ciptaan W.R. Supratman memiliki tanda birama ....",
+      "pilihan": {
+        "A": "3/4",
+        "B": "2/4",
+        "C": "4/4",
+        "D": "6/8"
+      },
+      "kunci": "C",
+      "pembahasan": "Indonesia Raya dinyanyikan dalam birama 4/4 (empat ketukan setiap satu birama).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-03",
+      "indikator": "Menemukan informasi utama dari teks bacaan Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Tugas Penting Dirigen di Upacara Sekolah",
+        "teks": "Setiap Senin pagi saat upacara di halaman SD Kecamatan Porong, petugas dirigen berdiri menghadap seluruh peserta upacara. Angka atas pada tanda birama menunjukkan jumlah ketukan per ruas: 2/4 (2 ketukan, gerak tangan turun–naik), 3/4 (3 ketukan, pola segitiga turun–kanan–atas), dan 4/4 (4 ketukan, pola turun–kiri–kanan–atas)!"
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Birama adalah banyaknya ketukan teratur dalam setiap satu ruas (bar) musik, misalnya 2/4, 3/4, dan 4/4. Dirigen (konduktor) adalah pemimpin paduan suara atau orkestra yang mengatur tempo, masuknya suara, dan dinamika lewat gerakan tangan."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" adalah: Birama adalah banyaknya ketukan teratur dalam setiap satu ruas (bar) musik, misalnya 2/4, 3/4, dan 4/4. Dirigen (konduktor) adalah pemimpin paduan suara atau orkestra yang mengatur tempo, masuknya suara, dan dinamika lewat gerakan tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-04",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Birama adalah jumlah ketukan berulang teratur di setiap ruas lagu. Mereka juga berlatih melalui contoh nyata, yaitu Birama 3/4 (3 ketukan/birama): lagu \"Burung Kakaktua\", \"Desaku\", \"Tanah Airku\".."
+      },
+      "pilihan": {
+        "A": "Birama adalah jumlah ketukan berulang teratur di setiap ruas lagu.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Birama adalah jumlah ketukan berulang teratur di setiap ruas lagu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pola Tanda Birama dan Gerakan Tangan Dirigen",
+      "soal": "Perhatikan tabel di atas! Pasangan jumlah ketukan yang benar untuk \"2/4\" adalah ....",
+      "tabel": {
+        "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+        "kolom": [
+          "Birama",
+          "Jumlah Ketukan",
+          "Arah Gerak Dirigen & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "2/4",
+            "2 ketukan per birama",
+            "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+          ],
+          [
+            "3/4",
+            "3 ketukan per birama",
+            "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+          ],
+          [
+            "4/4",
+            "4 ketukan per birama",
+            "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "2 ketukan per birama",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "4 ketukan per birama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"2/4\", kolom Jumlah Ketukan menunjukkan: 2 ketukan per birama.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pola Tanda Birama dan Gerakan Tangan Dirigen",
+      "soal": "Perhatikan tabel di atas! Pasangan jumlah ketukan yang benar untuk \"3/4\" adalah ....",
+      "tabel": {
+        "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+        "kolom": [
+          "Birama",
+          "Jumlah Ketukan",
+          "Arah Gerak Dirigen & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "2/4",
+            "2 ketukan per birama",
+            "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+          ],
+          [
+            "3/4",
+            "3 ketukan per birama",
+            "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+          ],
+          [
+            "4/4",
+            "4 ketukan per birama",
+            "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "3 ketukan per birama",
+        "B": "2 ketukan per birama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"3/4\", kolom Jumlah Ketukan menunjukkan: 3 ketukan per birama.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-07",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Pola Tanda Birama dan Gerakan Tangan Dirigen",
+      "soal": "Amati tabel di atas! Birama manakah yang paling sesuai dengan keterangan \"Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")\"?",
+      "tabel": {
+        "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+        "kolom": [
+          "Birama",
+          "Jumlah Ketukan",
+          "Arah Gerak Dirigen & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "2/4",
+            "2 ketukan per birama",
+            "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+          ],
+          [
+            "3/4",
+            "3 ketukan per birama",
+            "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+          ],
+          [
+            "4/4",
+            "4 ketukan per birama",
+            "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "4/4",
+        "C": "Semua pilihan salah",
+        "D": "2/4"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")\" pada tabel tersebut merujuk pada 4/4.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-08",
+      "indikator": "Mengamati gambar ilustrasi materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen berikut."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Birama 2/4 (2 ketukan/birama): lagu \"Hari Merdeka\", \"Cicak di Dinding\", gerak dirigen turun–naik."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", misalnya: Birama 2/4 (2 ketukan/birama): lagu \"Hari Merdeka\", \"Cicak di Dinding\", gerak dirigen turun–naik..",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-09",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Dirigen adalah orang yang memimpin nyanyian bersama atau orkestra dengan isyarat tangan.",
+        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+      },
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" mengingatkan poin penting: Dirigen adalah orang yang memimpin nyanyian bersama atau orkestra dengan isyarat tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-10",
+      "indikator": "Memahami kosakata inti pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Dalam materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", arti dari istilah \"Birama\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Setiap satu birama terdiri atas 3 ketukan (pola segitiga)",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Birama\" berarti: Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Dalam materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", arti dari istilah \"Dirigen\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah",
+        "D": "Setiap satu birama terdiri atas 3 ketukan (pola segitiga)"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Dirigen\" berarti: Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-12",
+      "indikator": "Memahami kosakata inti pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Dalam materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", arti dari istilah \"Birama 2/4\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Setiap satu birama terdiri atas 2 ketukan seperempat",
+        "B": "Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah",
+        "C": "Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)",
+        "D": "Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Birama 2/4\" berarti: Setiap satu birama terdiri atas 2 ketukan seperempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-13",
+      "indikator": "Memahami kosakata inti pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Dalam materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", arti dari istilah \"Birama 3/4\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Setiap satu birama terdiri atas 3 ketukan (pola segitiga)",
+        "B": "Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah",
+        "C": "Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Birama 3/4\" berarti: Setiap satu birama terdiri atas 3 ketukan (pola segitiga).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-14",
+      "indikator": "Memahami kosakata inti pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Dalam materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\", arti dari istilah \"Birama 4/4\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Birama 4/4\" berarti: Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-15",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Birama 2/4",
+        "B": "Catatan",
+        "C": "Lampiran",
+        "D": "Birama"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Birama\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-16",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Birama 2/4",
+        "B": "Catatan",
+        "C": "Dirigen",
+        "D": "Birama"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dirigen\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-17",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Setiap satu birama terdiri atas 2 ketukan seperempat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Birama 2/4",
+        "C": "Catatan",
+        "D": "Lampiran"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Birama 2/4\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Setiap satu birama terdiri atas 3 ketukan (pola segitiga)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Birama 3/4",
+        "C": "Birama 4/4",
+        "D": "Ringkasan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Birama 3/4\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Setiap satu birama terdiri atas 4 ketukan (ketukan 1 paling kuat)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Birama",
+        "B": "Birama 4/4",
+        "C": "Ringkasan",
+        "D": "Birama 3/4"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Birama 4/4\".",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-musik-b3-s2-pg-20",
+      "indikator": "Membaca informasi tabel pada Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Perhatikan tabel \"Pola Tanda Birama dan Gerakan Tangan Dirigen\" di atas! Data pada kolom jumlah ketukan untuk \"4/4\" adalah ....",
+      "tabel": {
+        "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+        "kolom": [
+          "Birama",
+          "Jumlah Ketukan",
+          "Arah Gerak Dirigen & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "2/4",
+            "2 ketukan per birama",
+            "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+          ],
+          [
+            "3/4",
+            "3 ketukan per birama",
+            "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+          ],
+          [
+            "4/4",
+            "4 ketukan per birama",
+            "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "4 ketukan per birama",
+        "D": "3 ketukan per birama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Pola Tanda Birama dan Gerakan Tangan Dirigen, 4/4 memiliki jumlah ketukan: 4 ketukan per birama.",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-musik-b3-s2-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali pengertian dari \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Birama adalah banyaknya ketukan teratur dalam setiap satu ruas (bar) musik, misalnya 2/4, 3/4, dan 4/4. Dirigen (konduktor) adalah pemimpin paduan suara atau orkestra yang mengatur tempo, masuknya suara, dan dinamika lewat gerakan tangan.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Birama 2/4 (2 ketukan/birama): lagu \"Hari Merdeka\", \"Cicak di Dinding\", gerak dirigen turun–naik. 2. Birama 3/4 (3 ketukan/birama): lagu \"Burung Kakaktua\", \"Desaku\", \"Tanah Airku\". 3. Birama 4/4 (4 ketukan/birama): lagu \"Indonesia Raya\", \"Bagimu Negeri\", \"Rek Ayo Rek\".",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Birama adalah jumlah ketukan berulang teratur di setiap ruas lagu. 2. Dirigen adalah orang yang memimpin nyanyian bersama atau orkestra dengan isyarat tangan. 3. Birama 2/4 memiliki 2 ketukan per birama (contoh: \"Hari Merdeka\").",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Birama 3/4 memiliki 3 ketukan per birama membentuk pola segitiga (contoh: \"Burung Kakaktua\"). 5. Birama 4/4 memiliki 4 ketukan per birama (contoh: \"Indonesia Raya\"). 6. Ketukan ke-1 pada semua pola dirigen selalu mengayun ke bawah.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Birama, (b) Dirigen, dan (c) Birama 2/4!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Birama: Jumlah ketukan tetap dalam setiap satu ruas (bar) lagu. (b) Dirigen: Pemimpin penyanyi/pemusik dengan isyarat gerak tangan dan wajah. (c) Birama 2/4: Setiap satu birama terdiri atas 2 ketukan seperempat.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Tuliskan kembali rangkuman materi \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Tanda birama menentukan jumlah ketukan tiap ruas (2, 3, atau 4 ketukan). Dirigen membantu seluruh peserta menyanyi tepat waktu, kompak, dan bersemangat.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Birama 3/4\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Lagu \"Burung Kakaktua\" berbirama 3/4.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Perhatikan tabel \"Pola Tanda Birama dan Gerakan Tangan Dirigen\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Pola Tanda Birama dan Gerakan Tangan Dirigen",
+        "kolom": [
+          "Birama",
+          "Jumlah Ketukan",
+          "Arah Gerak Dirigen & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "2/4",
+            "2 ketukan per birama",
+            "Turun – Naik (\"Hari Merdeka\", \"Ampar-Ampar Pisang\")"
+          ],
+          [
+            "3/4",
+            "3 ketukan per birama",
+            "Turun – Kanan – Naik (\"Burung Kakaktua\", \"Desaku\")"
+          ],
+          [
+            "4/4",
+            "4 ketukan per birama",
+            "Turun – Kiri – Kanan – Naik (\"Indonesia Raya\", \"Garuda Pancasila\")"
+          ]
+        ]
+      },
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "2/4: 2 ketukan per birama; 3/4: 3 ketukan per birama",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mengapa saat upacara hari Senin di sekolah ada seorang teman berdiri di depan mengayunkan tangan?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen, misalnya: Birama 2/4 (2 ketukan/birama): lagu \"Hari Merdeka\", \"Cicak di Dinding\", gerak dirigen turun–naik.",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "seni-musik-b3-s2-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi materi Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen berikut."
+      },
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Ketukan Birama (2/4, 3/4, 4/4) dan Menjadi Dirigen, misalnya: Birama 3/4 (3 ketukan/birama): lagu \"Burung Kakaktua\", \"Desaku\", \"Tanah Airku\". dan Birama 4/4 (4 ketukan/birama): lagu \"Indonesia Raya\", \"Bagimu Negeri\", \"Rek Ayo Rek\"..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}

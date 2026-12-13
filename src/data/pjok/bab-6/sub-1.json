@@ -158,26 +158,232 @@
     },
     {
       "id": "pjok-b6-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua."
+      },
+      "pilihan": {
+        "A": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" adalah: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Keselamatan di Air dan Pengenalan Dasar Renang. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Mereka juga berlatih melalui contoh nyata, yaitu Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua."
+      },
+      "kunci": "D",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Boleh dan Dilarang Saat di Kolam Renang",
+      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang benar untuk \"Pemanasan sebelum masuk kolam\" adalah ....",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Mendorong atau menenggelamkan teman",
+        "B": "Langsung terjun tanpa pemanasan",
+        "C": "Berenang sendirian di kolam dalam",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Pemanasan sebelum masuk kolam\", kolom Dilarang Dilakukan menunjukkan: Langsung terjun tanpa pemanasan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Boleh dan Dilarang Saat di Kolam Renang",
+      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang benar untuk \"Berjalan pelan di tepi kolam\" adalah ....",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Berlari & kejar-kejaran di tepi kolam"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Berjalan pelan di tepi kolam\", kolom Dilarang Dilakukan menunjukkan: Berlari & kejar-kejaran di tepi kolam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Boleh dan Dilarang Saat di Kolam Renang",
+      "soal": "Amati tabel di atas! Boleh / Wajib Dilakukan manakah yang paling sesuai dengan keterangan \"Berbahaya bagi pernapasan\"?",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tidak termasuk materi",
+        "B": "Saling menjaga teman",
+        "C": "Didampingi guru/orang tua",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Berbahaya bagi pernapasan\" pada tabel tersebut merujuk pada Saling menjaga teman.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b6-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Keselamatan di Air dan Pengenalan Dasar Renang\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Keselamatan di Air dan Pengenalan Dasar Renang berikut."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\", misalnya: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua..",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Keselamatan di Air dan Pengenalan Dasar Renang berikut."
+      },
+      "pilihan": {
+        "A": "Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" mengingatkan poin penting: Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Meluncur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
-        "B": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"Meluncur\" berarti: Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b6-s1-pg-03",
+      "id": "pjok-b6-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Mengapung\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan",
         "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Bagian kolam yang kedalamannya di bawah dada siswa",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "D": "Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam"
       },
       "kunci": "D",
@@ -185,25 +391,25 @@
       "level": "mudah"
     },
     {
-      "id": "pjok-b6-s1-pg-04",
+      "id": "pjok-b6-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Pelampung\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
-        "B": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
-        "C": "Bagian kolam yang kedalamannya di bawah dada siswa",
-        "D": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Pelampung\" berarti: Alat bantu apung (papan luncur/rompi) bagi perenang pemula.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b6-s1-pg-05",
+      "id": "pjok-b6-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kram Otot\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
         "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
         "D": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan"
@@ -213,69 +419,69 @@
       "level": "mudah"
     },
     {
-      "id": "pjok-b6-s1-pg-06",
+      "id": "pjok-b6-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kolam Dangkal\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
-        "B": "Bagian kolam yang kedalamannya di bawah dada siswa",
-        "C": "Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam",
+        "A": "Bagian kolam yang kedalamannya di bawah dada siswa",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Kolam Dangkal\" berarti: Bagian kolam yang kedalamannya di bawah dada siswa.",
       "level": "mudah"
     },
     {
-      "id": "pjok-b6-s1-pg-07",
+      "id": "pjok-b6-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Mengapung",
-        "B": "Kram Otot",
-        "C": "Meluncur",
-        "D": "Lampiran"
+        "B": "Meluncur",
+        "C": "Pelampung",
+        "D": "Ringkasan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Meluncur\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-08",
+      "id": "pjok-b6-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Mengapung",
-        "B": "Kram Otot",
-        "C": "Kolam Dangkal",
+        "A": "Kolam Dangkal",
+        "B": "Mengapung",
+        "C": "Lampiran",
         "D": "Pelampung"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mengapung\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-09",
+      "id": "pjok-b6-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Alat bantu apung (papan luncur/rompi) bagi perenang pemula\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Meluncur",
+        "A": "Pelampung",
         "B": "Kram Otot",
-        "C": "Pelampung",
-        "D": "Catatan"
+        "C": "Ringkasan",
+        "D": "Mengapung"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pelampung\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-10",
+      "id": "pjok-b6-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Otot menegang dan nyeri mendadak, sering karena kurang pemanasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Mengapung",
+        "A": "Pelampung",
         "B": "Kolam Dangkal",
-        "C": "Ringkasan",
+        "C": "Meluncur",
         "D": "Kram Otot"
       },
       "kunci": "D",
@@ -283,55 +489,57 @@
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-11",
+      "id": "pjok-b6-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bagian kolam yang kedalamannya di bawah dada siswa\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kram Otot",
+        "A": "Mengapung",
         "B": "Lampiran",
         "C": "Kolam Dangkal",
-        "D": "Catatan"
+        "D": "Pelampung"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kolam Dangkal\".",
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-12",
+      "id": "pjok-b6-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan tabel \"Boleh dan Dilarang Saat di Kolam Renang\", pasangan dilarang dilakukan yang tepat untuk \"Pemanasan sebelum masuk kolam\" adalah ....",
+      "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di atas! Data pada kolom dilarang dilakukan untuk \"Didampingi guru/orang tua\" adalah ....",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
         "B": "Berenang sendirian di kolam dalam",
         "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Langsung terjun tanpa pemanasan"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Boleh dan Dilarang Saat di Kolam Renang, Pemanasan sebelum masuk kolam memiliki dilarang dilakukan: Langsung terjun tanpa pemanasan.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan tabel \"Boleh dan Dilarang Saat di Kolam Renang\", pasangan dilarang dilakukan yang tepat untuk \"Berjalan pelan di tepi kolam\" adalah ....",
-      "pilihan": {
-        "A": "Berlari & kejar-kejaran di tepi kolam",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Langsung terjun tanpa pemanasan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Boleh dan Dilarang Saat di Kolam Renang, Berjalan pelan di tepi kolam memiliki dilarang dilakukan: Berlari & kejar-kejaran di tepi kolam.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan tabel \"Boleh dan Dilarang Saat di Kolam Renang\", pasangan dilarang dilakukan yang tepat untuk \"Didampingi guru/orang tua\" adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Berenang sendirian di kolam dalam",
-        "C": "Berlari & kejar-kejaran di tepi kolam",
         "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
       },
       "kunci": "B",
@@ -339,88 +547,48 @@
       "level": "sedang"
     },
     {
-      "id": "pjok-b6-s1-pg-15",
+      "id": "pjok-b6-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan tabel \"Boleh dan Dilarang Saat di Kolam Renang\", pasangan dilarang dilakukan yang tepat untuk \"Saling menjaga teman\" adalah ....",
-      "pilihan": {
-        "A": "Langsung terjun tanpa pemanasan",
-        "B": "Mendorong atau menenggelamkan teman",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di atas! Data pada kolom dilarang dilakukan untuk \"Saling menjaga teman\" adalah ....",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
       },
-      "kunci": "B",
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Berenang sendirian di kolam dalam",
+        "C": "Mendorong atau menenggelamkan teman",
+        "D": "Langsung terjun tanpa pemanasan"
+      },
+      "kunci": "C",
       "pembahasan": "Pada tabel Boleh dan Dilarang Saat di Kolam Renang, Saling menjaga teman memiliki dilarang dilakukan: Mendorong atau menenggelamkan teman.",
       "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Pada materi Keselamatan di Air dan Pengenalan Dasar Renang, manakah boleh / wajib dilakukan yang sesuai dengan alasan \"Mencegah kram otot\"?",
-      "pilihan": {
-        "A": "Pemanasan sebelum masuk kolam",
-        "B": "Bentuk campuran lain",
-        "C": "Didampingi guru/orang tua",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Mencegah kram otot\" merupakan bagian dari Pemanasan sebelum masuk kolam.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b6-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Pada materi Keselamatan di Air dan Pengenalan Dasar Renang, manakah boleh / wajib dilakukan yang sesuai dengan alasan \"Lantai basah dan licin\"?",
-      "pilihan": {
-        "A": "Pemanasan sebelum masuk kolam",
-        "B": "Bukan bagian tabel",
-        "C": "Saling menjaga teman",
-        "D": "Berjalan pelan di tepi kolam"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"Lantai basah dan licin\" merupakan bagian dari Berjalan pelan di tepi kolam.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b6-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Pada materi Keselamatan di Air dan Pengenalan Dasar Renang, manakah boleh / wajib dilakukan yang sesuai dengan alasan \"Risiko tenggelam\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Bentuk campuran lain",
-        "C": "Didampingi guru/orang tua",
-        "D": "Saling menjaga teman"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Risiko tenggelam\" merupakan bagian dari Didampingi guru/orang tua.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b6-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Pada materi Keselamatan di Air dan Pengenalan Dasar Renang, manakah boleh / wajib dilakukan yang sesuai dengan alasan \"Berbahaya bagi pernapasan\"?",
-      "pilihan": {
-        "A": "Didampingi guru/orang tua",
-        "B": "Saling menjaga teman",
-        "C": "Pemanasan sebelum masuk kolam",
-        "D": "Berjalan pelan di tepi kolam"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Berbahaya bagi pernapasan\" merupakan bagian dari Saling menjaga teman.",
-      "level": "sulit"
-    },
-    {
-      "id": "pjok-b6-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Keselamatan di Air dan Pengenalan Dasar Renang\"?",
-      "pilihan": {
-        "A": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
-        "D": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah"
-      },
-      "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -497,7 +665,37 @@
     {
       "id": "pjok-b6-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Boleh dan Dilarang Saat di Kolam Renang\"!",
+      "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -518,6 +716,11 @@
       "id": "pjok-b6-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Keselamatan di Air dan Pengenalan Dasar Renang\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Keselamatan di Air dan Pengenalan Dasar Renang berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

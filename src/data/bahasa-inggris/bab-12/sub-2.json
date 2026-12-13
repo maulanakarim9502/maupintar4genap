@@ -71,6 +71,10 @@
     }
   ],
   "pengertian": "Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam].",
+  "bacaanInti": {
+    "judul": "Reading Passage: Raka’s Morning Routine in Porong",
+    "teks": "Hello! My name is Raka and I live in Porong, Sidoarjo. I always get up at five o’clock in the morning. After taking a bath and having fried milkfish for breakfast, I usually go to school by bike at half past six. My sister Cici goes to school on foot at a quarter to seven because her school is very near."
+  },
   "contoh": [
     "Hello, my name is Raka. I live in Porong, Sidoarjo.",
     "I always get up at five o’clock in the morning.",
@@ -157,269 +161,437 @@
     },
     {
       "id": "bahasa-inggris-b12-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Combining Time, Routine, and Transportation",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Combining Time, Routine, and Transportation\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Reading Passage: Raka’s Morning Routine in Porong",
+        "teks": "Hello! My name is Raka and I live in Porong, Sidoarjo. I always get up at five o’clock in the morning. After taking a bath and having fried milkfish for breakfast, I usually go to school by bike at half past six. My sister Cici goes to school on foot at a quarter to seven because her school is very near."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam]."
+      },
+      "kunci": "D",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Combining Time, Routine, and Transportation\" adalah: Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam].",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Combining Time, Routine, and Transportation",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Combining Time, Routine, and Transportation. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Pola: Subjek + adverb + go/goes to [tempat] + by [kendaraan] + at [jam]. Mereka juga berlatih melalui contoh nyata, yaitu I always get up at five o’clock in the morning.."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Pola: Subjek + adverb + go/goes to [tempat] + by [kendaraan] + at [jam].",
+        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Pola: Subjek + adverb + go/goes to [tempat] + by [kendaraan] + at [jam].",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pola Merangkai Kalimat Lengkap",
+      "soal": "Perhatikan tabel di atas! Pasangan frekuensi yang benar untuk \"I\" adalah ....",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "sometimes",
+        "D": "always"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"I\", kolom Frekuensi menunjukkan: always.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pola Merangkai Kalimat Lengkap",
+      "soal": "Perhatikan tabel di atas! Pasangan frekuensi yang benar untuk \"Aisyah\" adalah ....",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "always",
+        "B": "usually",
+        "C": "sometimes",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Aisyah\", kolom Frekuensi menunjukkan: usually.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Pola Merangkai Kalimat Lengkap",
+      "soal": "Amati tabel di atas! Siapa manakah yang paling sesuai dengan keterangan \"go to Surabaya by train on Sunday.\"?",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aisyah",
+        "B": "Semua pilihan salah",
+        "C": "Kategori lain di luar tabel",
+        "D": "We"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan \"go to Surabaya by train on Sunday.\" pada tabel tersebut merujuk pada We.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Combining Time, Routine, and Transportation",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Combining Time, Routine, and Transportation\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Combining Time, Routine, and Transportation untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Combining Time, Routine, and Transportation berikut."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Hello, my name is Raka. I live in Porong, Sidoarjo.",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Combining Time, Routine, and Transportation\", misalnya: Hello, my name is Raka. I live in Porong, Sidoarjo..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Combining Time, Routine, and Transportation",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Combining Time, Routine, and Transportation\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Combining Time, Routine, and Transportation untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Combining Time, Routine, and Transportation berikut."
+      },
+      "pilihan": {
+        "A": "Red light = stop (berhenti), yellow = be careful, green = go (jalan).",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Combining Time, Routine, and Transportation\" mengingatkan poin penting: Red light = stop (berhenti), yellow = be careful, green = go (jalan).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
       "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"paragraph\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Lampu lalu lintas",
+        "A": "Setiap hari",
+        "B": "Paragraf / kumpulan beberapa kalimat terkait",
         "C": "Bersama-sama",
-        "D": "Paragraf / kumpulan beberapa kalimat terkait"
+        "D": "Kecuali"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"paragraph\" berarti: Paragraf / kumpulan beberapa kalimat terkait.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-03",
+      "id": "bahasa-inggris-b12-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
       "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"every day\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Paragraf / kumpulan beberapa kalimat terkait",
-        "B": "Setiap hari",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"every day\" berarti: Setiap hari.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-04",
-      "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
-      "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"except\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Lampu lalu lintas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Paragraf / kumpulan beberapa kalimat terkait",
-        "D": "Kecuali"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"except\" berarti: Kecuali.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-05",
-      "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
-      "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"together\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Lampu lalu lintas",
+        "A": "Kecuali",
         "B": "Bersama-sama",
         "C": "Setiap hari",
         "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
       },
-      "kunci": "B",
+      "kunci": "C",
+      "pembahasan": "Istilah \"every day\" berarti: Setiap hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-11",
+      "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
+      "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"except\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kecuali",
+        "B": "Lampu lalu lintas",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Paragraf / kumpulan beberapa kalimat terkait"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"except\" berarti: Kecuali.",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b12-s2-pg-12",
+      "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
+      "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"together\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Bersama-sama",
+        "B": "Kecuali",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "A",
       "pembahasan": "Istilah \"together\" berarti: Bersama-sama.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-06",
+      "id": "bahasa-inggris-b12-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Combining Time, Routine, and Transportation",
       "soal": "Dalam materi \"Combining Time, Routine, and Transportation\", arti dari istilah \"traffic light\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Paragraf / kumpulan beberapa kalimat terkait",
-        "D": "Lampu lalu lintas"
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Kecuali",
+        "C": "Lampu lalu lintas",
+        "D": "Setiap hari"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Istilah \"traffic light\" berarti: Lampu lalu lintas.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-07",
+      "id": "bahasa-inggris-b12-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Paragraf / kumpulan beberapa kalimat terkait\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
+        "A": "except",
+        "B": "every day",
         "C": "paragraph",
-        "D": "together"
+        "D": "traffic light"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"paragraph\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-08",
+      "id": "bahasa-inggris-b12-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Setiap hari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "every day",
-        "B": "traffic light",
-        "C": "except",
-        "D": "Catatan"
+        "A": "traffic light",
+        "B": "Lampiran",
+        "C": "together",
+        "D": "every day"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"every day\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-09",
+      "id": "bahasa-inggris-b12-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kecuali\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "every day",
-        "B": "except",
-        "C": "Lampiran",
-        "D": "together"
+        "A": "together",
+        "B": "Ringkasan",
+        "C": "except",
+        "D": "Lampiran"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"except\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-10",
+      "id": "bahasa-inggris-b12-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bersama-sama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "together",
-        "D": "except"
+        "A": "together",
+        "B": "Catatan",
+        "C": "every day",
+        "D": "traffic light"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"together\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-11",
+      "id": "bahasa-inggris-b12-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Lampu lalu lintas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "traffic light",
-        "B": "paragraph",
-        "C": "Ringkasan",
-        "D": "Lampiran"
+        "B": "Ringkasan",
+        "C": "except",
+        "D": "every day"
       },
       "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"traffic light\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-12",
+      "id": "bahasa-inggris-b12-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Combining Time, Routine, and Transportation",
-      "soal": "Berdasarkan tabel \"Pola Merangkai Kalimat Lengkap\", pasangan frekuensi yang tepat untuk \"I\" adalah ....",
-      "pilihan": {
-        "A": "always",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "sometimes",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Pola Merangkai Kalimat Lengkap\" di atas! Data pada kolom frekuensi untuk \"Father\" adalah ....",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Pola Merangkai Kalimat Lengkap, I memiliki frekuensi: always.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Combining Time, Routine, and Transportation",
-      "soal": "Berdasarkan tabel \"Pola Merangkai Kalimat Lengkap\", pasangan frekuensi yang tepat untuk \"Aisyah\" adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "usually",
-        "D": "always"
+        "A": "usually",
+        "B": "always",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "sometimes"
       },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Pola Merangkai Kalimat Lengkap, Aisyah memiliki frekuensi: usually.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Combining Time, Routine, and Transportation",
-      "soal": "Berdasarkan tabel \"Pola Merangkai Kalimat Lengkap\", pasangan frekuensi yang tepat untuk \"Father\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "always",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Pada tabel Pola Merangkai Kalimat Lengkap, Father memiliki frekuensi: always.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b12-s2-pg-15",
+      "id": "bahasa-inggris-b12-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Combining Time, Routine, and Transportation",
-      "soal": "Berdasarkan tabel \"Pola Merangkai Kalimat Lengkap\", pasangan frekuensi yang tepat untuk \"We\" adalah ....",
-      "pilihan": {
-        "A": "always",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "sometimes"
+      "soal": "Perhatikan tabel \"Pola Merangkai Kalimat Lengkap\" di atas! Data pada kolom frekuensi untuk \"We\" adalah ....",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
       },
-      "kunci": "D",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "sometimes",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "always"
+      },
+      "kunci": "B",
       "pembahasan": "Pada tabel Pola Merangkai Kalimat Lengkap, We memiliki frekuensi: sometimes.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Pola Merangkai Kalimat Lengkap",
-      "soal": "Pada materi Combining Time, Routine, and Transportation, manakah siapa yang sesuai dengan kegiatan + kendaraan + jam \"go to school on foot at 06.30.\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "Father",
-        "C": "I",
-        "D": "Aisyah"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"go to school on foot at 06.30.\" merupakan bagian dari I.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Pola Merangkai Kalimat Lengkap",
-      "soal": "Pada materi Combining Time, Routine, and Transportation, manakah siapa yang sesuai dengan kegiatan + kendaraan + jam \"goes to the library by bike at 03.00.\"?",
-      "pilihan": {
-        "A": "Aisyah",
-        "B": "We",
-        "C": "Tidak termasuk kategori",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"goes to the library by bike at 03.00.\" merupakan bagian dari Aisyah.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Pola Merangkai Kalimat Lengkap",
-      "soal": "Pada materi Combining Time, Routine, and Transportation, manakah siapa yang sesuai dengan kegiatan + kendaraan + jam \"goes to work by motorcycle at 07.00.\"?",
-      "pilihan": {
-        "A": "Father",
-        "B": "Bentuk campuran lain",
-        "C": "Bukan bagian tabel",
-        "D": "Tidak termasuk kategori"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"goes to work by motorcycle at 07.00.\" merupakan bagian dari Father.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Pola Merangkai Kalimat Lengkap",
-      "soal": "Pada materi Combining Time, Routine, and Transportation, manakah siapa yang sesuai dengan kegiatan + kendaraan + jam \"go to Surabaya by train on Sunday.\"?",
-      "pilihan": {
-        "A": "Bentuk campuran lain",
-        "B": "We",
-        "C": "Father",
-        "D": "Aisyah"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"go to Surabaya by train on Sunday.\" merupakan bagian dari We.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b12-s2-pg-20",
-      "indikator": "Menjelaskan pengertian Combining Time, Routine, and Transportation",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Combining Time, Routine, and Transportation\"?",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam].",
-        "C": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "D": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah"
-      },
-      "kunci": "B",
-      "pembahasan": "Pengertian utamanya adalah: Kita dapat menggabungkan materi Unit 8–12 menjadi cerita pendek utuh dengan pola: Subjek + (always/usually) + kegiatan + by [kendaraan] + at [jam].",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -496,7 +668,37 @@
     {
       "id": "bahasa-inggris-b12-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Combining Time, Routine, and Transportation",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Pola Merangkai Kalimat Lengkap\"!",
+      "soal": "Perhatikan tabel \"Pola Merangkai Kalimat Lengkap\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Pola Merangkai Kalimat Lengkap",
+        "kolom": [
+          "Siapa",
+          "Frekuensi",
+          "Kegiatan + Kendaraan + Jam"
+        ],
+        "baris": [
+          [
+            "I",
+            "always",
+            "go to school on foot at 06.30."
+          ],
+          [
+            "Aisyah",
+            "usually",
+            "goes to the library by bike at 03.00."
+          ],
+          [
+            "Father",
+            "always",
+            "goes to work by motorcycle at 07.00."
+          ],
+          [
+            "We",
+            "sometimes",
+            "go to Surabaya by train on Sunday."
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -517,6 +719,11 @@
       "id": "bahasa-inggris-b12-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Combining Time, Routine, and Transportation",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Combining Time, Routine, and Transportation\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Combining Time, Routine, and Transportation untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Combining Time, Routine, and Transportation berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

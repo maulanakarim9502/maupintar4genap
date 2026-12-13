@@ -162,269 +162,462 @@
     },
     {
       "id": "bahasa-inggris-b10-s2-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Simple Present: I/You/We/They vs He/She/It",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Simple Present: I/You/We/They vs He/She/It\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Simple Present: I/You/We/They vs He/She/It",
+        "teks": "Tambahkan -es untuk kata kerja berakhiran -o, -ch, -sh, -s, atau -x (go → goes, wash → washes, brush → brushes, watch → watches). Khusus \"study\" (konsonan + y) menjadi \"studies\". Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa I get up at 5 o’clock. → He gets up at 5 o’clock."
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches).",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Simple Present: I/You/We/They vs He/She/It\" adalah: Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Simple Present: I/You/We/They vs He/She/It",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Simple Present: I/You/We/They vs He/She/It. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: I, You, We, They → kata kerja dasar (tanpa -s/-es). Mereka juga berlatih melalui contoh nyata, yaitu They go to school together. → She goes to school by bike.."
+      },
+      "pilihan": {
+        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "C": "I, You, We, They → kata kerja dasar (tanpa -s/-es).",
+        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: I, You, We, They → kata kerja dasar (tanpa -s/-es).",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
+      "soal": "Perhatikan tabel di atas! Pasangan he / she / it / 1 nama yang benar untuk \"get up\" adalah ....",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "goes",
+        "B": "gets up",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "has"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"get up\", kolom He / She / It / 1 Nama menunjukkan: gets up.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
+      "soal": "Perhatikan tabel di atas! Pasangan he / she / it / 1 nama yang benar untuk \"go\" adalah ....",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "goes",
+        "C": "gets up",
+        "D": "brushes / washes"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"go\", kolom He / She / It / 1 Nama menunjukkan: goes.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
+      "soal": "Amati tabel di atas! I / You / We / They manakah yang paling sesuai dengan keterangan \"makan / memiliki\"?",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "have",
+        "B": "go",
+        "C": "study",
+        "D": "brush / wash"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"makan / memiliki\" pada tabel tersebut merujuk pada have.",
+      "level": "sulit"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Simple Present: I/You/We/They vs He/She/It",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Simple Present: I/You/We/They vs He/She/It\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Simple Present: I/You/We/They vs He/She/It untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Simple Present: I/You/We/They vs He/She/It berikut."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "I get up at 5 o’clock. → He gets up at 5 o’clock."
+      },
+      "kunci": "D",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Simple Present: I/You/We/They vs He/She/It\", misalnya: I get up at 5 o’clock. → He gets up at 5 o’clock..",
+      "level": "mudah"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Simple Present: I/You/We/They vs He/She/It",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Simple Present: I/You/We/They vs He/She/It\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Simple Present: I/You/We/They vs He/She/It untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Simple Present: I/You/We/They vs He/She/It berikut."
+      },
+      "pilihan": {
+        "A": "He, She, It, 1 nama orang → kata kerja ditambah -s / -es.",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Simple Present: I/You/We/They vs He/She/It\" mengingatkan poin penting: He, She, It, 1 nama orang → kata kerja ditambah -s / -es.",
+      "level": "sedang"
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-pg-09",
       "indikator": "Memahami kosakata inti pada Simple Present: I/You/We/They vs He/She/It",
       "soal": "Dalam materi \"Simple Present: I/You/We/They vs He/She/It\", arti dari istilah \"He / She\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bentuk He/She dari \"go\" (pergi)",
-        "B": "Mereka / Kami (jamak)",
-        "C": "Dia laki-laki / Dia perempuan",
-        "D": "Bentuk He/She dari \"watch\" (menonton)"
+        "A": "Bentuk He/She dari \"watch\" (menonton)",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Dia laki-laki / Dia perempuan"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"He / She\" berarti: Dia laki-laki / Dia perempuan.",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-03",
+      "id": "bahasa-inggris-b10-s2-pg-10",
       "indikator": "Memahami kosakata inti pada Simple Present: I/You/We/They vs He/She/It",
       "soal": "Dalam materi \"Simple Present: I/You/We/They vs He/She/It\", arti dari istilah \"They / We\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bentuk He/She dari \"have\" (memiliki/makan)",
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Bentuk He/She dari \"go\" (pergi)",
         "C": "Mereka / Kami (jamak)",
-        "D": "Bentuk He/She dari \"watch\" (menonton)"
+        "D": "Bentuk He/She dari \"have\" (memiliki/makan)"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"They / We\" berarti: Mereka / Kami (jamak).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-04",
+      "id": "bahasa-inggris-b10-s2-pg-11",
       "indikator": "Memahami kosakata inti pada Simple Present: I/You/We/They vs He/She/It",
       "soal": "Dalam materi \"Simple Present: I/You/We/They vs He/She/It\", arti dari istilah \"goes\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dia laki-laki / Dia perempuan",
-        "B": "Bentuk He/She dari \"go\" (pergi)",
-        "C": "Bentuk He/She dari \"have\" (memiliki/makan)",
-        "D": "Mereka / Kami (jamak)"
+        "A": "Bentuk He/She dari \"watch\" (menonton)",
+        "B": "Mereka / Kami (jamak)",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Bentuk He/She dari \"go\" (pergi)"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Istilah \"goes\" berarti: Bentuk He/She dari \"go\" (pergi).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-05",
+      "id": "bahasa-inggris-b10-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Simple Present: I/You/We/They vs He/She/It",
       "soal": "Dalam materi \"Simple Present: I/You/We/They vs He/She/It\", arti dari istilah \"watches\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Bentuk He/She dari \"watch\" (menonton)",
-        "C": "Dia laki-laki / Dia perempuan",
-        "D": "Mereka / Kami (jamak)"
+        "A": "Bentuk He/She dari \"watch\" (menonton)",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Bentuk He/She dari \"go\" (pergi)",
+        "D": "Dia laki-laki / Dia perempuan"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"watches\" berarti: Bentuk He/She dari \"watch\" (menonton).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-06",
+      "id": "bahasa-inggris-b10-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Simple Present: I/You/We/They vs He/She/It",
       "soal": "Dalam materi \"Simple Present: I/You/We/They vs He/She/It\", arti dari istilah \"has\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bentuk He/She dari \"have\" (memiliki/makan)",
+        "A": "Bentuk He/She dari \"watch\" (menonton)",
         "B": "Bentuk He/She dari \"go\" (pergi)",
-        "C": "Mereka / Kami (jamak)",
-        "D": "Bentuk He/She dari \"watch\" (menonton)"
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Bentuk He/She dari \"have\" (memiliki/makan)"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"has\" berarti: Bentuk He/She dari \"have\" (memiliki/makan).",
       "level": "mudah"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-07",
+      "id": "bahasa-inggris-b10-s2-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Dia laki-laki / Dia perempuan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "watches",
-        "B": "Lampiran",
+        "A": "They / We",
+        "B": "He / She",
         "C": "Ringkasan",
-        "D": "He / She"
+        "D": "has"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"He / She\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-08",
+      "id": "bahasa-inggris-b10-s2-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Mereka / Kami (jamak)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "They / We",
-        "B": "Lampiran",
-        "C": "goes",
-        "D": "Ringkasan"
+        "A": "He / She",
+        "B": "They / We",
+        "C": "watches",
+        "D": "has"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"They / We\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-09",
+      "id": "bahasa-inggris-b10-s2-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bentuk He/She dari \"go\" (pergi)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Lampiran",
-        "C": "They / We",
-        "D": "goes"
+        "A": "watches",
+        "B": "goes",
+        "C": "He / She",
+        "D": "Ringkasan"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"goes\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-10",
+      "id": "bahasa-inggris-b10-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bentuk He/She dari \"watch\" (menonton)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "goes",
-        "B": "They / We",
-        "C": "watches",
-        "D": "He / She"
+        "A": "Catatan",
+        "B": "has",
+        "C": "goes",
+        "D": "watches"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"watches\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-11",
+      "id": "bahasa-inggris-b10-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bentuk He/She dari \"have\" (memiliki/makan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "watches",
-        "B": "Ringkasan",
-        "C": "goes",
-        "D": "has"
+        "A": "has",
+        "B": "Catatan",
+        "C": "He / She",
+        "D": "goes"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"has\".",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-12",
+      "id": "bahasa-inggris-b10-s2-pg-19",
       "indikator": "Membaca informasi tabel pada Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Berdasarkan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\", pasangan he / she / it / 1 nama yang tepat untuk \"get up\" adalah ....",
-      "pilihan": {
-        "A": "gets up",
-        "B": "goes",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      "soal": "Perhatikan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\" di atas! Data pada kolom he / she / it / 1 nama untuk \"brush / wash\" adalah ....",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
       },
-      "kunci": "A",
-      "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, get up memiliki he / she / it / 1 nama: gets up.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-13",
-      "indikator": "Membaca informasi tabel pada Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Berdasarkan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\", pasangan he / she / it / 1 nama yang tepat untuk \"go\" adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "studies",
         "B": "has",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "goes"
+        "C": "brushes / washes",
+        "D": "gets up"
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, go memiliki he / she / it / 1 nama: goes.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-14",
-      "indikator": "Membaca informasi tabel pada Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Berdasarkan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\", pasangan he / she / it / 1 nama yang tepat untuk \"brush / wash\" adalah ....",
-      "pilihan": {
-        "A": "gets up",
-        "B": "brushes / washes",
-        "C": "studies",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, brush / wash memiliki he / she / it / 1 nama: brushes / washes.",
       "level": "sedang"
     },
     {
-      "id": "bahasa-inggris-b10-s2-pg-15",
+      "id": "bahasa-inggris-b10-s2-pg-20",
       "indikator": "Membaca informasi tabel pada Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Berdasarkan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\", pasangan he / she / it / 1 nama yang tepat untuk \"study\" adalah ....",
-      "pilihan": {
-        "A": "brushes / washes",
-        "B": "studies",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "gets up"
+      "soal": "Perhatikan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\" di atas! Data pada kolom he / she / it / 1 nama untuk \"study\" adalah ....",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, study memiliki he / she / it / 1 nama: studies.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-16",
-      "indikator": "Membaca informasi tabel pada Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Berdasarkan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\", pasangan he / she / it / 1 nama yang tepat untuk \"have\" adalah ....",
       "pilihan": {
         "A": "studies",
-        "B": "has",
-        "C": "gets up",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "has"
       },
-      "kunci": "B",
-      "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, have memiliki he / she / it / 1 nama: has.",
+      "kunci": "A",
+      "pembahasan": "Pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama, study memiliki he / she / it / 1 nama: studies.",
       "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
-      "soal": "Pada materi Simple Present: I/You/We/They vs He/She/It, manakah i / you / we / they yang sesuai dengan arti \"bangun tidur\"?",
-      "pilihan": {
-        "A": "go",
-        "B": "Bukan bagian tabel",
-        "C": "study",
-        "D": "get up"
-      },
-      "kunci": "D",
-      "pembahasan": "Contoh/keterangan \"bangun tidur\" merupakan bagian dari get up.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
-      "soal": "Pada materi Simple Present: I/You/We/They vs He/She/It, manakah i / you / we / they yang sesuai dengan arti \"pergi\"?",
-      "pilihan": {
-        "A": "go",
-        "B": "Tidak termasuk kategori",
-        "C": "brush / wash",
-        "D": "get up"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"pergi\" merupakan bagian dari go.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
-      "soal": "Pada materi Simple Present: I/You/We/They vs He/She/It, manakah i / you / we / they yang sesuai dengan arti \"menggosok / mencuci\"?",
-      "pilihan": {
-        "A": "get up",
-        "B": "have",
-        "C": "brush / wash",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"menggosok / mencuci\" merupakan bagian dari brush / wash.",
-      "level": "sulit"
-    },
-    {
-      "id": "bahasa-inggris-b10-s2-pg-20",
-      "indikator": "Menganalisis hubungan konsep pada tabel Perubahan Kata Kerja untuk He / She / 1 Nama",
-      "soal": "Pada materi Simple Present: I/You/We/They vs He/She/It, manakah i / you / we / they yang sesuai dengan arti \"belajar\"?",
-      "pilihan": {
-        "A": "study",
-        "B": "Bukan bagian tabel",
-        "C": "Tidak termasuk kategori",
-        "D": "have"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"belajar\" merupakan bagian dari study.",
-      "level": "sulit"
     }
   ],
   "uraian": [
@@ -501,7 +694,42 @@
     {
       "id": "bahasa-inggris-b10-s2-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Simple Present: I/You/We/They vs He/She/It",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\"!",
+      "soal": "Perhatikan tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -522,6 +750,11 @@
       "id": "bahasa-inggris-b10-s2-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Simple Present: I/You/We/They vs He/She/It",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Simple Present: I/You/We/They vs He/She/It\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi materi Simple Present: I/You/We/They vs He/She/It untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Simple Present: I/You/We/They vs He/She/It berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,

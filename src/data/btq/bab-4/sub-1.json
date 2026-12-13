@@ -1,0 +1,741 @@
+{
+  "id": "btq-b4-s1",
+  "mapelSlug": "btq",
+  "mapel": "Baca Tulis Al-Qur’an (BTQ)",
+  "babNo": 4,
+  "babJudul": "Kaidah Menulis Huruf dan Ayat Al-Qur’an (Khat/Imla’)",
+  "subBabNo": 1,
+  "subBabJudul": "Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+  "verifikasi": true,
+  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "cp": [
+    "Peserta didik memahami aturan menulis huruf hijaiyah dari kanan ke kiri serta membedakan huruf yang dapat disambung dan huruf pemisah."
+  ],
+  "atp": [
+    "Menyebutkan 6 huruf pemisah (ا د ذ ر ز و) dan bentuk perubahan huruf saat di awal, tengah, serta akhir kata."
+  ],
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Muatan Lokal Baca Tulis Al-Qur’an (BTQ) SD/MI Kelas IV Semester Genap",
+      "penulis": "Tim Penyusun KKG PAI & Guru BTQ Kabupaten Sidoarjo",
+      "penerbit": "Dinas Pendidikan & KKG Sidoarjo · Modul SIBER",
+      "tahun": 2024,
+      "halaman": "65–76",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "regulasi",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
+      "penerbit": "Kemendikbudristek",
+      "tahun": 2024,
+      "halaman": "Fase B (Kelas III–IV)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
+      "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
+      "tahun": 2025,
+      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+    }
+  ],
+  "pemantik": [
+    "Mengapa tulisan Arab selalu dimulai dari sebelah kanan ke kiri?",
+    "Kenapa huruf Alif (ا) atau Ra (ر) mau disambung dari kanan, tetapi tidak mau menyambung huruf setelahnya di sebelah kiri?"
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kanan ke Kiri",
+      "arti": "Arah resmi penulisan dan pembacaan huruf hijaiyah Arab",
+      "contohKalimat": "Jangan lupa mulai menulis ayat di sisi kanan buku bergaris."
+    },
+    {
+      "istilah": "Huruf Pemisah",
+      "arti": "Enam huruf (ا د ذ ر ز و) yang tidak menyambung ke huruf di sebelah kirinya",
+      "contohKalimat": "Setelah menulis huruf Ra (ر), beri jarak sedikit sebelum huruf berikutnya."
+    },
+    {
+      "istilah": "Posisi Awal / Tengah / Akhir",
+      "arti": "Bentuk huruf saat berada di depan, tengah, atau ujung kata",
+      "contohKalimat": "Huruf Ha (هـ / ـهـ / ـه) dan Kaf (كـ / ـكـ / ـك) sangat berubah bentuknya."
+    },
+    {
+      "istilah": "Garis Pijak (Sathr)",
+      "arti": "Garis dasar buku tulis agar huruf Arab rata dan rapi",
+      "contohKalimat": "Bagian perut huruf seperti ن، ص، ق، ي turun sedikit di bawah garis."
+    },
+    {
+      "istilah": "Khat / Imla’",
+      "arti": "Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya",
+      "contohKalimat": "Siswa berlatih khat Naskhi sederhana di buku tulis."
+    }
+  ],
+  "pengertian": "Menulis Al-Qur’an (Imla’/Khat dasar) selalu dimulai dari kanan ke kiri. Sebagian besar huruf hijaiyah berubah bentuk menjadi lebih ringkas saat bersambung di awal, tengah, atau akhir, kecuali 6 huruf pemisah yang tidak dapat disambung ke huruf sebelah kirinya.",
+  "bacaanInti": {
+    "judul": "Rahasia 6 Huruf Pemisah: \"A-DA DZA-RA ZA-WA\"",
+    "teks": "Dari seluruh huruf hijaiyah, ada 6 huruf berkarakter unik yang disebut Huruf Pemisah (huruf non-sambung ke kiri): Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), dan Wau (و). Keenam huruf ini bisa menerima sambungan dari huruf sebelumnya (kanan), tetapi DILARANG menyambung huruf sesudahnya (sebelah kiri)!"
+  },
+  "contoh": [
+    "Huruf dapat disambung kanan-kiri (seperti ك ت ب): menjadi كَتَبَ (kataba — Ka berubah di awal, Ta di tengah, Ba di akhir).",
+    "Huruf Alif pemisah: kata قَالَ (qaala) → Qaf menyambung Alif, tetapi Alif berpisah dengan Lam!",
+    "Huruf Dal & Ra pemisah: kata دَرَسَ (darasa) → semua terpisah karena Dal dan Ra sama-sama huruf pemisah.",
+    "Huruf Wau pemisah: kata رَسُوْلٌ (rasuulun) → Sin menyambung Wau, tetapi Wau terpisah dari Lam."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "Aturan Emas Menyambung dan Posisi Garis",
+      "paragraf": [
+        "1) Huruf yang berdiri DI ATAS garis: ا ب ت ث د ذ ر ز ط ظ ف ك.",
+        "2) Huruf yang bagian ekornya turun SEDIKIT DI BAWAH garis saat di akhir/tunggal: ج ح خ س ش ص ض ع غ ق ل م ن و ي.",
+        "3) Khusus 6 huruf pemisah (ا د ذ ر ز و): dapat digandeng oleh huruf sebelumnya, namun tidak menggandeng huruf sesudahnya."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jika huruf-huruf ب – ر – ك – هـ (Ba – Ra – Kaf – Ta marbutah) dirangkai menjadi satu kata \"barakah\", bagaimana sambungannya?",
+        "jawaban": "Menjadi بَرَكَةٌ — Ba disambung Ra, lalu Ra terpisah dengan Kaf (karena Ra huruf pemisah), kemudian Kaf disambung Ta marbutah."
+      }
+    }
+  ],
+  "tabel": {
+    "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+    "kolom": [
+      "Huruf Pemisah",
+      "Sambung Kanan (Sebelum)",
+      "Sambung Kiri (Sesudah)"
+    ],
+    "baris": [
+      [
+        "ا (Alif)",
+        "Ya, bisa (contoh: قَا)",
+        "Tidak bisa (berpisah)"
+      ],
+      [
+        "د dan ذ (Dal, Dzal)",
+        "Ya, bisa (contoh: عَبْدُ)",
+        "Tidak bisa (berpisah)"
+      ],
+      [
+        "ر dan ز (Ra, Zai)",
+        "Ya, bisa (contoh: مَرْ)",
+        "Tidak bisa (berpisah)"
+      ],
+      [
+        "و (Wau)",
+        "Ya, bisa (contoh: يَوْمَ)",
+        "Tidak bisa (berpisah)"
+      ]
+    ]
+  },
+  "hafalkan": [
+    "Menulis huruf Arab/Al-Qur’an selalu dimulai dari arah KANAN ke KIRI.",
+    "Ada 6 huruf pemisah yang tidak bisa disambung dengan huruf sesudahnya (sebelah kiri): ا د ذ ر ز و.",
+    "Cara menghafal 6 huruf pemisah: \"A-DA DZA-RA ZA-WA\" (Alif, Dal, Dzal, Ra, Zai, Wau).",
+    "Keenam huruf pemisah tetap bisa disambung oleh huruf sebelumnya (sebelah kanan).",
+    "Huruf Ta Marbutah (ة) hanya muncul di akhir kata benda.",
+    "Perhatikan jumlah dan letak titik huruf (misalnya: ب 1 bawah, ت 2 atas, ث 3 atas) agar tidak salah arti."
+  ],
+  "tahukahKamu": "Gaya tulisan yang paling mudah dibaca dan dipakai untuk mencetak buku paket serta Al-Qur’an anak adalah Khat Naskhi!",
+  "rangkuman": [
+    "Menulis Arab dimulai dari kanan ke kiri dengan memperhatikan garis pijak.",
+    "Enam huruf pemisah (ا د ذ ر ز و) tidak menyambung ke sebelah kiri."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg",
+      "caption": "Ilustrasi pendukung materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah pada BTQ Kelas 4 (ilustrasi). — Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi kartun ramah anak tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah tanpa teks",
+      "prompt": "Ilustrasi konsep Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah dengan anak SD Indonesia di lingkungan ramah anak Sidoarjo. Ilustrasi flat vector ramah siswa SD kelas 4, warna cerah lembut, garis tepi jelas, latar belakang putih bersih hemat tinta cetak A4, rasio 4:3, tanpa teks, tanpa huruf, tanpa angka.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 4, tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "pilgan": [
+    {
+      "id": "btq-b4-s1-pg-01",
+      "indikator": "Menyebutkan 6 huruf pemisah (ا د ذ ر ز و) dan bentuk perubahan huruf saat di awal, tengah, serta akhir kata.",
+      "soal": "Kelompok 6 huruf hijaiyah yang tidak dapat disambung dengan huruf sesudahnya (sebelah kiri) adalah ....",
+      "pilihan": {
+        "A": "ق ط ب ج د",
+        "B": "ب ت ث ن ي",
+        "C": "س ش ص ض ط",
+        "D": "ا د ذ ر ز و"
+      },
+      "kunci": "D",
+      "pembahasan": "Keenam huruf pemisah adalah Alif (ا), Dal (د), Dzal (ذ), Ra (ر), Zai (ز), dan Wau (و).",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-02",
+      "indikator": "Menyebutkan 6 huruf pemisah (ا د ذ ر ز و) dan bentuk perubahan huruf saat di awal, tengah, serta akhir kata.",
+      "soal": "Hasil rangkaian sambung yang tepat untuk huruf مَ – سْ – جِ – دٌ adalah ....",
+      "bacaan": {
+        "judul": "Latihan Merangkai Kata Bahasa Arab",
+        "teks": "Ustaz menuliskan empat huruf terpisah di papan tulis dari kanan ke kiri: مَ – سْ – جِ – دٌ (Mim – Sin – Jim – Dal). Tidak ada huruf pemisah di tiga huruf pertama."
+      },
+      "pilihan": {
+        "A": "دٌ جِ سْ مَ (terbalik dari kiri ke kanan)",
+        "B": "مَ سْجِدٌ (Mim terpisah sendiri)",
+        "C": "مَسْجِدٌ (semua bersambung rapi menjadi satu kata)",
+        "D": "مَسْ جِدٌ (Sin tidak bisa menyambung Jim)"
+      },
+      "kunci": "C",
+      "pembahasan": "Mim, Sin, Jim, dan Dal semuanya bisa disambung dari sebelah kanan sehingga membentuk مَسْجِدٌ (masjidun).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Menulis huruf Arab/Al-Qur’an selalu dimulai dari arah KANAN ke KIRI. Mereka juga berlatih melalui contoh nyata, yaitu Huruf Alif pemisah: kata قَالَ (qaala) → Qaf menyambung Alif, tetapi Alif berpisah dengan Lam!."
+      },
+      "pilihan": {
+        "A": "Menulis huruf Arab/Al-Qur’an selalu dimulai dari arah KANAN ke KIRI.",
+        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Menulis huruf Arab/Al-Qur’an selalu dimulai dari arah KANAN ke KIRI.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Enam Huruf Pemisah dan Contoh Penyambungan",
+      "soal": "Perhatikan tabel di atas! Pasangan sambung kanan (sebelum) yang benar untuk \"ا (Alif)\" adalah ....",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Ya, bisa (contoh: مَرْ)",
+        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "D": "Ya, bisa (contoh: قَا)"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"ا (Alif)\", kolom Sambung Kanan (Sebelum) menunjukkan: Ya, bisa (contoh: قَا).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Enam Huruf Pemisah dan Contoh Penyambungan",
+      "soal": "Perhatikan tabel di atas! Pasangan sambung kanan (sebelum) yang benar untuk \"د dan ذ (Dal, Dzal)\" adalah ....",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Ya, bisa (contoh: مَرْ)",
+        "C": "Ya, bisa (contoh: يَوْمَ)",
+        "D": "Ya, bisa (contoh: عَبْدُ)"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"د dan ذ (Dal, Dzal)\", kolom Sambung Kanan (Sebelum) menunjukkan: Ya, bisa (contoh: عَبْدُ).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Enam Huruf Pemisah dan Contoh Penyambungan",
+      "soal": "Amati tabel di atas! Huruf Pemisah manakah yang paling sesuai dengan keterangan \"Tidak bisa (berpisah)\"?",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "و (Wau)",
+        "B": "ا (Alif)",
+        "C": "Kategori lain di luar tabel",
+        "D": "Semua pilihan salah"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan \"Tidak bisa (berpisah)\" pada tabel tersebut merujuk pada و (Wau).",
+      "level": "sulit"
+    },
+    {
+      "id": "btq-b4-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg",
+        "alt": "Ilustrasi materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah berikut."
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Huruf dapat disambung kanan-kiri (seperti ك ت ب): menjadi كَتَبَ (kataba — Ka berubah di awal, Ta di tengah, Ba di akhir).",
+        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", misalnya: Huruf dapat disambung kanan-kiri (seperti ك ت ب): menjadi كَتَبَ (kataba — Ka berubah di awal, Ta di tengah, Ba di akhir)..",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg",
+        "alt": "Ilustrasi materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah berikut."
+      },
+      "pilihan": {
+        "A": "Ada 6 huruf pemisah yang tidak bisa disambung dengan huruf sesudahnya (sebelah kiri): ا د ذ ر ز و.",
+        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" mengingatkan poin penting: Ada 6 huruf pemisah yang tidak bisa disambung dengan huruf sesudahnya (sebelah kiri): ا د ذ ر ز و.",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-09",
+      "indikator": "Memahami kosakata inti pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Dalam materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", arti dari istilah \"Kanan ke Kiri\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "C": "Arah resmi penulisan dan pembacaan huruf hijaiyah Arab",
+        "D": "Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Kanan ke Kiri\" berarti: Arah resmi penulisan dan pembacaan huruf hijaiyah Arab.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-10",
+      "indikator": "Memahami kosakata inti pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Dalam materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", arti dari istilah \"Huruf Pemisah\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya",
+        "B": "Bentuk huruf saat berada di depan, tengah, atau ujung kata",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Enam huruf (ا د ذ ر ز و) yang tidak menyambung ke huruf di sebelah kirinya"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Huruf Pemisah\" berarti: Enam huruf (ا د ذ ر ز و) yang tidak menyambung ke huruf di sebelah kirinya.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-11",
+      "indikator": "Memahami kosakata inti pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Dalam materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", arti dari istilah \"Posisi Awal / Tengah / Akhir\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Bentuk huruf saat berada di depan, tengah, atau ujung kata",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Garis dasar buku tulis agar huruf Arab rata dan rapi"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Posisi Awal / Tengah / Akhir\" berarti: Bentuk huruf saat berada di depan, tengah, atau ujung kata.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-12",
+      "indikator": "Memahami kosakata inti pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Dalam materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", arti dari istilah \"Garis Pijak (Sathr)\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Bentuk huruf saat berada di depan, tengah, atau ujung kata",
+        "B": "Garis dasar buku tulis agar huruf Arab rata dan rapi",
+        "C": "Arah resmi penulisan dan pembacaan huruf hijaiyah Arab",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Garis Pijak (Sathr)\" berarti: Garis dasar buku tulis agar huruf Arab rata dan rapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-13",
+      "indikator": "Memahami kosakata inti pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Dalam materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\", arti dari istilah \"Khat / Imla’\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Bentuk huruf saat berada di depan, tengah, atau ujung kata",
+        "C": "Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Khat / Imla’\" berarti: Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "btq-b4-s1-pg-14",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Arah resmi penulisan dan pembacaan huruf hijaiyah Arab\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Posisi Awal / Tengah / Akhir",
+        "B": "Kanan ke Kiri",
+        "C": "Khat / Imla’",
+        "D": "Lampiran"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kanan ke Kiri\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-15",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Enam huruf (ا د ذ ر ز و) yang tidak menyambung ke huruf di sebelah kirinya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Garis Pijak (Sathr)",
+        "B": "Kanan ke Kiri",
+        "C": "Khat / Imla’",
+        "D": "Huruf Pemisah"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Huruf Pemisah\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-16",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bentuk huruf saat berada di depan, tengah, atau ujung kata\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Garis Pijak (Sathr)",
+        "B": "Khat / Imla’",
+        "C": "Posisi Awal / Tengah / Akhir",
+        "D": "Huruf Pemisah"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Posisi Awal / Tengah / Akhir\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-17",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Garis dasar buku tulis agar huruf Arab rata dan rapi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Garis Pijak (Sathr)",
+        "C": "Posisi Awal / Tengah / Akhir",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Garis Pijak (Sathr)\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Seni menulis huruf Arab yang benar kaidah sambungan dan harakatnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Khat / Imla’",
+        "B": "Kanan ke Kiri",
+        "C": "Ringkasan",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Khat / Imla’\".",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-19",
+      "indikator": "Membaca informasi tabel pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Perhatikan tabel \"Enam Huruf Pemisah dan Contoh Penyambungan\" di atas! Data pada kolom sambung kanan (sebelum) untuk \"ر dan ز (Ra, Zai)\" adalah ....",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Ya, bisa (contoh: مَرْ)",
+        "D": "Ya, bisa (contoh: قَا)"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Enam Huruf Pemisah dan Contoh Penyambungan, ر dan ز (Ra, Zai) memiliki sambung kanan (sebelum): Ya, bisa (contoh: مَرْ).",
+      "level": "sedang"
+    },
+    {
+      "id": "btq-b4-s1-pg-20",
+      "indikator": "Membaca informasi tabel pada Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Perhatikan tabel \"Enam Huruf Pemisah dan Contoh Penyambungan\" di atas! Data pada kolom sambung kanan (sebelum) untuk \"و (Wau)\" adalah ....",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Ya, bisa (contoh: يَوْمَ)",
+        "C": "Ya, bisa (contoh: عَبْدُ)",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Enam Huruf Pemisah dan Contoh Penyambungan, و (Wau) memiliki sambung kanan (sebelum): Ya, bisa (contoh: يَوْمَ).",
+      "level": "sedang"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "btq-b4-s1-ur-01",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali pengertian dari \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Menulis Al-Qur’an (Imla’/Khat dasar) selalu dimulai dari kanan ke kiri. Sebagian besar huruf hijaiyah berubah bentuk menjadi lebih ringkas saat bersambung di awal, tengah, atau akhir, kecuali 6 huruf pemisah yang tidak dapat disambung ke huruf sebelah kirinya.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "btq-b4-s1-ur-02",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Huruf dapat disambung kanan-kiri (seperti ك ت ب): menjadi كَتَبَ (kataba — Ka berubah di awal, Ta di tengah, Ba di akhir). 2. Huruf Alif pemisah: kata قَالَ (qaala) → Qaf menyambung Alif, tetapi Alif berpisah dengan Lam! 3. Huruf Dal & Ra pemisah: kata دَرَسَ (darasa) → semua terpisah karena Dal dan Ra sama-sama huruf pemisah.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "btq-b4-s1-ur-03",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Menulis huruf Arab/Al-Qur’an selalu dimulai dari arah KANAN ke KIRI. 2. Ada 6 huruf pemisah yang tidak bisa disambung dengan huruf sesudahnya (sebelah kiri): ا د ذ ر ز و. 3. Cara menghafal 6 huruf pemisah: \"A-DA DZA-RA ZA-WA\" (Alif, Dal, Dzal, Ra, Zai, Wau).",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "btq-b4-s1-ur-04",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Keenam huruf pemisah tetap bisa disambung oleh huruf sebelumnya (sebelah kanan). 5. Huruf Ta Marbutah (ة) hanya muncul di akhir kata benda. 6. Perhatikan jumlah dan letak titik huruf (misalnya: ب 1 bawah, ت 2 atas, ث 3 atas) agar tidak salah arti.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "btq-b4-s1-ur-05",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Kanan ke Kiri, (b) Huruf Pemisah, dan (c) Posisi Awal / Tengah / Akhir!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Kanan ke Kiri: Arah resmi penulisan dan pembacaan huruf hijaiyah Arab. (b) Huruf Pemisah: Enam huruf (ا د ذ ر ز و) yang tidak menyambung ke huruf di sebelah kirinya. (c) Posisi Awal / Tengah / Akhir: Bentuk huruf saat berada di depan, tengah, atau ujung kata.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "btq-b4-s1-ur-06",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Tuliskan kembali rangkuman materi \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Menulis Arab dimulai dari kanan ke kiri dengan memperhatikan garis pijak. Enam huruf pemisah (ا د ذ ر ز و) tidak menyambung ke sebelah kiri.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "btq-b4-s1-ur-07",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Garis Pijak (Sathr)\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Bagian perut huruf seperti ن، ص، ق، ي turun sedikit di bawah garis.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "btq-b4-s1-ur-08",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Perhatikan tabel \"Enam Huruf Pemisah dan Contoh Penyambungan\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Enam Huruf Pemisah dan Contoh Penyambungan",
+        "kolom": [
+          "Huruf Pemisah",
+          "Sambung Kanan (Sebelum)",
+          "Sambung Kiri (Sesudah)"
+        ],
+        "baris": [
+          [
+            "ا (Alif)",
+            "Ya, bisa (contoh: قَا)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "د dan ذ (Dal, Dzal)",
+            "Ya, bisa (contoh: عَبْدُ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "ر dan ز (Ra, Zai)",
+            "Ya, bisa (contoh: مَرْ)",
+            "Tidak bisa (berpisah)"
+          ],
+          [
+            "و (Wau)",
+            "Ya, bisa (contoh: يَوْمَ)",
+            "Tidak bisa (berpisah)"
+          ]
+        ]
+      },
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "ا (Alif): Ya, bisa (contoh: قَا); د dan ذ (Dal, Dzal): Ya, bisa (contoh: عَبْدُ)",
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+    },
+    {
+      "id": "btq-b4-s1-ur-09",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mengapa tulisan Arab selalu dimulai dari sebelah kanan ke kiri?",
+      "skor": 8,
+      "barisJawaban": 4,
+      "tulisKembali": false,
+      "kunci": "Jawaban bervariasi namun relevan dengan konsep Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah, misalnya: Huruf dapat disambung kanan-kiri (seperti ك ت ب): menjadi كَتَبَ (kataba — Ka berubah di awal, Ta di tengah, Ba di akhir).",
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+    },
+    {
+      "id": "btq-b4-s1-ur-10",
+      "indikator": "Menuliskan kembali dan menerapkan materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah",
+      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg",
+        "alt": "Ilustrasi materi Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah berikut."
+      },
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": false,
+      "kunci": "Siswa menjelaskan langkah nyata menerapkan Menyambung Huruf Hijaiyah dan 6 Huruf Pemisah, misalnya: Huruf Alif pemisah: kata قَالَ (qaala) → Qaf menyambung Alif, tetapi Alif berpisah dengan Lam! dan Huruf Dal & Ra pemisah: kata دَرَسَ (darasa) → semua terpisah karena Dal dan Ra sama-sama huruf pemisah..",
+      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+    }
+  ]
+}

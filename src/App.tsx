@@ -24,6 +24,8 @@ import {
   Sparkles,
   CheckCircle2,
   Play,
+  BookMarked,
+  Music,
 } from 'lucide-react';
 import kurikulumRaw from './data/kurikulum.json';
 import suaraRaw from './data/suara.json';
@@ -131,6 +133,12 @@ function MapelIcon({ slug, className = 'h-6 w-6' }: { slug: string; className?: 
       return <Languages className={className} />;
     case 'bahasa-jawa':
       return <ScrollText className={className} />;
+    case 'btq':
+      return <BookMarked className={className} />;
+    case 'seni-musik':
+      return <Music className={className} />;
+    case 'seni-tari':
+      return <Sparkles className={className} />;
     default:
       return <BookOpen className={className} />;
   }
@@ -449,6 +457,7 @@ export default function App() {
             <img
               src={LOGO_URL}
               alt={NAMA_LEMBAGA}
+              referrerPolicy="no-referrer"
               className="mx-auto h-32 w-32 sm:h-36 sm:w-36 object-contain"
             />
             <div className="space-y-2">
@@ -540,7 +549,7 @@ export default function App() {
             onClick={() => navigate('home')}
             className="flex items-center gap-2.5 font-pixel text-sm sm:text-base font-bold text-slate-900 dark:text-white whitespace-nowrap shrink-0 cursor-pointer"
           >
-            <img src={LOGO_URL} alt="" className="h-7 w-7 object-contain" />
+            <img src={LOGO_URL} alt="" referrerPolicy="no-referrer" className="h-7 w-7 object-contain" />
             <span>{NAMA_APLIKASI}</span>
           </button>
 
@@ -603,7 +612,7 @@ export default function App() {
                     Belajar, Hafalkan, Tulis Ulang &amp; Ujian Jujur
                   </h1>
                   <p className="text-base text-slate-700 dark:text-slate-300 max-w-2xl">
-                    Seluruh <strong>9 mata pelajaran</strong> dan <strong>35 bab</strong> semester genap Kurikulum Merdeka lengkap dengan kotak Hafalkan, 10 soal uraian cetak A4, pemandu suara {NAMA_PEMANDU}, dan Mode Ujian Aman terkunci berdeteksi AI.
+                    Seluruh <strong>{totalStats.mapel} mata pelajaran</strong> dan <strong>{totalStats.bab} bab</strong> semester genap Kurikulum Merdeka lengkap dengan kotak Hafalkan, 10 soal uraian cetak A4, pemandu suara {NAMA_PEMANDU}, dan Mode Ujian Aman terkunci berdeteksi AI.
                   </p>
 
                   {/* Primary & Secondary Game Block Menu */}
@@ -614,7 +623,7 @@ export default function App() {
                       className="btn-block btn-block-primary py-3 text-sm sm:col-span-2"
                     >
                       <BookOpen className="h-5 w-5" />
-                      <span>Mulai Belajar (9 Mata Pelajaran)</span>
+                      <span>Mulai Belajar ({totalStats.mapel} Mata Pelajaran)</span>
                     </button>
                     <button
                       type="button"
@@ -656,6 +665,7 @@ export default function App() {
                   <img
                     src={LOGO_URL}
                     alt={NAMA_LEMBAGA}
+                    referrerPolicy="no-referrer"
                     className="h-44 w-44 sm:h-52 sm:w-52 object-contain"
                   />
                   <button
@@ -745,7 +755,7 @@ export default function App() {
                   Pilih Dunia (Mata Pelajaran)
                 </h1>
                 <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-                  9 mata pelajaran Kelas IV Semester Genap · Kurikulum Merdeka Fase B
+                  {totalStats.mapel} mata pelajaran Kelas IV Semester Genap · Kurikulum Merdeka Fase B &amp; Mulok Sidoarjo
                 </p>
               </div>
               <span className="text-xs font-mono-num font-bold text-slate-700 dark:text-slate-300">
@@ -1116,7 +1126,7 @@ export default function App() {
           <div className="space-y-6">
             <div className="paper-board p-6 sm:p-8 space-y-4">
               <div className="flex items-center gap-4">
-                <img src={LOGO_URL} alt={NAMA_LEMBAGA} className="h-16 w-16 object-contain" />
+                <img src={LOGO_URL} alt={NAMA_LEMBAGA} referrerPolicy="no-referrer" className="h-16 w-16 object-contain" />
                 <div>
                   <h1 className="font-pixel text-xl text-slate-900 dark:text-white">
                     Tentang {NAMA_APLIKASI}
@@ -1136,7 +1146,7 @@ export default function App() {
 
             <div className="paper-board p-6 space-y-3">
               <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
-                Daftar Buku Resmi &amp; Rujukan (9 Mata Pelajaran)
+                Daftar Buku Resmi &amp; Rujukan ({totalStats.mapel} Mata Pelajaran)
               </h2>
               <ul className="space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
                 {kurikulum.mapel.map((m) => (

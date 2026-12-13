@@ -162,96 +162,302 @@
     },
     {
       "id": "ipas-b7-s1-pg-02",
+      "indikator": "Menemukan informasi utama dari teks bacaan Kearifan Lokal di Jawa Timur dan Nusantara",
+      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Kearifan Lokal di Jawa Timur dan Nusantara\" yang paling tepat adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Inti: Kearifan Lokal di Jawa Timur dan Nusantara",
+        "teks": "Kearifan lokal lahir dari pengalaman panjang masyarakat hidup berdampingan dengan alamnya. Fungsinya meliputi pelestarian alam (seperti Sasi dan Hutan Larangan), pengaturan sumber daya secara adil (seperti Subak), mempererat solidaritas sosial (seperti Lelang Bandeng Sidoarjo), serta pendidikan budi pekerti. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial."
+      },
+      "pilihan": {
+        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "C": "Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam.",
+        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+      },
+      "kunci": "C",
+      "pembahasan": "Berdasarkan bacaan, inti materi \"Kearifan Lokal di Jawa Timur dan Nusantara\" adalah: Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b7-s1-pg-03",
+      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Kearifan Lokal di Jawa Timur dan Nusantara",
+      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "bacaan": {
+        "judul": "Kisah Belajar Kelas IV Porong",
+        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Kearifan Lokal di Jawa Timur dan Nusantara. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Kearifan lokal adalah nilai luhur dan kebiasaan bijak turun-temurun di suatu daerah. Mereka juga berlatih melalui contoh nyata, yaitu Tradisi Nyadran / sedekah bumi-laut sebagai wujud syukur petani dan nelayan Sidoarjo atas hasil panen.."
+      },
+      "pilihan": {
+        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "C": "Kearifan lokal adalah nilai luhur dan kebiasaan bijak turun-temurun di suatu daerah.",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Kearifan lokal adalah nilai luhur dan kebiasaan bijak turun-temurun di suatu daerah.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b7-s1-pg-04",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Kearifan Lokal Nusantara",
+      "soal": "Perhatikan tabel di atas! Pasangan asal daerah yang benar untuk \"Lelang Bandeng & Nyadran\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Sidoarjo, Jawa Timur",
+        "C": "Maluku & Papua",
+        "D": "Riau / Kalimantan / Baduy"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Lelang Bandeng & Nyadran\", kolom Asal Daerah menunjukkan: Sidoarjo, Jawa Timur.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b7-s1-pg-05",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Kearifan Lokal Nusantara",
+      "soal": "Perhatikan tabel di atas! Pasangan asal daerah yang benar untuk \"Subak\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bali",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "D": "Sidoarjo, Jawa Timur"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Subak\", kolom Asal Daerah menunjukkan: Bali.",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b7-s1-pg-06",
+      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Kearifan Lokal Nusantara",
+      "soal": "Amati tabel di atas! Nama Kearifan Lokal manakah yang paling sesuai dengan keterangan \"Menjaga sumber air & paru-paru hutan\"?",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Subak",
+        "B": "Hutan Larangan Adat",
+        "C": "Semua pilihan salah",
+        "D": "Kategori lain di luar tabel"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan \"Menjaga sumber air & paru-paru hutan\" pada tabel tersebut merujuk pada Hutan Larangan Adat.",
+      "level": "sulit"
+    },
+    {
+      "id": "ipas-b7-s1-pg-07",
+      "indikator": "Mengamati gambar ilustrasi materi Kearifan Lokal di Jawa Timur dan Nusantara",
+      "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Kearifan Lokal di Jawa Timur dan Nusantara\" adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Kearifan Lokal di Jawa Timur dan Nusantara untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kearifan Lokal di Jawa Timur dan Nusantara berikut."
+      },
+      "pilihan": {
+        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "B": "Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial.",
+        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Kearifan Lokal di Jawa Timur dan Nusantara\", misalnya: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial..",
+      "level": "mudah"
+    },
+    {
+      "id": "ipas-b7-s1-pg-08",
+      "indikator": "Mengaitkan ilustrasi visual dengan konsep Kearifan Lokal di Jawa Timur dan Nusantara",
+      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", pernyataan yang paling tepat diingat adalah ....",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Kearifan Lokal di Jawa Timur dan Nusantara untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kearifan Lokal di Jawa Timur dan Nusantara berikut."
+      },
+      "pilihan": {
+        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "D": "Contoh kearifan lokal Sidoarjo: tradisi Lelang Bandeng dan Nyadran (sedekah bumi/laut)."
+      },
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Kearifan Lokal di Jawa Timur dan Nusantara\" mengingatkan poin penting: Contoh kearifan lokal Sidoarjo: tradisi Lelang Bandeng dan Nyadran (sedekah bumi/laut).",
+      "level": "sedang"
+    },
+    {
+      "id": "ipas-b7-s1-pg-09",
       "indikator": "Memahami kosakata inti pada Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Dalam materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", arti dari istilah \"Kearifan Lokal\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi",
+        "A": "Keselarasan hidup antara manusia, sesama, dan alam",
         "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah",
-        "D": "Keselarasan hidup antara manusia, sesama, dan alam"
+        "C": "Sistem pengairan sawah tradisional yang adil dari Bali",
+        "D": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Istilah \"Kearifan Lokal\" berarti: Kebiasaan bijak turun-temurun milik masyarakat suatu daerah.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b7-s1-pg-03",
+      "id": "ipas-b7-s1-pg-10",
       "indikator": "Memahami kosakata inti pada Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Dalam materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", arti dari istilah \"Tradisi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan",
-        "B": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah",
-        "C": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi",
+        "B": "Sistem pengairan sawah tradisional yang adil dari Bali",
+        "C": "Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan",
+        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Istilah \"Tradisi\" berarti: Adat atau kebiasaan yang diwariskan dari generasi ke generasi.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b7-s1-pg-04",
+      "id": "ipas-b7-s1-pg-11",
       "indikator": "Memahami kosakata inti pada Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Dalam materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", arti dari istilah \"Subak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi",
-        "B": "Sistem pengairan sawah tradisional yang adil dari Bali",
-        "C": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah",
-        "D": "Keselarasan hidup antara manusia, sesama, dan alam"
+        "A": "Sistem pengairan sawah tradisional yang adil dari Bali",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Istilah \"Subak\" berarti: Sistem pengairan sawah tradisional yang adil dari Bali.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b7-s1-pg-05",
+      "id": "ipas-b7-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Dalam materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", arti dari istilah \"Sasi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah",
-        "D": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi"
+        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Keselarasan hidup antara manusia, sesama, dan alam",
+        "C": "Adat atau kebiasaan yang diwariskan dari generasi ke generasi",
+        "D": "Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Istilah \"Sasi\" berarti: Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b7-s1-pg-06",
+      "id": "ipas-b7-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Dalam materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", arti dari istilah \"Harmonisasi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Keselarasan hidup antara manusia, sesama, dan alam",
-        "C": "Kebiasaan bijak turun-temurun milik masyarakat suatu daerah",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Sistem pengairan sawah tradisional yang adil dari Bali",
+        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Keselarasan hidup antara manusia, sesama, dan alam",
+        "D": "Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Istilah \"Harmonisasi\" berarti: Keselarasan hidup antara manusia, sesama, dan alam.",
       "level": "mudah"
     },
     {
-      "id": "ipas-b7-s1-pg-07",
+      "id": "ipas-b7-s1-pg-14",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kebiasaan bijak turun-temurun milik masyarakat suatu daerah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Subak",
-        "B": "Kearifan Lokal",
+        "B": "Lampiran",
         "C": "Sasi",
-        "D": "Lampiran"
+        "D": "Kearifan Lokal"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kearifan Lokal\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-08",
+      "id": "ipas-b7-s1-pg-15",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Adat atau kebiasaan yang diwariskan dari generasi ke generasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Sasi",
-        "C": "Catatan",
+        "A": "Subak",
+        "B": "Ringkasan",
+        "C": "Kearifan Lokal",
         "D": "Tradisi"
       },
       "kunci": "D",
@@ -259,41 +465,41 @@
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-09",
+      "id": "ipas-b7-s1-pg-16",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sistem pengairan sawah tradisional yang adil dari Bali\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Harmonisasi",
-        "D": "Subak"
+        "A": "Subak",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Kearifan Lokal"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Subak\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-10",
+      "id": "ipas-b7-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Aturan adat Maluku/Papua untuk menjaga kelestarian laut dan hutan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sasi",
-        "B": "Lampiran",
-        "C": "Subak",
-        "D": "Kearifan Lokal"
+        "A": "Subak",
+        "B": "Ringkasan",
+        "C": "Sasi",
+        "D": "Tradisi"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sasi\".",
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-11",
+      "id": "ipas-b7-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Keselarasan hidup antara manusia, sesama, dan alam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Harmonisasi",
-        "B": "Subak",
-        "C": "Lampiran",
+        "B": "Catatan",
+        "C": "Sasi",
         "D": "Kearifan Lokal"
       },
       "kunci": "A",
@@ -301,130 +507,92 @@
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-12",
+      "id": "ipas-b7-s1-pg-19",
       "indikator": "Membaca informasi tabel pada Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Berdasarkan tabel \"Contoh Kearifan Lokal Nusantara\", pasangan asal daerah yang tepat untuk \"Lelang Bandeng & Nyadran\" adalah ....",
+      "soal": "Perhatikan tabel \"Contoh Kearifan Lokal Nusantara\" di atas! Data pada kolom asal daerah untuk \"Sasi\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Riau / Kalimantan / Baduy",
+        "A": "Sidoarjo, Jawa Timur",
+        "B": "Maluku & Papua",
         "C": "Bali",
-        "D": "Sidoarjo, Jawa Timur"
+        "D": "Riau / Kalimantan / Baduy"
       },
-      "kunci": "D",
-      "pembahasan": "Pada tabel Contoh Kearifan Lokal Nusantara, Lelang Bandeng & Nyadran memiliki asal daerah: Sidoarjo, Jawa Timur.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b7-s1-pg-13",
-      "indikator": "Membaca informasi tabel pada Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Berdasarkan tabel \"Contoh Kearifan Lokal Nusantara\", pasangan asal daerah yang tepat untuk \"Subak\" adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Sidoarjo, Jawa Timur",
-        "C": "Bali",
-        "D": "Maluku & Papua"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada tabel Contoh Kearifan Lokal Nusantara, Subak memiliki asal daerah: Bali.",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b7-s1-pg-14",
-      "indikator": "Membaca informasi tabel pada Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Berdasarkan tabel \"Contoh Kearifan Lokal Nusantara\", pasangan asal daerah yang tepat untuk \"Sasi\" adalah ....",
-      "pilihan": {
-        "A": "Bali",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Maluku & Papua"
-      },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Pada tabel Contoh Kearifan Lokal Nusantara, Sasi memiliki asal daerah: Maluku & Papua.",
       "level": "sedang"
     },
     {
-      "id": "ipas-b7-s1-pg-15",
+      "id": "ipas-b7-s1-pg-20",
       "indikator": "Membaca informasi tabel pada Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Berdasarkan tabel \"Contoh Kearifan Lokal Nusantara\", pasangan asal daerah yang tepat untuk \"Hutan Larangan Adat\" adalah ....",
-      "pilihan": {
-        "A": "Bali",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Riau / Kalimantan / Baduy"
+      "soal": "Perhatikan tabel \"Contoh Kearifan Lokal Nusantara\" di atas! Data pada kolom asal daerah untuk \"Hutan Larangan Adat\" adalah ....",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
       },
-      "kunci": "D",
+      "pilihan": {
+        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "C": "Riau / Kalimantan / Baduy",
+        "D": "Bali"
+      },
+      "kunci": "C",
       "pembahasan": "Pada tabel Contoh Kearifan Lokal Nusantara, Hutan Larangan Adat memiliki asal daerah: Riau / Kalimantan / Baduy.",
       "level": "sedang"
-    },
-    {
-      "id": "ipas-b7-s1-pg-16",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Kearifan Lokal Nusantara",
-      "soal": "Pada materi Kearifan Lokal di Jawa Timur dan Nusantara, manakah nama kearifan lokal yang sesuai dengan tujuan / nilai baik \"Syukur hasil tambak & berbagi sosial\"?",
-      "pilihan": {
-        "A": "Lelang Bandeng & Nyadran",
-        "B": "Sasi",
-        "C": "Bukan bagian tabel",
-        "D": "Hutan Larangan Adat"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Syukur hasil tambak & berbagi sosial\" merupakan bagian dari Lelang Bandeng & Nyadran.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b7-s1-pg-17",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Kearifan Lokal Nusantara",
-      "soal": "Pada materi Kearifan Lokal di Jawa Timur dan Nusantara, manakah nama kearifan lokal yang sesuai dengan tujuan / nilai baik \"Pengairan sawah adil & bergotong royong\"?",
-      "pilihan": {
-        "A": "Hutan Larangan Adat",
-        "B": "Lelang Bandeng & Nyadran",
-        "C": "Subak",
-        "D": "Sasi"
-      },
-      "kunci": "C",
-      "pembahasan": "Contoh/keterangan \"Pengairan sawah adil & bergotong royong\" merupakan bagian dari Subak.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b7-s1-pg-18",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Kearifan Lokal Nusantara",
-      "soal": "Pada materi Kearifan Lokal di Jawa Timur dan Nusantara, manakah nama kearifan lokal yang sesuai dengan tujuan / nilai baik \"Melindungi populasi ikan & hasil hutan\"?",
-      "pilihan": {
-        "A": "Sasi",
-        "B": "Bentuk campuran lain",
-        "C": "Lelang Bandeng & Nyadran",
-        "D": "Hutan Larangan Adat"
-      },
-      "kunci": "A",
-      "pembahasan": "Contoh/keterangan \"Melindungi populasi ikan & hasil hutan\" merupakan bagian dari Sasi.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b7-s1-pg-19",
-      "indikator": "Menganalisis hubungan konsep pada tabel Contoh Kearifan Lokal Nusantara",
-      "soal": "Pada materi Kearifan Lokal di Jawa Timur dan Nusantara, manakah nama kearifan lokal yang sesuai dengan tujuan / nilai baik \"Menjaga sumber air & paru-paru hutan\"?",
-      "pilihan": {
-        "A": "Tidak termasuk kategori",
-        "B": "Hutan Larangan Adat",
-        "C": "Lelang Bandeng & Nyadran",
-        "D": "Bukan bagian tabel"
-      },
-      "kunci": "B",
-      "pembahasan": "Contoh/keterangan \"Menjaga sumber air & paru-paru hutan\" merupakan bagian dari Hutan Larangan Adat.",
-      "level": "sulit"
-    },
-    {
-      "id": "ipas-b7-s1-pg-20",
-      "indikator": "Menjelaskan pengertian Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Kearifan Lokal di Jawa Timur dan Nusantara\"?",
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam.",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "C",
-      "pembahasan": "Pengertian utamanya adalah: Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam.",
-      "level": "mudah"
     }
   ],
   "uraian": [
@@ -501,7 +669,37 @@
     {
       "id": "ipas-b7-s1-ur-08",
       "indikator": "Menuliskan kembali dan menerapkan materi Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel \"Contoh Kearifan Lokal Nusantara\"!",
+      "soal": "Perhatikan tabel \"Contoh Kearifan Lokal Nusantara\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
@@ -522,6 +720,11 @@
       "id": "ipas-b7-s1-ur-10",
       "indikator": "Menuliskan kembali dan menerapkan materi Kearifan Lokal di Jawa Timur dan Nusantara",
       "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Kearifan Lokal di Jawa Timur dan Nusantara\" bersama teman di sekolah atau keluarga di rumah!",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi materi Kearifan Lokal di Jawa Timur dan Nusantara untuk diamati siswa",
+        "caption": "Amati ilustrasi tentang Kearifan Lokal di Jawa Timur dan Nusantara berikut."
+      },
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
