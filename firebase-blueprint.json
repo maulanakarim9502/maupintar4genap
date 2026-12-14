@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "TeacherProfile": {
+      "title": "TeacherProfile",
+      "description": "Profil guru pemilik akses otorisasi bimbingan belajar Mau Pintar",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email akun Google guru terdaftar"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Nama tampilan akun Google guru"
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "URL foto profil akun Google"
+        },
+        "lastLogin": {
+          "type": "string",
+          "description": "Waktu terakhir login (ISO 8601)"
+        }
+      },
+      "required": ["email"]
+    },
+    "ExamSessionLog": {
+      "title": "ExamSessionLog",
+      "description": "Catatan sesi integritas pengerjaan ujian siswa",
+      "type": "object",
+      "properties": {
+        "subBabId": {
+          "type": "string",
+          "description": "ID sub-bab materi ujian"
+        },
+        "mapelNama": {
+          "type": "string",
+          "description": "Nama mata pelajaran"
+        },
+        "skor": {
+          "type": "number",
+          "description": "Nilai ujian (0-100)"
+        },
+        "durasiDetik": {
+          "type": "number",
+          "description": "Durasi pengerjaan dalam detik"
+        },
+        "aiRiskScore": {
+          "type": "number",
+          "description": "Skor risiko kecurangan dari AI (0-100)"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Waktu pengerjaan selesai"
+        }
+      },
+      "required": ["subBabId", "skor", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/teachers/{teacherId}": {
+      "schema": "TeacherProfile",
+      "description": "Dokumen profil guru yang terverifikasi akun Google"
+    },
+    "/examReports/{reportId}": {
+      "schema": "ExamSessionLog",
+      "description": "Laporan riwayat sesi pengerjaan ujian siswa"
+    }
+  }
+}

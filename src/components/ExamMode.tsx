@@ -33,6 +33,7 @@ import { voiceGuide } from '../lib/voice';
 import { STORAGE_KEYS } from '../config';
 import suaraData from '../data/suara.json';
 import { SvgVisual } from './SvgVisual';
+import { loginWithGoogleAsTeacher, AUTHORIZED_TEACHER_EMAIL } from '../lib/firebase';
 
 interface ExamModeProps {
   target: {
@@ -103,7 +104,6 @@ export function ExamMode({
   const [warningToast, setWarningToast] = useState<string | null>(null);
 
   // Teacher unlock inline passcode state (never shows hints!)
-  const [unlockPass, setUnlockPass] = useState('');
   const [unlockErr, setUnlockErr] = useState('');
   const [unlockBusy, setUnlockBusy] = useState(false);
   const [teacherUnlockedOverlay, setTeacherUnlockedOverlay] = useState(false);
@@ -646,37 +646,17 @@ export function ExamMode({
     playSfx('click', settings.sfxEnabled);
   }
 
-  // Verify teacher passcode inside Lockdown Overlay
-  async function handleTeacherVerifyUnlock(e: React.FormEvent) {
-    e.preventDefault();
-    if (!unlockPass.trim()) {
-      setUnlockErr('Masukkan kata sandi guru.');
-      return;
-    }
+  // Verify teacher identity via Google Sign-In inside Lockdown Overlay
+  async function handleTeacherGoogleUnlock() {
     setUnlockBusy(true);
     setUnlockErr('');
     try {
-      const res = await fetch('/api/teacher/auth', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ passcode: unlockPass.trim() }),
-      });
-      const contentType = res.headers.get('content-type') || '';
-      if (!contentType.includes('application/json')) {
-        setUnlockErr(`Layanan verifikasi server belum aktif (kode ${res.status}).`);
-        return;
-      }
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || !data.token) {
-        setUnlockErr(data.error || 'Sandi guru tidak sesuai.');
-        setUnlockPass('');
-        return;
-      }
-      setUnlockPass('');
-      onTeacherTokenEarned(data.token);
+      const res = await loginWithGoogleAsTeacher();
+      onTeacherTokenEarned(res.token);
       setTeacherUnlockedOverlay(true);
-    } catch {
-      setUnlockErr('Gagal memverifikasi sandi guru.');
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : 'Gagal memverifikasi Akun Google guru.';
+      setUnlockErr(msg);
     } finally {
       setUnlockBusy(false);
     }
@@ -1373,33 +1353,67 @@ export function ExamMode({
             </div>
 
             {!teacherUnlockedOverlay ? (
-              <form onSubmit={handleTeacherVerifyUnlock} className="mt-5 space-y-3" autoComplete="off">
-                <label htmlFor="unlock-teacher-pass" className="block text-xs font-bold text-red-100">
-                  Panggil Bapak/Ibu Guru untuk membuka kunci:
-                </label>
-                <input
-                  id="unlock-teacher-pass"
-                  type="password"
-                  value={unlockPass}
-                  onChange={(e) => setUnlockPass(e.target.value)}
-                  autoComplete="new-password"
-                  placeholder="Masukkan kata sandi guru"
-                  className="w-full rounded border-2 border-red-500 bg-black/50 px-3 py-2.5 text-sm font-semibold text-white placeholder:text-red-300/50 focus:border-white focus:outline-none"
-                />
-                {unlockErr && <p className="text-xs font-bold text-amber-300">{unlockErr}</p>}
+              <div className="mt-5 space-y-3">
+                <div className="rounded border border-red-700 bg-red-950/60 p-3 text-xs text-red-200 space-y-1.5">
+                  <p className="font-bold text-white flex items-center gap-1.5">
+                    <ShieldCheck className="h-4 w-4 text-emerald-400" />
+                    Panggil Guru untuk Membuka Kunci
+                  </p>
+                  <p className="text-[11px] text-red-300">
+                    Otorisasi hanya dapat dibuka dengan login Akun Google resmi guru:
+                  </p>
+                  <p className="font-mono text-xs font-bold text-white bg-black/60 px-2 py-1 rounded inline-block">
+                    {AUTHORIZED_TEACHER_EMAIL}
+                  </p>
+                </div>
+
+                {unlockErr && (
+                  <div className="flex items-start gap-2 rounded border border-amber-600 bg-amber-950/80 p-2.5 text-xs text-amber-200">
+                    <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5 text-amber-400" />
+                    <span>{unlockErr}</span>
+                  </div>
+                )}
+
                 <button
-                  type="submit"
+                  type="button"
+                  onClick={handleTeacherGoogleUnlock}
                   disabled={unlockBusy}
-                  className="btn-block btn-block-amber w-full text-sm"
+                  className="w-full flex items-center justify-center gap-2.5 rounded border-2 border-emerald-400 bg-white hover:bg-slate-100 active:bg-slate-200 px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-900 shadow-md transition-all disabled:opacity-60"
                 >
-                  <Lock className="h-4 w-4" />
-                  <span>{unlockBusy ? 'Memverifikasi...' : 'Verifikasi Sandi Guru'}</span>
+                  {unlockBusy ? (
+                    <span className="flex items-center gap-2">
+                      <span className="h-4 w-4 animate-spin rounded-full border-2 border-slate-900 border-t-transparent" />
+                      <span>Memverifikasi Akun Google...</span>
+                    </span>
+                  ) : (
+                    <>
+                      <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                          fill="#4285F4"
+                          d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                        />
+                        <path
+                          fill="#34A853"
+                          d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                        />
+                        <path
+                          fill="#FBBC05"
+                          d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"
+                        />
+                        <path
+                          fill="#EA4335"
+                          d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"
+                        />
+                      </svg>
+                      <span>Buka Akses dengan Akun Google Guru</span>
+                    </>
+                  )}
                 </button>
-              </form>
+              </div>
             ) : (
               <div className="mt-5 space-y-2.5">
                 <p className="text-xs font-bold text-emerald-300">
-                  Sandi guru terverifikasi. Pilih tindakan untuk sesi {session.studentName}:
+                  Akun Google guru terverifikasi. Pilih tindakan untuk sesi {session.studentName}:
                 </p>
                 <button
                   type="button"

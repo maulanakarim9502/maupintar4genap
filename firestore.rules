@@ -1,0 +1,31 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isTeacher() {
+      return isAuthenticated() && (
+        request.auth.token.email == 'maulanakarim9502@gmail.com'
+      );
+    }
+
+    match /teachers/{teacherId} {
+      allow read: if isTeacher();
+      allow write: if isTeacher() && request.auth.uid == teacherId;
+    }
+
+    match /examReports/{reportId} {
+      allow read: if isTeacher();
+      allow create: if request.resource.data.subBabId is string
+                    && request.resource.data.skor is number
+                    && request.resource.data.createdAt is string;
+      allow update, delete: if isTeacher();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

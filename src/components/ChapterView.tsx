@@ -82,6 +82,10 @@ export function ChapterView({
 
     fetch(`/api/subbab/${encodeURIComponent(activeSubId)}`)
       .then(async (r) => {
+        const contentType = r.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+          throw new Error(`Layanan materi server belum aktif (kode ${r.status}).`);
+        }
         const d = await r.json();
         if (!r.ok) throw new Error(d.error || 'Gagal memuat materi.');
         return d as SubBabData;
@@ -132,7 +136,7 @@ export function ChapterView({
     } else {
       onRequestTeacherAuth(
         (tok) => fetchTeacherKeys(tok),
-        'Kunci jawaban dan pedoman penskoran uraian hanya dapat dilihat oleh guru.'
+        'Kunci jawaban dan pedoman penskoran uraian hanya dapat diakses dengan login Akun Google resmi guru (maulanakarim9502@gmail.com).'
       );
     }
   }

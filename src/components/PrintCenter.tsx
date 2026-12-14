@@ -91,6 +91,10 @@ export function PrintCenter({
       body: JSON.stringify({ ids: selectedIds }),
     })
       .then(async (r) => {
+        const contentType = r.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+          throw new Error(`Layanan cetak server belum aktif (kode ${r.status}).`);
+        }
         const d = await r.json();
         if (!r.ok) throw new Error(d.error || 'Gagal memuat dokumen cetak.');
         return d.items as SubBabData[];
