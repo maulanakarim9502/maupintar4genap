@@ -12,6 +12,8 @@ function resolveDataDir(): string {
   const candidates = [
     path.resolve(process.cwd(), 'src', 'data'),
     path.resolve(__dirname, '..', 'src', 'data'),
+    path.resolve(__dirname, 'src', 'data'),
+    path.resolve(__dirname, '..', '..', 'src', 'data'),
   ];
   for (const dir of candidates) {
     if (fs.existsSync(path.join(dir, 'kurikulum.json'))) {
@@ -194,14 +196,43 @@ export function createApiApp(): Express {
   const app = express();
   app.use(express.json({ limit: '1mb' }));
 
+  // Normalize Vercel rewrite query param if Vercel rewrites /api/:path -> /api/index?__path=:path
+  app.use((req, _res, next) => {
+    const rawVpath = req.query?.__path;
+    const vpath = Array.isArray(rawVpath) ? rawVpath[0] : rawVpath;
+    if (
+      typeof vpath === 'string' &&
+      vpath.length > 0 &&
+      (req.url.startsWith('/api/index') || req.url.startsWith('/api?') || req.url.startsWith('/?'))
+    ) {
+      const cleanPath = vpath.replace(/^\/+/, '');
+      const qsIndex = req.url.indexOf('?');
+      const params = new URLSearchParams(qsIndex >= 0 ? req.url.slice(qsIndex + 1) : '');
+      params.delete('__path');
+      const rest = params.toString();
+      req.url = `/api/${cleanPath}${rest ? `?${rest}` : ''}`;
+    }
+    next();
+  });
+
   app.use((_req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     next();
   });
 
+  const api = express.Router();
+
+  api.get('/health', (_req, res) => {
+    res.json({
+      ok: true,
+      subBabs: subBabPathIndex.size,
+      runtime: process.env.VERCEL ? 'vercel' : 'node',
+    });
+  });
+
   // ── Teacher Authentication ────────────────────────────────────────────────
-  app.post('/api/teacher/auth', (req, res) => {
+  api.post('/teacher/auth', (req, res) => {
     const ip = req.ip || req.socket?.remoteAddress || 'unknown';
     const limit = checkAuthRateLimit(ip);
     if (!limit.allowed) {
@@ -227,18 +258,18 @@ export function createApiApp(): Express {
     res.json({ ok: true, token, expiresAt });
   });
 
-  app.post('/api/teacher/verify', requireTeacher, (_req, res) => {
+  api.post('/teacher/verify', requireTeacher, (_req, res) => {
     res.json({ ok: true });
   });
 
-  app.post('/api/teacher/logout', (req, res) => {
+  api.post('/teacher/logout', (req, res) => {
     const authHeader = req.headers.authorization || '';
     const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
     if (token) revokedTokens.add(token);
     res.json({ ok: true });
   });
 
-  app.post('/api/teacher/change-passcode', requireTeacher, (req, res) => {
+  api.post('/teacher/change-passcode', requireTeacher, (req, res) => {
     if (process.env.TEACHER_PASSCODE?.trim()) {
       res.status(400).json({
         error: 'Sandi dikunci oleh konfigurasi server (TEACHER_PASSCODE). Ubah melalui Settings > Secrets / Environment Variables.',
@@ -272,7 +303,7 @@ export function createApiApp(): Express {
   });
 
   // ── Public Student Sub-Bab Content (NO answer keys!) ──────────────────────
-  app.get('/api/subbab/:id', (req, res) => {
+  api.get('/subbab/:id', (req, res) => {
     const data = readSubBab(req.params.id);
     if (!data) {
       res.status(404).json({ error: 'Sub bab tidak ditemukan.' });
@@ -301,7 +332,7 @@ export function createApiApp(): Express {
   });
 
   // ── Secure Exam Start & Server-Side Grading ───────────────────────────────
-  app.post('/api/exam/start', (req, res) => {
+  api.post('/exam/start', (req, res) => {
     const subBabId = typeof req.body?.subBabId === 'string' ? req.body.subBabId : '';
     const rawSeed = typeof req.body?.seed === 'string' && req.body.seed.length > 0
       ? req.body.seed
@@ -369,7 +400,7 @@ export function createApiApp(): Express {
     });
   });
 
-  app.post('/api/exam/submit', (req, res) => {
+  api.post('/exam/submit', (req, res) => {
     const subBabId = typeof req.body?.subBabId === 'string' ? req.body.subBabId : '';
     const answers = (req.body?.answers && typeof req.body.answers === 'object') ? req.body.answers : {};
     const optionMaps = (req.body?.optionMaps && typeof req.body.optionMaps === 'object') ? req.body.optionMaps : {};
@@ -458,7 +489,7 @@ export function createApiApp(): Express {
   });
 
   // ── Teacher-Only Full Content (with Answer Keys & Rubrics for Print) ──────
-  app.get('/api/teacher/subbab/:id', requireTeacher, (req, res) => {
+  api.get('/teacher/subbab/:id', requireTeacher, (req, res) => {
     const data = readSubBab(String(req.params.id));
     if (!data) {
       res.status(404).json({ error: 'Sub bab tidak ditemukan.' });
@@ -467,7 +498,7 @@ export function createApiApp(): Express {
     res.json(data);
   });
 
-  app.post('/api/teacher/subbabs-batch', requireTeacher, (req, res) => {
+  api.post('/teacher/subbabs-batch', requireTeacher, (req, res) => {
     const ids: unknown = req.body?.ids;
     if (!Array.isArray(ids) || ids.length === 0 || ids.length > 150) {
       res.status(400).json({ error: 'Daftar sub bab tidak valid (1–150 item).' });
@@ -483,7 +514,7 @@ export function createApiApp(): Express {
   });
 
   // ── Gemini AI Real-Time Behavioral Integrity Analysis ─────────────────────
-  app.post('/api/ai/analyze-integrity', async (req, res) => {
+  api.post('/ai/analyze-integrity', async (req, res) => {
     const ai = getGeminiClient();
     if (!ai) {
       res.status(503).json({
@@ -569,6 +600,11 @@ Berikan penilaian integritas sesi ujian, daftar 2–4 temuan singkat, dan 1 reko
       res.status(502).json({ error: msg });
     }
   });
+
+  app.use('/api', api);
+  if (process.env.VERCEL) {
+    app.use('/', api);
+  }
 
   return app;
 }
