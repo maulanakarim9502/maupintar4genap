@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -150,111 +150,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 5, tentang Pitutur Luhur lan Nggancarake Tembang Gambuh. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 5, tentang Pitutur Luhur lan Nggancarake Tembang Gambuh. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-jawa-b5-s2-pg-01",
       "indikator": "Menjelaskan makna kata sulit dalam Gambuh serta menyebutkan pitutur luhurnya.",
       "soal": "Tegese tembung \"awon\" ing gatra \"kapatuh pan dadi awon\" yaiku ....",
       "pilihan": {
-        "A": "Ala / buruk",
-        "B": "Becik / baik",
-        "C": "Sugih / kaya",
-        "D": "Pinter / cerdas"
+        "A": "Sugih / kaya",
+        "B": "Ala / buruk",
+        "C": "Pinter / cerdas",
+        "D": "Becik / baik"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Awon minangka basa krama saka \"ala\" (buruk/tidak baik).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Pitutur Luhur lan Nggancarake Tembang Gambuh",
-        "teks": "Pitutur luhur Gambuh ngelingake kita: aja nganti nduweni kebiasaan ala sing dibiarake terus-terusan tanpa gelem dinasihati, amarga yen wis kadaluwarsa lan dadi pakulinan, bakal angel didandani lan ngrusak awake dhewe. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Sekar = tembang/kembang; catur = papat (4) utawa omongan."
+        "judul": "Bacaan Panjang: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pitutur Luhur lan Nggancarake Tembang Gambuh\". Secara sederhana, nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Pitutur luhur Gambuh ngelingake kita: aja nganti nduweni kebiasaan ala sing dibiarake terus-terusan tanpa gelem dinasihati, amarga yen wis kadaluwarsa lan dadi pakulinan, bakal angel didandani lan ngrusak awake dhewe.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Saliyane Tembang Macapat (sing kaiket guru gatra, wilangan, lan lagu), bocah Jawa uga kenal Tembang Dolanan sing luwih bebas lan ceria kanggo dolanan, kayata \"Gundhul-Gundhul Pacul\", \"Cublak-Cublak Suweng\", lan lagu khas Jawa Timur \"Rek Ayo Rek\". Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sekar = tembang/kembang; catur = papat (4) utawa omongan. Selain itu, contoh lainnya adalah polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Ditambah lagi, tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV. Misalnya ketika menghadapi situasi seperti tanpa tutur = ora gelem ngrungokake nasihat., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "B": "Nulis tembang Gambuh tanpa nggatekake cacahing gatra saben sapada (5 gatra)",
+        "C": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" adalah: Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" adalah: Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pitutur Luhur lan Nggancarake Tembang Gambuh. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Mereka juga berlatih melalui contoh nyata, yaitu Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.."
+        "judul": "Bacaan Panjang: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pitutur Luhur lan Nggancarake Tembang Gambuh\". Secara sederhana, nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Pitutur luhur Gambuh ngelingake kita: aja nganti nduweni kebiasaan ala sing dibiarake terus-terusan tanpa gelem dinasihati, amarga yen wis kadaluwarsa lan dadi pakulinan, bakal angel didandani lan ngrusak awake dhewe.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Saliyane Tembang Macapat (sing kaiket guru gatra, wilangan, lan lagu), bocah Jawa uga kenal Tembang Dolanan sing luwih bebas lan ceria kanggo dolanan, kayata \"Gundhul-Gundhul Pacul\", \"Cublak-Cublak Suweng\", lan lagu khas Jawa Timur \"Rek Ayo Rek\". Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sekar = tembang/kembang; catur = papat (4) utawa omongan. Selain itu, contoh lainnya adalah polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Ditambah lagi, tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV. Misalnya ketika menghadapi situasi seperti tanpa tutur = ora gelem ngrungokake nasihat., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
+        "B": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "D": "Nulis tembang Gambuh tanpa nggatekake cacahing gatra saben sapada (5 gatra)"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang benar untuk \"Sekar\" adalah ....",
-      "tabel": {
-        "judul": "Tegese Tembung ing Tembang Gambuh",
-        "kolom": [
-          "Tembung Kawi/Jawa",
-          "Teges (Basa Jawa)",
-          "Arti Indonesia"
-        ],
-        "baris": [
-          [
-            "Sekar",
-            "Tembang / kembang",
-            "Lagu / bunga"
-          ],
-          [
-            "Kalantur",
-            "Kebacut / keladuk",
-            "Terlanjur / berlebihan"
-          ],
-          [
-            "Katula-tula",
-            "Rekasa / cilaka",
-            "Menderita / celaka"
-          ],
-          [
-            "Kapatuh",
-            "Dadi pakulinan",
-            "Menjadi kebiasaan"
-          ],
-          [
-            "Awon",
-            "Ala / elek",
-            "Buruk / tidak baik"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pitutur Luhur lan Nggancarake Tembang Gambuh\". Secara sederhana, nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Pitutur luhur Gambuh ngelingake kita: aja nganti nduweni kebiasaan ala sing dibiarake terus-terusan tanpa gelem dinasihati, amarga yen wis kadaluwarsa lan dadi pakulinan, bakal angel didandani lan ngrusak awake dhewe.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Saliyane Tembang Macapat (sing kaiket guru gatra, wilangan, lan lagu), bocah Jawa uga kenal Tembang Dolanan sing luwih bebas lan ceria kanggo dolanan, kayata \"Gundhul-Gundhul Pacul\", \"Cublak-Cublak Suweng\", lan lagu khas Jawa Timur \"Rek Ayo Rek\". Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sekar = tembang/kembang; catur = papat (4) utawa omongan. Selain itu, contoh lainnya adalah polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Ditambah lagi, tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV. Misalnya ketika menghadapi situasi seperti tanpa tutur = ora gelem ngrungokake nasihat., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Dadi pakulinan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Tembang / kembang",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "D": "Tanpa tutur = ora gelem ngrungokake nasihat."
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Sekar\", kolom Teges (Basa Jawa) menunjukkan: Tembang / kembang.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Tanpa tutur = ora gelem ngrungokake nasihat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang benar untuk \"Kalantur\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang tepat untuk \"Sekar\" adalah ....",
       "tabel": {
         "judul": "Tegese Tembung ing Tembang Gambuh",
         "kolom": [
@@ -292,18 +272,20 @@
       },
       "pilihan": {
         "A": "Dadi pakulinan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebacut / keladuk"
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Tembang / kembang"
       },
       "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Kalantur\", kolom Teges (Basa Jawa) menunjukkan: Kebacut / keladuk.",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"Sekar\", kolom Teges (Basa Jawa) menunjukkan: Tembang / kembang.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Tegese Tembung ing Tembang Gambuh",
-      "soal": "Amati tabel di atas! Tembung Kawi/Jawa manakah yang paling sesuai dengan keterangan \"Buruk / tidak baik\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tegese Tembung ing Tembang Gambuh",
+      "soal": "Perhatikan tabel di atas! Pasangan teges (basa jawa) yang tepat untuk \"Kalantur\" adalah ....",
       "tabel": {
         "judul": "Tegese Tembung ing Tembang Gambuh",
         "kolom": [
@@ -340,17 +322,70 @@
         ]
       },
       "pilihan": {
-        "A": "Kalantur",
-        "B": "Awon",
-        "C": "Semua pilihan salah",
-        "D": "Katula-tula"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "C": "Rekasa / cilaka",
+        "D": "Kebacut / keladuk"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"Buruk / tidak baik\" pada tabel tersebut merujuk pada Awon.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Kalantur\", kolom Teges (Basa Jawa) menunjukkan: Kebacut / keladuk.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Tegese Tembung ing Tembang Gambuh",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Tembung Kawi/Jawa manakah yang paling sesuai jika diketahui keterangan \"Buruk / tidak baik\"?",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kapatuh",
+        "B": "Bukan bagian dari tabel",
+        "C": "Kategori lain di luar isi tabel",
+        "D": "Awon"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Buruk / tidak baik\" kembali ke kolom pertama, jawabannya adalah Awon.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" adalah ....",
       "gambar": {
@@ -359,176 +394,232 @@
         "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Sekar = tembang/kembang; catur = papat (4) utawa omongan."
+        "A": "Sekar = tembang/kembang; catur = papat (4) utawa omongan.",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "D": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", misalnya: Sekar = tembang/kembang; catur = papat (4) utawa omongan..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-jawa-b5-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
       },
       "pilihan": {
-        "A": "Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "B": "Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
+        "C": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "D": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng"
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" mengingatkan poin penting: Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Sekar\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Papat (4) / cinatur = dicritakake",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Tembang utawa kembang (bunga)",
-        "D": "Pitutur utawa nasihat"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Sekar\" berarti: Tembang utawa kembang (bunga).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" menegaskan prinsip: Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Catur\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Papat (4) / cinatur = dicritakake",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Ala utawa elek (buruk)"
+        "A": "Tanpa tutur = ora gelem ngrungokake nasihat.",
+        "B": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "C": "Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.",
+        "D": "Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV."
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Catur\" berarti: Papat (4) / cinatur = dicritakake.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Pitutur Luhur lan Nggancarake Tembang Gambuh. Pernyataan yang keliru adalah: \"Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Polah\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Pitutur Luhur lan Nggancarake Tembang Gambuh\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Pitutur utawa nasihat",
-        "B": "Papat (4) / cinatur = dicritakake",
-        "C": "Tumindak utawa tingkah laku",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Nggancarake tembang mbantu siswa paham maknane tembung Jawa klasik.",
+        "D": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Polah\" berarti: Tumindak utawa tingkah laku.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Nggancarake tembang mbantu siswa paham maknane tembung Jawa klasik.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Tutur\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Sekar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Pitutur utawa nasihat",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Papat (4) / cinatur = dicritakake",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Tumindak utawa tingkah laku",
+        "B": "Papat (4) / cinatur = dicritakake",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Tembang utawa kembang (bunga)"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Tutur\" berarti: Pitutur utawa nasihat.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Sekar\" berarti: Tembang utawa kembang (bunga).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Catur\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Papat (4) / cinatur = dicritakake",
+        "B": "Pitutur utawa nasihat",
+        "C": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "D": "Ala utawa elek (buruk)"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Catur\" berarti: Papat (4) / cinatur = dicritakake.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-14",
+      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Polah\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Papat (4) / cinatur = dicritakake",
+        "B": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "C": "Tumindak utawa tingkah laku",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Polah\" berarti: Tumindak utawa tingkah laku.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-15",
+      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Tutur\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "B": "Pitutur utawa nasihat",
+        "C": "Tembang utawa kembang (bunga)",
+        "D": "Ala utawa elek (buruk)"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Tutur\" berarti: Pitutur utawa nasihat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-16",
+      "indikator": "Memahami kosakata inti pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Dalam materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", arti dari istilah \"Awon\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Papat (4) / cinatur = dicritakake",
+        "A": "Papat (4) / cinatur = dicritakake",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
         "C": "Ala utawa elek (buruk)",
         "D": "Tumindak utawa tingkah laku"
       },
       "kunci": "C",
       "pembahasan": "Istilah \"Awon\" berarti: Ala utawa elek (buruk).",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tembang utawa kembang (bunga)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Lampiran",
-        "B": "Awon",
-        "C": "Catatan",
-        "D": "Sekar"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sekar\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Papat (4) / cinatur = dicritakake\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Catur",
-        "B": "Tutur",
-        "C": "Catatan",
-        "D": "Ringkasan"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Catur\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tumindak utawa tingkah laku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Awon",
-        "B": "Catur",
-        "C": "Sekar",
-        "D": "Polah"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Polah\".",
-      "level": "sedang"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pitutur utawa nasihat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Tembang utawa kembang (bunga)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Tutur",
-        "C": "Polah",
-        "D": "Catur"
+        "A": "Sekar",
+        "B": "Catur",
+        "C": "Tutur",
+        "D": "Awon"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tutur\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sekar\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Papat (4) / cinatur = dicritakake\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Catatan",
+        "C": "Tutur",
+        "D": "Catur"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Catur\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tumindak utawa tingkah laku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Polah",
+        "C": "Catatan",
+        "D": "Sekar"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Polah\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pitutur utawa nasihat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tutur",
+        "B": "Ringkasan",
+        "C": "Awon",
+        "D": "Catur"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tutur\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Ala utawa elek (buruk)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sekar",
-        "B": "Catur",
-        "C": "Polah",
+        "A": "Catatan",
+        "B": "Polah",
+        "C": "Ringkasan",
         "D": "Awon"
       },
       "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Awon\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-19",
+      "id": "bahasa-jawa-b5-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Data pada kolom teges (basa jawa) untuk \"Katula-tula\" adalah ....",
       "tabel": {
@@ -567,17 +658,19 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Rekasa / cilaka",
-        "C": "Ala / elek",
-        "D": "Tembang / kembang"
+        "A": "Kebacut / keladuk",
+        "B": "Ala / elek",
+        "C": "Rekasa / cilaka",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Katula-tula memiliki teges (basa jawa): Rekasa / cilaka.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b5-s2-pg-20",
+      "id": "bahasa-jawa-b5-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
       "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Data pada kolom teges (basa jawa) untuk \"Kapatuh\" adalah ....",
       "tabel": {
@@ -616,91 +709,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Dadi pakulinan",
+        "A": "Dadi pakulinan",
+        "B": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
         "D": "Tembang / kembang"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Kapatuh memiliki teges (basa jawa): Dadi pakulinan.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "bahasa-jawa-b5-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali pengertian dari \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b5-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Sekar = tembang/kembang; catur = papat (4) utawa omongan. 2. Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. 3. Tanpa tutur = ora gelem ngrungokake nasihat.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). 2. Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV. 3. Sekar = tembang; polah = tingkah laku; tutur = nasihat; awon = ala/buruk.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Pitutur luhur: rungokna nasihat becik saka wong tuwa lan guru. 5. Kebiasaan ala yen dibiarake bakal dadi pakulinan (kapatuh) sing angel diilangi. 6. Biasakake tumindak becik wiwit cilik (jujur, sregep sinau, sopan).",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Sekar, (b) Catur, dan (c) Polah!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Sekar: Tembang utawa kembang (bunga). (b) Catur: Papat (4) / cinatur = dicritakake. (c) Polah: Tumindak utawa tingkah laku.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Tuliskan kembali rangkuman materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Nggancarake tembang mbantu siswa paham maknane tembung Jawa klasik. Gambuh mulang supaya kita tansah mbangun pakulinan becik wiwit cilik.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Tutur\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Rungokna tuturé bapak lan ibu.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "bahasa-jawa-b5-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "bahasa-jawa-b5-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di atas! Data pada kolom teges (basa jawa) untuk \"Awon\" adalah ....",
       "tabel": {
         "judul": "Tegese Tembung ing Tembang Gambuh",
         "kolom": [
@@ -736,36 +759,181 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Kebacut / keladuk",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Ala / elek",
+        "D": "Tembang / kembang"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Tegese Tembung ing Tembang Gambuh, Awon memiliki teges (basa jawa): Ala / elek.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-pg-25",
+      "indikator": "Menjelaskan pengertian Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"?",
+      "pilihan": {
+        "A": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "B": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bahasa-jawa-b5-s2-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali pengertian dari \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Sekar = tembang/kembang; catur = papat (4) utawa omongan. 2. Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. 3. Tanpa tutur = ora gelem ngrungokake nasihat.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). 2. Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV. 3. Sekar = tembang; polah = tingkah laku; tutur = nasihat; awon = ala/buruk.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Pitutur luhur: rungokna nasihat becik saka wong tuwa lan guru. 5. Kebiasaan ala yen dibiarake bakal dadi pakulinan (kapatuh) sing angel diilangi. 6. Biasakake tumindak becik wiwit cilik (jujur, sregep sinau, sopan).",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Sekar, (b) Catur, dan (c) Polah!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Sekar: Tembang utawa kembang (bunga). (b) Catur: Papat (4) / cinatur = dicritakake. (c) Polah: Tumindak utawa tingkah laku.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Tuliskan kembali rangkuman materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Nggancarake tembang mbantu siswa paham maknane tembung Jawa klasik. Gambuh mulang supaya kita tansah mbangun pakulinan becik wiwit cilik.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Tutur\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Rungokna tuturé bapak lan ibu.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Tegese Tembung ing Tembang Gambuh\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Sekar: Tembang / kembang; Kalantur: Kebacut / keladuk",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b5-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa tegese tembung \"sekar\" lan \"awon\" ing basa Jawa?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa tegese tembung \"sekar\" lan \"awon\" ing basa Jawa?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh, misalnya: Sekar = tembang/kembang; catur = papat (4) utawa omongan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-jawa-b5-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Pitutur Luhur lan Nggancarake Tembang Gambuh untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pitutur Luhur lan Nggancarake Tembang Gambuh berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pitutur Luhur lan Nggancarake Tembang Gambuh, misalnya: Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. dan Tanpa tutur = ora gelem ngrungokake nasihat..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

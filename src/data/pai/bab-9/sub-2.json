@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -142,106 +142,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 9, tentang Mengenal Salat Sunah Duha dan Tahajud. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 9, tentang Mengenal Salat Sunah Duha dan Tahajud. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pai-b9-s2-pg-01",
       "indikator": "Membedakan waktu, jumlah rakaat, dan keutamaan Salat Duha dan Salat Tahajud.",
       "soal": "Syarat khusus sebelum melaksanakan Salat Tahajud adalah ....",
       "pilihan": {
-        "A": "Hanya boleh dikerjakan oleh laki-laki",
-        "B": "Harus dilaksanakan setelah matahari terbit",
-        "C": "Sudah tidur terlebih dahulu pada malam hari",
+        "A": "Harus dilaksanakan setelah matahari terbit",
+        "B": "Sudah tidur terlebih dahulu pada malam hari",
+        "C": "Hanya boleh dikerjakan oleh laki-laki",
         "D": "Wajib didahului dua khotbah"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Tahajud berasal dari kata yang bermakna bangun dari tidur di malam hari.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Mengenal Salat Sunah Duha dan Tahajud\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Mengenal Salat Sunah Duha dan Tahajud\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Mengenal Salat Sunah Duha dan Tahajud",
-        "teks": "Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07.00 hingga sebelum masuk waktu Zuhur. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi."
+        "judul": "Bacaan Panjang: Mengenal Salat Sunah Duha dan Tahajud",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Salat Sunah Duha dan Tahajud\". Secara sederhana, salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07.00 hingga sebelum masuk waktu Zuhur.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Salat Tahajud dikerjakan setelah tidur di malam hari (usai salat Isya hingga sebelum terbit fajar Subuh), minimal 2 rakaat dan jumlah maksimalnya tidak terbatas (dikerjakan 2 rakaat salam, ditutup Witir). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Selain itu, contoh lainnya adalah berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur. Ditambah lagi, jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat. Misalnya ketika menghadapi situasi seperti mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam hadis Nabi disebutkan tubuh manusia memiliki 360 persendian, dan dua rakaat Salat Duha mencukupi sedekah syukur bagi semuanya.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur.",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur."
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Mengenal Salat Sunah Duha dan Tahajud\" adalah: Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Mengenal Salat Sunah Duha dan Tahajud\" adalah: Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b9-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Mengenal Salat Sunah Duha dan Tahajud\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Mengenal Salat Sunah Duha dan Tahajud. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur. Mereka juga berlatih melalui contoh nyata, yaitu Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.."
+        "judul": "Bacaan Panjang: Mengenal Salat Sunah Duha dan Tahajud",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Salat Sunah Duha dan Tahajud\". Secara sederhana, salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07.00 hingga sebelum masuk waktu Zuhur.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Salat Tahajud dikerjakan setelah tidur di malam hari (usai salat Isya hingga sebelum terbit fajar Subuh), minimal 2 rakaat dan jumlah maksimalnya tidak terbatas (dikerjakan 2 rakaat salam, ditutup Witir). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Selain itu, contoh lainnya adalah berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur. Ditambah lagi, jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat. Misalnya ketika menghadapi situasi seperti mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam hadis Nabi disebutkan tubuh manusia memiliki 360 persendian, dan dua rakaat Salat Duha mencukupi sedekah syukur bagi semuanya.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur.",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "B": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
+        "C": "Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur.",
+        "D": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b9-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Salat Duha dan Salat Tahajud",
-      "soal": "Perhatikan tabel di atas! Pasangan salat duha yang benar untuk \"Hukum\" adalah ....",
-      "tabel": {
-        "judul": "Perbandingan Salat Duha dan Salat Tahajud",
-        "kolom": [
-          "Aspek",
-          "Salat Duha",
-          "Salat Tahajud"
-        ],
-        "baris": [
-          [
-            "Hukum",
-            "Sunah",
-            "Sunah muakad"
-          ],
-          [
-            "Waktu",
-            "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
-            "Malam setelah tidur (utama sepertiga malam terakhir)"
-          ],
-          [
-            "Syarat tidur",
-            "Tidak harus tidur dahulu",
-            "Harus didahului tidur walau sebentar"
-          ],
-          [
-            "Jumlah rakaat",
-            "Minimal 2, maksimal 12 rakaat",
-            "Minimal 2 rakaat, tidak dibatasi"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Mengenal Salat Sunah Duha dan Tahajud\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Mengenal Salat Sunah Duha dan Tahajud",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Salat Sunah Duha dan Tahajud\". Secara sederhana, salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07.00 hingga sebelum masuk waktu Zuhur.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Salat Tahajud dikerjakan setelah tidur di malam hari (usai salat Isya hingga sebelum terbit fajar Subuh), minimal 2 rakaat dan jumlah maksimalnya tidak terbatas (dikerjakan 2 rakaat salam, ditutup Witir). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Selain itu, contoh lainnya adalah berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur. Ditambah lagi, jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat. Misalnya ketika menghadapi situasi seperti mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam hadis Nabi disebutkan tubuh manusia memiliki 360 persendian, dan dua rakaat Salat Duha mencukupi sedekah syukur bagi semuanya.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Sunah",
-        "C": "Tidak harus tidur dahulu",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "B": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
+        "C": "Mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu.",
+        "D": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Hukum\", kolom Salat Duha menunjukkan: Sunah.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b9-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Salat Duha dan Salat Tahajud",
-      "soal": "Perhatikan tabel di atas! Pasangan salat duha yang benar untuk \"Waktu\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan salat duha yang tepat untuk \"Hukum\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Salat Duha dan Salat Tahajud",
         "kolom": [
@@ -273,19 +258,67 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Sunah",
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Minimal 2, maksimal 12 rakaat",
+        "D": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Hukum\", kolom Salat Duha menunjukkan: Sunah.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b9-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Salat Duha dan Salat Tahajud",
+      "soal": "Perhatikan tabel di atas! Pasangan salat duha yang tepat untuk \"Waktu\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Salat Duha dan Salat Tahajud",
+        "kolom": [
+          "Aspek",
+          "Salat Duha",
+          "Salat Tahajud"
+        ],
+        "baris": [
+          [
+            "Hukum",
+            "Sunah",
+            "Sunah muakad"
+          ],
+          [
+            "Waktu",
+            "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
+            "Malam setelah tidur (utama sepertiga malam terakhir)"
+          ],
+          [
+            "Syarat tidur",
+            "Tidak harus tidur dahulu",
+            "Harus didahului tidur walau sebentar"
+          ],
+          [
+            "Jumlah rakaat",
+            "Minimal 2, maksimal 12 rakaat",
+            "Minimal 2 rakaat, tidak dibatasi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "B": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
         "D": "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur"
       },
       "kunci": "D",
       "pembahasan": "Pada baris tabel \"Waktu\", kolom Salat Duha menunjukkan: Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pai-b9-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Salat Duha dan Salat Tahajud",
-      "soal": "Amati tabel di atas! Aspek manakah yang paling sesuai dengan keterangan \"Minimal 2 rakaat, tidak dibatasi\"?",
+      "id": "pai-b9-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Perbandingan Salat Duha dan Salat Tahajud",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Perbandingan Salat Duha dan Salat Tahajud\" di atas! Aspek manakah yang paling sesuai jika diketahui keterangan \"Minimal 2 rakaat, tidak dibatasi\"?",
       "tabel": {
         "judul": "Perbandingan Salat Duha dan Salat Tahajud",
         "kolom": [
@@ -317,17 +350,19 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
-        "B": "Kategori lain di luar tabel",
-        "C": "Jumlah rakaat",
-        "D": "Semua pilihan salah"
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Waktu",
+        "C": "Semua pilihan tidak cocok",
+        "D": "Jumlah rakaat"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Minimal 2 rakaat, tidak dibatasi\" pada tabel tersebut merujuk pada Jumlah rakaat.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Minimal 2 rakaat, tidak dibatasi\" kembali ke kolom pertama, jawabannya adalah Jumlah rakaat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "pai-b9-s2-pg-07",
+      "id": "pai-b9-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Mengenal Salat Sunah Duha dan Tahajud\" adalah ....",
       "gambar": {
@@ -336,176 +371,232 @@
         "caption": "Amati ilustrasi tentang Mengenal Salat Sunah Duha dan Tahajud berikut."
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi."
+        "A": "Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
+        "B": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "C": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "D": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Mengenal Salat Sunah Duha dan Tahajud\", misalnya: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pai-b9-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Mengenal Salat Sunah Duha dan Tahajud\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pai-b9-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Mengenal Salat Sunah Duha dan Tahajud\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Mengenal Salat Sunah Duha dan Tahajud untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal Salat Sunah Duha dan Tahajud berikut."
       },
       "pilihan": {
-        "A": "Jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat.",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "B": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "C": "Jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat.",
+        "D": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga"
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Mengenal Salat Sunah Duha dan Tahajud\" mengingatkan poin penting: Jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b9-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Salat Duha\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Salat Duha\" berarti: Salat sunah di waktu pagi setelah matahari naik sepenggalah.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Mengenal Salat Sunah Duha dan Tahajud\" menegaskan prinsip: Jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b9-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Salat Tahajud\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Mengenal Salat Sunah Duha dan Tahajud\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu",
-        "B": "Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.",
+        "B": "Mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu.",
+        "C": "Keutamaan Salat Duha: dicukupkan rezeki dan setara sedekah bagi persendian tubuh.",
+        "D": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Salat Tahajud\" berarti: Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Mengenal Salat Sunah Duha dan Tahajud. Pernyataan yang keliru adalah: \"Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b9-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sunah Muakad\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Mengenal Salat Sunah Duha dan Tahajud\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Amalan sunah yang sangat dianjurkan oleh Rasulullah saw.",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "B": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Salat Duha dikerjakan di pagi hari, minimal 2 rakaat."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Sunah Muakad\" berarti: Amalan sunah yang sangat dianjurkan oleh Rasulullah saw..",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Salat Duha dikerjakan di pagi hari, minimal 2 rakaat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b9-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sepenggalah\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Salat Duha\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh",
-        "B": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
-        "C": "Kira-kira 15–20 menit setelah matahari terbit",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "B": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "C": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "D": "Salat sunah di waktu pagi setelah matahari naik sepenggalah"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Sepenggalah\" berarti: Kira-kira 15–20 menit setelah matahari terbit.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Salat Duha\" berarti: Salat sunah di waktu pagi setelah matahari naik sepenggalah.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sedekah Persendian\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Salat Tahajud\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
-        "B": "Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu",
-        "C": "Kira-kira 15–20 menit setelah matahari terbit",
-        "D": "Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh"
+        "A": "Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu",
+        "B": "Kira-kira 15–20 menit setelah matahari terbit",
+        "C": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
+        "D": "Amalan sunah yang sangat dianjurkan oleh Rasulullah saw."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Sedekah Persendian\" berarti: Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Salat Tahajud\" berarti: Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Salat sunah di waktu pagi setelah matahari naik sepenggalah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sunah Muakad\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Salat Duha",
-        "B": "Sedekah Persendian",
-        "C": "Sunah Muakad",
-        "D": "Lampiran"
+        "A": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "B": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Amalan sunah yang sangat dianjurkan oleh Rasulullah saw."
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Salat Duha\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Sunah Muakad\" berarti: Amalan sunah yang sangat dianjurkan oleh Rasulullah saw..",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sepenggalah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sepenggalah",
-        "B": "Lampiran",
-        "C": "Salat Tahajud",
-        "D": "Sedekah Persendian"
+        "A": "Amalan sunah yang sangat dianjurkan oleh Rasulullah saw.",
+        "B": "Salat sunah di waktu pagi setelah matahari naik sepenggalah",
+        "C": "Kira-kira 15–20 menit setelah matahari terbit",
+        "D": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Salat Tahajud\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Sepenggalah\" berarti: Kira-kira 15–20 menit setelah matahari terbit.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Amalan sunah yang sangat dianjurkan oleh Rasulullah saw.\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Dalam materi \"Mengenal Salat Sunah Duha dan Tahajud\", arti dari istilah \"Sedekah Persendian\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sunah Muakad",
-        "B": "Salat Tahajud",
-        "C": "Sepenggalah",
-        "D": "Sedekah Persendian"
+        "A": "Kira-kira 15–20 menit setelah matahari terbit",
+        "B": "Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sunah Muakad\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Sedekah Persendian\" berarti: Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b9-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kira-kira 15–20 menit setelah matahari terbit\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Salat sunah di waktu pagi setelah matahari naik sepenggalah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Sedekah Persendian",
-        "B": "Salat Duha",
-        "C": "Catatan",
-        "D": "Sepenggalah"
+        "A": "Salat Tahajud",
+        "B": "Catatan",
+        "C": "Salat Duha",
+        "D": "Lampiran"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sepenggalah\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Salat Duha\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b9-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Salat Tahajud",
+        "B": "Catatan",
+        "C": "Sepenggalah",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Salat Tahajud\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b9-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Amalan sunah yang sangat dianjurkan oleh Rasulullah saw.\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Sunah Muakad",
+        "C": "Sedekah Persendian",
+        "D": "Lampiran"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sunah Muakad\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b9-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kira-kira 15–20 menit setelah matahari terbit\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Salat Tahajud",
+        "B": "Sepenggalah",
+        "C": "Sedekah Persendian",
+        "D": "Lampiran"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sepenggalah\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b9-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Kebaikan sebagai tanda syukur atas sehatnya sendi tubuh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Salat Duha",
+        "A": "Ringkasan",
         "B": "Sedekah Persendian",
-        "C": "Lampiran",
+        "C": "Sepenggalah",
         "D": "Salat Tahajud"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sedekah Persendian\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pai-b9-s2-pg-19",
+      "id": "pai-b9-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Perhatikan tabel \"Perbandingan Salat Duha dan Salat Tahajud\" di atas! Data pada kolom salat duha untuk \"Syarat tidur\" adalah ....",
       "tabel": {
@@ -539,17 +630,19 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Minimal 2, maksimal 12 rakaat",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Tidak harus tidur dahulu"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
+        "C": "Tidak harus tidur dahulu",
+        "D": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Pada tabel Perbandingan Salat Duha dan Salat Tahajud, Syarat tidur memiliki salat duha: Tidak harus tidur dahulu.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pai-b9-s2-pg-20",
+      "id": "pai-b9-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Perhatikan tabel \"Perbandingan Salat Duha dan Salat Tahajud\" di atas! Data pada kolom salat duha untuk \"Jumlah rakaat\" adalah ....",
       "tabel": {
@@ -583,20 +676,54 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Minimal 2, maksimal 12 rakaat",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Minimal 2, maksimal 12 rakaat",
+        "B": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "C": "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
+        "D": "Sunah"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Perbandingan Salat Duha dan Salat Tahajud, Jumlah rakaat memiliki salat duha: Minimal 2, maksimal 12 rakaat.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b9-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Mengenal Salat Sunah Duha dan Tahajud\"?",
+      "pilihan": {
+        "A": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur.",
+        "B": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengertian utamanya adalah: Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pai-b9-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "Salah satu contoh penerapan materi \"Mengenal Salat Sunah Duha dan Tahajud\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "B": "Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah"
       },
       "kunci": "B",
-      "pembahasan": "Pada tabel Perbandingan Salat Duha dan Salat Tahajud, Jumlah rakaat memiliki salat duha: Minimal 2, maksimal 12 rakaat.",
-      "level": "sedang"
+      "pembahasan": "\"Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.\" merupakan contoh penerapan nyata dari Mengenal Salat Sunah Duha dan Tahajud.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pai-b9-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali pengertian dari \"Mengenal Salat Sunah Duha dan Tahajud\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -606,7 +733,7 @@
     },
     {
       "id": "pai-b9-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Mengenal Salat Sunah Duha dan Tahajud\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -616,7 +743,7 @@
     },
     {
       "id": "pai-b9-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Mengenal Salat Sunah Duha dan Tahajud\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -626,7 +753,7 @@
     },
     {
       "id": "pai-b9-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Mengenal Salat Sunah Duha dan Tahajud\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -636,7 +763,7 @@
     },
     {
       "id": "pai-b9-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Salat Duha, (b) Salat Tahajud, dan (c) Sunah Muakad!",
       "skor": 9,
       "barisJawaban": 4,
@@ -646,7 +773,7 @@
     },
     {
       "id": "pai-b9-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Tuliskan kembali rangkuman materi \"Mengenal Salat Sunah Duha dan Tahajud\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -656,7 +783,7 @@
     },
     {
       "id": "pai-b9-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Sepenggalah\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -666,8 +793,8 @@
     },
     {
       "id": "pai-b9-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Perhatikan tabel \"Perbandingan Salat Duha dan Salat Tahajud\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Perbandingan Salat Duha dan Salat Tahajud\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Perbandingan Salat Duha dan Salat Tahajud",
         "kolom": [
@@ -698,36 +825,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Hukum: Sunah; Waktu: Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pai-b9-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apakah sekolahmu rutin mengadakan Salat Duha berjamaah saat jam istirahat pagi?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apakah sekolahmu rutin mengadakan Salat Duha berjamaah saat jam istirahat pagi?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal Salat Sunah Duha dan Tahajud, misalnya: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pai-b9-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Mengenal Salat Sunah Duha dan Tahajud\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Mengenal Salat Sunah Duha dan Tahajud\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Mengenal Salat Sunah Duha dan Tahajud untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal Salat Sunah Duha dan Tahajud berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal Salat Sunah Duha dan Tahajud, misalnya: Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha. dan Mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

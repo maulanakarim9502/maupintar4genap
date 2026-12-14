@@ -382,7 +382,7 @@ export function ExamMode({
       const integrity = computeLocalIntegrity({
         violations: nextViolations,
         timings: current.timings,
-        totalSoal: current.questionOrder.length || 20,
+        totalSoal: current.questionOrder.length || 25,
         durasiDetik: Math.round((now - current.startedAt) / 1000),
       });
 
@@ -625,7 +625,7 @@ export function ExamMode({
     const integrity = computeLocalIntegrity({
       violations: flushed.violations,
       timings: nextTimings,
-      totalSoal: flushed.questionOrder.length || 20,
+      totalSoal: flushed.questionOrder.length || 25,
       durasiDetik: Math.round((Date.now() - flushed.startedAt) / 1000),
     });
 
@@ -661,6 +661,11 @@ export function ExamMode({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ passcode: unlockPass.trim() }),
       });
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        setUnlockErr(`Layanan verifikasi server belum aktif (kode ${res.status}).`);
+        return;
+      }
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.token) {
         setUnlockErr(data.error || 'Sandi guru tidak sesuai.');
@@ -832,7 +837,7 @@ export function ExamMode({
         {/* Full Discussion (unlocked ONLY after submission!) */}
         <div className="paper-board p-6">
           <h3 className="text-lg font-extrabold text-slate-900 dark:text-white mb-4">
-            Pembahasan 20 Soal Pilihan Ganda
+            Pembahasan {report.totalSoal} Soal Pilihan Ganda
           </h3>
           <div className="space-y-4">
             {report.details.map((d, idx) => (
@@ -842,7 +847,12 @@ export function ExamMode({
               >
                 <div className="flex items-start justify-between gap-3">
                   <p className="text-sm font-bold text-slate-900 dark:text-slate-100">
-                    {idx + 1}. {d.soal}
+                    {idx + 1}. {d.soal}{' '}
+                    {(d.hots || d.level === 'sulit') && (
+                      <span className="ml-1 text-[11px] font-extrabold text-amber-700 dark:text-amber-400">
+                        [{d.kognitif || 'HOTS'}]
+                      </span>
+                    )}
                   </p>
                   {d.benar ? (
                     <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 dark:text-emerald-400 shrink-0">
@@ -855,9 +865,14 @@ export function ExamMode({
                   )}
                 </div>
                 {d.bacaan && (
-                  <div className="mt-2 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3 text-xs text-slate-800 dark:text-slate-200 space-y-1">
-                    {d.bacaan.judul && <div className="font-extrabold text-sky-900 dark:text-sky-300">{d.bacaan.judul}</div>}
-                    <p className="leading-relaxed">{d.bacaan.teks}</p>
+                  <div className="mt-2 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3 text-xs text-slate-800 dark:text-slate-200 space-y-1.5">
+                    {(d.bacaan.judul || d.bacaan.panjang) && (
+                      <div className="font-extrabold text-sky-900 dark:text-sky-300">
+                        {d.bacaan.judul || 'Teks Bacaan'}
+                        {d.bacaan.panjang ? ' · Bacaan Panjang' : ''}
+                      </div>
+                    )}
+                    <p className="leading-relaxed whitespace-pre-line">{d.bacaan.teks}</p>
                   </div>
                 )}
                 {d.gambar && (
@@ -952,7 +967,7 @@ export function ExamMode({
           {target.subBabJudul}
         </h3>
         <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
-          20 soal pilihan ganda · Waktu {settings.examTimerMinutes} menit · Urutan soal &amp; pilihan diacak · Kunci jawaban disimpan di server
+          25 soal pilihan ganda (termasuk bacaan panjang &amp; HOTS) · Waktu {settings.examTimerMinutes} menit · Urutan soal &amp; pilihan diacak · Kunci jawaban disimpan di server
         </p>
 
         {reshuffleCounter > 0 && (
@@ -1109,10 +1124,10 @@ export function ExamMode({
             <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 mb-2">
               <span className="font-bold">Nomor Soal</span>
               <span className="font-mono-num">
-                Terjawab: {answeredCount}/{questions.length || 20}
+                Terjawab: {answeredCount}/{questions.length || 25}
               </span>
             </div>
-            <div className="grid grid-cols-10 gap-1.5">
+            <div className="grid grid-cols-5 sm:grid-cols-10 gap-1.5">
               {questions.map((q, idx) => {
                 const isCurrent = idx === session.currentIndex;
                 const isAnswered = Boolean(session.answers[q.id]);
@@ -1143,19 +1158,25 @@ export function ExamMode({
             </div>
           ) : (
             <div className="paper-board p-5 sm:p-7">
-              <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
                 <span className="font-bold text-slate-800 dark:text-slate-200">
                   Soal {session.currentIndex + 1} dari {questions.length}
                 </span>
-                <span>Tingkat: {currentQ.level} · Percobaan #{session.attemptNumber}</span>
+                <span>
+                  Tingkat: {currentQ.level}
+                  {currentQ.kognitif ? ` (${currentQ.kognitif})` : ''} · Percobaan #{session.attemptNumber}
+                </span>
               </div>
 
               {currentQ.bacaan && (
-                <div className="mb-3 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1">
-                  {currentQ.bacaan.judul && (
-                    <div className="font-extrabold text-sky-900 dark:text-sky-300">{currentQ.bacaan.judul}</div>
+                <div className="mb-4 rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1.5">
+                  {(currentQ.bacaan.judul || currentQ.bacaan.panjang) && (
+                    <div className="font-extrabold text-sky-900 dark:text-sky-300">
+                      {currentQ.bacaan.judul || 'Teks Bacaan'}
+                      {currentQ.bacaan.panjang ? ' · Bacaan Panjang' : ''}
+                    </div>
                   )}
-                  <p className="leading-relaxed">{currentQ.bacaan.teks}</p>
+                  <p className="leading-relaxed whitespace-pre-line">{currentQ.bacaan.teks}</p>
                 </div>
               )}
 

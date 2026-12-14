@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -154,21 +154,23 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "matematika-b7-s2-pg-01",
       "indikator": "Mengubah pecahan biasa berpenyebut 10/100 menjadi desimal dan persen serta menyelesaikan soal cerita belanja.",
       "soal": "Bentuk bilangan desimal dari pecahan 3/4 adalah ....",
       "pilihan": {
-        "A": "0,34",
-        "B": "0,75",
-        "C": "0,25",
-        "D": "0,43"
+        "A": "0,25",
+        "B": "0,43",
+        "C": "0,75",
+        "D": "0,34"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "3/4 × 25/25 = 75/100 = 0,75.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-02",
@@ -176,68 +178,99 @@
       "soal": "Bentuk desimal dari 7/100 yang paling tepat adalah ....",
       "pilihan": {
         "A": "0,7",
-        "B": "7,0",
-        "C": "0,07",
-        "D": "0,007"
+        "B": "0,07",
+        "C": "0,007",
+        "D": "7,0"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Penyebut 100 mempunyai dua angka di belakang koma, sehingga 7/100 = 0,07.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-03",
       "indikator": "Mengubah pecahan biasa berpenyebut 10/100 menjadi desimal dan persen serta menyelesaikan soal cerita belanja.",
       "soal": "Ibu membeli 0,5 kg ikan bandeng dan 0,25 kg udang di Pasar Porong. Berat seluruh belanjaan ibu jika dinyatakan dalam pecahan biasa paling sederhana adalah ....",
       "pilihan": {
-        "A": "1/4 kg",
-        "B": "2/5 kg",
+        "A": "3/4 kg",
+        "B": "1/4 kg",
         "C": "1/2 kg",
-        "D": "3/4 kg"
+        "D": "2/5 kg"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "0,5 + 0,25 = 0,75 = 75/100 = 3/4 kg.",
-      "level": "sulit"
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b7-s2-pg-04",
-      "indikator": "Menemukan informasi utama dari teks bacaan Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Hitung Nol, Geser Koma! (Cara Cepat Desimal)",
-        "teks": "Untuk mengubah pecahan ke desimal, jadikan penyebutnya 10 (1 angka di belakang koma) atau 100 (2 angka di belakang koma)! Contoh: 4/10 = 0,4 (nol ada 1 → 1 angka di belakang koma). 7/100 = 0,07 (nol ada 2 → 2 angka di belakang koma, tambah 0 di depan 7!). Sedangkan persen tinggal ambil pembilang saat penyebutnya 100: 25/100 = 25% = 0,25."
+        "judul": "Bacaan Panjang: Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\". Secara sederhana, bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\"). Untuk mengubah pecahan yang penyebutnya belum 10 atau 100 (seperti 1/2, 1/4, 1/5), ubahlah penyebut menjadi 10 atau 100 terlebih dahulu: 2 × 5 = 10; 4 × 25 = 100; 5 × 2 = 10.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Untuk mengubah pecahan ke desimal, jadikan penyebutnya 10 (1 angka di belakang koma) atau 100 (2 angka di belakang koma)! Contoh: 4/10 = 0,4 (nol ada 1 → 1 angka di belakang koma). 7/100 = 0,07 (nol ada 2 → 2 angka di belakang koma, tambah 0 di depan 7!). Sedangkan persen tinggal ambil pembilang saat penyebutnya 100: 25/100 = 25% = 0,25. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9. Selain itu, contoh lainnya adalah perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4). Ditambah lagi, penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05). Misalnya ketika menghadapi situasi seperti pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Simbol \"%\" berevolusi di Italia pada abad ke-15 dari tulisan singkatan \"per cento\" (per seratus)!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\").",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
+        "B": "Bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\").",
+        "C": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" adalah: Bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\").",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" adalah: Bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\").",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-05",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4). Mereka juga berlatih melalui contoh nyata, yaitu Perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%.."
+        "judul": "Bacaan Panjang: Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\". Secara sederhana, bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\"). Untuk mengubah pecahan yang penyebutnya belum 10 atau 100 (seperti 1/2, 1/4, 1/5), ubahlah penyebut menjadi 10 atau 100 terlebih dahulu: 2 × 5 = 10; 4 × 25 = 100; 5 × 2 = 10.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Untuk mengubah pecahan ke desimal, jadikan penyebutnya 10 (1 angka di belakang koma) atau 100 (2 angka di belakang koma)! Contoh: 4/10 = 0,4 (nol ada 1 → 1 angka di belakang koma). 7/100 = 0,07 (nol ada 2 → 2 angka di belakang koma, tambah 0 di depan 7!). Sedangkan persen tinggal ambil pembilang saat penyebutnya 100: 25/100 = 25% = 0,25. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9. Selain itu, contoh lainnya adalah perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4). Ditambah lagi, penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05). Misalnya ketika menghadapi situasi seperti pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Simbol \"%\" berevolusi di Italia pada abad ke-15 dari tulisan singkatan \"per cento\" (per seratus)!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4).",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4).",
+        "D": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b7-s2-pg-06",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\". Secara sederhana, bilangan desimal adalah bilangan pecahan yang penyebutnya kelipatan 10 (10, 100, 1.000) dan ditulis menggunakan tanda koma (,). Persen (%) adalah pecahan khusus berpenyebut 100 (\"perseratus\"). Untuk mengubah pecahan yang penyebutnya belum 10 atau 100 (seperti 1/2, 1/4, 1/5), ubahlah penyebut menjadi 10 atau 100 terlebih dahulu: 2 × 5 = 10; 4 × 25 = 100; 5 × 2 = 10.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Untuk mengubah pecahan ke desimal, jadikan penyebutnya 10 (1 angka di belakang koma) atau 100 (2 angka di belakang koma)! Contoh: 4/10 = 0,4 (nol ada 1 → 1 angka di belakang koma). 7/100 = 0,07 (nol ada 2 → 2 angka di belakang koma, tambah 0 di depan 7!). Sedangkan persen tinggal ambil pembilang saat penyebutnya 100: 25/100 = 25% = 0,25. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9. Selain itu, contoh lainnya adalah perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyebut 10 menghasilkan 1 angka di belakang koma (contoh: 4/10 = 0,4). Ditambah lagi, penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05). Misalnya ketika menghadapi situasi seperti pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Simbol \"%\" berevolusi di Italia pada abad ke-15 dari tulisan singkatan \"per cento\" (per seratus)!",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "D": "Pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%."
+      },
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-07",
       "indikator": "Membaca dan menafsirkan data pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen",
-      "soal": "Perhatikan tabel di atas! Pasangan bilangan desimal yang benar untuk \"1/10\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan bilangan desimal yang tepat untuk \"1/10\" adalah ....",
       "tabel": {
         "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
         "kolom": [
@@ -275,67 +308,20 @@
       },
       "pilihan": {
         "A": "0,1",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "0,2",
+        "C": "0,75",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
       "kunci": "A",
       "pembahasan": "Pada baris tabel \"1/10\", kolom Bilangan Desimal menunjukkan: 0,1.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s2-pg-07",
-      "indikator": "Membaca dan menafsirkan data pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen",
-      "soal": "Perhatikan tabel di atas! Pasangan bilangan desimal yang benar untuk \"1/5\" adalah ....",
-      "tabel": {
-        "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
-        "kolom": [
-          "Pecahan Biasa",
-          "Bilangan Desimal",
-          "Persen (%)"
-        ],
-        "baris": [
-          [
-            "1/10",
-            "0,1",
-            "10%"
-          ],
-          [
-            "1/5",
-            "0,2",
-            "20%"
-          ],
-          [
-            "1/4",
-            "0,25",
-            "25%"
-          ],
-          [
-            "1/2",
-            "0,5 (atau 0,50)",
-            "50%"
-          ],
-          [
-            "3/4",
-            "0,75",
-            "75%"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "0,25",
-        "B": "0,2",
-        "C": "0,75",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"1/5\", kolom Bilangan Desimal menunjukkan: 0,2.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-08",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Pasangan Istimewa Pecahan, Desimal, dan Persen",
-      "soal": "Amati tabel di atas! Pecahan Biasa manakah yang paling sesuai dengan keterangan \"75%\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen",
+      "soal": "Perhatikan tabel di atas! Pasangan bilangan desimal yang tepat untuk \"1/5\" adalah ....",
       "tabel": {
         "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
         "kolom": [
@@ -372,17 +358,70 @@
         ]
       },
       "pilihan": {
-        "A": "1/5",
-        "B": "3/4",
-        "C": "Kategori lain di luar tabel",
-        "D": "1/4"
+        "A": "0,5 (atau 0,50)",
+        "B": "0,25",
+        "C": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "D": "0,2"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"75%\" pada tabel tersebut merujuk pada 3/4.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"1/5\", kolom Bilangan Desimal menunjukkan: 0,2.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-09",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di atas! Pecahan Biasa manakah yang paling sesuai jika diketahui keterangan \"75%\"?",
+      "tabel": {
+        "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
+        "kolom": [
+          "Pecahan Biasa",
+          "Bilangan Desimal",
+          "Persen (%)"
+        ],
+        "baris": [
+          [
+            "1/10",
+            "0,1",
+            "10%"
+          ],
+          [
+            "1/5",
+            "0,2",
+            "20%"
+          ],
+          [
+            "1/4",
+            "0,25",
+            "25%"
+          ],
+          [
+            "1/2",
+            "0,5 (atau 0,50)",
+            "50%"
+          ],
+          [
+            "3/4",
+            "0,75",
+            "75%"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "3/4",
+        "B": "Semua pilihan tidak cocok",
+        "C": "1/4",
+        "D": "1/10"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"75%\" kembali ke kolom pertama, jawabannya adalah 3/4.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-10",
       "indikator": "Mengamati gambar ilustrasi materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" adalah ....",
       "gambar": {
@@ -391,179 +430,372 @@
         "caption": "Amati ilustrasi tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan) berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9.",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "B": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "C": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "D": "Persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9."
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", misalnya: Persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "matematika-b7-s2-pg-10",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "matematika-b7-s2-pg-11",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg",
         "alt": "Ilustrasi materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan) berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05).",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" mengingatkan poin penting: Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05).",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Bilangan Desimal\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Angka kedua di sebelah kanan tanda koma",
-        "B": "Angka pertama tepat di sebelah kanan tanda koma",
-        "C": "Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
+        "B": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "C": "Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05).",
+        "D": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Bilangan Desimal\" berarti: Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan).",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" menegaskan prinsip: Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b7-s2-pg-12",
-      "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Persepuluhan\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Bentuk pecahan dengan penyebut 100 (perseratus)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Angka kedua di sebelah kanan tanda koma",
-        "D": "Angka pertama tepat di sebelah kanan tanda koma"
+        "A": "Desimal adalah cara lain menulis pecahan berpenyebut 10, 100, dan seterusnya.",
+        "B": "Persen (%) selalu berarti perseratus (a% = a/100).",
+        "C": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "D": "Penyebut 100 menghasilkan 2 angka di belakang koma (contoh: 5/100 = 0,05)."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Persepuluhan\" berarti: Angka pertama tepat di sebelah kanan tanda koma.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan). Pernyataan yang keliru adalah: \"Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b7-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Perseratusan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Bilangan Desimal\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Nilai pecahan dan desimal yang sama besarnya",
-        "C": "Angka kedua di sebelah kanan tanda koma",
+        "A": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
         "D": "Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Perseratusan\" berarti: Angka kedua di sebelah kanan tanda koma.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Bilangan Desimal\" berarti: Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Persen (%)\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Persepuluhan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Angka kedua di sebelah kanan tanda koma",
-        "B": "Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)",
-        "C": "Bentuk pecahan dengan penyebut 100 (perseratus)",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Angka pertama tepat di sebelah kanan tanda koma",
+        "B": "Angka kedua di sebelah kanan tanda koma",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Bentuk pecahan dengan penyebut 100 (perseratus)"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Persen (%)\" berarti: Bentuk pecahan dengan penyebut 100 (perseratus).",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Persepuluhan\" berarti: Angka pertama tepat di sebelah kanan tanda koma.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s2-pg-15",
       "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Senilai Desimal\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Perseratusan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Angka pertama tepat di sebelah kanan tanda koma",
-        "C": "Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)",
-        "D": "Nilai pecahan dan desimal yang sama besarnya"
+        "A": "Angka pertama tepat di sebelah kanan tanda koma",
+        "B": "Angka kedua di sebelah kanan tanda koma",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Senilai Desimal\" berarti: Nilai pecahan dan desimal yang sama besarnya.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Perseratusan\" berarti: Angka kedua di sebelah kanan tanda koma.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Persen (%)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bilangan Desimal",
-        "B": "Perseratusan",
-        "C": "Senilai Desimal",
-        "D": "Ringkasan"
+        "A": "Angka pertama tepat di sebelah kanan tanda koma",
+        "B": "Bentuk pecahan dengan penyebut 100 (perseratus)",
+        "C": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "D": "Nilai pecahan dan desimal yang sama besarnya"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bilangan Desimal\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Persen (%)\" berarti: Bentuk pecahan dengan penyebut 100 (perseratus).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s2-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Angka pertama tepat di sebelah kanan tanda koma\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Dalam materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\", arti dari istilah \"Senilai Desimal\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Persepuluhan",
-        "D": "Persen (%)"
+        "A": "Bentuk pecahan dengan penyebut 100 (perseratus)",
+        "B": "Nilai pecahan dan desimal yang sama besarnya",
+        "C": "Angka kedua di sebelah kanan tanda koma",
+        "D": "Angka pertama tepat di sebelah kanan tanda koma"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Persepuluhan\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Senilai Desimal\" berarti: Nilai pecahan dan desimal yang sama besarnya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Angka kedua di sebelah kanan tanda koma\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Senilai Desimal",
-        "B": "Ringkasan",
-        "C": "Bilangan Desimal",
-        "D": "Perseratusan"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Perseratusan\".",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s2-pg-19",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bentuk pecahan dengan penyebut 100 (perseratus)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Pecahan yang ditulis dengan tanda koma (persepuluhan, perseratusan)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Senilai Desimal",
         "B": "Persepuluhan",
         "C": "Bilangan Desimal",
         "D": "Persen (%)"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Persen (%)\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bilangan Desimal\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Angka pertama tepat di sebelah kanan tanda koma\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Persepuluhan",
+        "B": "Perseratusan",
+        "C": "Persen (%)",
+        "D": "Bilangan Desimal"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Persepuluhan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s2-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Nilai pecahan dan desimal yang sama besarnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Angka kedua di sebelah kanan tanda koma\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Senilai Desimal",
-        "B": "Bilangan Desimal",
-        "C": "Persen (%)",
-        "D": "Lampiran"
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Perseratusan"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Perseratusan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bentuk pecahan dengan penyebut 100 (perseratus)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Persen (%)",
+        "B": "Senilai Desimal",
+        "C": "Bilangan Desimal",
+        "D": "Ringkasan"
       },
       "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Persen (%)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Nilai pecahan dan desimal yang sama besarnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Perseratusan",
+        "B": "Persepuluhan",
+        "C": "Senilai Desimal",
+        "D": "Persen (%)"
+      },
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Senilai Desimal\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-23",
+      "indikator": "Membaca informasi tabel pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Perhatikan tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di atas! Data pada kolom bilangan desimal untuk \"1/4\" adalah ....",
+      "tabel": {
+        "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
+        "kolom": [
+          "Pecahan Biasa",
+          "Bilangan Desimal",
+          "Persen (%)"
+        ],
+        "baris": [
+          [
+            "1/10",
+            "0,1",
+            "10%"
+          ],
+          [
+            "1/5",
+            "0,2",
+            "20%"
+          ],
+          [
+            "1/4",
+            "0,25",
+            "25%"
+          ],
+          [
+            "1/2",
+            "0,5 (atau 0,50)",
+            "50%"
+          ],
+          [
+            "3/4",
+            "0,75",
+            "75%"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "0,5 (atau 0,50)",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "0,25"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen, 1/4 memiliki bilangan desimal: 0,25.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Perhatikan tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di atas! Data pada kolom bilangan desimal untuk \"1/2\" adalah ....",
+      "tabel": {
+        "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
+        "kolom": [
+          "Pecahan Biasa",
+          "Bilangan Desimal",
+          "Persen (%)"
+        ],
+        "baris": [
+          [
+            "1/10",
+            "0,1",
+            "10%"
+          ],
+          [
+            "1/5",
+            "0,2",
+            "20%"
+          ],
+          [
+            "1/4",
+            "0,25",
+            "25%"
+          ],
+          [
+            "1/2",
+            "0,5 (atau 0,50)",
+            "50%"
+          ],
+          [
+            "3/4",
+            "0,75",
+            "75%"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "0,1",
+        "B": "0,5 (atau 0,50)",
+        "C": "0,75",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen, 1/2 memiliki bilangan desimal: 0,5 (atau 0,50).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s2-pg-25",
+      "indikator": "Membaca informasi tabel pada Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "Perhatikan tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di atas! Data pada kolom bilangan desimal untuk \"3/4\" adalah ....",
+      "tabel": {
+        "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
+        "kolom": [
+          "Pecahan Biasa",
+          "Bilangan Desimal",
+          "Persen (%)"
+        ],
+        "baris": [
+          [
+            "1/10",
+            "0,1",
+            "10%"
+          ],
+          [
+            "1/5",
+            "0,2",
+            "20%"
+          ],
+          [
+            "1/4",
+            "0,25",
+            "25%"
+          ],
+          [
+            "1/2",
+            "0,5 (atau 0,50)",
+            "50%"
+          ],
+          [
+            "3/4",
+            "0,75",
+            "75%"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "0,2",
+        "B": "0,75",
+        "C": "0,25",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Pasangan Istimewa Pecahan, Desimal, dan Persen, 3/4 memiliki bilangan desimal: 0,75.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     }
   ],
   "uraian": [
     {
       "id": "matematika-b7-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali pengertian dari \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -573,7 +805,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -583,7 +815,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -593,7 +825,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -603,7 +835,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Bilangan Desimal, (b) Persepuluhan, dan (c) Perseratusan!",
       "skor": 9,
       "barisJawaban": 4,
@@ -613,7 +845,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Tuliskan kembali rangkuman materi \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -623,7 +855,7 @@
     },
     {
       "id": "matematika-b7-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Persen (%)\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -633,8 +865,8 @@
     },
     {
       "id": "matematika-b7-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Perhatikan tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Pasangan Istimewa Pecahan, Desimal, dan Persen\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Pasangan Istimewa Pecahan, Desimal, dan Persen",
         "kolom": [
@@ -670,36 +902,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "1/10: 0,1; 1/5: 0,2",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "matematika-b7-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Pernahkah kamu melihat tulisan diskon \"25%\" atau \"0,5 kg\" di toko atau pasar Sidoarjo?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu melihat tulisan diskon \"25%\" atau \"0,5 kg\" di toko atau pasar Sidoarjo?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan), misalnya: Persepuluhan (1 angka di belakang koma): 1/10 = 0,1; 3/10 = 0,3; 9/10 = 0,9.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "matematika-b7-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg",
         "alt": "Ilustrasi materi Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengubah Pecahan ke Desimal dan Persen (Persepuluhan & Perseratusan), misalnya: Perseratusan (2 angka di belakang koma): 25/100 = 0,25 = 25%; 8/100 = 0,08 = 8%. dan Pecahan istimewa: 1/2 = 5/10 = 0,5 = 50%; 1/4 = 25/100 = 0,25 = 25%; 3/4 = 75/100 = 0,75 = 75%..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

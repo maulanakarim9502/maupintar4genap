@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -141,62 +141,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 7, tentang Konjungsi Antarkalimat dan Cerita Asal-Usul. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 7, tentang Konjungsi Antarkalimat dan Cerita Asal-Usul. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-indonesia-b7-s2-pg-01",
       "indikator": "Memilih konjungsi antarkalimat yang tepat dan menyertakan tanda koma sesudahnya.",
       "soal": "Penulisan konjungsi antarkalimat yang paling tepat di bawah ini adalah ....",
       "pilihan": {
-        "A": "Halaman sekolah kotor. Oleh karena itu kami bergotong royong membersihkannya.",
-        "B": "Halaman sekolah kotor, Oleh karena itu, kami bergotong royong membersihkannya.",
-        "C": "Halaman sekolah kotor. Oleh karena itu, kami bergotong royong membersihkannya.",
-        "D": "Halaman sekolah kotor. oleh karena itu kami bergotong royong membersihkannya."
+        "A": "Halaman sekolah kotor. Oleh karena itu, kami bergotong royong membersihkannya.",
+        "B": "Halaman sekolah kotor. oleh karena itu kami bergotong royong membersihkannya.",
+        "C": "Halaman sekolah kotor. Oleh karena itu kami bergotong royong membersihkannya.",
+        "D": "Halaman sekolah kotor, Oleh karena itu, kami bergotong royong membersihkannya."
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Konjungsi antarkalimat diawali huruf kapital setelah titik dan diikuti tanda koma.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Konjungsi Antarkalimat dan Cerita Asal-Usul",
-        "teks": "Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Oleh karena itu, kita wajib menjaga kelestarian Candi Pari."
+        "judul": "Bacaan Panjang: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Konjungsi Antarkalimat dan Cerita Asal-Usul\". Secara sederhana, konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pilih konjungsi sesuai maknanya: pertentangan (Namun, Akan tetapi), urutan waktu (Setelah itu, Kemudian), penambahan (Selain itu), atau akibat (Oleh karena itu, Jadi). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Selain itu, contoh lainnya adalah akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,). Ditambah lagi, huruf pertama konjungsi antarkalimat ditulis kapital. Misalnya ketika menghadapi situasi seperti setelah itu, ibu meniriskan kerupuk udang yang sudah matang., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,)."
+        "A": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,).",
+        "B": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" adalah: Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" adalah: Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Konjungsi Antarkalimat dan Cerita Asal-Usul. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,). Mereka juga berlatih melalui contoh nyata, yaitu Akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung.."
+        "judul": "Bacaan Panjang: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Konjungsi Antarkalimat dan Cerita Asal-Usul\". Secara sederhana, konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pilih konjungsi sesuai maknanya: pertentangan (Namun, Akan tetapi), urutan waktu (Setelah itu, Kemudian), penambahan (Selain itu), atau akibat (Oleh karena itu, Jadi). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Selain itu, contoh lainnya adalah akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,). Ditambah lagi, huruf pertama konjungsi antarkalimat ditulis kapital. Misalnya ketika menghadapi situasi seperti setelah itu, ibu meniriskan kerupuk udang yang sudah matang., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,).",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,).",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-04",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Konjungsi Antarkalimat dan Cerita Asal-Usul\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Konjungsi Antarkalimat dan Cerita Asal-Usul\". Secara sederhana, konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pilih konjungsi sesuai maknanya: pertentangan (Namun, Akan tetapi), urutan waktu (Setelah itu, Kemudian), penambahan (Selain itu), atau akibat (Oleh karena itu, Jadi). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Selain itu, contoh lainnya adalah akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,). Ditambah lagi, huruf pertama konjungsi antarkalimat ditulis kapital. Misalnya ketika menghadapi situasi seperti setelah itu, ibu meniriskan kerupuk udang yang sudah matang., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "B": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "D": "Setelah itu, ibu meniriskan kerupuk udang yang sudah matang."
+      },
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Setelah itu, ibu meniriskan kerupuk udang yang sudah matang.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Jenis Konjungsi Antarkalimat",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh konjungsi yang benar untuk \"Pertentangan\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh konjungsi yang tepat untuk \"Pertentangan\" adalah ....",
       "tabel": {
         "judul": "Jenis Konjungsi Antarkalimat",
         "kolom": [
@@ -228,19 +257,21 @@
         ]
       },
       "pilihan": {
-        "A": "Namun, / Akan tetapi,",
-        "B": "Selain itu, / Bahkan,",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Oleh karena itu, / Jadi,"
+        "A": "Oleh karena itu, / Jadi,",
+        "B": "Namun, / Akan tetapi,",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Pada baris tabel \"Pertentangan\", kolom Contoh Konjungsi menunjukkan: Namun, / Akan tetapi,.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-indonesia-b7-s2-pg-05",
+      "id": "bahasa-indonesia-b7-s2-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Jenis Konjungsi Antarkalimat",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh konjungsi yang benar untuk \"Urutan waktu\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh konjungsi yang tepat untuk \"Urutan waktu\" adalah ....",
       "tabel": {
         "judul": "Jenis Konjungsi Antarkalimat",
         "kolom": [
@@ -274,17 +305,19 @@
       "pilihan": {
         "A": "Selain itu, / Bahkan,",
         "B": "Namun, / Akan tetapi,",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
         "D": "Setelah itu, / Selanjutnya,"
       },
       "kunci": "D",
       "pembahasan": "Pada baris tabel \"Urutan waktu\", kolom Contoh Konjungsi menunjukkan: Setelah itu, / Selanjutnya,.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-indonesia-b7-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Jenis Konjungsi Antarkalimat",
-      "soal": "Amati tabel di atas! Makna Hubungan manakah yang paling sesuai dengan keterangan \"Rara pandai melukis. Selain itu, ia ramah.\"?",
+      "id": "bahasa-indonesia-b7-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Jenis Konjungsi Antarkalimat",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Jenis Konjungsi Antarkalimat\" di atas! Makna Hubungan manakah yang paling sesuai jika diketahui keterangan \"Rara pandai melukis. Selain itu, ia ramah.\"?",
       "tabel": {
         "judul": "Jenis Konjungsi Antarkalimat",
         "kolom": [
@@ -316,17 +349,19 @@
         ]
       },
       "pilihan": {
-        "A": "Pertentangan",
-        "B": "Sebab-akibat",
-        "C": "Penambahan",
-        "D": "Urutan waktu"
+        "A": "Semua pilihan tidak cocok",
+        "B": "Penambahan",
+        "C": "Pertentangan",
+        "D": "Kategori lain di luar isi tabel"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Rara pandai melukis. Selain itu, ia ramah.\" pada tabel tersebut merujuk pada Penambahan.",
-      "level": "sulit"
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Rara pandai melukis. Selain itu, ia ramah.\" kembali ke kolom pertama, jawabannya adalah Penambahan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "bahasa-indonesia-b7-s2-pg-07",
+      "id": "bahasa-indonesia-b7-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" adalah ....",
       "gambar": {
@@ -335,19 +370,21 @@
         "caption": "Amati ilustrasi tentang Konjungsi Antarkalimat dan Cerita Asal-Usul berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "A": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
         "B": "Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan"
       },
       "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", misalnya: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-indonesia-b7-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-indonesia-b7-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
         "alt": "Ilustrasi materi Konjungsi Antarkalimat dan Cerita Asal-Usul untuk diamati siswa",
@@ -355,156 +392,210 @@
       },
       "pilihan": {
         "A": "Huruf pertama konjungsi antarkalimat ditulis kapital.",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "B": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "C": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "D": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan"
       },
       "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" mengingatkan poin penting: Huruf pertama konjungsi antarkalimat ditulis kapital.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Konjungsi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat",
-        "B": "Makna yang berlawanan dengan kalimat sebelumnya",
-        "C": "Kata penghubung antarkata, antarklausa, atau antarkalimat",
-        "D": "Hasil yang timbul karena suatu sebab"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Konjungsi\" berarti: Kata penghubung antarkata, antarklausa, atau antarkalimat.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" menegaskan prinsip: Huruf pertama konjungsi antarkalimat ditulis kapital.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Akibat\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Hasil yang timbul karena suatu sebab",
-        "B": "Bagan asal-usul keturunan suatu keluarga",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "B": "Konjungsi penambahan: Selain itu, Tambahan pula.",
+        "C": "Konjungsi urutan waktu: Setelah itu, Selanjutnya, Kemudian.",
+        "D": "Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,)."
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Akibat\" berarti: Hasil yang timbul karena suatu sebab.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Konjungsi Antarkalimat dan Cerita Asal-Usul. Pernyataan yang keliru adalah: \"Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Pertentangan\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Konjungsi Antarkalimat dan Cerita Asal-Usul\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Makna yang berlawanan dengan kalimat sebelumnya",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "C": "Konjungsi antarkalimat membuat paragraf mengalir runtut dan mudah dipahami.",
+        "D": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Pertentangan\" berarti: Makna yang berlawanan dengan kalimat sebelumnya.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Konjungsi antarkalimat membuat paragraf mengalir runtut dan mudah dipahami.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Silsilah\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Konjungsi\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kata penghubung antarkata, antarklausa, atau antarkalimat",
-        "B": "Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
         "C": "Bagan asal-usul keturunan suatu keluarga",
         "D": "Hasil yang timbul karena suatu sebab"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Silsilah\" berarti: Bagan asal-usul keturunan suatu keluarga.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Konjungsi\" berarti: Kata penghubung antarkata, antarklausa, atau antarkalimat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Akibat\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Bagan asal-usul keturunan suatu keluarga",
+        "B": "Hasil yang timbul karena suatu sebab",
+        "C": "Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Akibat\" berarti: Hasil yang timbul karena suatu sebab.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-14",
+      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Pertentangan\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Makna yang berlawanan dengan kalimat sebelumnya",
+        "B": "Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Bagan asal-usul keturunan suatu keluarga"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Pertentangan\" berarti: Makna yang berlawanan dengan kalimat sebelumnya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-15",
+      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Silsilah\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Hasil yang timbul karena suatu sebab",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Bagan asal-usul keturunan suatu keluarga",
+        "D": "Makna yang berlawanan dengan kalimat sebelumnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Silsilah\" berarti: Bagan asal-usul keturunan suatu keluarga.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-16",
+      "indikator": "Memahami kosakata inti pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Dalam materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", arti dari istilah \"Tanda Koma (,)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Makna yang berlawanan dengan kalimat sebelumnya",
-        "C": "Hasil yang timbul karena suatu sebab",
+        "A": "Makna yang berlawanan dengan kalimat sebelumnya",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
         "D": "Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat"
       },
       "kunci": "D",
       "pembahasan": "Istilah \"Tanda Koma (,)\" berarti: Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kata penghubung antarkata, antarklausa, atau antarkalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Silsilah",
-        "B": "Lampiran",
-        "C": "Konjungsi",
-        "D": "Pertentangan"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Konjungsi\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Hasil yang timbul karena suatu sebab\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pertentangan",
-        "B": "Catatan",
-        "C": "Lampiran",
-        "D": "Akibat"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Akibat\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b7-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Makna yang berlawanan dengan kalimat sebelumnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pertentangan",
-        "B": "Silsilah",
-        "C": "Lampiran",
-        "D": "Konjungsi"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pertentangan\".",
-      "level": "sedang"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bagan asal-usul keturunan suatu keluarga\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kata penghubung antarkata, antarklausa, atau antarkalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pertentangan",
-        "B": "Silsilah",
-        "C": "Lampiran",
-        "D": "Ringkasan"
+        "A": "Silsilah",
+        "B": "Catatan",
+        "C": "Ringkasan",
+        "D": "Konjungsi"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Silsilah\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Konjungsi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Hasil yang timbul karena suatu sebab\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Tanda Koma (,)",
+        "A": "Catatan",
         "B": "Silsilah",
-        "C": "Konjungsi",
-        "D": "Lampiran"
+        "C": "Akibat",
+        "D": "Tanda Koma (,)"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tanda Koma (,)\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Akibat\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b7-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Makna yang berlawanan dengan kalimat sebelumnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Akibat",
+        "B": "Ringkasan",
+        "C": "Pertentangan",
+        "D": "Tanda Koma (,)"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pertentangan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bagan asal-usul keturunan suatu keluarga\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Akibat",
+        "B": "Pertentangan",
+        "C": "Konjungsi",
+        "D": "Silsilah"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Silsilah\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tanda baca jeda singkat yang wajib dipasang setelah konjungsi antarkalimat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Akibat",
+        "B": "Lampiran",
+        "C": "Tanda Koma (,)",
+        "D": "Pertentangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tanda Koma (,)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Perhatikan tabel \"Jenis Konjungsi Antarkalimat\" di atas! Data pada kolom contoh konjungsi untuk \"Sebab-akibat\" adalah ....",
       "tabel": {
@@ -538,17 +629,19 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Setelah itu, / Selanjutnya,",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Namun, / Akan tetapi,",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Selain itu, / Bahkan,",
         "D": "Oleh karena itu, / Jadi,"
       },
       "kunci": "D",
       "pembahasan": "Pada tabel Jenis Konjungsi Antarkalimat, Sebab-akibat memiliki contoh konjungsi: Oleh karena itu, / Jadi,.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-indonesia-b7-s2-pg-20",
+      "id": "bahasa-indonesia-b7-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Perhatikan tabel \"Jenis Konjungsi Antarkalimat\" di atas! Data pada kolom contoh konjungsi untuk \"Penambahan\" adalah ....",
       "tabel": {
@@ -582,20 +675,54 @@
         ]
       },
       "pilihan": {
-        "A": "Oleh karena itu, / Jadi,",
+        "A": "Setelah itu, / Selanjutnya,",
         "B": "Selain itu, / Bahkan,",
-        "C": "Namun, / Akan tetapi,",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Jenis Konjungsi Antarkalimat, Penambahan memiliki contoh konjungsi: Selain itu, / Bahkan,.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Konjungsi Antarkalimat dan Cerita Asal-Usul\"?",
+      "pilihan": {
+        "A": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,).",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengertian utamanya adalah: Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "Salah satu contoh penerapan materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "B": "Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
+        "C": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.\" merupakan contoh penerapan nyata dari Konjungsi Antarkalimat dan Cerita Asal-Usul.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-indonesia-b7-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali pengertian dari \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -605,7 +732,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -615,7 +742,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Konjungsi Antarkalimat dan Cerita Asal-Usul\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -625,7 +752,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -635,7 +762,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Konjungsi, (b) Akibat, dan (c) Pertentangan!",
       "skor": 9,
       "barisJawaban": 4,
@@ -645,7 +772,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Tuliskan kembali rangkuman materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -655,7 +782,7 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Silsilah\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -665,8 +792,8 @@
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Perhatikan tabel \"Jenis Konjungsi Antarkalimat\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Jenis Konjungsi Antarkalimat\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Jenis Konjungsi Antarkalimat",
         "kolom": [
@@ -697,36 +824,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Pertentangan: Namun, / Akan tetapi,; Urutan waktu: Setelah itu, / Selanjutnya,",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Dari daerah mana asal kakek dan nenekmu?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Dari daerah mana asal kakek dan nenekmu?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Konjungsi Antarkalimat dan Cerita Asal-Usul, misalnya: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
         "alt": "Ilustrasi materi Konjungsi Antarkalimat dan Cerita Asal-Usul untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Konjungsi Antarkalimat dan Cerita Asal-Usul berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Konjungsi Antarkalimat dan Cerita Asal-Usul, misalnya: Akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung. dan Setelah itu, ibu meniriskan kerupuk udang yang sudah matang..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

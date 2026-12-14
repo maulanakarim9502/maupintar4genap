@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,7 +140,7 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 6, tentang Keselamatan di Air dan Pengenalan Dasar Renang. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 6, tentang Keselamatan di Air dan Pengenalan Dasar Renang. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pjok-b6-s1-pg-01",
@@ -148,98 +148,83 @@
       "soal": "Saat berlatih berenang, cara mengambil napas yang benar adalah ....",
       "pilihan": {
         "A": "Menghirup udara melalui mulut di atas permukaan air, lalu membuangnya perlahan di dalam air",
-        "B": "Menghirup air melalui hidung di dalam kolam",
-        "C": "Membuka mulut lebar-lebar saat wajah di dalam air",
-        "D": "Menahan napas selama 10 menit tanpa berhenti"
+        "B": "Membuka mulut lebar-lebar saat wajah di dalam air",
+        "C": "Menahan napas selama 10 menit tanpa berhenti",
+        "D": "Menghirup air melalui hidung di dalam kolam"
       },
       "kunci": "A",
       "pembahasan": "Mengambil napas lewat mulut di atas air mencegah air masuk ke saluran hidung.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b6-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Keselamatan di Air dan Pengenalan Dasar Renang\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Keselamatan di Air dan Pengenalan Dasar Renang",
-        "teks": "Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua."
+        "judul": "Bacaan Panjang: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keselamatan di Air dan Pengenalan Dasar Renang\". Secara sederhana, pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Selain itu, contoh lainnya adalah tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Ditambah lagi, dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh. Misalnya ketika menghadapi situasi seperti melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air."
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" adalah: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Keselamatan di Air dan Pengenalan Dasar Renang\" adalah: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b6-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Keselamatan di Air dan Pengenalan Dasar Renang\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Keselamatan di Air dan Pengenalan Dasar Renang. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Mereka juga berlatih melalui contoh nyata, yaitu Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.."
+        "judul": "Bacaan Panjang: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keselamatan di Air dan Pengenalan Dasar Renang\". Secara sederhana, pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Selain itu, contoh lainnya adalah tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Ditambah lagi, dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh. Misalnya ketika menghadapi situasi seperti melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "C": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
         "D": "Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua."
       },
       "kunci": "D",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b6-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang benar untuk \"Pemanasan sebelum masuk kolam\" adalah ....",
-      "tabel": {
-        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
-        "kolom": [
-          "Boleh / Wajib Dilakukan",
-          "Dilarang Dilakukan",
-          "Alasan"
-        ],
-        "baris": [
-          [
-            "Pemanasan sebelum masuk kolam",
-            "Langsung terjun tanpa pemanasan",
-            "Mencegah kram otot"
-          ],
-          [
-            "Berjalan pelan di tepi kolam",
-            "Berlari & kejar-kejaran di tepi kolam",
-            "Lantai basah dan licin"
-          ],
-          [
-            "Didampingi guru/orang tua",
-            "Berenang sendirian di kolam dalam",
-            "Risiko tenggelam"
-          ],
-          [
-            "Saling menjaga teman",
-            "Mendorong atau menenggelamkan teman",
-            "Berbahaya bagi pernapasan"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keselamatan di Air dan Pengenalan Dasar Renang\". Secara sederhana, pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Selain itu, contoh lainnya adalah tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Ditambah lagi, dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh. Misalnya ketika menghadapi situasi seperti melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mendorong atau menenggelamkan teman",
-        "B": "Langsung terjun tanpa pemanasan",
-        "C": "Berenang sendirian di kolam dalam",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air.",
+        "C": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "D": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut"
       },
       "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Pemanasan sebelum masuk kolam\", kolom Dilarang Dilakukan menunjukkan: Langsung terjun tanpa pemanasan.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b6-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang benar untuk \"Berjalan pelan di tepi kolam\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang tepat untuk \"Pemanasan sebelum masuk kolam\" adalah ....",
       "tabel": {
         "judul": "Boleh dan Dilarang Saat di Kolam Renang",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Berlari & kejar-kejaran di tepi kolam"
+        "A": "Langsung terjun tanpa pemanasan",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Berjalan pelan di tepi kolam\", kolom Dilarang Dilakukan menunjukkan: Berlari & kejar-kejaran di tepi kolam.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Pemanasan sebelum masuk kolam\", kolom Dilarang Dilakukan menunjukkan: Langsung terjun tanpa pemanasan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b6-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Boleh dan Dilarang Saat di Kolam Renang",
-      "soal": "Amati tabel di atas! Boleh / Wajib Dilakukan manakah yang paling sesuai dengan keterangan \"Berbahaya bagi pernapasan\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Boleh dan Dilarang Saat di Kolam Renang",
+      "soal": "Perhatikan tabel di atas! Pasangan dilarang dilakukan yang tepat untuk \"Berjalan pelan di tepi kolam\" adalah ....",
       "tabel": {
         "judul": "Boleh dan Dilarang Saat di Kolam Renang",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
-        "B": "Saling menjaga teman",
-        "C": "Didampingi guru/orang tua",
-        "D": "Kategori lain di luar tabel"
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "C": "Berlari & kejar-kejaran di tepi kolam",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"Berbahaya bagi pernapasan\" pada tabel tersebut merujuk pada Saling menjaga teman.",
-      "level": "sulit"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Berjalan pelan di tepi kolam\", kolom Dilarang Dilakukan menunjukkan: Berlari & kejar-kejaran di tepi kolam.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b6-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Boleh dan Dilarang Saat di Kolam Renang",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di atas! Boleh / Wajib Dilakukan manakah yang paling sesuai jika diketahui keterangan \"Berbahaya bagi pernapasan\"?",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bukan bagian dari tabel",
+        "B": "Saling menjaga teman",
+        "C": "Pemanasan sebelum masuk kolam",
+        "D": "Berjalan pelan di tepi kolam"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Berbahaya bagi pernapasan\" kembali ke kolom pertama, jawabannya adalah Saling menjaga teman.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Keselamatan di Air dan Pengenalan Dasar Renang\" adalah ....",
       "gambar": {
@@ -334,19 +369,21 @@
         "caption": "Amati ilustrasi tentang Keselamatan di Air dan Pengenalan Dasar Renang berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\", misalnya: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pjok-b6-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pjok-b6-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Keselamatan di Air dan Pengenalan Dasar Renang\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang untuk diamati siswa",
@@ -354,156 +391,210 @@
       },
       "pilihan": {
         "A": "Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "B": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "C": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
       },
       "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" mengingatkan poin penting: Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Meluncur\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Meluncur\" berarti: Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" menegaskan prinsip: Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b6-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Mengapung\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Keselamatan di Air dan Pengenalan Dasar Renang\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam"
+        "A": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "B": "Kuasai latihan napas, mengapung, dan meluncur sebelum mempraktikkan gaya renang.",
+        "C": "Melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air.",
+        "D": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Mengapung\" berarti: Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Keselamatan di Air dan Pengenalan Dasar Renang. Pernyataan yang keliru adalah: \"Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b6-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Pelampung\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Keselamatan di Air dan Pengenalan Dasar Renang\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "C": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "D": "Keselamatan adalah syarat nomor satu dalam aktivitas olahraga air."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Pelampung\" berarti: Alat bantu apung (papan luncur/rompi) bagi perenang pemula.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Keselamatan adalah syarat nomor satu dalam aktivitas olahraga air.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b6-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kram Otot\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Meluncur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan"
+        "A": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Kram Otot\" berarti: Otot menegang dan nyeri mendadak, sering karena kurang pemanasan.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Meluncur\" berarti: Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b6-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kolam Dangkal\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Mengapung\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bagian kolam yang kedalamannya di bawah dada siswa",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "B": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "C": "Bagian kolam yang kedalamannya di bawah dada siswa",
+        "D": "Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Kolam Dangkal\" berarti: Bagian kolam yang kedalamannya di bawah dada siswa.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Mengapung\" berarti: Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b6-s1-pg-14",
+      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Pelampung\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
+        "C": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan",
+        "D": "Bagian kolam yang kedalamannya di bawah dada siswa"
+      },
+      "kunci": "B",
+      "pembahasan": "Istilah \"Pelampung\" berarti: Alat bantu apung (papan luncur/rompi) bagi perenang pemula.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-15",
+      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kram Otot\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Bagian kolam yang kedalamannya di bawah dada siswa",
+        "C": "Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam",
+        "D": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Kram Otot\" berarti: Otot menegang dan nyeri mendadak, sering karena kurang pemanasan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-16",
+      "indikator": "Memahami kosakata inti pada Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Dalam materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", arti dari istilah \"Kolam Dangkal\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Alat bantu apung (papan luncur/rompi) bagi perenang pemula",
+        "B": "Otot menegang dan nyeri mendadak, sering karena kurang pemanasan",
+        "C": "Bagian kolam yang kedalamannya di bawah dada siswa",
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Kolam Dangkal\" berarti: Bagian kolam yang kedalamannya di bawah dada siswa.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Mengapung",
         "B": "Meluncur",
-        "C": "Pelampung",
-        "D": "Ringkasan"
+        "C": "Catatan",
+        "D": "Kram Otot"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Meluncur\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Kolam Dangkal",
-        "B": "Mengapung",
-        "C": "Lampiran",
-        "D": "Pelampung"
-      },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mengapung\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Alat bantu apung (papan luncur/rompi) bagi perenang pemula\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pelampung",
-        "B": "Kram Otot",
-        "C": "Ringkasan",
-        "D": "Mengapung"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pelampung\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b6-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Otot menegang dan nyeri mendadak, sering karena kurang pemanasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pelampung",
-        "B": "Kolam Dangkal",
-        "C": "Meluncur",
-        "D": "Kram Otot"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kram Otot\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b6-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Mengapung",
+        "B": "Catatan",
+        "C": "Ringkasan",
+        "D": "Pelampung"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mengapung\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Alat bantu apung (papan luncur/rompi) bagi perenang pemula\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pelampung",
+        "B": "Kolam Dangkal",
+        "C": "Meluncur",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pelampung\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Otot menegang dan nyeri mendadak, sering karena kurang pemanasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Ringkasan",
+        "C": "Kram Otot",
+        "D": "Lampiran"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kram Otot\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Bagian kolam yang kedalamannya di bawah dada siswa\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Mengapung",
-        "B": "Lampiran",
+        "B": "Meluncur",
         "C": "Kolam Dangkal",
         "D": "Pelampung"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kolam Dangkal\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pjok-b6-s1-pg-19",
+      "id": "pjok-b6-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di atas! Data pada kolom dilarang dilakukan untuk \"Didampingi guru/orang tua\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Berenang sendirian di kolam dalam",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Berenang sendirian di kolam dalam"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Pada tabel Boleh dan Dilarang Saat di Kolam Renang, Didampingi guru/orang tua memiliki dilarang dilakukan: Berenang sendirian di kolam dalam.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pjok-b6-s1-pg-20",
+      "id": "pjok-b6-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di atas! Data pada kolom dilarang dilakukan untuk \"Saling menjaga teman\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Berenang sendirian di kolam dalam",
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
         "C": "Mendorong atau menenggelamkan teman",
         "D": "Langsung terjun tanpa pemanasan"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Boleh dan Dilarang Saat di Kolam Renang, Saling menjaga teman memiliki dilarang dilakukan: Mendorong atau menenggelamkan teman.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Keselamatan di Air dan Pengenalan Dasar Renang\"?",
+      "pilihan": {
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
+        "C": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b6-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "Salah satu contoh penerapan materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "B": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
+        "C": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.\" merupakan contoh penerapan nyata dari Keselamatan di Air dan Pengenalan Dasar Renang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pjok-b6-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali pengertian dari \"Keselamatan di Air dan Pengenalan Dasar Renang\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Keselamatan di Air dan Pengenalan Dasar Renang\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Keselamatan di Air dan Pengenalan Dasar Renang\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Keselamatan di Air dan Pengenalan Dasar Renang\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Meluncur, (b) Mengapung, dan (c) Pelampung!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Tuliskan kembali rangkuman materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "pjok-b6-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Kram Otot\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "pjok-b6-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Boleh dan Dilarang Saat di Kolam Renang\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Boleh dan Dilarang Saat di Kolam Renang",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Pemanasan sebelum masuk kolam: Langsung terjun tanpa pemanasan; Berjalan pelan di tepi kolam: Berlari & kejar-kejaran di tepi kolam",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pjok-b6-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa saja aturan yang harus ditaati saat berenang di kolam renang bersama keluarga?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa saja aturan yang harus ditaati saat berenang di kolam renang bersama keluarga?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Keselamatan di Air dan Pengenalan Dasar Renang, misalnya: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pjok-b6-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Keselamatan di Air dan Pengenalan Dasar Renang\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Keselamatan di Air dan Pengenalan Dasar Renang\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Keselamatan di Air dan Pengenalan Dasar Renang untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Keselamatan di Air dan Pengenalan Dasar Renang berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Keselamatan di Air dan Pengenalan Dasar Renang, misalnya: Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset. dan Melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

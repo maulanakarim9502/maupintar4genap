@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -149,106 +149,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 8, tentang Pencegahan Penyakit Menular dan Tidak Menular. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 8, tentang Pencegahan Penyakit Menular dan Tidak Menular. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pjok-b8-s2-pg-01",
       "indikator": "Menjelaskan gerakan 3M Plus untuk mencegah DBD serta contoh PHBS di sekolah dan rumah.",
       "soal": "Kepanjangan dari gerakan 3M untuk memberantas sarang nyamuk DBD adalah ....",
       "pilihan": {
-        "A": "Menguras, Menutup, dan Mendaur ulang barang bekas",
-        "B": "Makan, Minum, dan Mandi",
-        "C": "Menyapu, Mengepel, dan Mengelap",
-        "D": "Membaca, Menulis, dan Menghitung"
+        "A": "Menyapu, Mengepel, dan Mengelap",
+        "B": "Menguras, Menutup, dan Mendaur ulang barang bekas",
+        "C": "Membaca, Menulis, dan Menghitung",
+        "D": "Makan, Minum, dan Mandi"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "3M adalah Menguras tempat penampungan air, Menutup rapat wadah air, dan Mendaur ulang/memanfaatkan barang bekas.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pencegahan Penyakit Menular dan Tidak Menular\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Pencegahan Penyakit Menular dan Tidak Menular\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Cegah DBD & Diare di Sekolah dengan 3M Plus + PHBS",
-        "teks": "Ketika musim penghujan tiba di Kecamatan Porong, jentik nyamuk Aedes aegypti cepat berkembang biak di genangan air bersih seperti pot bunga dan bak mandi. Karena itu warga melakukan gerakan 3M Plus: Menguras bak air, Menutup rapat penampungan air, dan Mendaur ulang barang bekas. Di sekolah, siswa mencegah diare dengan mencuci tangan pakai sabun dan memilih jajanan tertutup yang higienis."
+        "judul": "Bacaan Panjang: Pencegahan Penyakit Menular dan Tidak Menular",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pencegahan Penyakit Menular dan Tidak Menular\". Secara sederhana, penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan. Penyakit menular berpindah lewat udara (seperti flu), makanan/tangan kotor (diare), atau gigitan nyamuk (DBD). Di Kecamatan Porong saat musim hujan, masyarakat rutin membersihkan bak penampungan air dan mengubur kaleng bekas dengan gerakan 3M Plus untuk memutus perkembangbiakan jentik nyamuk Aedes aegypti.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Ketika musim penghujan tiba di Kecamatan Porong, jentik nyamuk Aedes aegypti cepat berkembang biak di genangan air bersih seperti pot bunga dan bak mandi. Karena itu warga melakukan gerakan 3M Plus: Menguras bak air, Menutup rapat penampungan air, dan Mendaur ulang barang bekas. Di sekolah, siswa mencegah diare dengan mencuci tangan pakai sabun dan memilih jajanan tertutup yang higienis. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis. Selain itu, contoh lainnya adalah tidak menular: sakit maag, sariawan, asma, diabetes, obesitas.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu). Ditambah lagi, penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi). Misalnya ketika menghadapi situasi seperti mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Nyamuk Aedes aegypti pembawa virus DBD memiliki ciri belang hitam-putih pada kaki dan tubuhnya serta paling aktif menggigit di pagi dan sore hari.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.",
+        "B": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "C": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Pencegahan Penyakit Menular dan Tidak Menular\" adalah: Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Pencegahan Penyakit Menular dan Tidak Menular\" adalah: Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b8-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Pencegahan Penyakit Menular dan Tidak Menular\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pencegahan Penyakit Menular dan Tidak Menular. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu). Mereka juga berlatih melalui contoh nyata, yaitu Tidak menular: sakit maag, sariawan, asma, diabetes, obesitas.."
+        "judul": "Bacaan Panjang: Pencegahan Penyakit Menular dan Tidak Menular",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pencegahan Penyakit Menular dan Tidak Menular\". Secara sederhana, penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan. Penyakit menular berpindah lewat udara (seperti flu), makanan/tangan kotor (diare), atau gigitan nyamuk (DBD). Di Kecamatan Porong saat musim hujan, masyarakat rutin membersihkan bak penampungan air dan mengubur kaleng bekas dengan gerakan 3M Plus untuk memutus perkembangbiakan jentik nyamuk Aedes aegypti.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Ketika musim penghujan tiba di Kecamatan Porong, jentik nyamuk Aedes aegypti cepat berkembang biak di genangan air bersih seperti pot bunga dan bak mandi. Karena itu warga melakukan gerakan 3M Plus: Menguras bak air, Menutup rapat penampungan air, dan Mendaur ulang barang bekas. Di sekolah, siswa mencegah diare dengan mencuci tangan pakai sabun dan memilih jajanan tertutup yang higienis. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis. Selain itu, contoh lainnya adalah tidak menular: sakit maag, sariawan, asma, diabetes, obesitas.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu). Ditambah lagi, penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi). Misalnya ketika menghadapi situasi seperti mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Nyamuk Aedes aegypti pembawa virus DBD memiliki ciri belang hitam-putih pada kaki dan tubuhnya serta paling aktif menggigit di pagi dan sore hari.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "B": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
         "C": "Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu).",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "D": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut"
       },
       "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu).",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b8-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penyakit Menular dan Cara Pencegahannya",
-      "soal": "Perhatikan tabel di atas! Pasangan penyebab / perantara yang benar untuk \"DBD\" adalah ....",
-      "tabel": {
-        "judul": "Contoh Penyakit Menular dan Cara Pencegahannya",
-        "kolom": [
-          "Penyakit",
-          "Penyebab / Perantara",
-          "Cara Pencegahan"
-        ],
-        "baris": [
-          [
-            "DBD",
-            "Nyamuk Aedes aegypti",
-            "Gerakan 3M Plus (kuras, tutup, daur ulang)"
-          ],
-          [
-            "Diare",
-            "Makanan/tangan kotor (bakteri)",
-            "Cuci tangan pakai sabun, jajan bersih"
-          ],
-          [
-            "Flu / Influenza",
-            "Virus lewat udara/percikan",
-            "Pakai masker, etika batuk, makan bergizi"
-          ],
-          [
-            "Panu / Penyakit kulit",
-            "Jamur (lembap/handuk bersama)",
-            "Mandi rutin, handuk pribadi, ganti baju basah"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Pencegahan Penyakit Menular dan Tidak Menular\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Pencegahan Penyakit Menular dan Tidak Menular",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pencegahan Penyakit Menular dan Tidak Menular\". Secara sederhana, penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan. Penyakit menular berpindah lewat udara (seperti flu), makanan/tangan kotor (diare), atau gigitan nyamuk (DBD). Di Kecamatan Porong saat musim hujan, masyarakat rutin membersihkan bak penampungan air dan mengubur kaleng bekas dengan gerakan 3M Plus untuk memutus perkembangbiakan jentik nyamuk Aedes aegypti.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Ketika musim penghujan tiba di Kecamatan Porong, jentik nyamuk Aedes aegypti cepat berkembang biak di genangan air bersih seperti pot bunga dan bak mandi. Karena itu warga melakukan gerakan 3M Plus: Menguras bak air, Menutup rapat penampungan air, dan Mendaur ulang barang bekas. Di sekolah, siswa mencegah diare dengan mencuci tangan pakai sabun dan memilih jajanan tertutup yang higienis. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis. Selain itu, contoh lainnya adalah tidak menular: sakit maag, sariawan, asma, diabetes, obesitas.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Penyakit menular dapat berpindah (contoh: flu, diare, DBD, cacar, panu). Ditambah lagi, penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi). Misalnya ketika menghadapi situasi seperti mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Nyamuk Aedes aegypti pembawa virus DBD memiliki ciri belang hitam-putih pada kaki dan tubuhnya serta paling aktif menggigit di pagi dan sore hari.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Makanan/tangan kotor (bakteri)",
-        "B": "Virus lewat udara/percikan",
-        "C": "Jamur (lembap/handuk bersama)",
-        "D": "Nyamuk Aedes aegypti"
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "C": "Mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas.",
+        "D": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"DBD\", kolom Penyebab / Perantara menunjukkan: Nyamuk Aedes aegypti.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b8-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penyakit Menular dan Cara Pencegahannya",
-      "soal": "Perhatikan tabel di atas! Pasangan penyebab / perantara yang benar untuk \"Diare\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan penyebab / perantara yang tepat untuk \"DBD\" adalah ....",
       "tabel": {
         "judul": "Contoh Penyakit Menular dan Cara Pencegahannya",
         "kolom": [
@@ -280,19 +265,21 @@
         ]
       },
       "pilihan": {
-        "A": "Makanan/tangan kotor (bakteri)",
-        "B": "Jamur (lembap/handuk bersama)",
-        "C": "Nyamuk Aedes aegypti",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Nyamuk Aedes aegypti",
+        "B": "Makanan/tangan kotor (bakteri)",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Jamur (lembap/handuk bersama)"
       },
       "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Diare\", kolom Penyebab / Perantara menunjukkan: Makanan/tangan kotor (bakteri).",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"DBD\", kolom Penyebab / Perantara menunjukkan: Nyamuk Aedes aegypti.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b8-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Penyakit Menular dan Cara Pencegahannya",
-      "soal": "Amati tabel di atas! Penyakit manakah yang paling sesuai dengan keterangan \"Mandi rutin, handuk pribadi, ganti baju basah\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Penyakit Menular dan Cara Pencegahannya",
+      "soal": "Perhatikan tabel di atas! Pasangan penyebab / perantara yang tepat untuk \"Diare\" adalah ....",
       "tabel": {
         "judul": "Contoh Penyakit Menular dan Cara Pencegahannya",
         "kolom": [
@@ -324,17 +311,65 @@
         ]
       },
       "pilihan": {
-        "A": "Panu / Penyakit kulit",
-        "B": "Flu / Influenza",
-        "C": "Tidak termasuk materi",
-        "D": "Kategori lain di luar tabel"
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Makanan/tangan kotor (bakteri)",
+        "C": "Nyamuk Aedes aegypti",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan \"Mandi rutin, handuk pribadi, ganti baju basah\" pada tabel tersebut merujuk pada Panu / Penyakit kulit.",
-      "level": "sulit"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Diare\", kolom Penyebab / Perantara menunjukkan: Makanan/tangan kotor (bakteri).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b8-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Contoh Penyakit Menular dan Cara Pencegahannya",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Contoh Penyakit Menular dan Cara Pencegahannya\" di atas! Penyakit manakah yang paling sesuai jika diketahui keterangan \"Mandi rutin, handuk pribadi, ganti baju basah\"?",
+      "tabel": {
+        "judul": "Contoh Penyakit Menular dan Cara Pencegahannya",
+        "kolom": [
+          "Penyakit",
+          "Penyebab / Perantara",
+          "Cara Pencegahan"
+        ],
+        "baris": [
+          [
+            "DBD",
+            "Nyamuk Aedes aegypti",
+            "Gerakan 3M Plus (kuras, tutup, daur ulang)"
+          ],
+          [
+            "Diare",
+            "Makanan/tangan kotor (bakteri)",
+            "Cuci tangan pakai sabun, jajan bersih"
+          ],
+          [
+            "Flu / Influenza",
+            "Virus lewat udara/percikan",
+            "Pakai masker, etika batuk, makan bergizi"
+          ],
+          [
+            "Panu / Penyakit kulit",
+            "Jamur (lembap/handuk bersama)",
+            "Mandi rutin, handuk pribadi, ganti baju basah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bukan bagian dari tabel",
+        "B": "Kategori lain di luar isi tabel",
+        "C": "Panu / Penyakit kulit",
+        "D": "Flu / Influenza"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Mandi rutin, handuk pribadi, ganti baju basah\" kembali ke kolom pertama, jawabannya adalah Panu / Penyakit kulit.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Pencegahan Penyakit Menular dan Tidak Menular\" adalah ....",
       "gambar": {
@@ -343,176 +378,232 @@
         "caption": "Amati ilustrasi tentang Pencegahan Penyakit Menular dan Tidak Menular berikut."
       },
       "pilihan": {
-        "A": "Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Pencegahan Penyakit Menular dan Tidak Menular\", misalnya: Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pjok-b8-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pencegahan Penyakit Menular dan Tidak Menular\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pjok-b8-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Pencegahan Penyakit Menular dan Tidak Menular\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Pencegahan Penyakit Menular dan Tidak Menular untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pencegahan Penyakit Menular dan Tidak Menular berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
         "C": "Penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi).",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "D": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut"
       },
       "kunci": "C",
-      "pembahasan": "Ilustrasi dan materi \"Pencegahan Penyakit Menular dan Tidak Menular\" mengingatkan poin penting: Penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi).",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b8-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"Penyakit Menular\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
-        "D": "Penyakit yang bisa berpindah ke orang lain karena kuman/virus"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Penyakit Menular\" berarti: Penyakit yang bisa berpindah ke orang lain karena kuman/virus.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Pencegahan Penyakit Menular dan Tidak Menular\" menegaskan prinsip: Penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b8-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"DBD\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Pencegahan Penyakit Menular dan Tidak Menular\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti",
-        "B": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
-        "C": "Penyakit yang bisa berpindah ke orang lain karena kuman/virus",
-        "D": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk"
+        "A": "Penyakit tidak menular tidak berpindah (contoh: maag, asma, diabetes, alergi).",
+        "B": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "C": "Diare dicegah dengan cuci tangan pakai sabun dan memilih makanan higienis.",
+        "D": "PHBS, 3M Plus, dan etika batuk melindungi kita dan teman-teman dari penyakit."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"DBD\" berarti: Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Pencegahan Penyakit Menular dan Tidak Menular. Pernyataan yang keliru adalah: \"Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b8-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"3M Plus\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Pencegahan Penyakit Menular dan Tidak Menular\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk",
-        "C": "Perilaku Hidup Bersih dan Sehat",
-        "D": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk"
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "C": "PHBS, 3M Plus, dan etika batuk melindungi kita dan teman-teman dari penyakit.",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"3M Plus\" berarti: Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: PHBS, 3M Plus, dan etika batuk melindungi kita dan teman-teman dari penyakit.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"PHBS\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"Penyakit Menular\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk",
-        "B": "Penyakit yang bisa berpindah ke orang lain karena kuman/virus",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Perilaku Hidup Bersih dan Sehat"
+        "A": "Penyakit yang bisa berpindah ke orang lain karena kuman/virus",
+        "B": "Perilaku Hidup Bersih dan Sehat",
+        "C": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "D": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"PHBS\" berarti: Perilaku Hidup Bersih dan Sehat.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Penyakit Menular\" berarti: Penyakit yang bisa berpindah ke orang lain karena kuman/virus.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"Etika Batuk\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"DBD\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk"
+        "A": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "D": "Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Etika Batuk\" berarti: Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"DBD\" berarti: Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Penyakit yang bisa berpindah ke orang lain karena kuman/virus\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"3M Plus\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "3M Plus",
-        "B": "Penyakit Menular",
-        "C": "Catatan",
-        "D": "Ringkasan"
+        "A": "Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk",
+        "B": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "C": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
+        "D": "Perilaku Hidup Bersih dan Sehat"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Penyakit Menular\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"3M Plus\" berarti: Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"PHBS\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Etika Batuk",
-        "B": "DBD",
-        "C": "Ringkasan",
-        "D": "Lampiran"
+        "A": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
+        "B": "Penyakit yang bisa berpindah ke orang lain karena kuman/virus",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Perilaku Hidup Bersih dan Sehat"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"DBD\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"PHBS\" berarti: Perilaku Hidup Bersih dan Sehat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Dalam materi \"Pencegahan Penyakit Menular dan Tidak Menular\", arti dari istilah \"Etika Batuk\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "3M Plus",
-        "C": "Lampiran",
-        "D": "Penyakit Menular"
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "C": "Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"3M Plus\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Etika Batuk\" berarti: Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perilaku Hidup Bersih dan Sehat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Penyakit yang bisa berpindah ke orang lain karena kuman/virus\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Ringkasan",
-        "C": "PHBS",
-        "D": "Etika Batuk"
+        "A": "Etika Batuk",
+        "B": "PHBS",
+        "C": "Lampiran",
+        "D": "Penyakit Menular"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"PHBS\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Penyakit Menular\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Demam Berdarah Dengue yang ditularkan nyamuk Aedes aegypti\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "PHBS",
-        "B": "DBD",
-        "C": "Etika Batuk",
-        "D": "Penyakit Menular"
+        "A": "Catatan",
+        "B": "Etika Batuk",
+        "C": "3M Plus",
+        "D": "DBD"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Etika Batuk\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"DBD\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b8-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Menguras, Menutup, Mendaur ulang/memanfaatkan barang bekas + antinyamuk\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "DBD",
+        "B": "3M Plus",
+        "C": "Lampiran",
+        "D": "Etika Batuk"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"3M Plus\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perilaku Hidup Bersih dan Sehat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "PHBS",
+        "B": "Lampiran",
+        "C": "Penyakit Menular",
+        "D": "3M Plus"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"PHBS\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Menutup mulut/hidung dengan tisu atau siku bagian dalam saat batuk\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Penyakit Menular",
+        "B": "3M Plus",
+        "C": "PHBS",
+        "D": "Etika Batuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Etika Batuk\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Perhatikan tabel \"Contoh Penyakit Menular dan Cara Pencegahannya\" di atas! Data pada kolom penyebab / perantara untuk \"Flu / Influenza\" adalah ....",
       "tabel": {
@@ -546,17 +637,19 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Jamur (lembap/handuk bersama)",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Virus lewat udara/percikan"
+        "A": "Virus lewat udara/percikan",
+        "B": "Nyamuk Aedes aegypti",
+        "C": "Makanan/tangan kotor (bakteri)",
+        "D": "Jamur (lembap/handuk bersama)"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pada tabel Contoh Penyakit Menular dan Cara Pencegahannya, Flu / Influenza memiliki penyebab / perantara: Virus lewat udara/percikan.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pjok-b8-s2-pg-20",
+      "id": "pjok-b8-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Perhatikan tabel \"Contoh Penyakit Menular dan Cara Pencegahannya\" di atas! Data pada kolom penyebab / perantara untuk \"Panu / Penyakit kulit\" adalah ....",
       "tabel": {
@@ -590,20 +683,54 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
         "B": "Jamur (lembap/handuk bersama)",
-        "C": "Makanan/tangan kotor (bakteri)",
-        "D": "Virus lewat udara/percikan"
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Contoh Penyakit Menular dan Cara Pencegahannya, Panu / Penyakit kulit memiliki penyebab / perantara: Jamur (lembap/handuk bersama).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Pencegahan Penyakit Menular dan Tidak Menular\"?",
+      "pilihan": {
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "B": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "C": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "D": "Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Penyakit menular adalah penyakit yang dapat berpindah dari satu orang ke orang lain melalui udara, sentuhan, makanan, atau perantara hewan (seperti nyamuk). Penyakit tidak menular tidak dapat berpindah ke orang lain, biasanya karena pola hidup atau keturunan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b8-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "Salah satu contoh penerapan materi \"Pencegahan Penyakit Menular dan Tidak Menular\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.",
+        "B": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.\" merupakan contoh penerapan nyata dari Pencegahan Penyakit Menular dan Tidak Menular.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pjok-b8-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali pengertian dari \"Pencegahan Penyakit Menular dan Tidak Menular\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -613,7 +740,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Pencegahan Penyakit Menular dan Tidak Menular\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -623,7 +750,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Pencegahan Penyakit Menular dan Tidak Menular\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -633,7 +760,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Pencegahan Penyakit Menular dan Tidak Menular\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -643,7 +770,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Penyakit Menular, (b) DBD, dan (c) 3M Plus!",
       "skor": 9,
       "barisJawaban": 4,
@@ -653,7 +780,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Tuliskan kembali rangkuman materi \"Pencegahan Penyakit Menular dan Tidak Menular\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -663,7 +790,7 @@
     },
     {
       "id": "pjok-b8-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"PHBS\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -673,8 +800,8 @@
     },
     {
       "id": "pjok-b8-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Perhatikan tabel \"Contoh Penyakit Menular dan Cara Pencegahannya\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Contoh Penyakit Menular dan Cara Pencegahannya\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Contoh Penyakit Menular dan Cara Pencegahannya",
         "kolom": [
@@ -705,36 +832,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "DBD: Nyamuk Aedes aegypti; Diare: Makanan/tangan kotor (bakteri)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pjok-b8-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Saat musim hujan di Sidoarjo, mengapa kita harus rajin menguras bak mandi dan menutup tempat air?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Saat musim hujan di Sidoarjo, mengapa kita harus rajin menguras bak mandi dan menutup tempat air?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Pencegahan Penyakit Menular dan Tidak Menular, misalnya: Menular: flu, batuk pilek, diare, demam berdarah dengue (DBD), panu/kudis.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pjok-b8-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pencegahan Penyakit Menular dan Tidak Menular",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pencegahan Penyakit Menular dan Tidak Menular\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pencegahan Penyakit Menular dan Tidak Menular",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Pencegahan Penyakit Menular dan Tidak Menular\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Pencegahan Penyakit Menular dan Tidak Menular untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pencegahan Penyakit Menular dan Tidak Menular berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pencegahan Penyakit Menular dan Tidak Menular, misalnya: Tidak menular: sakit maag, sariawan, asma, diabetes, obesitas. dan Mencegah DBD dengan 3M Plus: Menguras, Menutup, dan Mendaur ulang barang bekas..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

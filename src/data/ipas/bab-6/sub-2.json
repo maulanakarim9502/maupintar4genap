@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -145,120 +145,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 6, tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar IPAS, Bab 6, tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "ipas-b6-s2-pg-01",
       "indikator": "Membedakan 4 macam norma beserta sanksinya serta memberikan contoh peraturan tertulis dan tidak tertulis.",
       "soal": "Soni menundukkan badan dan mengucap \"permisi\" saat berjalan melewati orang tua yang sedang duduk. Soni menaati norma ....",
       "pilihan": {
-        "A": "Kesopanan",
-        "B": "Hukum",
-        "C": "Lalu lintas",
+        "A": "Lalu lintas",
+        "B": "Kesopanan",
+        "C": "Hukum",
         "D": "Perdagangan"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Ucapan permisi dan sikap santun di pergaulan merupakan wujud norma kesopanan.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-02",
       "indikator": "Membedakan 4 macam norma beserta sanksinya serta memberikan contoh peraturan tertulis dan tidak tertulis.",
       "soal": "Manakah yang termasuk contoh peraturan TERTULIS di lingkungan sekolah?",
       "pilihan": {
-        "A": "Tata tertib mengenakan seragam putih merah setiap hari Senin",
-        "B": "Berbagi kue dengan sahabat saat istirahat",
-        "C": "Mengucapkan terima kasih setelah dipinjami penghapus",
-        "D": "Tersenyum ramah saat berpapasan dengan adik kelas"
+        "A": "Berbagi kue dengan sahabat saat istirahat",
+        "B": "Tata tertib mengenakan seragam putih merah setiap hari Senin",
+        "C": "Tersenyum ramah saat berpapasan dengan adik kelas",
+        "D": "Mengucapkan terima kasih setelah dipinjami penghapus"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Aturan seragam dicantumkan secara resmi dalam papan/buku tata tertib sekolah.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-        "teks": "Untuk membangun masyarakat yang beradab, kita perlu memahami 4 norma utama berdasarkan sumbernya: Norma Agama (kitab suci), Norma Kesusilaan (hati nurani), Norma Kesopanan (kebiasaan pergaulan), dan Norma Hukum (undang-undang negara). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan."
+        "judul": "Bacaan Panjang: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+        "teks": "Pada pelajaran IPAS di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\". Secara sederhana, norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Untuk membangun masyarakat yang beradab, kita perlu memahami 4 norma utama berdasarkan sumbernya: Norma Agama (kitab suci), Norma Kesusilaan (hati nurani), Norma Kesopanan (kebiasaan pergaulan), dan Norma Hukum (undang-undang negara).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dilihat dari bentuknya, peraturan ada yang tertulis (seperti UUD 1945, rambu lalu lintas, tata tertib ujian) dan tidak tertulis (antre dengan tertib, membantu tetangga kesusahan, berbicara halus kepada yang lebih tua). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Selain itu, contoh lainnya adalah norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. Ditambah lagi, norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal). Misalnya ketika menghadapi situasi seperti norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
+        "B": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "C": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" adalah: Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" adalah: Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "ipas-b6-s2-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. Mereka juga berlatih melalui contoh nyata, yaitu Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.."
+        "judul": "Bacaan Panjang: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+        "teks": "Pada pelajaran IPAS di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\". Secara sederhana, norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Untuk membangun masyarakat yang beradab, kita perlu memahami 4 norma utama berdasarkan sumbernya: Norma Agama (kitab suci), Norma Kesusilaan (hati nurani), Norma Kesopanan (kebiasaan pergaulan), dan Norma Hukum (undang-undang negara).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dilihat dari bentuknya, peraturan ada yang tertulis (seperti UUD 1945, rambu lalu lintas, tata tertib ujian) dan tidak tertulis (antre dengan tertib, membantu tetangga kesusahan, berbicara halus kepada yang lebih tua). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Selain itu, contoh lainnya adalah norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. Ditambah lagi, norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal). Misalnya ketika menghadapi situasi seperti norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai."
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai.",
+        "D": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran"
       },
-      "kunci": "D",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "ipas-b6-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya",
-      "soal": "Perhatikan tabel di atas! Pasangan sumber yang benar untuk \"Norma Agama\" adalah ....",
-      "tabel": {
-        "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
-        "kolom": [
-          "Jenis Norma",
-          "Sumber",
-          "Sanksi Jika Melanggar"
-        ],
-        "baris": [
-          [
-            "Norma Agama",
-            "Tuhan Yang Maha Esa (kitab suci)",
-            "Dosa / balasan dari Tuhan"
-          ],
-          [
-            "Norma Kesusilaan",
-            "Hati nurani manusia",
-            "Rasa bersalah, malu, dan menyesal"
-          ],
-          [
-            "Norma Kesopanan",
-            "Pergaulan / adat masyarakat",
-            "Teguran, cemoohan, atau dikucilkan"
-          ],
-          [
-            "Norma Hukum",
-            "Pemerintah / undang-undang resmi",
-            "Tegas & memaksa (denda / penjara)"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+        "teks": "Pada pelajaran IPAS di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\". Secara sederhana, norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Untuk membangun masyarakat yang beradab, kita perlu memahami 4 norma utama berdasarkan sumbernya: Norma Agama (kitab suci), Norma Kesusilaan (hati nurani), Norma Kesopanan (kebiasaan pergaulan), dan Norma Hukum (undang-undang negara).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dilihat dari bentuknya, peraturan ada yang tertulis (seperti UUD 1945, rambu lalu lintas, tata tertib ujian) dan tidak tertulis (antre dengan tertib, membantu tetangga kesusahan, berbicara halus kepada yang lebih tua). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Selain itu, contoh lainnya adalah norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. Ditambah lagi, norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal). Misalnya ketika menghadapi situasi seperti norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Pergaulan / adat masyarakat",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Tuhan Yang Maha Esa (kitab suci)",
-        "D": "Hati nurani manusia"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua.",
+        "C": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "D": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Norma Agama\", kolom Sumber menunjukkan: Tuhan Yang Maha Esa (kitab suci).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "ipas-b6-s2-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya",
-      "soal": "Perhatikan tabel di atas! Pasangan sumber yang benar untuk \"Norma Kesusilaan\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan sumber yang tepat untuk \"Norma Agama\" adalah ....",
       "tabel": {
         "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
         "kolom": [
@@ -290,19 +277,21 @@
         ]
       },
       "pilihan": {
-        "A": "Pemerintah / undang-undang resmi",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Hati nurani manusia"
+        "A": "Tuhan Yang Maha Esa (kitab suci)",
+        "B": "Hati nurani manusia",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Norma Kesusilaan\", kolom Sumber menunjukkan: Hati nurani manusia.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Norma Agama\", kolom Sumber menunjukkan: Tuhan Yang Maha Esa (kitab suci).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "ipas-b6-s2-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Empat Norma Masyarakat, Sumber, dan Sanksinya",
-      "soal": "Amati tabel di atas! Jenis Norma manakah yang paling sesuai dengan keterangan \"Tegas & memaksa (denda / penjara)\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya",
+      "soal": "Perhatikan tabel di atas! Pasangan sumber yang tepat untuk \"Norma Kesusilaan\" adalah ....",
       "tabel": {
         "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
         "kolom": [
@@ -334,17 +323,65 @@
         ]
       },
       "pilihan": {
-        "A": "Norma Hukum",
-        "B": "Semua pilihan salah",
-        "C": "Tidak termasuk materi",
-        "D": "Norma Kesusilaan"
+        "A": "Hati nurani manusia",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Tuhan Yang Maha Esa (kitab suci)",
+        "D": "Pergaulan / adat masyarakat"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan \"Tegas & memaksa (denda / penjara)\" pada tabel tersebut merujuk pada Norma Hukum.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"Norma Kesusilaan\", kolom Sumber menunjukkan: Hati nurani manusia.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "ipas-b6-s2-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\" di atas! Jenis Norma manakah yang paling sesuai jika diketahui keterangan \"Tegas & memaksa (denda / penjara)\"?",
+      "tabel": {
+        "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
+        "kolom": [
+          "Jenis Norma",
+          "Sumber",
+          "Sanksi Jika Melanggar"
+        ],
+        "baris": [
+          [
+            "Norma Agama",
+            "Tuhan Yang Maha Esa (kitab suci)",
+            "Dosa / balasan dari Tuhan"
+          ],
+          [
+            "Norma Kesusilaan",
+            "Hati nurani manusia",
+            "Rasa bersalah, malu, dan menyesal"
+          ],
+          [
+            "Norma Kesopanan",
+            "Pergaulan / adat masyarakat",
+            "Teguran, cemoohan, atau dikucilkan"
+          ],
+          [
+            "Norma Hukum",
+            "Pemerintah / undang-undang resmi",
+            "Tegas & memaksa (denda / penjara)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Norma Agama",
+        "B": "Norma Kesusilaan",
+        "C": "Kategori lain di luar isi tabel",
+        "D": "Norma Hukum"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Tegas & memaksa (denda / penjara)\" kembali ke kolom pertama, jawabannya adalah Norma Hukum.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "ipas-b6-s2-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" adalah ....",
       "gambar": {
@@ -353,176 +390,232 @@
         "caption": "Amati ilustrasi tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis berikut."
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
         "D": "Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan."
       },
       "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", misalnya: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "ipas-b6-s2-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "ipas-b6-s2-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
         "alt": "Ilustrasi materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal).",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal).",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" mengingatkan poin penting: Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal).",
-      "level": "sedang"
-    },
-    {
-      "id": "ipas-b6-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Norma\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Aturan atau kaidah perilaku yang disepakati masyarakat",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Norma\" berarti: Aturan atau kaidah perilaku yang disepakati masyarakat.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" menegaskan prinsip: Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "ipas-b6-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Adat Istiadat\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama",
-        "D": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah"
+        "A": "Mencontek saat ujian melanggar norma kesusilaan sekaligus tata tertib tertulis sekolah.",
+        "B": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "C": "Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.",
+        "D": "Empat norma masyarakat adalah agama, kesusilaan, kesopanan, dan hukum."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Adat Istiadat\" berarti: Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis. Pernyataan yang keliru adalah: \"Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "ipas-b6-s2-pg-12",
-      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Peraturan Tertulis\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Hukuman atau akibat yang diterima jika melanggar aturan"
+        "A": "Empat norma masyarakat adalah agama, kesusilaan, kesopanan, dan hukum.",
+        "B": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "C": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "D": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Peraturan Tertulis\" berarti: Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Empat norma masyarakat adalah agama, kesusilaan, kesopanan, dan hukum.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "ipas-b6-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Peraturan Tidak Tertulis\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Norma\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan atau kaidah perilaku yang disepakati masyarakat",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama",
-        "D": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang"
+        "A": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang",
+        "B": "Aturan atau kaidah perilaku yang disepakati masyarakat",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Peraturan Tidak Tertulis\" berarti: Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Norma\" berarti: Aturan atau kaidah perilaku yang disepakati masyarakat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Sanksi\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Adat Istiadat\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah",
-        "B": "Hukuman atau akibat yang diterima jika melanggar aturan",
-        "C": "Aturan atau kaidah perilaku yang disepakati masyarakat",
+        "A": "Hukuman atau akibat yang diterima jika melanggar aturan",
+        "B": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
         "D": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Sanksi\" berarti: Hukuman atau akibat yang diterima jika melanggar aturan.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Adat Istiadat\" berarti: Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Aturan atau kaidah perilaku yang disepakati masyarakat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Peraturan Tertulis\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Catatan",
-        "C": "Norma",
-        "D": "Adat Istiadat"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Aturan atau kaidah perilaku yang disepakati masyarakat",
+        "C": "Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama",
+        "D": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Norma\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Peraturan Tertulis\" berarti: Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Peraturan Tidak Tertulis\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Peraturan Tertulis",
-        "B": "Sanksi",
-        "C": "Lampiran",
-        "D": "Adat Istiadat"
+        "A": "Aturan atau kaidah perilaku yang disepakati masyarakat",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang",
+        "D": "Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Adat Istiadat\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Peraturan Tidak Tertulis\" berarti: Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Dalam materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", arti dari istilah \"Sanksi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Peraturan Tertulis",
-        "C": "Peraturan Tidak Tertulis",
-        "D": "Sanksi"
+        "A": "Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama",
+        "B": "Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah",
+        "C": "Hukuman atau akibat yang diterima jika melanggar aturan",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peraturan Tertulis\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Sanksi\" berarti: Hukuman atau akibat yang diterima jika melanggar aturan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "ipas-b6-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Aturan atau kaidah perilaku yang disepakati masyarakat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Peraturan Tidak Tertulis",
-        "B": "Adat Istiadat",
-        "C": "Sanksi",
-        "D": "Ringkasan"
+        "B": "Norma",
+        "C": "Peraturan Tertulis",
+        "D": "Adat Istiadat"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peraturan Tidak Tertulis\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Norma\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "ipas-b6-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Hukuman atau akibat yang diterima jika melanggar aturan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Adat Istiadat",
+        "A": "Catatan",
         "B": "Lampiran",
-        "C": "Sanksi",
-        "D": "Peraturan Tidak Tertulis"
+        "C": "Peraturan Tidak Tertulis",
+        "D": "Adat Istiadat"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sanksi\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Adat Istiadat\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "ipas-b6-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Peraturan Tidak Tertulis",
+        "B": "Catatan",
+        "C": "Lampiran",
+        "D": "Peraturan Tertulis"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peraturan Tertulis\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "ipas-b6-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Aturan kebiasaan lisan yang dipatuhi demi kenyamanan bersama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Peraturan Tidak Tertulis",
+        "B": "Norma",
+        "C": "Peraturan Tertulis",
+        "D": "Adat Istiadat"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peraturan Tidak Tertulis\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "ipas-b6-s2-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Hukuman atau akibat yang diterima jika melanggar aturan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Adat Istiadat",
+        "B": "Ringkasan",
+        "C": "Sanksi",
+        "D": "Lampiran"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sanksi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "ipas-b6-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
       "soal": "Perhatikan tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\" di atas! Data pada kolom sumber untuk \"Norma Kesopanan\" adalah ....",
       "tabel": {
@@ -556,91 +649,21 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Tuhan Yang Maha Esa (kitab suci)",
         "C": "Pergaulan / adat masyarakat",
-        "D": "Tuhan Yang Maha Esa (kitab suci)"
+        "D": "Hati nurani manusia"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya, Norma Kesopanan memiliki sumber: Pergaulan / adat masyarakat.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "ipas-b6-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali pengertian dari \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "ipas-b6-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. 2. Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. 3. Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "ipas-b6-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. 2. Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal). 3. Norma Kesopanan bersumber dari pergaulan (sanksi teguran); Norma Hukum dari negara (denda/penjara).",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "ipas-b6-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Norma hukum memiliki sifat paling tegas dan memaksa karena dibuat resmi oleh negara. 5. Peraturan tertulis dicatat resmi (tata tertib sekolah, UU); tidak tertulis berupa kebiasaan sopan santun. 6. Mencontek saat ujian melanggar norma kesusilaan sekaligus tata tertib tertulis sekolah.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "ipas-b6-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Norma, (b) Adat Istiadat, dan (c) Peraturan Tertulis!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Norma: Aturan atau kaidah perilaku yang disepakati masyarakat. (b) Adat Istiadat: Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah. (c) Peraturan Tertulis: Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "ipas-b6-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Tuliskan kembali rangkuman materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Empat norma masyarakat adalah agama, kesusilaan, kesopanan, dan hukum. Mematuhi aturan tertulis maupun tidak tertulis lahir dari kesadaran diri, bukan takut diawasi.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "ipas-b6-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Peraturan Tidak Tertulis\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Mengetuk pintu sebelum masuk rumah adalah aturan tidak tertulis.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "ipas-b6-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Perhatikan tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "ipas-b6-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Perhatikan tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\" di atas! Data pada kolom sumber untuk \"Norma Hukum\" adalah ....",
       "tabel": {
         "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
         "kolom": [
@@ -671,36 +694,176 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Pemerintah / undang-undang resmi",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Hati nurani manusia",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Empat Norma Masyarakat, Sumber, dan Sanksinya, Norma Hukum memiliki sumber: Pemerintah / undang-undang resmi.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "ipas-b6-s2-pg-25",
+      "indikator": "Menjelaskan pengertian Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"?",
+      "pilihan": {
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
+        "D": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengertian utamanya adalah: Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "ipas-b6-s2-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali pengertian dari \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat).",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "ipas-b6-s2-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. 2. Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. 3. Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "ipas-b6-s2-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. 2. Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal). 3. Norma Kesopanan bersumber dari pergaulan (sanksi teguran); Norma Hukum dari negara (denda/penjara).",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "ipas-b6-s2-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Norma hukum memiliki sifat paling tegas dan memaksa karena dibuat resmi oleh negara. 5. Peraturan tertulis dicatat resmi (tata tertib sekolah, UU); tidak tertulis berupa kebiasaan sopan santun. 6. Mencontek saat ujian melanggar norma kesusilaan sekaligus tata tertib tertulis sekolah.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "ipas-b6-s2-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Norma, (b) Adat Istiadat, dan (c) Peraturan Tertulis!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Norma: Aturan atau kaidah perilaku yang disepakati masyarakat. (b) Adat Istiadat: Kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah. (c) Peraturan Tertulis: Aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "ipas-b6-s2-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Tuliskan kembali rangkuman materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Empat norma masyarakat adalah agama, kesusilaan, kesopanan, dan hukum. Mematuhi aturan tertulis maupun tidak tertulis lahir dari kesadaran diri, bukan takut diawasi.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "ipas-b6-s2-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Peraturan Tidak Tertulis\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Mengetuk pintu sebelum masuk rumah adalah aturan tidak tertulis.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "ipas-b6-s2-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
+        "kolom": [
+          "Jenis Norma",
+          "Sumber",
+          "Sanksi Jika Melanggar"
+        ],
+        "baris": [
+          [
+            "Norma Agama",
+            "Tuhan Yang Maha Esa (kitab suci)",
+            "Dosa / balasan dari Tuhan"
+          ],
+          [
+            "Norma Kesusilaan",
+            "Hati nurani manusia",
+            "Rasa bersalah, malu, dan menyesal"
+          ],
+          [
+            "Norma Kesopanan",
+            "Pergaulan / adat masyarakat",
+            "Teguran, cemoohan, atau dikucilkan"
+          ],
+          [
+            "Norma Hukum",
+            "Pemerintah / undang-undang resmi",
+            "Tegas & memaksa (denda / penjara)"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Norma Agama: Tuhan Yang Maha Esa (kitab suci); Norma Kesusilaan: Hati nurani manusia",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "ipas-b6-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa yang terjadi jika di jalan raya tidak ada aturan lampu lalu lintas?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa yang terjadi jika di jalan raya tidak ada aturan lampu lalu lintas?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis, misalnya: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "ipas-b6-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
         "alt": "Ilustrasi materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis, misalnya: Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. dan Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

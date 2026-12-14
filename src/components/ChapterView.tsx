@@ -241,7 +241,7 @@ export function ChapterView({
                 >
                   <div className="min-w-0">
                     <div className={`text-[11px] font-mono-num font-bold ${active ? 'text-emerald-100' : 'text-slate-500 dark:text-slate-400'}`}>
-                      Sub Bab {s.subBabNo} · 20 PG · 10 Uraian
+                      Sub Bab {s.subBabNo} · {s.jumlahPilgan} PG · {s.jumlahUraian} Uraian
                     </div>
                     <div className="text-sm font-extrabold truncate">{s.subBabJudul}</div>
                   </div>
@@ -632,7 +632,7 @@ export function ChapterView({
                 className="btn-block btn-block-amber text-sm"
               >
                 <ShieldCheck className="h-4 w-4" />
-                <span>Mulai Ujian Aman (20 PG)</span>
+                <span>Mulai Ujian Aman ({subData.pilganCount || 25} PG)</span>
               </button>
             </div>
           </div>
@@ -683,8 +683,12 @@ export function ChapterView({
                   </div>
                   {u.bacaan && (
                     <div className="rounded border border-sky-200 dark:border-sky-800 bg-sky-50/70 dark:bg-sky-950/30 p-3 text-xs sm:text-sm text-slate-800 dark:text-slate-200 space-y-1">
-                      {u.bacaan.judul && <div className="font-extrabold text-sky-900 dark:text-sky-300">{u.bacaan.judul}</div>}
-                      <p className="leading-relaxed">{u.bacaan.teks}</p>
+                      {u.bacaan.judul && (
+                        <div className="font-extrabold text-sky-900 dark:text-sky-300">
+                          {u.bacaan.judul}
+                        </div>
+                      )}
+                      <p className="leading-relaxed whitespace-pre-line">{u.bacaan.teks}</p>
                     </div>
                   )}
                   {u.gambar && (
@@ -727,7 +731,8 @@ export function ChapterView({
                     </div>
                   )}
                   <div className="text-xs text-slate-500 dark:text-slate-400">
-                    {u.tulisKembali ? 'Latihan tulis ulang hafalan' : 'Penerapan / penalaran'} · Ruang cetak:{' '}
+                    {u.tulisKembali ? 'Latihan tulis ulang hafalan' : 'Penerapan / penalaran'}
+                    {u.hots ? ` · ${u.kognitif || 'HOTS'}` : ''} · Ruang cetak:{' '}
                     {u.barisJawaban} baris
                   </div>
 

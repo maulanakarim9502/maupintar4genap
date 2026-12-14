@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -139,62 +139,132 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 8, tentang Paragraf Deduktif, Induktif, dan Campuran. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 8, tentang Paragraf Deduktif, Induktif, dan Campuran. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-indonesia-b8-s2-pg-01",
       "indikator": "Membedakan paragraf deduktif, induktif, dan campuran dalam teks bacaan.",
       "soal": "Bacalah: \"Mencuci tangan membunuh kuman. Menggosok gigi mencegah gigi berlubang. Mandi dua kali membuat badan segar. Oleh karena itu, menjaga kebersihan diri sangat penting.\" Paragraf tersebut berjenis ....",
       "pilihan": {
-        "A": "Deduktif",
-        "B": "Campuran",
-        "C": "Induktif",
+        "A": "Induktif",
+        "B": "Deduktif",
+        "C": "Campuran",
         "D": "Ineratif"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Kalimat utamanya berada di akhir sebagai kesimpulan (\"Oleh karena itu, menjaga kebersihan diri sangat penting.\").",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Paragraf Deduktif, Induktif, dan Campuran\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Paragraf Deduktif, Induktif, dan Campuran\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Trik Cepat Deduktif vs Induktif: DE-pan vs IN-duk Akhir",
-        "teks": "Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN."
+        "judul": "Bacaan Panjang: Paragraf Deduktif, Induktif, dan Campuran",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paragraf Deduktif, Induktif, dan Campuran\". Secara sederhana, berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir). Bacalah kalimat pertama dan kalimat terakhir terlebih dahulu! Jika kalimat terakhir berisi kesimpulan dengan kata \"Jadi,\", \"Oleh karena itu,\", atau \"Dengan demikian,\", periksa apakah kalimat pertama bersifat khusus (induktif) atau juga umum (campuran).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Selain itu, contoh lainnya adalah induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Ide pokok (gagasan utama) berada di dalam kalimat utama. Ditambah lagi, kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama. Misalnya ketika menghadapi situasi seperti campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\", keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam surat kabar dan buku pelajaran, paragraf deduktif paling sering dipakai karena pembaca bisa langsung menangkap inti bacaan sejak kalimat pertama.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir)."
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Paragraf Deduktif, Induktif, dan Campuran\" adalah: Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Paragraf Deduktif, Induktif, dan Campuran\" adalah: Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Paragraf Deduktif, Induktif, dan Campuran\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Paragraf Deduktif, Induktif, dan Campuran. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Ide pokok (gagasan utama) berada di dalam kalimat utama. Mereka juga berlatih melalui contoh nyata, yaitu Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"."
+        "judul": "Bacaan Panjang: Paragraf Deduktif, Induktif, dan Campuran",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paragraf Deduktif, Induktif, dan Campuran\". Secara sederhana, berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir). Bacalah kalimat pertama dan kalimat terakhir terlebih dahulu! Jika kalimat terakhir berisi kesimpulan dengan kata \"Jadi,\", \"Oleh karena itu,\", atau \"Dengan demikian,\", periksa apakah kalimat pertama bersifat khusus (induktif) atau juga umum (campuran).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Selain itu, contoh lainnya adalah induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Ide pokok (gagasan utama) berada di dalam kalimat utama. Ditambah lagi, kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama. Misalnya ketika menghadapi situasi seperti campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\", keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam surat kabar dan buku pelajaran, paragraf deduktif paling sering dipakai karena pembaca bisa langsung menangkap inti bacaan sejak kalimat pertama.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Ide pokok (gagasan utama) berada di dalam kalimat utama.",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "C": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "D": "Ide pokok (gagasan utama) berada di dalam kalimat utama."
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Ide pokok (gagasan utama) berada di dalam kalimat utama.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Ide pokok (gagasan utama) berada di dalam kalimat utama.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-04",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Paragraf Deduktif, Induktif, dan Campuran\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Paragraf Deduktif, Induktif, dan Campuran",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paragraf Deduktif, Induktif, dan Campuran\". Secara sederhana, berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir). Bacalah kalimat pertama dan kalimat terakhir terlebih dahulu! Jika kalimat terakhir berisi kesimpulan dengan kata \"Jadi,\", \"Oleh karena itu,\", atau \"Dengan demikian,\", periksa apakah kalimat pertama bersifat khusus (induktif) atau juga umum (campuran).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Selain itu, contoh lainnya adalah induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Ide pokok (gagasan utama) berada di dalam kalimat utama. Ditambah lagi, kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama. Misalnya ketika menghadapi situasi seperti campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\", keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam surat kabar dan buku pelajaran, paragraf deduktif paling sering dipakai karena pembaca bisa langsung menangkap inti bacaan sejak kalimat pertama.",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\"",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
+      },
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\"",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
-      "soal": "Perhatikan tabel di atas! Pasangan letak kalimat utama yang benar untuk \"Deduktif\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan letak kalimat utama yang tepat untuk \"Deduktif\" adalah ....",
+      "tabel": {
+        "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+        "kolom": [
+          "Jenis Paragraf",
+          "Letak Kalimat Utama",
+          "Pola Pengembangan"
+        ],
+        "baris": [
+          [
+            "Deduktif",
+            "Awal paragraf (Depan)",
+            "Umum → Khusus"
+          ],
+          [
+            "Induktif",
+            "Akhir paragraf (Belakang)",
+            "Khusus → Umum (kesimpulan)"
+          ],
+          [
+            "Campuran",
+            "Awal dan Akhir paragraf",
+            "Umum → Khusus → Umum"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Awal paragraf (Depan)",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Akhir paragraf (Belakang)",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Deduktif\", kolom Letak Kalimat Utama menunjukkan: Awal paragraf (Depan).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+      "soal": "Perhatikan tabel di atas! Pasangan letak kalimat utama yang tepat untuk \"Induktif\" adalah ....",
       "tabel": {
         "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
         "kolom": [
@@ -222,94 +292,59 @@
       },
       "pilihan": {
         "A": "Awal dan Akhir paragraf",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Akhir paragraf (Belakang)",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
         "D": "Awal paragraf (Depan)"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Deduktif\", kolom Letak Kalimat Utama menunjukkan: Awal paragraf (Depan).",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b8-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
-      "soal": "Perhatikan tabel di atas! Pasangan letak kalimat utama yang benar untuk \"Induktif\" adalah ....",
-      "tabel": {
-        "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
-        "kolom": [
-          "Jenis Paragraf",
-          "Letak Kalimat Utama",
-          "Pola Pengembangan"
-        ],
-        "baris": [
-          [
-            "Deduktif",
-            "Awal paragraf (Depan)",
-            "Umum → Khusus"
-          ],
-          [
-            "Induktif",
-            "Akhir paragraf (Belakang)",
-            "Khusus → Umum (kesimpulan)"
-          ],
-          [
-            "Campuran",
-            "Awal dan Akhir paragraf",
-            "Umum → Khusus → Umum"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "Akhir paragraf (Belakang)",
-        "B": "Awal paragraf (Depan)",
-        "C": "Awal dan Akhir paragraf",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Pada baris tabel \"Induktif\", kolom Letak Kalimat Utama menunjukkan: Akhir paragraf (Belakang).",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b8-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
-      "soal": "Amati tabel di atas! Jenis Paragraf manakah yang paling sesuai dengan keterangan \"Umum → Khusus → Umum\"?",
-      "tabel": {
-        "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
-        "kolom": [
-          "Jenis Paragraf",
-          "Letak Kalimat Utama",
-          "Pola Pengembangan"
-        ],
-        "baris": [
-          [
-            "Deduktif",
-            "Awal paragraf (Depan)",
-            "Umum → Khusus"
-          ],
-          [
-            "Induktif",
-            "Akhir paragraf (Belakang)",
-            "Khusus → Umum (kesimpulan)"
-          ],
-          [
-            "Campuran",
-            "Awal dan Akhir paragraf",
-            "Umum → Khusus → Umum"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "Deduktif",
-        "B": "Tidak termasuk materi",
-        "C": "Campuran",
-        "D": "Induktif"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Umum → Khusus → Umum\" pada tabel tersebut merujuk pada Campuran.",
-      "level": "sulit"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama\" di atas! Jenis Paragraf manakah yang paling sesuai jika diketahui keterangan \"Umum → Khusus → Umum\"?",
+      "tabel": {
+        "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+        "kolom": [
+          "Jenis Paragraf",
+          "Letak Kalimat Utama",
+          "Pola Pengembangan"
+        ],
+        "baris": [
+          [
+            "Deduktif",
+            "Awal paragraf (Depan)",
+            "Umum → Khusus"
+          ],
+          [
+            "Induktif",
+            "Akhir paragraf (Belakang)",
+            "Khusus → Umum (kesimpulan)"
+          ],
+          [
+            "Campuran",
+            "Awal dan Akhir paragraf",
+            "Umum → Khusus → Umum"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bukan bagian dari tabel",
+        "B": "Campuran",
+        "C": "Semua pilihan tidak cocok",
+        "D": "Induktif"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Umum → Khusus → Umum\" kembali ke kolom pertama, jawabannya adalah Campuran.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Paragraf Deduktif, Induktif, dan Campuran\" adalah ....",
       "gambar": {
@@ -318,176 +353,232 @@
         "caption": "Amati ilustrasi tentang Paragraf Deduktif, Induktif, dan Campuran berikut."
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\""
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "C": "Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
+        "D": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Paragraf Deduktif, Induktif, dan Campuran\", misalnya: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\".",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-indonesia-b8-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Paragraf Deduktif, Induktif, dan Campuran\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-indonesia-b8-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Paragraf Deduktif, Induktif, dan Campuran\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
         "alt": "Ilustrasi materi Paragraf Deduktif, Induktif, dan Campuran untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Paragraf Deduktif, Induktif, dan Campuran berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama.",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "C": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "D": "Kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama."
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Paragraf Deduktif, Induktif, dan Campuran\" mengingatkan poin penting: Kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b8-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Kalimat Utama\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kalimat yang memuat gagasan pokok dalam sebuah paragraf",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kalimat yang mendukung atau merinci kalimat utama",
-        "D": "Paragraf dengan kalimat utama terletak di awal paragraf"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Kalimat Utama\" berarti: Kalimat yang memuat gagasan pokok dalam sebuah paragraf.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Paragraf Deduktif, Induktif, dan Campuran\" menegaskan prinsip: Kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Kalimat Penjelas\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Paragraf Deduktif, Induktif, dan Campuran\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir",
-        "B": "Paragraf dengan kalimat utama terletak di akhir paragraf",
-        "C": "Kalimat yang mendukung atau merinci kalimat utama",
-        "D": "Paragraf dengan kalimat utama terletak di awal paragraf"
+        "A": "Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"",
+        "B": "Paragraf DEDUKTIF: kalimat utama di AWAL paragraf (pola umum–khusus).",
+        "C": "Paragraf CAMPURAN: kalimat utama di AWAL dan ditegaskan kembali di AKHIR.",
+        "D": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Kalimat Penjelas\" berarti: Kalimat yang mendukung atau merinci kalimat utama.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Paragraf Deduktif, Induktif, dan Campuran. Pernyataan yang keliru adalah: \"Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Deduktif\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Paragraf Deduktif, Induktif, dan Campuran\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kalimat yang memuat gagasan pokok dalam sebuah paragraf",
-        "B": "Paragraf dengan kalimat utama terletak di awal paragraf",
-        "C": "Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "B": "Letak kalimat utama menentukan jenis paragraf: deduktif, induktif, atau campuran.",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Paragraf Deduktif\" berarti: Paragraf dengan kalimat utama terletak di awal paragraf.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Letak kalimat utama menentukan jenis paragraf: deduktif, induktif, atau campuran.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Induktif\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Kalimat Utama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kalimat yang memuat gagasan pokok dalam sebuah paragraf",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Paragraf dengan kalimat utama terletak di akhir paragraf"
+        "A": "Paragraf dengan kalimat utama terletak di akhir paragraf",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Kalimat yang memuat gagasan pokok dalam sebuah paragraf",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Paragraf Induktif\" berarti: Paragraf dengan kalimat utama terletak di akhir paragraf.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Kalimat Utama\" berarti: Kalimat yang memuat gagasan pokok dalam sebuah paragraf.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Campuran\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Kalimat Penjelas\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kalimat yang mendukung atau merinci kalimat utama",
-        "B": "Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Paragraf dengan kalimat utama terletak di awal paragraf",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Paragraf Campuran\" berarti: Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Kalimat Penjelas\" berarti: Kalimat yang mendukung atau merinci kalimat utama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kalimat yang memuat gagasan pokok dalam sebuah paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Deduktif\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kalimat Utama",
-        "B": "Paragraf Campuran",
-        "C": "Paragraf Deduktif",
-        "D": "Ringkasan"
+        "A": "Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir",
+        "B": "Paragraf dengan kalimat utama terletak di awal paragraf",
+        "C": "Kalimat yang mendukung atau merinci kalimat utama",
+        "D": "Paragraf dengan kalimat utama terletak di akhir paragraf"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Utama\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Paragraf Deduktif\" berarti: Paragraf dengan kalimat utama terletak di awal paragraf.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kalimat yang mendukung atau merinci kalimat utama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Induktif\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kalimat Penjelas",
-        "B": "Paragraf Campuran",
-        "C": "Catatan",
-        "D": "Paragraf Induktif"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Kalimat yang memuat gagasan pokok dalam sebuah paragraf",
+        "D": "Paragraf dengan kalimat utama terletak di akhir paragraf"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Penjelas\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Paragraf Induktif\" berarti: Paragraf dengan kalimat utama terletak di akhir paragraf.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama terletak di awal paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Dalam materi \"Paragraf Deduktif, Induktif, dan Campuran\", arti dari istilah \"Paragraf Campuran\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Paragraf Campuran",
-        "C": "Kalimat Penjelas",
-        "D": "Paragraf Deduktif"
+        "A": "Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Paragraf dengan kalimat utama terletak di awal paragraf",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Deduktif\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Paragraf Campuran\" berarti: Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama terletak di akhir paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kalimat yang memuat gagasan pokok dalam sebuah paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Paragraf Induktif",
-        "C": "Paragraf Deduktif",
-        "D": "Kalimat Utama"
+        "A": "Kalimat Utama",
+        "B": "Paragraf Deduktif",
+        "C": "Ringkasan",
+        "D": "Lampiran"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Induktif\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Utama\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kalimat yang mendukung atau merinci kalimat utama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Paragraf Campuran",
-        "B": "Catatan",
-        "C": "Paragraf Deduktif",
-        "D": "Lampiran"
+        "A": "Catatan",
+        "B": "Paragraf Deduktif",
+        "C": "Kalimat Penjelas",
+        "D": "Ringkasan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Campuran\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Penjelas\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b8-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama terletak di awal paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Paragraf Deduktif"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Deduktif\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama terletak di akhir paragraf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Kalimat Utama",
+        "B": "Kalimat Penjelas",
+        "C": "Paragraf Induktif",
+        "D": "Paragraf Deduktif"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Induktif\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Paragraf dengan kalimat utama di awal dan diulang/ditegaskan di akhir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Paragraf Campuran",
+        "C": "Paragraf Deduktif",
+        "D": "Ringkasan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Paragraf Campuran\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Perhatikan tabel \"Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama\" di atas! Data pada kolom letak kalimat utama untuk \"Campuran\" adalah ....",
       "tabel": {
@@ -516,34 +607,70 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Awal dan Akhir paragraf",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Awal dan Akhir paragraf",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Pada tabel Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama, Campuran memiliki letak kalimat utama: Awal dan Akhir paragraf.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-indonesia-b8-s2-pg-20",
+      "id": "bahasa-indonesia-b8-s2-pg-23",
       "indikator": "Menjelaskan pengertian Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Paragraf Deduktif, Induktif, dan Campuran\"?",
       "pilihan": {
-        "A": "Kebiasaan yang sebaiknya dihindari di lingkungan sekolah",
-        "B": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir)."
+        "A": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "B": "Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Pengertian utamanya adalah: Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-24",
+      "indikator": "Menentukan contoh nyata Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Salah satu contoh penerapan materi \"Paragraf Deduktif, Induktif, dan Campuran\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
+      },
+      "kunci": "C",
+      "pembahasan": "\"Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"\" merupakan contoh penerapan nyata dari Paragraf Deduktif, Induktif, dan Campuran.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "Salah satu contoh penerapan materi \"Paragraf Deduktif, Induktif, dan Campuran\" dalam kehidupan sehari-hari (kasus 2) adalah ....",
+      "pilihan": {
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "C": "Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
+      },
+      "kunci": "C",
+      "pembahasan": "\"Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"\" merupakan contoh penerapan nyata dari Paragraf Deduktif, Induktif, dan Campuran.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-indonesia-b8-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali pengertian dari \"Paragraf Deduktif, Induktif, dan Campuran\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -553,7 +680,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Paragraf Deduktif, Induktif, dan Campuran\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -563,7 +690,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Paragraf Deduktif, Induktif, dan Campuran\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -573,7 +700,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Paragraf Deduktif, Induktif, dan Campuran\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -583,7 +710,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Kalimat Utama, (b) Kalimat Penjelas, dan (c) Paragraf Deduktif!",
       "skor": 9,
       "barisJawaban": 4,
@@ -593,7 +720,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Tuliskan kembali rangkuman materi \"Paragraf Deduktif, Induktif, dan Campuran\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -603,7 +730,7 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Paragraf Induktif\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -613,8 +740,8 @@
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Perhatikan tabel \"Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
         "kolom": [
@@ -640,36 +767,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Deduktif: Awal paragraf (Depan); Induktif: Akhir paragraf (Belakang)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Di bagian mana biasanya letak kalimat terpenting dalam sebuah paragraf?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Di bagian mana biasanya letak kalimat terpenting dalam sebuah paragraf?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Paragraf Deduktif, Induktif, dan Campuran, misalnya: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Paragraf Deduktif, Induktif, dan Campuran\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Paragraf Deduktif, Induktif, dan Campuran\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
         "alt": "Ilustrasi materi Paragraf Deduktif, Induktif, dan Campuran untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Paragraf Deduktif, Induktif, dan Campuran berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Paragraf Deduktif, Induktif, dan Campuran, misalnya: Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\" dan Campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\".",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

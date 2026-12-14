@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -145,106 +145,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 5, tentang Teks Prosedur dan Bijak Menabung. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Indonesia, Bab 5, tentang Teks Prosedur dan Bijak Menabung. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-indonesia-b5-s2-pg-01",
       "indikator": "Mengidentifikasi ciri, struktur, dan kata kerja perintah pada teks prosedur menabung.",
       "soal": "Kalimat berikut yang merupakan kalimat perintah dalam teks prosedur adalah ....",
       "pilihan": {
-        "A": "Masukkan uang tabunganmu ke dalam celengan dengan rapi!",
-        "B": "Di manakah kamu membeli celengan kucing itu?",
-        "C": "Menabung sangat bermanfaat bagi masa depan kita.",
-        "D": "Adik sedang menabung di kamarnya setiap sore."
+        "A": "Adik sedang menabung di kamarnya setiap sore.",
+        "B": "Masukkan uang tabunganmu ke dalam celengan dengan rapi!",
+        "C": "Di manakah kamu membeli celengan kucing itu?",
+        "D": "Menabung sangat bermanfaat bagi masa depan kita."
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Kalimat perintah diawali kata kerja imperatif (\"Masukkan\") dan diakhiri tanda seru (!).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Teks Prosedur dan Bijak Menabung",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Teks Prosedur dan Bijak Menabung\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Teks Prosedur dan Bijak Menabung",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Teks Prosedur dan Bijak Menabung\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Prosedur Membuka Tabungan Pelajar di Koperasi Sekolah",
-        "teks": "1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang!"
+        "judul": "Bacaan Panjang: Teks Prosedur dan Bijak Menabung",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Teks Prosedur dan Bijak Menabung\". Secara sederhana, teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil. Struktur teks prosedur meliputi: (1) Judul, (2) Tujuan, (3) Alat dan bahan (jika membuat sesuatu), serta (4) Langkah-langkah yang diberi nomor.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Selain itu, contoh lainnya adalah petunjuk membuat celengan dari botol bekas di kelas 4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu. Ditambah lagi, struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah. Misalnya ketika menghadapi situasi seperti resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Kebiasaan menyisihkan Rp2.000,00 setiap hari akan terkumpul Rp60.000,00 dalam sebulan dan lebih dari Rp700.000,00 dalam setahun!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "B": "Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Teks Prosedur dan Bijak Menabung\" adalah: Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Teks Prosedur dan Bijak Menabung\" adalah: Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Teks Prosedur dan Bijak Menabung",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Teks Prosedur dan Bijak Menabung\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Teks Prosedur dan Bijak Menabung. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu. Mereka juga berlatih melalui contoh nyata, yaitu Petunjuk membuat celengan dari botol bekas di kelas 4.."
+        "judul": "Bacaan Panjang: Teks Prosedur dan Bijak Menabung",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Teks Prosedur dan Bijak Menabung\". Secara sederhana, teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil. Struktur teks prosedur meliputi: (1) Judul, (2) Tujuan, (3) Alat dan bahan (jika membuat sesuatu), serta (4) Langkah-langkah yang diberi nomor.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Selain itu, contoh lainnya adalah petunjuk membuat celengan dari botol bekas di kelas 4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu. Ditambah lagi, struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah. Misalnya ketika menghadapi situasi seperti resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Kebiasaan menyisihkan Rp2.000,00 setiap hari akan terkumpul Rp60.000,00 dalam sebulan dan lebih dari Rp700.000,00 dalam setahun!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
+        "A": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "B": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
         "C": "Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu.",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "D": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung"
       },
       "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Bagian Penting Teks Prosedur",
-      "soal": "Perhatikan tabel di atas! Pasangan isi yang benar untuk \"Judul\" adalah ....",
-      "tabel": {
-        "judul": "Bagian Penting Teks Prosedur",
-        "kolom": [
-          "Struktur",
-          "Isi",
-          "Contoh (Cara Menabung di Celengan)"
-        ],
-        "baris": [
-          [
-            "Judul",
-            "Nama kegiatan yang dilakukan",
-            "Cara Cerdas Menabung di Rumah"
-          ],
-          [
-            "Tujuan",
-            "Hasil yang ingin dicapai",
-            "Agar terkumpul uang untuk membeli tas sekolah"
-          ],
-          [
-            "Alat & Bahan",
-            "Perlengkapan yang dibutuhkan",
-            "Celengan, buku catatan, pensil"
-          ],
-          [
-            "Langkah-langkah",
-            "Urutan tindakan bernomor",
-            "1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya."
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Teks Prosedur dan Bijak Menabung\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Teks Prosedur dan Bijak Menabung",
+        "teks": "Pada pelajaran Bhs. Indonesia di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Teks Prosedur dan Bijak Menabung\". Secara sederhana, teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil. Struktur teks prosedur meliputi: (1) Judul, (2) Tujuan, (3) Alat dan bahan (jika membuat sesuatu), serta (4) Langkah-langkah yang diberi nomor.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Selain itu, contoh lainnya adalah petunjuk membuat celengan dari botol bekas di kelas 4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu. Ditambah lagi, struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah. Misalnya ketika menghadapi situasi seperti resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Kebiasaan menyisihkan Rp2.000,00 setiap hari akan terkumpul Rp60.000,00 dalam sebulan dan lebih dari Rp700.000,00 dalam setahun!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Nama kegiatan yang dilakukan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Perlengkapan yang dibutuhkan"
+        "A": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo."
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Judul\", kolom Isi menunjukkan: Nama kegiatan yang dilakukan.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Bagian Penting Teks Prosedur",
-      "soal": "Perhatikan tabel di atas! Pasangan isi yang benar untuk \"Tujuan\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan isi yang tepat untuk \"Judul\" adalah ....",
       "tabel": {
         "judul": "Bagian Penting Teks Prosedur",
         "kolom": [
@@ -277,18 +262,20 @@
       },
       "pilihan": {
         "A": "Urutan tindakan bernomor",
-        "B": "Perlengkapan yang dibutuhkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Hasil yang ingin dicapai"
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Nama kegiatan yang dilakukan"
       },
       "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Tujuan\", kolom Isi menunjukkan: Hasil yang ingin dicapai.",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"Judul\", kolom Isi menunjukkan: Nama kegiatan yang dilakukan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Bagian Penting Teks Prosedur",
-      "soal": "Amati tabel di atas! Struktur manakah yang paling sesuai dengan keterangan \"1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya.\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Bagian Penting Teks Prosedur",
+      "soal": "Perhatikan tabel di atas! Pasangan isi yang tepat untuk \"Tujuan\" adalah ....",
       "tabel": {
         "judul": "Bagian Penting Teks Prosedur",
         "kolom": [
@@ -320,17 +307,65 @@
         ]
       },
       "pilihan": {
-        "A": "Tujuan",
-        "B": "Langkah-langkah",
-        "C": "Judul",
-        "D": "Alat & Bahan"
+        "A": "Hasil yang ingin dicapai",
+        "B": "Nama kegiatan yang dilakukan",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Urutan tindakan bernomor"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya.\" pada tabel tersebut merujuk pada Langkah-langkah.",
-      "level": "sulit"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Tujuan\", kolom Isi menunjukkan: Hasil yang ingin dicapai.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Bagian Penting Teks Prosedur",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Bagian Penting Teks Prosedur\" di atas! Struktur manakah yang paling sesuai jika diketahui keterangan \"1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya.\"?",
+      "tabel": {
+        "judul": "Bagian Penting Teks Prosedur",
+        "kolom": [
+          "Struktur",
+          "Isi",
+          "Contoh (Cara Menabung di Celengan)"
+        ],
+        "baris": [
+          [
+            "Judul",
+            "Nama kegiatan yang dilakukan",
+            "Cara Cerdas Menabung di Rumah"
+          ],
+          [
+            "Tujuan",
+            "Hasil yang ingin dicapai",
+            "Agar terkumpul uang untuk membeli tas sekolah"
+          ],
+          [
+            "Alat & Bahan",
+            "Perlengkapan yang dibutuhkan",
+            "Celengan, buku catatan, pensil"
+          ],
+          [
+            "Langkah-langkah",
+            "Urutan tindakan bernomor",
+            "1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Semua pilihan tidak cocok",
+        "B": "Bukan bagian dari tabel",
+        "C": "Langkah-langkah",
+        "D": "Judul"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya.\" kembali ke kolom pertama, jawabannya adalah Langkah-langkah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Teks Prosedur dan Bijak Menabung",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Teks Prosedur dan Bijak Menabung\" adalah ....",
       "gambar": {
@@ -339,176 +374,232 @@
         "caption": "Amati ilustrasi tentang Teks Prosedur dan Bijak Menabung berikut."
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah."
+        "A": "Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "D": "Menolak bekerja sama dan menyela pembicaraan teman saat diskusi kelas berlangsung"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Teks Prosedur dan Bijak Menabung\", misalnya: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-indonesia-b5-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Teks Prosedur dan Bijak Menabung",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Teks Prosedur dan Bijak Menabung\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-indonesia-b5-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Teks Prosedur dan Bijak Menabung\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
         "alt": "Ilustrasi materi Teks Prosedur dan Bijak Menabung untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Teks Prosedur dan Bijak Menabung berikut."
       },
       "pilihan": {
-        "A": "Struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah.",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Teks Prosedur dan Bijak Menabung\" mengingatkan poin penting: Struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-indonesia-b5-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
-      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Teks Prosedur\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Tersusun secara teratur dan berurutan dari awal hingga akhir",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan",
-        "D": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan"
+        "A": "Menulis laporan pengamatan atau berita tanpa mengecek fakta serta ejaan yang benar",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "D": "Struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Teks Prosedur\" berarti: Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Teks Prosedur dan Bijak Menabung\" menegaskan prinsip: Struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
-      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Kalimat Perintah\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Teks Prosedur dan Bijak Menabung\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kalimat yang meminta atau menyuruh melakukan suatu tindakan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Menabung sebaiknya menyisihkan uang di awal, bukan menunggu sisa jika habis.",
+        "B": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "C": "Ciri kebahasaan: menggunakan kalimat perintah (misalnya: siapkan, potong, masukkan).",
+        "D": "Teks prosedur membantu pembaca menyelesaikan pekerjaan dengan urutan yang benar."
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Kalimat Perintah\" berarti: Kalimat yang meminta atau menyuruh melakukan suatu tindakan.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Teks Prosedur dan Bijak Menabung. Pernyataan yang keliru adalah: \"Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
-      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Menabung\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Teks Prosedur dan Bijak Menabung\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Tersusun secara teratur dan berurutan dari awal hingga akhir",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan",
+        "C": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "D": "Teks prosedur membantu pembaca menyelesaikan pekerjaan dengan urutan yang benar."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Menabung\" berarti: Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Teks prosedur membantu pembaca menyelesaikan pekerjaan dengan urutan yang benar.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
-      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Runtut\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Teks Prosedur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tersusun secara teratur dan berurutan dari awal hingga akhir",
-        "B": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya"
+        "A": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan",
+        "B": "Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya",
+        "C": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Runtut\" berarti: Tersusun secara teratur dan berurutan dari awal hingga akhir.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Teks Prosedur\" berarti: Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
-      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Konjungsi Urutan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Kalimat Perintah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya",
-        "B": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan"
+        "A": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan",
+        "B": "Kalimat yang meminta atau menyuruh melakukan suatu tindakan",
+        "C": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan",
+        "D": "Tersusun secara teratur dan berurutan dari awal hingga akhir"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Konjungsi Urutan\" berarti: Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Kalimat Perintah\" berarti: Kalimat yang meminta atau menyuruh melakukan suatu tindakan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
+      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Menabung\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kalimat Perintah",
-        "B": "Menabung",
-        "C": "Lampiran",
-        "D": "Teks Prosedur"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan",
+        "C": "Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya",
+        "D": "Tersusun secara teratur dan berurutan dari awal hingga akhir"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Teks Prosedur\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Menabung\" berarti: Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kalimat yang meminta atau menyuruh melakukan suatu tindakan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
+      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Runtut\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kalimat Perintah",
-        "B": "Lampiran",
-        "C": "Ringkasan",
-        "D": "Teks Prosedur"
+        "A": "Tersusun secara teratur dan berurutan dari awal hingga akhir",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Perintah\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Runtut\" berarti: Tersusun secara teratur dan berurutan dari awal hingga akhir.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Teks Prosedur dan Bijak Menabung",
+      "soal": "Dalam materi \"Teks Prosedur dan Bijak Menabung\", arti dari istilah \"Konjungsi Urutan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Teks Prosedur",
-        "B": "Menabung",
-        "C": "Catatan",
-        "D": "Lampiran"
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Menabung\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Konjungsi Urutan\" berarti: Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tersusun secara teratur dan berurutan dari awal hingga akhir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Teks Prosedur",
-        "C": "Runtut",
-        "D": "Ringkasan"
+        "A": "Menabung",
+        "B": "Kalimat Perintah",
+        "C": "Teks Prosedur",
+        "D": "Runtut"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Runtut\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Teks Prosedur\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kalimat yang meminta atau menyuruh melakukan suatu tindakan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Runtut",
-        "B": "Menabung",
-        "C": "Konjungsi Urutan",
-        "D": "Lampiran"
+        "A": "Ringkasan",
+        "B": "Kalimat Perintah",
+        "C": "Lampiran",
+        "D": "Catatan"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Konjungsi Urutan\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kalimat Perintah\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-indonesia-b5-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Ringkasan",
+        "C": "Menabung",
+        "D": "Konjungsi Urutan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Menabung\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tersusun secara teratur dan berurutan dari awal hingga akhir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Kalimat Perintah",
+        "B": "Ringkasan",
+        "C": "Runtut",
+        "D": "Konjungsi Urutan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Runtut\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kata penghubung penanda urutan seperti pertama, lalu, kemudian, akhirnya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Konjungsi Urutan",
+        "B": "Menabung",
+        "C": "Teks Prosedur",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Konjungsi Urutan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Teks Prosedur dan Bijak Menabung",
       "soal": "Perhatikan tabel \"Bagian Penting Teks Prosedur\" di atas! Data pada kolom isi untuk \"Alat & Bahan\" adalah ....",
       "tabel": {
@@ -542,17 +633,19 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Nama kegiatan yang dilakukan",
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
         "C": "Perlengkapan yang dibutuhkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Bagian Penting Teks Prosedur, Alat & Bahan memiliki isi: Perlengkapan yang dibutuhkan.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-indonesia-b5-s2-pg-20",
+      "id": "bahasa-indonesia-b5-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Teks Prosedur dan Bijak Menabung",
       "soal": "Perhatikan tabel \"Bagian Penting Teks Prosedur\" di atas! Data pada kolom isi untuk \"Langkah-langkah\" adalah ....",
       "tabel": {
@@ -586,20 +679,54 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Urutan tindakan bernomor",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Urutan tindakan bernomor",
+        "D": "Nama kegiatan yang dilakukan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Bagian Penting Teks Prosedur, Langkah-langkah memiliki isi: Urutan tindakan bernomor.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Teks Prosedur dan Bijak Menabung",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Teks Prosedur dan Bijak Menabung\"?",
+      "pilihan": {
+        "A": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Mengabaikan keragaman budaya dan aturan musyawarah di lingkungan sekolah maupun desa",
+        "D": "Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Teks Prosedur dan Bijak Menabung",
+      "soal": "Salah satu contoh penerapan materi \"Teks Prosedur dan Bijak Menabung\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
+        "B": "Membuang sampah sembarangan ke saluran air atau tepi Sungai Porong hingga menyumbat aliran",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Membelanjakan seluruh uang jajan untuk keinginan sesaat tanpa menyisihkan tabungan"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.\" merupakan contoh penerapan nyata dari Teks Prosedur dan Bijak Menabung.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-indonesia-b5-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali pengertian dari \"Teks Prosedur dan Bijak Menabung\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -609,7 +736,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Teks Prosedur dan Bijak Menabung\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -619,7 +746,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Teks Prosedur dan Bijak Menabung\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -629,7 +756,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Teks Prosedur dan Bijak Menabung\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -639,7 +766,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Teks Prosedur, (b) Kalimat Perintah, dan (c) Menabung!",
       "skor": 9,
       "barisJawaban": 4,
@@ -649,7 +776,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Tuliskan kembali rangkuman materi \"Teks Prosedur dan Bijak Menabung\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -659,7 +786,7 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Runtut\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -669,8 +796,8 @@
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
-      "soal": "Perhatikan tabel \"Bagian Penting Teks Prosedur\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Bagian Penting Teks Prosedur\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Bagian Penting Teks Prosedur",
         "kolom": [
@@ -701,36 +828,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Judul: Nama kegiatan yang dilakukan; Tujuan: Hasil yang ingin dicapai",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apakah kamu memiliki celengan atau tabungan sekolah?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apakah kamu memiliki celengan atau tabungan sekolah?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Teks Prosedur dan Bijak Menabung, misalnya: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Teks Prosedur dan Bijak Menabung",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Teks Prosedur dan Bijak Menabung\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Teks Prosedur dan Bijak Menabung\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
         "alt": "Ilustrasi materi Teks Prosedur dan Bijak Menabung untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Teks Prosedur dan Bijak Menabung berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Teks Prosedur dan Bijak Menabung, misalnya: Petunjuk membuat celengan dari botol bekas di kelas 4. dan Resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

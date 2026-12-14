@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -139,7 +139,7 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 3, tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Tari, Bab 3, tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-tari-b3-s1-pg-01",
@@ -147,107 +147,99 @@
       "soal": "Penari yang menguasai gerak dengan luwes dan tepat ketukan musik, tetapi wajahnya tampak kaku tanpa penghayatan watak tokoh, berarti masih kurang pada unsur ....",
       "pilihan": {
         "A": "Wirasa",
-        "B": "Wirama",
+        "B": "Wiraga",
         "C": "Pola lantai",
-        "D": "Wiraga"
+        "D": "Wirama"
       },
       "kunci": "A",
       "pembahasan": "Wirasa menyangkut penjiwaan karakter, ekspresi wajah, dan rasa cerita.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-tari-b3-s1-pg-02",
       "indikator": "Membedakan arti Wiraga, Wirama, dan Wirasa serta menerapkannya untuk menirukan watak tokoh cerita rakyat.",
       "soal": "Kesesuaian perubahan gerak penari dengan ketukan gendang dan irama musik pengiring disebut unsur ....",
       "pilihan": {
-        "A": "Wirasa",
-        "B": "Wiraga",
+        "A": "Wiraga",
+        "B": "Wirasa",
         "C": "Properti",
         "D": "Wirama"
       },
       "kunci": "D",
       "pembahasan": "Wirama adalah keselarasan gerak dengan irama dan tempo musik.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Rumus Tiga \"W\" Penari Hebat: Wi-RAGA, Wi-RAMA, Wi-RASA",
-        "teks": "Setiap guru tari tradisional mengajarkan tiga pilar utama penari: (1) WIRAGA = raga/tubuh yang hafal dan luwes melakukan setiap gerak; (2) WIRAMA = gerak tubuh kompak tepat jatuh pada ketukan irama musik/gamelan; (3) WIRASA = ekspresi wajah dan penghayatan jiwa sesuai watak tokoh (gagah, ceria, takut, atau sedih)! Tanpa salah satu dari ketiganya, tarian belum sempurna."
+        "judul": "Bacaan Panjang: Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+        "teks": "Pada pelajaran Seni Tari di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\". Secara sederhana, tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa). Untuk mengubah cerita rakyat (misalnya Sura & Baya atau Legenda Candi Pari) menjadi gerak tari pendek, bedakan gerakannya: tokoh bijak bergerak tenang-lembut dengan senyum ramah; tokoh hewan laut (ikan/buaya) memakai gerak meliuk atau menerjang tegas; rakyat bergotong royong bergerak kompak berpola melingkar.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setiap guru tari tradisional mengajarkan tiga pilar utama penari: (1) WIRAGA = raga/tubuh yang hafal dan luwes melakukan setiap gerak; (2) WIRAMA = gerak tubuh kompak tepat jatuh pada ketukan irama musik/gamelan; (3) WIRASA = ekspresi wajah dan penghayatan jiwa sesuai watak tokoh (gagah, ceria, takut, atau sedih)! Tanpa salah satu dari ketiganya, tarian belum sempurna. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh. Selain itu, contoh lainnya adalah wirama: perpindahan langkah tepat mengikuti pukulan kendang dan gong pengiring tari.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa. Ditambah lagi, wiraga = penguasaan dan keterampilan gerak raga/tubuh. Misalnya ketika menghadapi situasi seperti wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak siswa sering bingung antara Wiraga (dalam Tari = gerak tubuh) dengan Wiraga dalam Geguritan! Kuncinya sama: Raga selalu berarti tubuh fisik, Irama = ketukan, Rasa = penghayatan emosi.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa).",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa)."
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" adalah: Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa).",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" adalah: Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-tari-b3-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa. Mereka juga berlatih melalui contoh nyata, yaitu Wirama: perpindahan langkah tepat mengikuti pukulan kendang dan gong pengiring tari.."
+        "judul": "Bacaan Panjang: Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+        "teks": "Pada pelajaran Seni Tari di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\". Secara sederhana, tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa). Untuk mengubah cerita rakyat (misalnya Sura & Baya atau Legenda Candi Pari) menjadi gerak tari pendek, bedakan gerakannya: tokoh bijak bergerak tenang-lembut dengan senyum ramah; tokoh hewan laut (ikan/buaya) memakai gerak meliuk atau menerjang tegas; rakyat bergotong royong bergerak kompak berpola melingkar.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setiap guru tari tradisional mengajarkan tiga pilar utama penari: (1) WIRAGA = raga/tubuh yang hafal dan luwes melakukan setiap gerak; (2) WIRAMA = gerak tubuh kompak tepat jatuh pada ketukan irama musik/gamelan; (3) WIRASA = ekspresi wajah dan penghayatan jiwa sesuai watak tokoh (gagah, ceria, takut, atau sedih)! Tanpa salah satu dari ketiganya, tarian belum sempurna. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh. Selain itu, contoh lainnya adalah wirama: perpindahan langkah tepat mengikuti pukulan kendang dan gong pengiring tari.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa. Ditambah lagi, wiraga = penguasaan dan keterampilan gerak raga/tubuh. Misalnya ketika menghadapi situasi seperti wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak siswa sering bingung antara Wiraga (dalam Tari = gerak tubuh) dengan Wiraga dalam Geguritan! Kuncinya sama: Raga selalu berarti tubuh fisik, Irama = ketukan, Rasa = penghayatan emosi.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa.",
+        "D": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-tari-b3-s1-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Unsur Utama Seni Tari (3W)",
-      "soal": "Perhatikan tabel di atas! Pasangan akar kata yang benar untuk \"Wiraga\" adalah ....",
-      "tabel": {
-        "judul": "Tiga Unsur Utama Seni Tari (3W)",
-        "kolom": [
-          "Unsur",
-          "Akar Kata",
-          "Makna & Contoh Praktik"
-        ],
-        "baris": [
-          [
-            "Wiraga",
-            "Raga (Tubuh)",
-            "Hafal urutan gerak, kelenturan tangan, sikap kaki tepat"
-          ],
-          [
-            "Wirama",
-            "Irama (Ketukan)",
-            "Gerakan selaras dengan tempo musik, gendang, dan ketukan"
-          ],
-          [
-            "Wirasa",
-            "Rasa (Penghayatan)",
-            "Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+        "teks": "Pada pelajaran Seni Tari di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\". Secara sederhana, tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa). Untuk mengubah cerita rakyat (misalnya Sura & Baya atau Legenda Candi Pari) menjadi gerak tari pendek, bedakan gerakannya: tokoh bijak bergerak tenang-lembut dengan senyum ramah; tokoh hewan laut (ikan/buaya) memakai gerak meliuk atau menerjang tegas; rakyat bergotong royong bergerak kompak berpola melingkar.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setiap guru tari tradisional mengajarkan tiga pilar utama penari: (1) WIRAGA = raga/tubuh yang hafal dan luwes melakukan setiap gerak; (2) WIRAMA = gerak tubuh kompak tepat jatuh pada ketukan irama musik/gamelan; (3) WIRASA = ekspresi wajah dan penghayatan jiwa sesuai watak tokoh (gagah, ceria, takut, atau sedih)! Tanpa salah satu dari ketiganya, tarian belum sempurna. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh. Selain itu, contoh lainnya adalah wirama: perpindahan langkah tepat mengikuti pukulan kendang dan gong pengiring tari.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa. Ditambah lagi, wiraga = penguasaan dan keterampilan gerak raga/tubuh. Misalnya ketika menghadapi situasi seperti wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak siswa sering bingung antara Wiraga (dalam Tari = gerak tubuh) dengan Wiraga dalam Geguritan! Kuncinya sama: Raga selalu berarti tubuh fisik, Irama = ketukan, Rasa = penghayatan emosi.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Raga (Tubuh)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Irama (Ketukan)"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria.",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
       "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Wiraga\", kolom Akar Kata menunjukkan: Raga (Tubuh).",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-tari-b3-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Tiga Unsur Utama Seni Tari (3W)",
-      "soal": "Perhatikan tabel di atas! Pasangan akar kata yang benar untuk \"Wirama\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan akar kata yang tepat untuk \"Wiraga\" adalah ....",
       "tabel": {
         "judul": "Tiga Unsur Utama Seni Tari (3W)",
         "kolom": [
@@ -274,19 +266,21 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Irama (Ketukan)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Irama (Ketukan)",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Raga (Tubuh)"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Wirama\", kolom Akar Kata menunjukkan: Irama (Ketukan).",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Wiraga\", kolom Akar Kata menunjukkan: Raga (Tubuh).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-tari-b3-s1-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Tiga Unsur Utama Seni Tari (3W)",
-      "soal": "Amati tabel di atas! Unsur manakah yang paling sesuai dengan keterangan \"Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Unsur Utama Seni Tari (3W)",
+      "soal": "Perhatikan tabel di atas! Pasangan akar kata yang tepat untuk \"Wirama\" adalah ....",
       "tabel": {
         "judul": "Tiga Unsur Utama Seni Tari (3W)",
         "kolom": [
@@ -313,17 +307,60 @@
         ]
       },
       "pilihan": {
-        "A": "Semua pilihan salah",
-        "B": "Wirama",
-        "C": "Kategori lain di luar tabel",
-        "D": "Wirasa"
+        "A": "Rasa (Penghayatan)",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Irama (Ketukan)"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan \"Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah\" pada tabel tersebut merujuk pada Wirasa.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"Wirama\", kolom Akar Kata menunjukkan: Irama (Ketukan).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-tari-b3-s1-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Tiga Unsur Utama Seni Tari (3W)",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Tiga Unsur Utama Seni Tari (3W)\" di atas! Unsur manakah yang paling sesuai jika diketahui keterangan \"Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah\"?",
+      "tabel": {
+        "judul": "Tiga Unsur Utama Seni Tari (3W)",
+        "kolom": [
+          "Unsur",
+          "Akar Kata",
+          "Makna & Contoh Praktik"
+        ],
+        "baris": [
+          [
+            "Wiraga",
+            "Raga (Tubuh)",
+            "Hafal urutan gerak, kelenturan tangan, sikap kaki tepat"
+          ],
+          [
+            "Wirama",
+            "Irama (Ketukan)",
+            "Gerakan selaras dengan tempo musik, gendang, dan ketukan"
+          ],
+          [
+            "Wirasa",
+            "Rasa (Penghayatan)",
+            "Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Wirasa",
+        "B": "Wirama",
+        "C": "Wiraga",
+        "D": "Bukan bagian dari tabel"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Mimik wajah & penjiwaan suasana sedih, ceria, atau gagah\" kembali ke kolom pertama, jawabannya adalah Wirasa.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" adalah ....",
       "gambar": {
@@ -332,19 +369,21 @@
         "caption": "Amati ilustrasi tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh."
+        "A": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "B": "Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh.",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", misalnya: Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-tari-b3-s1-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-tari-b3-s1-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
         "alt": "Ilustrasi materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh untuk diamati siswa",
@@ -352,156 +391,210 @@
       },
       "pilihan": {
         "A": "Wiraga = penguasaan dan keterampilan gerak raga/tubuh.",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "C": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
       "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" mengingatkan poin penting: Wiraga = penguasaan dan keterampilan gerak raga/tubuh.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-tari-b3-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wiraga\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Tarian yang menceritakan alur kisah atau legenda daerah",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak",
-        "D": "Raut wajah penari sesuai watak dan suasana adegan tari"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Wiraga\" berarti: Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" menegaskan prinsip: Wiraga = penguasaan dan keterampilan gerak raga/tubuh.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-tari-b3-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wirama\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring",
-        "B": "Raut wajah penari sesuai watak dan suasana adegan tari",
-        "C": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak",
-        "D": "Tarian yang menceritakan alur kisah atau legenda daerah"
+        "A": "Ketiganya (Wiraga, Wirama, Wirasa) harus berpadu serempak saat tampil.",
+        "B": "Tiga unsur pokok penilaian seni tari adalah Wiraga, Wirama, dan Wirasa.",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Wiraga = penguasaan dan keterampilan gerak raga/tubuh."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Wirama\" berarti: Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-tari-b3-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wirasa\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Raut wajah penari sesuai watak dan suasana adegan tari",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Wiraga (tubuh), Wirama (irama), dan Wirasa (ekspresi) wajib menyatu dalam tari.",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Wirasa\" berarti: Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Wiraga (tubuh), Wirama (irama), dan Wirasa (ekspresi) wajib menyatu dalam tari.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-tari-b3-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Ekspresi (Mimik)\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wiraga\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Raut wajah penari sesuai watak dan suasana adegan tari",
-        "B": "Tarian yang menceritakan alur kisah atau legenda daerah",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak"
+        "B": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Ekspresi (Mimik)\" berarti: Raut wajah penari sesuai watak dan suasana adegan tari.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Wiraga\" berarti: Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Tari Naratif\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wirama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tarian yang menceritakan alur kisah atau legenda daerah",
-        "B": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak",
-        "C": "Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Tari Naratif\" berarti: Tarian yang menceritakan alur kisah atau legenda daerah.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Wirama\" berarti: Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Wirasa\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ekspresi (Mimik)",
-        "B": "Lampiran",
-        "C": "Wiraga",
-        "D": "Tari Naratif"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring",
+        "C": "Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh",
+        "D": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wiraga\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Wirasa\" berarti: Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Ekspresi (Mimik)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wiraga",
-        "B": "Wirasa",
-        "C": "Wirama",
-        "D": "Ringkasan"
+        "A": "Tarian yang menceritakan alur kisah atau legenda daerah",
+        "B": "Raut wajah penari sesuai watak dan suasana adegan tari",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirama\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Ekspresi (Mimik)\" berarti: Raut wajah penari sesuai watak dan suasana adegan tari.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Dalam materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\", arti dari istilah \"Tari Naratif\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tari Naratif",
-        "B": "Wirasa",
-        "C": "Wiraga",
-        "D": "Wirama"
+        "A": "Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring",
+        "B": "Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh",
+        "C": "Tarian yang menceritakan alur kisah atau legenda daerah",
+        "D": "Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirasa\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Tari Naratif\" berarti: Tarian yang menceritakan alur kisah atau legenda daerah.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-tari-b3-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Raut wajah penari sesuai watak dan suasana adegan tari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kemampuan dan keluwesan fisik/tubuh penari menampilkan rangkaian gerak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Wirama",
-        "B": "Wiraga",
-        "C": "Ekspresi (Mimik)",
+        "A": "Wiraga",
+        "B": "Lampiran",
+        "C": "Ringkasan",
         "D": "Wirasa"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekspresi (Mimik)\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wiraga\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-tari-b3-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tarian yang menceritakan alur kisah atau legenda daerah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Ketepatan gerak tubuh menyatu dengan irama dan ketukan musik pengiring\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ekspresi (Mimik)",
+        "B": "Catatan",
+        "C": "Wirama",
+        "D": "Wiraga"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirama\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Penghayatan emosi, ekspresi wajah, dan pendalaman karakter tokoh\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ringkasan",
         "B": "Ekspresi (Mimik)",
         "C": "Wiraga",
+        "D": "Wirasa"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirasa\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Raut wajah penari sesuai watak dan suasana adegan tari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ekspresi (Mimik)",
+        "B": "Tari Naratif",
+        "C": "Wiraga",
+        "D": "Wirama"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekspresi (Mimik)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tarian yang menceritakan alur kisah atau legenda daerah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Wirasa",
+        "B": "Ekspresi (Mimik)",
+        "C": "Wirama",
         "D": "Tari Naratif"
       },
       "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tari Naratif\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-tari-b3-s1-pg-20",
+      "id": "seni-tari-b3-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Perhatikan tabel \"Tiga Unsur Utama Seni Tari (3W)\" di atas! Data pada kolom akar kata untuk \"Wirasa\" adalah ....",
       "tabel": {
@@ -530,20 +623,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Raga (Tubuh)",
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
         "C": "Rasa (Penghayatan)",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Tiga Unsur Utama Seni Tari (3W), Wirasa memiliki akar kata: Rasa (Penghayatan).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\"?",
+      "pilihan": {
+        "A": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "B": "Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa).",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Tari bertema cerita rakyat mengekspresikan watak dan peristiwa kisah daerah (seperti asal-usul Candi Pari, Sura dan Baya, atau Timun Mas) dengan menyatukan tiga unsur utama tari: Wiraga (keterampilan gerak tubuh), Wirama (kesesuaian irama musik), dan Wirasa (penghayatan ekspresi dan rasa).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-tari-b3-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "Salah satu contoh penerapan materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh.",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh.\" merupakan contoh penerapan nyata dari Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "seni-tari-b3-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali pengertian dari \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -553,7 +680,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -563,7 +690,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -573,7 +700,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -583,7 +710,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Wiraga, (b) Wirama, dan (c) Wirasa!",
       "skor": 9,
       "barisJawaban": 4,
@@ -593,7 +720,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Tuliskan kembali rangkuman materi \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -603,7 +730,7 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Ekspresi (Mimik)\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -613,8 +740,8 @@
     },
     {
       "id": "seni-tari-b3-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Perhatikan tabel \"Tiga Unsur Utama Seni Tari (3W)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Tiga Unsur Utama Seni Tari (3W)\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Tiga Unsur Utama Seni Tari (3W)",
         "kolom": [
@@ -640,36 +767,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Wiraga: Raga (Tubuh); Wirama: Irama (Ketukan)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-tari-b3-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Jika kamu menari memerankan tokoh nelayan tangguh dari Sidoarjo, seperti apa raut wajah dan tenaga gerakmu?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika kamu menari memerankan tokoh nelayan tangguh dari Sidoarjo, seperti apa raut wajah dan tenaga gerakmu?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh, misalnya: Wiraga: kaki mendak kokoh, tangan melentik atau mengepal rapi sesuai bentuk gerak tokoh.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-tari-b3-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
         "alt": "Ilustrasi materi Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Unsur Utama Tari (Wiraga, Wirama, Wirasa) & Ekspresi Tokoh, misalnya: Wirama: perpindahan langkah tepat mengikuti pukulan kendang dan gong pengiring tari. dan Wirasa: wajah ceria penuh syukur saat menari bertema panen padi di desa Porong, atau tegas pemberani saat menari tokoh kesatria..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

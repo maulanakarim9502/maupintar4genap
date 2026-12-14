@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -145,125 +145,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 7, tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-jawa-b7-s1-pg-01",
       "indikator": "Membedakan 5 sandhangan swara (wulu, suku, pepet, taling, taling tarung) beserta posisinya.",
       "soal": "Tembung \"sate\" lan \"lele\" yen ditulis nganggo aksara Jawa mbutuhake sandhangan swara ....",
       "pilihan": {
-        "A": "Wulu (i)",
-        "B": "Pepet (ê)",
-        "C": "Taling (é)",
-        "D": "Suku (u)"
+        "A": "Suku (u)",
+        "B": "Wulu (i)",
+        "C": "Pepet (ê)",
+        "D": "Taling (é)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Swara é sing cetha ing tembung sate lan lele ditulis nganggo taling.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-02",
       "indikator": "Membedakan 5 sandhangan swara (wulu, suku, pepet, taling, taling tarung) beserta posisinya.",
       "soal": "Sandhangan swara kanggo swara \"o\" (tuladha: soto, toko) kang ngapit aksara kiwa lan tengen diarani ....",
       "pilihan": {
-        "A": "Wulu",
-        "B": "Taling tarung",
+        "A": "Taling tarung",
+        "B": "Wulu",
         "C": "Suku",
         "D": "Pepet"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Taling tarung dipasang ing kiwa lan tengen aksara kanggo ngasilake swara \"o\".",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-        "teks": "Bedakna unine: \"pepet\" unine ê (sega, kebon, weteng, petis), dene \"taling\" unine é/è (sate, lele, kene, jahe). Yen salah sandhangan, wacane uga dadi beda! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\"."
+        "judul": "Bacaan Panjang: Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\". Secara sederhana, sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung). Bedakna unine: \"pepet\" unine ê (sega, kebon, weteng, petis), dene \"taling\" unine é/è (sate, lele, kene, jahe). Yen salah sandhangan, wacane uga dadi beda!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\". Selain itu, contoh lainnya adalah suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). Ditambah lagi, sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung. Misalnya ketika menghadapi situasi seperti pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\"., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembung \"Porong\" lan \"Sidoarjo\" menawa ditulis nganggo aksara Jawa padha-padha nganggo sandhangan taling tarung (o)!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung)."
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "C": "Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung).",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" adalah: Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" adalah: Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Sandhangan Swara Aksara Jawa (i, u, e, é, o). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). Mereka juga berlatih melalui contoh nyata, yaitu Suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\".."
+        "judul": "Bacaan Panjang: Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\". Secara sederhana, sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung). Bedakna unine: \"pepet\" unine ê (sega, kebon, weteng, petis), dene \"taling\" unine é/è (sate, lele, kene, jahe). Yen salah sandhangan, wacane uga dadi beda!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\". Selain itu, contoh lainnya adalah suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). Ditambah lagi, sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung. Misalnya ketika menghadapi situasi seperti pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\"., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembung \"Porong\" lan \"Sidoarjo\" menawa ditulis nganggo aksara Jawa padha-padha nganggo sandhangan taling tarung (o)!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga).",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "B": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "C": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "D": "Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga)."
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga).",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Lima Sandhangan Swara Aksara Jawa",
-      "soal": "Perhatikan tabel di atas! Pasangan swara vokal yang benar untuk \"Wulu\" adalah ....",
-      "tabel": {
-        "judul": "Lima Sandhangan Swara Aksara Jawa",
-        "kolom": [
-          "Jeneng Sandhangan",
-          "Swara Vokal",
-          "Papan Pasang & Tuladha"
-        ],
-        "baris": [
-          [
-            "Wulu",
-            "i",
-            "Ndhuwur aksara (pipi, pari)"
-          ],
-          [
-            "Suku",
-            "u",
-            "Ngisor aksara (buku, guru)"
-          ],
-          [
-            "Pepet",
-            "ê (lemah)",
-            "Ndhuwur aksara (sega, petis)"
-          ],
-          [
-            "Taling",
-            "é / è (jelas)",
-            "Ngarep/kiwa aksara (sate, lele)"
-          ],
-          [
-            "Taling tarung",
-            "o",
-            "Ngapit kiwa–tengen (soto, loro)"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\". Secara sederhana, sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung). Bedakna unine: \"pepet\" unine ê (sega, kebon, weteng, petis), dene \"taling\" unine é/è (sate, lele, kene, jahe). Yen salah sandhangan, wacane uga dadi beda!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\". Selain itu, contoh lainnya adalah suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). Ditambah lagi, sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung. Misalnya ketika menghadapi situasi seperti pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\"., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembung \"Porong\" lan \"Sidoarjo\" menawa ditulis nganggo aksara Jawa padha-padha nganggo sandhangan taling tarung (o)!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "i",
-        "C": "u",
-        "D": "é / è (jelas)"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\".",
+        "C": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "D": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng"
       },
       "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Wulu\", kolom Swara Vokal menunjukkan: i.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Lima Sandhangan Swara Aksara Jawa",
-      "soal": "Perhatikan tabel di atas! Pasangan swara vokal yang benar untuk \"Suku\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan swara vokal yang tepat untuk \"Wulu\" adalah ....",
       "tabel": {
         "judul": "Lima Sandhangan Swara Aksara Jawa",
         "kolom": [
@@ -300,19 +282,21 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "u",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "i",
+        "B": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Suku\", kolom Swara Vokal menunjukkan: u.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Wulu\", kolom Swara Vokal menunjukkan: i.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Lima Sandhangan Swara Aksara Jawa",
-      "soal": "Amati tabel di atas! Jeneng Sandhangan manakah yang paling sesuai dengan keterangan \"Ngapit kiwa–tengen (soto, loro)\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Lima Sandhangan Swara Aksara Jawa",
+      "soal": "Perhatikan tabel di atas! Pasangan swara vokal yang tepat untuk \"Suku\" adalah ....",
       "tabel": {
         "judul": "Lima Sandhangan Swara Aksara Jawa",
         "kolom": [
@@ -349,17 +333,70 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
-        "B": "Wulu",
-        "C": "Taling tarung",
-        "D": "Kategori lain di luar tabel"
+        "A": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "B": "u",
+        "C": "é / è (jelas)",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Ngapit kiwa–tengen (soto, loro)\" pada tabel tersebut merujuk pada Taling tarung.",
-      "level": "sulit"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Suku\", kolom Swara Vokal menunjukkan: u.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Lima Sandhangan Swara Aksara Jawa",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Lima Sandhangan Swara Aksara Jawa\" di atas! Jeneng Sandhangan manakah yang paling sesuai jika diketahui keterangan \"Ngapit kiwa–tengen (soto, loro)\"?",
+      "tabel": {
+        "judul": "Lima Sandhangan Swara Aksara Jawa",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara Vokal",
+          "Papan Pasang & Tuladha"
+        ],
+        "baris": [
+          [
+            "Wulu",
+            "i",
+            "Ndhuwur aksara (pipi, pari)"
+          ],
+          [
+            "Suku",
+            "u",
+            "Ngisor aksara (buku, guru)"
+          ],
+          [
+            "Pepet",
+            "ê (lemah)",
+            "Ndhuwur aksara (sega, petis)"
+          ],
+          [
+            "Taling",
+            "é / è (jelas)",
+            "Ngarep/kiwa aksara (sate, lele)"
+          ],
+          [
+            "Taling tarung",
+            "o",
+            "Ngapit kiwa–tengen (soto, loro)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Taling tarung",
+        "B": "Semua pilihan tidak cocok",
+        "C": "Bukan bagian dari tabel",
+        "D": "Pepet"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Ngapit kiwa–tengen (soto, loro)\" kembali ke kolom pertama, jawabannya adalah Taling tarung.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" adalah ....",
       "gambar": {
@@ -368,176 +405,232 @@
         "caption": "Amati ilustrasi tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o) berikut."
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\".",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\".",
+        "D": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", misalnya: Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\"..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-jawa-b7-s1-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-jawa-b7-s1-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Sandhangan Swara Aksara Jawa (i, u, e, é, o) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o) berikut."
       },
       "pilihan": {
-        "A": "Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung.",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "B": "Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung.",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/"
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" mengingatkan poin penting: Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Aksara Legena\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan",
-        "B": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)",
-        "C": "Sandhangan swara \"i\" ing ndhuwur aksara",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Aksara Legena\" berarti: 20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" menegaskan prinsip: Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Wulu\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)",
-        "B": "20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan",
-        "C": "Sandhangan swara \"u\" ing ngisor aksara",
-        "D": "Sandhangan swara \"i\" ing ndhuwur aksara"
+        "A": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "B": "Taling (é/è kaya \"sate\") ing ngarep aksara; Taling tarung (o kaya \"soto\") ngapit ngarep-mburi.",
+        "C": "Taling = é/è kaya \"sate, lele\" (ing kiwa/ngarep).",
+        "D": "Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Wulu\" berarti: Sandhangan swara \"i\" ing ndhuwur aksara.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o). Pernyataan yang keliru adalah: \"Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Suku\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Sandhangan swara \"u\" ing ngisor aksara",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)"
+        "A": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "B": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "C": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "D": "Lima sandhangan swara ngowahi vokal a dadi i, u, ê, é/è, lan o."
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Suku\" berarti: Sandhangan swara \"u\" ing ngisor aksara.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Lima sandhangan swara ngowahi vokal a dadi i, u, ê, é/è, lan o.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Pepet\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Aksara Legena\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)",
-        "B": "Sandhangan swara \"i\" ing ndhuwur aksara",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)"
+        "A": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "B": "20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan",
+        "C": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "D": "Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Pepet\" berarti: Sandhangan swara \"ê\" lemah (kaya: sega, bener).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Aksara Legena\" berarti: 20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Taling / Taling Tarung\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Wulu\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Sandhangan swara \"u\" ing ngisor aksara",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "B": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)",
+        "C": "Sandhangan swara \"i\" ing ndhuwur aksara",
         "D": "Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Taling / Taling Tarung\" berarti: Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung).",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Wulu\" berarti: Sandhangan swara \"i\" ing ndhuwur aksara.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Suku\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aksara Legena",
-        "B": "Wulu",
-        "C": "Lampiran",
-        "D": "Pepet"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Sandhangan swara \"u\" ing ngisor aksara",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Aksara Legena\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Suku\" berarti: Sandhangan swara \"u\" ing ngisor aksara.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"i\" ing ndhuwur aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Pepet\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Aksara Legena",
-        "C": "Suku",
-        "D": "Wulu"
+        "A": "Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)",
+        "B": "Sandhangan swara \"ê\" lemah (kaya: sega, bener)",
+        "C": "20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan",
+        "D": "Sandhangan swara \"i\" ing ndhuwur aksara"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wulu\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Pepet\" berarti: Sandhangan swara \"ê\" lemah (kaya: sega, bener).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"u\" ing ngisor aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Dalam materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\", arti dari istilah \"Taling / Taling Tarung\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Suku",
-        "B": "Wulu",
-        "C": "Taling / Taling Tarung",
-        "D": "Ringkasan"
+        "A": "Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)",
+        "B": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "C": "Sandhangan swara \"i\" ing ndhuwur aksara",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Suku\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Taling / Taling Tarung\" berarti: Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"ê\" lemah (kaya: sega, bener)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
+        "A": "Suku",
         "B": "Lampiran",
-        "C": "Pepet",
-        "D": "Catatan"
+        "C": "Ringkasan",
+        "D": "Aksara Legena"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pepet\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Aksara Legena\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"i\" ing ndhuwur aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Aksara Legena",
-        "B": "Lampiran",
-        "C": "Taling / Taling Tarung",
-        "D": "Catatan"
+        "A": "Taling / Taling Tarung",
+        "B": "Catatan",
+        "C": "Wulu",
+        "D": "Ringkasan"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Taling / Taling Tarung\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wulu\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b7-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"u\" ing ngisor aksara\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Suku",
+        "B": "Pepet",
+        "C": "Lampiran",
+        "D": "Aksara Legena"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Suku\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"ê\" lemah (kaya: sega, bener)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Suku",
+        "B": "Taling / Taling Tarung",
+        "C": "Aksara Legena",
+        "D": "Pepet"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pepet\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sandhangan swara \"é/è\" (taling) lan \"o\" (taling tarung)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Wulu",
+        "B": "Ringkasan",
+        "C": "Taling / Taling Tarung",
+        "D": "Suku"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Taling / Taling Tarung\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
       "soal": "Perhatikan tabel \"Lima Sandhangan Swara Aksara Jawa\" di atas! Data pada kolom swara vokal untuk \"Pepet\" adalah ....",
       "tabel": {
@@ -576,91 +669,21 @@
         ]
       },
       "pilihan": {
-        "A": "ê (lemah)",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "i",
-        "D": "o"
+        "A": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "é / è (jelas)",
+        "D": "ê (lemah)"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Pada tabel Lima Sandhangan Swara Aksara Jawa, Pepet memiliki swara vokal: ê (lemah).",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "bahasa-jawa-b7-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali pengertian dari \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung).",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b7-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\". 2. Suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\". 3. Pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\".",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). 2. Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung. 3. Wulu = i (ing ndhuwur); Suku = u (ing ngisor).",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Pepet = ê kaya \"sega, petis\" (ing ndhuwur). 5. Taling = é/è kaya \"sate, lele\" (ing kiwa/ngarep). 6. Taling tarung = o kaya \"soto, toko\" (ngapit kiwa lan tengen aksara).",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Aksara Legena, (b) Wulu, dan (c) Suku!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Aksara Legena: 20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan. (b) Wulu: Sandhangan swara \"i\" ing ndhuwur aksara. (c) Suku: Sandhangan swara \"u\" ing ngisor aksara.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Tuliskan kembali rangkuman materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Lima sandhangan swara ngowahi vokal a dadi i, u, ê, é/è, lan o. Bedakake pepet (ê) lan taling (é/è) kanthi ngrungokake unine.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Pepet\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Tembung \"sega\" nganggo pepet ing aksara sa.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "bahasa-jawa-b7-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Perhatikan tabel \"Lima Sandhangan Swara Aksara Jawa\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "bahasa-jawa-b7-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Perhatikan tabel \"Lima Sandhangan Swara Aksara Jawa\" di atas! Data pada kolom swara vokal untuk \"Taling\" adalah ....",
       "tabel": {
         "judul": "Lima Sandhangan Swara Aksara Jawa",
         "kolom": [
@@ -696,36 +719,216 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "o",
+        "B": "ê (lemah)",
+        "C": "i",
+        "D": "é / è (jelas)"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Lima Sandhangan Swara Aksara Jawa, Taling memiliki swara vokal: é / è (jelas).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Perhatikan tabel \"Lima Sandhangan Swara Aksara Jawa\" di atas! Data pada kolom swara vokal untuk \"Taling tarung\" adalah ....",
+      "tabel": {
+        "judul": "Lima Sandhangan Swara Aksara Jawa",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara Vokal",
+          "Papan Pasang & Tuladha"
+        ],
+        "baris": [
+          [
+            "Wulu",
+            "i",
+            "Ndhuwur aksara (pipi, pari)"
+          ],
+          [
+            "Suku",
+            "u",
+            "Ngisor aksara (buku, guru)"
+          ],
+          [
+            "Pepet",
+            "ê (lemah)",
+            "Ndhuwur aksara (sega, petis)"
+          ],
+          [
+            "Taling",
+            "é / è (jelas)",
+            "Ngarep/kiwa aksara (sate, lele)"
+          ],
+          [
+            "Taling tarung",
+            "o",
+            "Ngapit kiwa–tengen (soto, loro)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "i",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "o",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Lima Sandhangan Swara Aksara Jawa, Taling tarung memiliki swara vokal: o.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bahasa-jawa-b7-s1-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali pengertian dari \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Sandhangan swara yaiku tandha ing aksara Jawa kanggo ngowahi swara vokal asli \"a\" (nglegena) dadi swara vokal i, u, e (pepet), é/è (taling), utawa o (taling tarung).",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\". 2. Suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\". 3. Pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\".",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Cacahing aksara Jawa legena (Dentawyanjana) ana 20 (ha na ca ra ka ... nga). 2. Sandhangan swara cacahe ana 5: wulu, suku, pepet, taling, lan taling tarung. 3. Wulu = i (ing ndhuwur); Suku = u (ing ngisor).",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Pepet = ê kaya \"sega, petis\" (ing ndhuwur). 5. Taling = é/è kaya \"sate, lele\" (ing kiwa/ngarep). 6. Taling tarung = o kaya \"soto, toko\" (ngapit kiwa lan tengen aksara).",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Aksara Legena, (b) Wulu, dan (c) Suku!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Aksara Legena: 20 aksara Jawa dasar (ha–nga) sing durung oleh sandhangan. (b) Wulu: Sandhangan swara \"i\" ing ndhuwur aksara. (c) Suku: Sandhangan swara \"u\" ing ngisor aksara.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Tuliskan kembali rangkuman materi \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Lima sandhangan swara ngowahi vokal a dadi i, u, ê, é/è, lan o. Bedakake pepet (ê) lan taling (é/è) kanthi ngrungokake unine.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Pepet\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Tembung \"sega\" nganggo pepet ing aksara sa.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "bahasa-jawa-b7-s1-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Lima Sandhangan Swara Aksara Jawa\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Lima Sandhangan Swara Aksara Jawa",
+        "kolom": [
+          "Jeneng Sandhangan",
+          "Swara Vokal",
+          "Papan Pasang & Tuladha"
+        ],
+        "baris": [
+          [
+            "Wulu",
+            "i",
+            "Ndhuwur aksara (pipi, pari)"
+          ],
+          [
+            "Suku",
+            "u",
+            "Ngisor aksara (buku, guru)"
+          ],
+          [
+            "Pepet",
+            "ê (lemah)",
+            "Ndhuwur aksara (sega, petis)"
+          ],
+          [
+            "Taling",
+            "é / è (jelas)",
+            "Ngarep/kiwa aksara (sate, lele)"
+          ],
+          [
+            "Taling tarung",
+            "o",
+            "Ngapit kiwa–tengen (soto, loro)"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Wulu: i; Suku: u",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b7-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Aksara Jawa legena (ha, na, ca, ra, ka) asline unine vokal apa?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Aksara Jawa legena (ha, na, ca, ra, ka) asline unine vokal apa?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Sandhangan Swara Aksara Jawa (i, u, e, é, o), misalnya: Wulu (i) dipasang ing ndhuwur aksara → tuladha: \"siji\", \"pipi\".",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-jawa-b7-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sandhangan Swara Aksara Jawa (i, u, e, é, o)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Sandhangan Swara Aksara Jawa (i, u, e, é, o)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Sandhangan Swara Aksara Jawa (i, u, e, é, o) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Sandhangan Swara Aksara Jawa (i, u, e, é, o) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Sandhangan Swara Aksara Jawa (i, u, e, é, o), misalnya: Suku (u) dipasang ing ngisor aksara → tuladha: \"buku\", \"tuku\". dan Pepet (ê kaya \"sega\") dipasang ing ndhuwur aksara → tuladha: \"sega\", \"telu\"..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 12, tentang Talking About Others’ Transportation (He/She goes ...). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 12, tentang Talking About Others’ Transportation (He/She goes ...). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-inggris-b12-s1-pg-01",
       "indikator": "Menggunakan \"How does he/she go ...?\" dan \"He/She goes ... by ...\".",
       "soal": "Complete the dialogue: \"How ... your mother go to the market?\" — \"She ... by pedicab.\"",
       "pilihan": {
-        "A": "do; goes",
+        "A": "does; goes",
         "B": "do; go",
-        "C": "does; goes",
+        "C": "do; goes",
         "D": "does; go"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "\"Your mother\" setara \"she\", sehingga tanya pakai \"does\" dan jawab pakai \"goes\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Talking About Others’ Transportation (He/She goes ...)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Talking About Others’ Transportation (He/She goes ...)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Talking About Others’ Transportation (He/She goes ...)",
-        "teks": "Pada kalimat tanya: \"How does she go?\" (BUKAN \"How does she goes?\"). Pada kalimat jawaban positif baru memakai \"goes\": \"She goes by car.\" Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa A: How does Made go to school? B: He goes to school by bike."
+        "judul": "Bacaan Panjang: Talking About Others’ Transportation (He/She goes ...)",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Talking About Others’ Transportation (He/She goes ...)\". Secara sederhana, saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\"). Pada kalimat tanya: \"How does she go?\" (BUKAN \"How does she goes?\"). Pada kalimat jawaban positif baru memakai \"goes\": \"She goes by car.\"\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika a: How does Made go to school? B: He goes to school by bike. Selain itu, contoh lainnya adalah a: How does your mother go to Porong Market? B: She goes to the market by motorcycle.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: I/You/We/They → pakai \"do\" dan \"go\". Ditambah lagi, he/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban). Misalnya ketika menghadapi situasi seperti a: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Di Inggris, bus tingkat merah yang ikonik disebut \"double-decker bus\"!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\").",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\")."
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Talking About Others’ Transportation (He/She goes ...)\" adalah: Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\").",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Talking About Others’ Transportation (He/She goes ...)\" adalah: Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\").",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Talking About Others’ Transportation (He/She goes ...)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Talking About Others’ Transportation (He/She goes ...). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: I/You/We/They → pakai \"do\" dan \"go\". Mereka juga berlatih melalui contoh nyata, yaitu A: How does your mother go to Porong Market? B: She goes to the market by motorcycle.."
+        "judul": "Bacaan Panjang: Talking About Others’ Transportation (He/She goes ...)",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Talking About Others’ Transportation (He/She goes ...)\". Secara sederhana, saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\"). Pada kalimat tanya: \"How does she go?\" (BUKAN \"How does she goes?\"). Pada kalimat jawaban positif baru memakai \"goes\": \"She goes by car.\"\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika a: How does Made go to school? B: He goes to school by bike. Selain itu, contoh lainnya adalah a: How does your mother go to Porong Market? B: She goes to the market by motorcycle.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: I/You/We/They → pakai \"do\" dan \"go\". Ditambah lagi, he/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban). Misalnya ketika menghadapi situasi seperti a: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Di Inggris, bus tingkat merah yang ikonik disebut \"double-decker bus\"!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
         "B": "I/You/We/They → pakai \"do\" dan \"go\".",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
       },
       "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: I/You/We/They → pakai \"do\" dan \"go\".",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: I/You/We/They → pakai \"do\" dan \"go\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Do vs Does",
-      "soal": "Perhatikan tabel di atas! Pasangan kalimat tanya yang benar untuk \"I / You\" adalah ....",
-      "tabel": {
-        "judul": "Perbandingan Do vs Does",
-        "kolom": [
-          "Subjek",
-          "Kalimat Tanya",
-          "Kalimat Jawaban"
-        ],
-        "baris": [
-          [
-            "I / You",
-            "How do you go to school?",
-            "I go to school by bike."
-          ],
-          [
-            "They / We",
-            "How do they go to Bali?",
-            "They go to Bali by ferry."
-          ],
-          [
-            "He / 1 laki-laki",
-            "How does he go to work?",
-            "He goes to work by car."
-          ],
-          [
-            "She / 1 perempuan",
-            "How does she go to market?",
-            "She goes to market on foot."
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Talking About Others’ Transportation (He/She goes ...)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Talking About Others’ Transportation (He/She goes ...)",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Talking About Others’ Transportation (He/She goes ...)\". Secara sederhana, saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\"). Pada kalimat tanya: \"How does she go?\" (BUKAN \"How does she goes?\"). Pada kalimat jawaban positif baru memakai \"goes\": \"She goes by car.\"\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika a: How does Made go to school? B: He goes to school by bike. Selain itu, contoh lainnya adalah a: How does your mother go to Porong Market? B: She goes to the market by motorcycle.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: I/You/We/They → pakai \"do\" dan \"go\". Ditambah lagi, he/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban). Misalnya ketika menghadapi situasi seperti a: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Di Inggris, bus tingkat merah yang ikonik disebut \"double-decker bus\"!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "How do they go to Bali?",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "How do you go to school?"
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "A: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane.",
+        "C": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "D": "Memakai \"How do you go\" lalu menjawab dengan nama makanan, bukan alat transportasi"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"I / You\", kolom Kalimat Tanya menunjukkan: How do you go to school?.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: A: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Do vs Does",
-      "soal": "Perhatikan tabel di atas! Pasangan kalimat tanya yang benar untuk \"They / We\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan kalimat tanya yang tepat untuk \"I / You\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Do vs Does",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "How does he go to work?",
-        "B": "How do they go to Bali?",
-        "C": "How does she go to market?",
-        "D": "How do you go to school?"
+        "A": "How do you go to school?",
+        "B": "How does she go to market?",
+        "C": "How do they go to Bali?",
+        "D": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"They / We\", kolom Kalimat Tanya menunjukkan: How do they go to Bali?.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"I / You\", kolom Kalimat Tanya menunjukkan: How do you go to school?.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Do vs Does",
-      "soal": "Amati tabel di atas! Subjek manakah yang paling sesuai dengan keterangan \"She goes to market on foot.\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Do vs Does",
+      "soal": "Perhatikan tabel di atas! Pasangan kalimat tanya yang tepat untuk \"They / We\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Do vs Does",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
-        "B": "She / 1 perempuan",
-        "C": "I / You",
-        "D": "Kategori lain di luar tabel"
+        "A": "How does she go to market?",
+        "B": "How do they go to Bali?",
+        "C": "How does he go to work?",
+        "D": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan \"She goes to market on foot.\" pada tabel tersebut merujuk pada She / 1 perempuan.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"They / We\", kolom Kalimat Tanya menunjukkan: How do they go to Bali?.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Perbandingan Do vs Does",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Perbandingan Do vs Does\" di atas! Subjek manakah yang paling sesuai jika diketahui keterangan \"She goes to market on foot.\"?",
+      "tabel": {
+        "judul": "Perbandingan Do vs Does",
+        "kolom": [
+          "Subjek",
+          "Kalimat Tanya",
+          "Kalimat Jawaban"
+        ],
+        "baris": [
+          [
+            "I / You",
+            "How do you go to school?",
+            "I go to school by bike."
+          ],
+          [
+            "They / We",
+            "How do they go to Bali?",
+            "They go to Bali by ferry."
+          ],
+          [
+            "He / 1 laki-laki",
+            "How does he go to work?",
+            "He goes to work by car."
+          ],
+          [
+            "She / 1 perempuan",
+            "How does she go to market?",
+            "She goes to market on foot."
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "They / We",
+        "B": "He / 1 laki-laki",
+        "C": "Kategori lain di luar isi tabel",
+        "D": "She / 1 perempuan"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"She goes to market on foot.\" kembali ke kolom pertama, jawabannya adalah She / 1 perempuan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Talking About Others’ Transportation (He/She goes ...)\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Talking About Others’ Transportation (He/She goes ...) berikut."
       },
       "pilihan": {
-        "A": "A: How does Made go to school? B: He goes to school by bike.",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "B": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "C": "A: How does Made go to school? B: He goes to school by bike.",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Talking About Others’ Transportation (He/She goes ...)\", misalnya: A: How does Made go to school? B: He goes to school by bike..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b12-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Talking About Others’ Transportation (He/She goes ...)\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-inggris-b12-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Talking About Others’ Transportation (He/She goes ...)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Talking About Others’ Transportation (He/She goes ...) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Talking About Others’ Transportation (He/She goes ...) berikut."
       },
       "pilihan": {
-        "A": "He/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban).",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "C": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu",
+        "D": "He/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban)."
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Talking About Others’ Transportation (He/She goes ...)\" mengingatkan poin penting: He/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban).",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b12-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"How does he go...?\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Pergi (untuk He/She/1 nama)",
-        "B": "Naik apa dia (laki-laki) pergi...?",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Naik apa dia (perempuan) pergi...?"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"How does he go...?\" berarti: Naik apa dia (laki-laki) pergi...?.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Talking About Others’ Transportation (He/She goes ...)\" menegaskan prinsip: He/She/It/1 nama → pakai \"does\" (tanya) dan \"goes\" (jawaban).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"How does she go...?\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Talking About Others’ Transportation (He/She goes ...)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Naik apa dia (perempuan) pergi...?",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Angkutan umum",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "A: How does your mother go to Porong Market? B: She goes to the market by motorcycle.",
+        "B": "Gunakan \"How does he/she go...?\" dan jawab \"He/She goes... by...\".",
+        "C": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "D": "Cici goes to her grandmother’s house by bus."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"How does she go...?\" berarti: Naik apa dia (perempuan) pergi...?.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Talking About Others’ Transportation (He/She goes ...). Pernyataan yang keliru adalah: \"Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"goes\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Talking About Others’ Transportation (He/She goes ...)\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Sopir / pilot pesawat",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Angkutan umum",
-        "D": "Pergi (untuk He/She/1 nama)"
+        "A": "Gunakan \"How does he/she go...?\" dan jawab \"He/She goes... by...\".",
+        "B": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"goes\" berarti: Pergi (untuk He/She/1 nama).",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Gunakan \"How does he/she go...?\" dan jawab \"He/She goes... by...\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"driver / pilot\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"How does he go...?\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Naik apa dia (perempuan) pergi...?",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Sopir / pilot pesawat"
+        "A": "Naik apa dia (laki-laki) pergi...?",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Pergi (untuk He/She/1 nama)",
+        "D": "Naik apa dia (perempuan) pergi...?"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"driver / pilot\" berarti: Sopir / pilot pesawat.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"How does he go...?\" berarti: Naik apa dia (laki-laki) pergi...?.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"public transport\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"How does she go...?\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Naik apa dia (laki-laki) pergi...?",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Angkutan umum",
-        "D": "Pergi (untuk He/She/1 nama)"
+        "A": "Naik apa dia (perempuan) pergi...?",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"public transport\" berarti: Angkutan umum.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"How does she go...?\" berarti: Naik apa dia (perempuan) pergi...?.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Naik apa dia (laki-laki) pergi...?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"goes\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "goes",
-        "C": "driver / pilot",
-        "D": "How does he go...?"
+        "A": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "B": "Pergi (untuk He/She/1 nama)",
+        "C": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"How does he go...?\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"goes\" berarti: Pergi (untuk He/She/1 nama).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Naik apa dia (perempuan) pergi...?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"driver / pilot\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "How does she go...?",
-        "B": "Ringkasan",
-        "C": "driver / pilot",
-        "D": "public transport"
+        "A": "Angkutan umum",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Sopir / pilot pesawat",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"How does she go...?\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"driver / pilot\" berarti: Sopir / pilot pesawat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pergi (untuk He/She/1 nama)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Dalam materi \"Talking About Others’ Transportation (He/She goes ...)\", arti dari istilah \"public transport\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "goes",
-        "B": "How does she go...?",
-        "C": "Catatan",
-        "D": "Lampiran"
+        "A": "Pergi (untuk He/She/1 nama)",
+        "B": "Angkutan umum",
+        "C": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "D": "Sopir / pilot pesawat"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"goes\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"public transport\" berarti: Angkutan umum.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sopir / pilot pesawat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Naik apa dia (laki-laki) pergi...?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "goes",
-        "B": "How does he go...?",
-        "C": "driver / pilot",
-        "D": "public transport"
+        "A": "driver / pilot",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "How does he go...?"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"driver / pilot\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"How does he go...?\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Angkutan umum\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Naik apa dia (perempuan) pergi...?\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "driver / pilot",
-        "C": "Catatan",
-        "D": "public transport"
+        "A": "How does he go...?",
+        "B": "public transport",
+        "C": "How does she go...?",
+        "D": "driver / pilot"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"public transport\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"How does she go...?\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b12-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pergi (untuk He/She/1 nama)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "goes",
+        "B": "Catatan",
+        "C": "How does he go...?",
+        "D": "driver / pilot"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"goes\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sopir / pilot pesawat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "How does she go...?",
+        "B": "Catatan",
+        "C": "Lampiran",
+        "D": "driver / pilot"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"driver / pilot\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Angkutan umum\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "How does she go...?",
+        "B": "public transport",
+        "C": "driver / pilot",
+        "D": "goes"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"public transport\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Perhatikan tabel \"Perbandingan Do vs Does\" di atas! Data pada kolom kalimat tanya untuk \"He / 1 laki-laki\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "How do you go to school?",
-        "B": "How does he go to work?",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "How do they go to Bali?",
+        "C": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "D": "How does he go to work?"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Pada tabel Perbandingan Do vs Does, He / 1 laki-laki memiliki kalimat tanya: How does he go to work?.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-inggris-b12-s1-pg-20",
+      "id": "bahasa-inggris-b12-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Perhatikan tabel \"Perbandingan Do vs Does\" di atas! Data pada kolom kalimat tanya untuk \"She / 1 perempuan\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "How do you go to school?",
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
         "C": "How does she go to market?",
-        "D": "How do they go to Bali?"
+        "D": "How does he go to work?"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Perbandingan Do vs Does, She / 1 perempuan memiliki kalimat tanya: How does she go to market?.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Talking About Others’ Transportation (He/She goes ...)\"?",
+      "pilihan": {
+        "A": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "B": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "C": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "D": "Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\")."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Saat membicarakan satu orang lain (he, she, my father, Cici), pertanyaan memakai \"does\" (\"How does he go to ...?\") dan jawaban memakai \"goes\" (\"He goes to ... by ...\").",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-inggris-b12-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "Salah satu contoh penerapan materi \"Talking About Others’ Transportation (He/She goes ...)\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Memakai \"How do you go\" lalu menjawab dengan nama makanan, bukan alat transportasi",
+        "B": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "C": "A: How does Made go to school? B: He goes to school by bike.",
+        "D": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas"
+      },
+      "kunci": "C",
+      "pembahasan": "\"A: How does Made go to school? B: He goes to school by bike.\" merupakan contoh penerapan nyata dari Talking About Others’ Transportation (He/She goes ...).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-inggris-b12-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali pengertian dari \"Talking About Others’ Transportation (He/She goes ...)\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Talking About Others’ Transportation (He/She goes ...)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Talking About Others’ Transportation (He/She goes ...)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Talking About Others’ Transportation (He/She goes ...)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) How does he go...?, (b) How does she go...?, dan (c) goes!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Tuliskan kembali rangkuman materi \"Talking About Others’ Transportation (He/She goes ...)\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"driver / pilot\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Perhatikan tabel \"Perbandingan Do vs Does\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Perbandingan Do vs Does\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Perbandingan Do vs Does",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "I / You: How do you go to school?; They / We: How do they go to Bali?",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: How does your father go to work?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: How does your father go to work?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Talking About Others’ Transportation (He/She goes ...), misalnya: A: How does Made go to school? B: He goes to school by bike.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-inggris-b12-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Talking About Others’ Transportation (He/She goes ...)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Talking About Others’ Transportation (He/She goes ...)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Talking About Others’ Transportation (He/She goes ...)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Talking About Others’ Transportation (He/She goes ...)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Talking About Others’ Transportation (He/She goes ...) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Talking About Others’ Transportation (He/She goes ...) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Talking About Others’ Transportation (He/She goes ...), misalnya: A: How does your mother go to Porong Market? B: She goes to the market by motorcycle. dan A: How does Mr. Rudi go to Jakarta? B: He goes to Jakarta by plane..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

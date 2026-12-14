@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -145,7 +145,7 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 2, tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar BTQ, Bab 2, tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "btq-b2-s1-pg-01",
@@ -156,14 +156,16 @@
         "teks": "Dalam Q.S. Al-Fil ayat 4 berbunyi \"Tarmiihim bihijaaratim min sijjiil\" (تَرْمِيْهِمْ بِحِجَارَةٍ). Perhatikan pertemuan mim sukun pada akhir kata tarmiihim dengan huruf berikutnya."
       },
       "pilihan": {
-        "A": "Izhar Syafawi",
-        "B": "Izhar Halqi",
+        "A": "Ikhfa Syafawi",
+        "B": "Izhar Syafawi",
         "C": "Idgham Mimi",
-        "D": "Ikhfa Syafawi"
+        "D": "Izhar Halqi"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Mim sukun bertemu Ba (ب) dibaca samar mendengung disebut Ikhfa Syafawi.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-02",
@@ -172,74 +174,61 @@
       "pilihan": {
         "A": "Ikhfa Haqiqi",
         "B": "Ikhfa Syafawi",
-        "C": "Idgham Mimi (Idgham Mitslain)",
-        "D": "Izhar Halqi"
+        "C": "Izhar Halqi",
+        "D": "Idgham Mimi (Idgham Mitslain)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Pertemuan dua huruf mim yang sama disebut Idgham Mimi atau Idgham Mitslain.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi. Mereka juga berlatih melalui contoh nyata, yaitu Ikhfa Syafawi (مْ + ب): وَمَا هُمْ بِمُؤْمِنِيْنَ (wa maa hum bimu’miniin).."
+        "judul": "Bacaan Panjang: Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+        "teks": "Pada pelajaran BTQ di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\". Secara sederhana, hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat). Untuk membedakan Ikhfa Syafawi dan Idgham Mimi, lihat huruf tepat sesudah mim sukun (مْ):\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Berbeda dengan hukum nun sukun, hukum mim sukun lebih mudah karena jumlah hukumnya hanya TIGA! Istilah \"Syafawi\" artinya bibir, sebab huruf Mim (م) dan Ba (ب) sama-sama diucapkan dengan merapatkan dua bibir. Jika مْ bertemu ب disebut Ikhfa Syafawi; jika مْ bertemu م disebut Idgham Mimi (Mitslain). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir). Selain itu, contoh lainnya adalah ikhfa Syafawi (مْ + ب): وَمَا هُمْ بِمُؤْمِنِيْنَ (wa maa hum bimu’miniin).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi. Ditambah lagi, ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب). Misalnya ketika menghadapi situasi seperti idgham Mimi (مْ + م): لَهُمْ مَّغْفِرَةٌ (lahum maghfirah — lebur ke mim tasydid + dengung)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak santri menghafal hukum Ikhfa Syafawi langsung lewat ayat hafalan Q.S. Al-Fil (\"tarmiihim bihijaarah\") dan Idgham Mimi lewat Q.S. Quraisy (\"ath’amahum min juu’\")!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi.",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya",
+        "B": "Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat).",
+        "C": "Membaca izhar halqi dengan dengung panjang padahal seharusnya jelas tanpa dengung",
+        "D": "Cara membaca Al-Qur’an secara terburu-buru tanpa memperhatikan makhraj dan hukum tajwid"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" adalah: Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "btq-b2-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Perhatikan tabel di atas! Pasangan pertemuan huruf yang benar untuk \"Ikhfa Syafawi\" adalah ....",
-      "tabel": {
-        "judul": "Perbandingan Ikhfa Syafawi dan Idgham Mimi",
-        "kolom": [
-          "Hukum Mim Sukun",
-          "Pertemuan Huruf",
-          "Cara Baca & Contoh"
-        ],
-        "baris": [
-          [
-            "Ikhfa Syafawi",
-            "مْ + ب (Ba)",
-            "Samar di bibir + dengung 2 harakat — تَرْمِيْهِمْ بِحِجَارَةٍ"
-          ],
-          [
-            "Idgham Mimi (Mitslain)",
-            "مْ + م (Mim)",
-            "Melebur jadi satu mim tasydid + dengung — لَهُمْ مَّغْفِرَةٌ"
-          ],
-          [
-            "Kesamaan Keduanya",
-            "Hanya huruf ب atau م",
-            "Sama-sama dibaca dengan ghunnah (berdengung)"
-          ]
-        ]
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+        "teks": "Pada pelajaran BTQ di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\". Secara sederhana, hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat). Untuk membedakan Ikhfa Syafawi dan Idgham Mimi, lihat huruf tepat sesudah mim sukun (مْ):\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Berbeda dengan hukum nun sukun, hukum mim sukun lebih mudah karena jumlah hukumnya hanya TIGA! Istilah \"Syafawi\" artinya bibir, sebab huruf Mim (م) dan Ba (ب) sama-sama diucapkan dengan merapatkan dua bibir. Jika مْ bertemu ب disebut Ikhfa Syafawi; jika مْ bertemu م disebut Idgham Mimi (Mitslain). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir). Selain itu, contoh lainnya adalah ikhfa Syafawi (مْ + ب): وَمَا هُمْ بِمُؤْمِنِيْنَ (wa maa hum bimu’miniin).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi. Ditambah lagi, ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب). Misalnya ketika menghadapi situasi seperti idgham Mimi (مْ + م): لَهُمْ مَّغْفِرَةٌ (lahum maghfirah — lebur ke mim tasydid + dengung)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak santri menghafal hukum Ikhfa Syafawi langsung lewat ayat hafalan Q.S. Al-Fil (\"tarmiihim bihijaarah\") dan Idgham Mimi lewat Q.S. Quraisy (\"ath’amahum min juu’\")!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "مْ + ب (Ba)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi.",
+        "B": "Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya",
+        "C": "Hukum bacaan yang menyamakan seluruh tanda sukun dan tanwin tanpa melihat huruf sesudahnya",
+        "D": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Ikhfa Syafawi\", kolom Pertemuan Huruf menunjukkan: مْ + ب (Ba).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "btq-b2-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Perhatikan tabel di atas! Pasangan pertemuan huruf yang benar untuk \"Idgham Mimi (Mitslain)\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan pertemuan huruf yang tepat untuk \"Ikhfa Syafawi\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Ikhfa Syafawi dan Idgham Mimi",
         "kolom": [
@@ -267,18 +256,20 @@
       },
       "pilihan": {
         "A": "Hanya huruf ب atau م",
-        "B": "مْ + م (Mim)",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Hukum bacaan yang menyamakan seluruh tanda sukun dan tanwin tanpa melihat huruf sesudahnya",
+        "C": "مْ + ب (Ba)",
+        "D": "Cara membaca Al-Qur’an secara terburu-buru tanpa memperhatikan makhraj dan hukum tajwid"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Idgham Mimi (Mitslain)\", kolom Pertemuan Huruf menunjukkan: مْ + م (Mim).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Ikhfa Syafawi\", kolom Pertemuan Huruf menunjukkan: مْ + ب (Ba).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "btq-b2-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Amati tabel di atas! Hukum Mim Sukun manakah yang paling sesuai dengan keterangan \"Sama-sama dibaca dengan ghunnah (berdengung)\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Perhatikan tabel di atas! Pasangan pertemuan huruf yang tepat untuk \"Idgham Mimi (Mitslain)\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Ikhfa Syafawi dan Idgham Mimi",
         "kolom": [
@@ -305,17 +296,60 @@
         ]
       },
       "pilihan": {
-        "A": "Ikhfa Syafawi",
-        "B": "Tidak termasuk materi",
-        "C": "Kesamaan Keduanya",
-        "D": "Semua pilihan salah"
+        "A": "Cara membaca Al-Qur’an secara terburu-buru tanpa memperhatikan makhraj dan hukum tajwid",
+        "B": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "C": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir",
+        "D": "مْ + م (Mim)"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Sama-sama dibaca dengan ghunnah (berdengung)\" pada tabel tersebut merujuk pada Kesamaan Keduanya.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Idgham Mimi (Mitslain)\", kolom Pertemuan Huruf menunjukkan: مْ + م (Mim).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "btq-b2-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Perbandingan Ikhfa Syafawi dan Idgham Mimi\" di atas! Hukum Mim Sukun manakah yang paling sesuai jika diketahui keterangan \"Sama-sama dibaca dengan ghunnah (berdengung)\"?",
+      "tabel": {
+        "judul": "Perbandingan Ikhfa Syafawi dan Idgham Mimi",
+        "kolom": [
+          "Hukum Mim Sukun",
+          "Pertemuan Huruf",
+          "Cara Baca & Contoh"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "مْ + ب (Ba)",
+            "Samar di bibir + dengung 2 harakat — تَرْمِيْهِمْ بِحِجَارَةٍ"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "مْ + م (Mim)",
+            "Melebur jadi satu mim tasydid + dengung — لَهُمْ مَّغْفِرَةٌ"
+          ],
+          [
+            "Kesamaan Keduanya",
+            "Hanya huruf ب atau م",
+            "Sama-sama dibaca dengan ghunnah (berdengung)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Ikhfa Syafawi",
+        "C": "Semua pilihan tidak cocok",
+        "D": "Kesamaan Keduanya"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Sama-sama dibaca dengan ghunnah (berdengung)\" kembali ke kolom pertama, jawabannya adalah Kesamaan Keduanya.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "btq-b2-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" adalah ....",
       "gambar": {
@@ -324,176 +358,248 @@
         "caption": "Amati ilustrasi tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir).",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir).",
+        "B": "Tidak memantulkan bunyi huruf qalqalah saat berharakat sukun atau diwaqafkan",
+        "C": "Menulis huruf hijaiyah dari arah kiri ke kanan seperti tulisan Latin",
+        "D": "Mengabaikan tanda waqaf wajib sehingga makna ayat menjadi terputus"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", misalnya: Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir)..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "btq-b2-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "btq-b2-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
         "alt": "Ilustrasi materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب)."
+        "A": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir",
+        "B": "Ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب).",
+        "C": "Membaca izhar halqi dengan dengung panjang padahal seharusnya jelas tanpa dengung",
+        "D": "Menulis huruf hijaiyah dari arah kiri ke kanan seperti tulisan Latin"
       },
-      "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" mengingatkan poin penting: Ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب).",
-      "level": "sedang"
-    },
-    {
-      "id": "btq-b2-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Syafawi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
-        "D": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Syafawi\" berarti: Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" menegaskan prinsip: Ikhfa Syafawi terjadi apabila mim sukun (مْ) bertemu huruf Ba (ب).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "btq-b2-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Ikhfa Syafawi\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)",
-        "B": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung",
-        "C": "Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "مْ bertemu ب disebut Ikhfa Syafawi; مْ bertemu م disebut Idgham Mimi/Mitslain.",
+        "B": "Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya",
+        "C": "Keduanya dibaca mendengung (ghunnah) selama 2 ketukan.",
+        "D": "Hukum bacaan mim sukun (مْ) terbagi menjadi 3: Ikhfa Syafawi, Idgham Mimi, dan Izhar Syafawi."
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Ikhfa Syafawi\" berarti: Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi. Pernyataan yang keliru adalah: \"Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "btq-b2-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Idgham Mimi\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan"
+        "A": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "B": "Membaca izhar halqi dengan dengung panjang padahal seharusnya jelas tanpa dengung",
+        "C": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir",
+        "D": "مْ bertemu ب disebut Ikhfa Syafawi; مْ bertemu م disebut Idgham Mimi/Mitslain."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Idgham Mimi\" berarti: Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: مْ bertemu ب disebut Ikhfa Syafawi; مْ bertemu م disebut Idgham Mimi/Mitslain.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "btq-b2-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Mitslain\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi dan mengkritisi penerapan Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Penalaran] Dalam diskusi kelompok kelas IV tentang \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", empat siswa memberi usul. Usulan manakah yang HARUS DIPERBAIKI karena bertentangan dengan materi?",
       "pilihan": {
-        "A": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan",
-        "D": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)"
+        "A": "Cara baca Ikhfa Syafawi: samar di kedua bibir sambil didengungkan 2 harakat.",
+        "B": "Membaca izhar halqi dengan dengung panjang padahal seharusnya jelas tanpa dengung",
+        "C": "Cara baca Idgham Mimi: meleburkan mim pertama ke mim kedua dengan dengung 2 harakat.",
+        "D": "Ikhfa Syafawi (مْ + ب): وَمَا هُمْ بِمُؤْمِنِيْنَ (wa maa hum bimu’miniin)."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Mitslain\" berarti: Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Usulan \"Membaca izhar halqi dengan dengung panjang padahal seharusnya jelas tanpa dengung\" bertentangan dengan konsep Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi, sedangkan ketiga usulan lainnya sudah tepat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "btq-b2-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Tasydid (ـّ)\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Syafawi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Tanda baca ganda di atas huruf",
-        "C": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
+        "A": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
+        "B": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "C": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung",
         "D": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Tasydid (ـّ)\" berarti: Tanda baca ganda di atas huruf.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Syafawi\" berarti: Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Ikhfa Syafawi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Tasydid (ـّ)",
-        "C": "Syafawi",
-        "D": "Ikhfa Syafawi"
+        "A": "Cara membaca Al-Qur’an secara terburu-buru tanpa memperhatikan makhraj dan hukum tajwid",
+        "B": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)",
+        "C": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung",
+        "D": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Syafawi\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Ikhfa Syafawi\" berarti: Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Idgham Mimi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ikhfa Syafawi",
-        "B": "Tasydid (ـّ)",
-        "C": "Mitslain",
-        "D": "Ringkasan"
+        "A": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "B": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
+        "C": "Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan",
+        "D": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ikhfa Syafawi\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Idgham Mimi\" berarti: Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Mitslain\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Idgham Mimi",
-        "B": "Syafawi",
-        "C": "Ikhfa Syafawi",
-        "D": "Lampiran"
+        "A": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "B": "Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)",
+        "C": "Tanda baca ganda di atas huruf",
+        "D": "Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Idgham Mimi\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Mitslain\" berarti: Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Dalam materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\", arti dari istilah \"Tasydid (ـّ)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Idgham Mimi",
-        "D": "Mitslain"
+        "A": "Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)",
+        "B": "Hukum bacaan yang menyamakan seluruh tanda sukun dan tanwin tanpa melihat huruf sesudahnya",
+        "C": "Tanda baca ganda di atas huruf",
+        "D": "Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mitslain\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Tasydid (ـّ)\" berarti: Tanda baca ganda di atas huruf.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "btq-b2-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tanda baca ganda di atas huruf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Berhubungan dengan bibir (tempat keluarnya huruf Mim dan Ba)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Tasydid (ـّ)",
-        "B": "Syafawi",
-        "C": "Ikhfa Syafawi",
-        "D": "Lampiran"
+        "A": "Idgham Mimi",
+        "B": "Catatan",
+        "C": "Syafawi",
+        "D": "Tasydid (ـّ)"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tasydid (ـّ)\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Syafawi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "btq-b2-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mim sukun (مْ) bertemu Ba (ب), dibaca samar dan berdengung\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Idgham Mimi",
+        "B": "Syafawi",
+        "C": "Ikhfa Syafawi",
+        "D": "Tasydid (ـّ)"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ikhfa Syafawi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "btq-b2-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mim sukun (مْ) bertemu Mim (م), dilebur dan didengungkan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Idgham Mimi",
+        "B": "Mitslain",
+        "C": "Catatan",
+        "D": "Syafawi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Idgham Mimi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "btq-b2-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Dua huruf yang sama bentuk dan sifatnya bertemu (مْ + م)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Mitslain",
+        "B": "Catatan",
+        "C": "Tasydid (ـّ)",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mitslain\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "btq-b2-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tanda baca ganda di atas huruf\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Syafawi",
+        "C": "Mitslain",
+        "D": "Tasydid (ـّ)"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tasydid (ـّ)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "btq-b2-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Perhatikan tabel \"Perbandingan Ikhfa Syafawi dan Idgham Mimi\" di atas! Data pada kolom pertemuan huruf untuk \"Kesamaan Keduanya\" adalah ....",
       "tabel": {
@@ -522,34 +628,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Hanya huruf ب atau م",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Hanya huruf ب atau م",
+        "B": "مْ + ب (Ba)",
+        "C": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "D": "Cara membaca Al-Qur’an secara terburu-buru tanpa memperhatikan makhraj dan hukum tajwid"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Pada tabel Perbandingan Ikhfa Syafawi dan Idgham Mimi, Kesamaan Keduanya memiliki pertemuan huruf: Hanya huruf ب atau م.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "btq-b2-s1-pg-20",
+      "id": "btq-b2-s1-pg-24",
       "indikator": "Menjelaskan pengertian Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\"?",
       "pilihan": {
-        "A": "Hal yang tidak berkaitan dengan kehidupan siswa kelas 4 SD",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat)."
+        "A": "Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya",
+        "B": "Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat).",
+        "C": "Aturan menyambung huruf hijaiyah yang memaksa huruf pemisah menyambung ke kiri",
+        "D": "Cara berhenti membaca ayat di tengah kata dengan tetap mempertahankan harakat akhir"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "btq-b2-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "Salah satu contoh penerapan materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Menulis huruf hijaiyah dari arah kiri ke kanan seperti tulisan Latin",
+        "B": "Hukum bacaan yang menyamakan seluruh tanda sukun dan tanwin tanpa melihat huruf sesudahnya",
+        "C": "Menyambung huruf alif, dal, dzal, ra, zai, atau wawu dengan huruf yang datang sesudahnya",
+        "D": "Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir)."
       },
       "kunci": "D",
-      "pembahasan": "Pengertian utamanya adalah: Hukum Mim Sukun (مْ) terbagi menjadi tiga jenis, dua di antaranya dibaca mendengung: Ikhfa Syafawi (mim sukun bertemu huruf Ba ب, dibaca samar di bibir dengan dengung) dan Idgham Mimi/Mitslain (mim sukun bertemu huruf Mim م, dibaca lebur menjadi satu tasydid dengan dengung 2 harakat).",
-      "level": "mudah"
+      "pembahasan": "\"Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir).\" merupakan contoh penerapan nyata dari Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "btq-b2-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali pengertian dari \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -559,7 +685,7 @@
     },
     {
       "id": "btq-b2-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -569,7 +695,7 @@
     },
     {
       "id": "btq-b2-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -579,7 +705,7 @@
     },
     {
       "id": "btq-b2-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -589,7 +715,7 @@
     },
     {
       "id": "btq-b2-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Syafawi, (b) Ikhfa Syafawi, dan (c) Idgham Mimi!",
       "skor": 9,
       "barisJawaban": 4,
@@ -599,7 +725,7 @@
     },
     {
       "id": "btq-b2-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Tuliskan kembali rangkuman materi \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -609,7 +735,7 @@
     },
     {
       "id": "btq-b2-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Mitslain\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -619,8 +745,8 @@
     },
     {
       "id": "btq-b2-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Perhatikan tabel \"Perbandingan Ikhfa Syafawi dan Idgham Mimi\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Perbandingan Ikhfa Syafawi dan Idgham Mimi\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Perbandingan Ikhfa Syafawi dan Idgham Mimi",
         "kolom": [
@@ -646,36 +772,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Ikhfa Syafawi: مْ + ب (Ba); Idgham Mimi (Mitslain): مْ + م (Mim)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "btq-b2-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa arti kata \"Syafawi\" dalam istilah ilmu tajwid?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa arti kata \"Syafawi\" dalam istilah ilmu tajwid?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi, misalnya: Ikhfa Syafawi (مْ + ب): تَرْمِيْهِمْ بِحِجَارَةٍ (tarmiihim bihijaarah — bunyi mim samar + dengung di bibir).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "btq-b2-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
         "alt": "Ilustrasi materi Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Hukum Bacaan Ikhfa Syafawi dan Idgham Mimi, misalnya: Ikhfa Syafawi (مْ + ب): وَمَا هُمْ بِمُؤْمِنِيْنَ (wa maa hum bimu’miniin). dan Idgham Mimi (مْ + م): لَهُمْ مَّغْفِرَةٌ (lahum maghfirah — lebur ke mim tasydid + dengung)..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

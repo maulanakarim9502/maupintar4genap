@@ -890,7 +890,7 @@ export default function App() {
                             <div>
                               <div className="flex items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
                                 <span className="font-mono-num font-bold">
-                                  Sub Bab {s.subBabNo} · 20 PG · 10 Uraian
+                                  Sub Bab {s.subBabNo} · {s.jumlahPilgan} PG · {s.jumlahUraian} Uraian
                                 </span>
                                 {read && (
                                   <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400 font-bold">

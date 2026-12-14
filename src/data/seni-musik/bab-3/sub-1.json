@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -154,76 +154,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 3, tentang Dinamika (Keras–Lembut) dan Tempo Lagu. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Musik, Bab 3, tentang Dinamika (Keras–Lembut) dan Tempo Lagu. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-musik-b3-s1-pg-01",
       "indikator": "Membedakan tanda dinamika (f, mf, p) serta jenis tempo lambat (Largo), sedang (Moderato), dan cepat (Allegro).",
       "soal": "Saat lomba paduan suara SD di Sidoarjo, dirigen memberi tanda \"f\" (forte). Artinya peserta harus menyanyi dengan suara ....",
       "pilihan": {
-        "A": "Sangat pelan hampir berbisik",
+        "A": "Diperlambat hingga berhenti",
         "B": "Terputus-putus sambil diam",
-        "C": "Diperlambat hingga berhenti",
-        "D": "Keras dan lantang"
+        "C": "Keras dan lantang",
+        "D": "Sangat pelan hampir berbisik"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Tanda dinamika forte (f) menuntut bunyi dinyanyikan dengan kuat/keras.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-02",
       "indikator": "Membedakan tanda dinamika (f, mf, p) serta jenis tempo lambat (Largo), sedang (Moderato), dan cepat (Allegro).",
       "soal": "Lagu \"Mengheningkan Cipta\" yang khidmat dan syahdu dinyanyikan menggunakan tempo ....",
       "pilihan": {
-        "A": "Sangat cepat (Presto)",
-        "B": "Tergesa-gesa",
-        "C": "Cepat gembira (Allegro)",
-        "D": "Lambat (Largo / Adagio)"
+        "A": "Cepat gembira (Allegro)",
+        "B": "Lambat (Largo / Adagio)",
+        "C": "Sangat cepat (Presto)",
+        "D": "Tergesa-gesa"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Suasana hening dan khidmat dibawakan dengan tempo lambat.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Dinamika (Keras–Lembut) dan Tempo Lagu\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Dinamika (Keras–Lembut) dan Tempo Lagu\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Dua Bumbu Ekspresi Lagu: Dinamika dan Tempo",
-        "teks": "Bayangkan jika seluruh lagu di dunia dinyanyikan dengan suara datar dan kecepatan yang sama—pasti membosankan! Dalam seni musik, dua unsur utama pemberi jiwa pada lagu adalah DINAMIKA (mengatur suara keras seperti forte [f] atau lembut seperti piano [p]) dan TEMPO (mengatur kecepatan lagu, dari lambat/Largo, sedang/Moderato, hingga cepat/Allegro)."
+        "judul": "Bacaan Panjang: Dinamika (Keras–Lembut) dan Tempo Lagu",
+        "teks": "Pada pelajaran Seni Musik di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Dinamika (Keras–Lembut) dan Tempo Lagu\". Secara sederhana, dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu. Untuk DINAMIKA: p = piano (lembut/pelan), mp = mezzo piano (agak lembut), mf = mezzo forte (agak keras), f = forte (keras), ff = fortissimo (sangat keras). Perubahan makin keras disebut crescendo (<), makin lembut disebut decrescendo (>).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Bayangkan jika seluruh lagu di dunia dinyanyikan dengan suara datar dan kecepatan yang sama—pasti membosankan! Dalam seni musik, dua unsur utama pemberi jiwa pada lagu adalah DINAMIKA (mengatur suara keras seperti forte [f] atau lembut seperti piano [p]) dan TEMPO (mengatur kecepatan lagu, dari lambat/Largo, sedang/Moderato, hingga cepat/Allegro). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\". Selain itu, contoh lainnya adalah dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. Ditambah lagi, f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut. Misalnya ketika menghadapi situasi seperti tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak istilah musik memakai bahasa Italia karena standar notasi musik modern pertama kali disusun dan dibukukan di Italia ratusan tahun lalu!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu."
+        "A": "Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
+        "B": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\" adalah: Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Dinamika (Keras–Lembut) dan Tempo Lagu\" adalah: Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-musik-b3-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Dinamika (Keras–Lembut) dan Tempo Lagu\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Dinamika (Keras–Lembut) dan Tempo Lagu. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. Mereka juga berlatih melalui contoh nyata, yaitu Dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\".."
+        "judul": "Bacaan Panjang: Dinamika (Keras–Lembut) dan Tempo Lagu",
+        "teks": "Pada pelajaran Seni Musik di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Dinamika (Keras–Lembut) dan Tempo Lagu\". Secara sederhana, dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu. Untuk DINAMIKA: p = piano (lembut/pelan), mp = mezzo piano (agak lembut), mf = mezzo forte (agak keras), f = forte (keras), ff = fortissimo (sangat keras). Perubahan makin keras disebut crescendo (<), makin lembut disebut decrescendo (>).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Bayangkan jika seluruh lagu di dunia dinyanyikan dengan suara datar dan kecepatan yang sama—pasti membosankan! Dalam seni musik, dua unsur utama pemberi jiwa pada lagu adalah DINAMIKA (mengatur suara keras seperti forte [f] atau lembut seperti piano [p]) dan TEMPO (mengatur kecepatan lagu, dari lambat/Largo, sedang/Moderato, hingga cepat/Allegro). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\". Selain itu, contoh lainnya adalah dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. Ditambah lagi, f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut. Misalnya ketika menghadapi situasi seperti tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak istilah musik memakai bahasa Italia karena standar notasi musik modern pertama kali disusun dan dibukukan di Italia ratusan tahun lalu!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu.",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu."
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-musik-b3-s1-pg-05",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Dinamika (Keras–Lembut) dan Tempo Lagu\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Dinamika (Keras–Lembut) dan Tempo Lagu",
+        "teks": "Pada pelajaran Seni Musik di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Dinamika (Keras–Lembut) dan Tempo Lagu\". Secara sederhana, dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu. Untuk DINAMIKA: p = piano (lembut/pelan), mp = mezzo piano (agak lembut), mf = mezzo forte (agak keras), f = forte (keras), ff = fortissimo (sangat keras). Perubahan makin keras disebut crescendo (<), makin lembut disebut decrescendo (>).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Bayangkan jika seluruh lagu di dunia dinyanyikan dengan suara datar dan kecepatan yang sama—pasti membosankan! Dalam seni musik, dua unsur utama pemberi jiwa pada lagu adalah DINAMIKA (mengatur suara keras seperti forte [f] atau lembut seperti piano [p]) dan TEMPO (mengatur kecepatan lagu, dari lambat/Largo, sedang/Moderato, hingga cepat/Allegro). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\". Selain itu, contoh lainnya adalah dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\".\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. Ditambah lagi, f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut. Misalnya ketika menghadapi situasi seperti tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak istilah musik memakai bahasa Italia karena standar notasi musik modern pertama kali disusun dan dibukukan di Italia ratusan tahun lalu!",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "C": "Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur.",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "seni-musik-b3-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Istilah Pokok Dinamika dan Tempo Musik",
-      "soal": "Perhatikan tabel di atas! Pasangan istilah / simbol yang benar untuk \"Dinamika\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan istilah / simbol yang tepat untuk \"Dinamika\" adalah ....",
       "tabel": {
         "judul": "Istilah Pokok Dinamika dan Tempo Musik",
         "kolom": [
@@ -261,18 +292,20 @@
       },
       "pilihan": {
         "A": "Andante / Moderato",
-        "B": "p (Piano) / pp",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Allegro / Presto",
+        "D": "p (Piano) / pp"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Pada baris tabel \"Dinamika\", kolom Istilah / Simbol menunjukkan: p (Piano) / pp.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-musik-b3-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Istilah Pokok Dinamika dan Tempo Musik",
-      "soal": "Amati tabel di atas! Unsur manakah yang paling sesuai dengan keterangan \"Cepat & bersemangat — \"Maju Tak Gentar\", \"Rek Ayo Rek\"\"?",
+      "id": "seni-musik-b3-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Istilah Pokok Dinamika dan Tempo Musik",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di atas! Unsur manakah yang paling sesuai jika diketahui keterangan \"Cepat & bersemangat — \"Maju Tak Gentar\", \"Rek Ayo Rek\"\"?",
       "tabel": {
         "judul": "Istilah Pokok Dinamika dan Tempo Musik",
         "kolom": [
@@ -309,17 +342,19 @@
         ]
       },
       "pilihan": {
-        "A": "Tempo Cepat",
+        "A": "Kategori lain di luar isi tabel",
         "B": "Dinamika",
-        "C": "Tempo Sedang",
-        "D": "Tempo Lambat"
+        "C": "Semua pilihan tidak cocok",
+        "D": "Tempo Cepat"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan \"Cepat & bersemangat — \"Maju Tak Gentar\", \"Rek Ayo Rek\"\" pada tabel tersebut merujuk pada Tempo Cepat.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Cepat & bersemangat — \"Maju Tak Gentar\", \"Rek Ayo Rek\"\" kembali ke kolom pertama, jawabannya adalah Tempo Cepat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "seni-musik-b3-s1-pg-07",
+      "id": "seni-musik-b3-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Dinamika (Keras–Lembut) dan Tempo Lagu",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Dinamika (Keras–Lembut) dan Tempo Lagu\" adalah ....",
       "gambar": {
@@ -328,176 +363,232 @@
         "caption": "Amati ilustrasi tentang Dinamika (Keras–Lembut) dan Tempo Lagu berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\".",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\"."
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Dinamika (Keras–Lembut) dan Tempo Lagu\", misalnya: Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\"..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-musik-b3-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-musik-b3-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Dinamika (Keras–Lembut) dan Tempo Lagu\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
         "alt": "Ilustrasi materi Dinamika (Keras–Lembut) dan Tempo Lagu untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Dinamika (Keras–Lembut) dan Tempo Lagu berikut."
       },
       "pilihan": {
-        "A": "f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut.",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut.",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\" mengingatkan poin penting: f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-musik-b3-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Dinamika\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Keras atau lembutnya penyajian suara/bunyi dalam musik"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Dinamika\" berarti: Keras atau lembutnya penyajian suara/bunyi dalam musik.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\" menegaskan prinsip: f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-musik-b3-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Forte (f)\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Dinamika (Keras–Lembut) dan Tempo Lagu\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat",
-        "B": "Cepat atau lambatnya lagu yang diukur dalam ketukan per menit",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Alat pengukur kecepatan ketukan tempo disebut metronom.",
+        "B": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "C": "Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur.",
+        "D": "Dinamika (f, mf, p) dan tempo (Largo, Moderato, Allegro) membuat lagu terdengar ekspresif."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Forte (f)\" berarti: Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Dinamika (Keras–Lembut) dan Tempo Lagu. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-musik-b3-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Piano (p)\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Dinamika (Keras–Lembut) dan Tempo Lagu\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Tanda dinamika yang berarti dinyanyikan dengan suara lembut",
-        "C": "Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Dinamika (f, mf, p) dan tempo (Largo, Moderato, Allegro) membuat lagu terdengar ekspresif.",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Piano (p)\" berarti: Tanda dinamika yang berarti dinyanyikan dengan suara lembut.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Dinamika (f, mf, p) dan tempo (Largo, Moderato, Allegro) membuat lagu terdengar ekspresif.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-musik-b3-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Crescendo\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Dinamika\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Perubahan suara dari lembut menjadi semakin keras (<)",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Keras atau lembutnya penyajian suara/bunyi dalam musik",
+        "C": "Tanda dinamika yang berarti dinyanyikan dengan suara lembut",
+        "D": "Cepat atau lambatnya lagu yang diukur dalam ketukan per menit"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Crescendo\" berarti: Perubahan suara dari lembut menjadi semakin keras (<).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Dinamika\" berarti: Keras atau lembutnya penyajian suara/bunyi dalam musik.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Tempo\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Forte (f)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cepat atau lambatnya lagu yang diukur dalam ketukan per menit",
-        "B": "Keras atau lembutnya penyajian suara/bunyi dalam musik",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Keras atau lembutnya penyajian suara/bunyi dalam musik"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Tempo\" berarti: Cepat atau lambatnya lagu yang diukur dalam ketukan per menit.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Forte (f)\" berarti: Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Keras atau lembutnya penyajian suara/bunyi dalam musik\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Piano (p)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dinamika",
-        "B": "Piano (p)",
-        "C": "Forte (f)",
-        "D": "Crescendo"
+        "A": "Tanda dinamika yang berarti dinyanyikan dengan suara lembut",
+        "B": "Keras atau lembutnya penyajian suara/bunyi dalam musik",
+        "C": "Perubahan suara dari lembut menjadi semakin keras (<)",
+        "D": "Cepat atau lambatnya lagu yang diukur dalam ketukan per menit"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dinamika\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Piano (p)\" berarti: Tanda dinamika yang berarti dinyanyikan dengan suara lembut.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Crescendo\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Dinamika",
-        "C": "Forte (f)",
-        "D": "Lampiran"
+        "A": "Keras atau lembutnya penyajian suara/bunyi dalam musik",
+        "B": "Perubahan suara dari lembut menjadi semakin keras (<)",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Tanda dinamika yang berarti dinyanyikan dengan suara lembut"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Forte (f)\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Crescendo\" berarti: Perubahan suara dari lembut menjadi semakin keras (<).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tanda dinamika yang berarti dinyanyikan dengan suara lembut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Dalam materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\", arti dari istilah \"Tempo\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Forte (f)",
-        "B": "Dinamika",
-        "C": "Tempo",
-        "D": "Piano (p)"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Cepat atau lambatnya lagu yang diukur dalam ketukan per menit",
+        "C": "Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piano (p)\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Tempo\" berarti: Cepat atau lambatnya lagu yang diukur dalam ketukan per menit.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-musik-b3-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perubahan suara dari lembut menjadi semakin keras (<)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Keras atau lembutnya penyajian suara/bunyi dalam musik\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Piano (p)",
-        "B": "Crescendo",
-        "C": "Ringkasan",
-        "D": "Forte (f)"
+        "A": "Dinamika",
+        "B": "Ringkasan",
+        "C": "Forte (f)",
+        "D": "Tempo"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Crescendo\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dinamika\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-musik-b3-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Cepat atau lambatnya lagu yang diukur dalam ketukan per menit\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Forte (f)",
-        "B": "Tempo",
-        "C": "Ringkasan",
-        "D": "Catatan"
+        "A": "Dinamika",
+        "B": "Piano (p)",
+        "C": "Forte (f)",
+        "D": "Tempo"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tempo\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Forte (f)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-musik-b3-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tanda dinamika yang berarti dinyanyikan dengan suara lembut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Piano (p)",
+        "B": "Tempo",
+        "C": "Crescendo",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piano (p)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-musik-b3-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perubahan suara dari lembut menjadi semakin keras (<)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Piano (p)",
+        "B": "Catatan",
+        "C": "Lampiran",
+        "D": "Crescendo"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Crescendo\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-musik-b3-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Cepat atau lambatnya lagu yang diukur dalam ketukan per menit\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tempo",
+        "B": "Lampiran",
+        "C": "Crescendo",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tempo\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-musik-b3-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Dinamika (Keras–Lembut) dan Tempo Lagu",
       "soal": "Perhatikan tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di atas! Data pada kolom istilah / simbol untuk \"Tempo Lambat\" adalah ....",
       "tabel": {
@@ -536,17 +627,19 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "p (Piano) / pp",
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
         "C": "Largo / Adagio",
-        "D": "Andante / Moderato"
+        "D": "Allegro / Presto"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Istilah Pokok Dinamika dan Tempo Musik, Tempo Lambat memiliki istilah / simbol: Largo / Adagio.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-musik-b3-s1-pg-20",
+      "id": "seni-musik-b3-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Dinamika (Keras–Lembut) dan Tempo Lagu",
       "soal": "Perhatikan tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di atas! Data pada kolom istilah / simbol untuk \"Tempo Sedang\" adalah ....",
       "tabel": {
@@ -585,91 +678,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Andante / Moderato",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Andante / Moderato",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Istilah Pokok Dinamika dan Tempo Musik, Tempo Sedang memiliki istilah / simbol: Andante / Moderato.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "seni-musik-b3-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali pengertian dari \"Dinamika (Keras–Lembut) dan Tempo Lagu\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-musik-b3-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Dinamika (Keras–Lembut) dan Tempo Lagu\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\". 2. Dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\". 3. Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Dinamika (Keras–Lembut) dan Tempo Lagu\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. 2. f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut. 3. Crescendo (<) = suara makin keras; Decrescendo (>) = suara makin lembut.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Tempo lambat = Largo / Adagio; Tempo sedang = Moderato / Andante; Tempo cepat = Allegro. 5. Alat pengukur kecepatan ketukan tempo disebut metronom. 6. Pemilihan dinamika dan tempo harus sesuai dengan makna lirik lagunya.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Dinamika, (b) Forte (f), dan (c) Piano (p)!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Dinamika: Keras atau lembutnya penyajian suara/bunyi dalam musik. (b) Forte (f): Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat. (c) Piano (p): Tanda dinamika yang berarti dinyanyikan dengan suara lembut.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Tuliskan kembali rangkuman materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Dinamika (f, mf, p) dan tempo (Largo, Moderato, Allegro) membuat lagu terdengar ekspresif. Sesuaikan suara dan kecepatan bernyanyi dengan pesan emosional lagu.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Crescendo\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Bagian reff sering memakai efek crescendo.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "seni-musik-b3-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Perhatikan tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "seni-musik-b3-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Perhatikan tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di atas! Data pada kolom istilah / simbol untuk \"Tempo Cepat\" adalah ....",
       "tabel": {
         "judul": "Istilah Pokok Dinamika dan Tempo Musik",
         "kolom": [
@@ -705,36 +728,181 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Allegro / Presto",
+        "B": "Andante / Moderato",
+        "C": "p (Piano) / pp",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Istilah Pokok Dinamika dan Tempo Musik, Tempo Cepat memiliki istilah / simbol: Allegro / Presto.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-musik-b3-s1-pg-25",
+      "indikator": "Menjelaskan pengertian Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Dinamika (Keras–Lembut) dan Tempo Lagu\"?",
+      "pilihan": {
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-musik-b3-s1-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali pengertian dari \"Dinamika (Keras–Lembut) dan Tempo Lagu\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Dinamika adalah tingkat keras dan lembutnya suara saat menyanyikan atau memainkan musik. Tempo adalah ukuran cepat atau lambatnya ketukan suatu lagu.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Dinamika (Keras–Lembut) dan Tempo Lagu\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\". 2. Dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\". 3. Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Dinamika (Keras–Lembut) dan Tempo Lagu\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Dinamika adalah keras lembutnya lagu; Tempo adalah cepat lambatnya lagu. 2. f (forte) = keras; mf (mezzo forte) = agak keras; p (piano) = lembut. 3. Crescendo (<) = suara makin keras; Decrescendo (>) = suara makin lembut.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Tempo lambat = Largo / Adagio; Tempo sedang = Moderato / Andante; Tempo cepat = Allegro. 5. Alat pengukur kecepatan ketukan tempo disebut metronom. 6. Pemilihan dinamika dan tempo harus sesuai dengan makna lirik lagunya.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Dinamika, (b) Forte (f), dan (c) Piano (p)!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Dinamika: Keras atau lembutnya penyajian suara/bunyi dalam musik. (b) Forte (f): Tanda dinamika yang berarti dinyanyikan dengan suara keras/kuat. (c) Piano (p): Tanda dinamika yang berarti dinyanyikan dengan suara lembut.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Tuliskan kembali rangkuman materi \"Dinamika (Keras–Lembut) dan Tempo Lagu\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Dinamika (f, mf, p) dan tempo (Largo, Moderato, Allegro) membuat lagu terdengar ekspresif. Sesuaikan suara dan kecepatan bernyanyi dengan pesan emosional lagu.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Crescendo\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Bagian reff sering memakai efek crescendo.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "seni-musik-b3-s1-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Istilah Pokok Dinamika dan Tempo Musik\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Istilah Pokok Dinamika dan Tempo Musik",
+        "kolom": [
+          "Unsur",
+          "Istilah / Simbol",
+          "Arti & Contoh Lagu"
+        ],
+        "baris": [
+          [
+            "Dinamika",
+            "p (Piano) / pp",
+            "Lembut / sangat lembut — \"Syukur\", \"Nina Bobo\""
+          ],
+          [
+            "Dinamika",
+            "f (Forte) / mf",
+            "Keras / agak keras — \"Hari Merdeka\""
+          ],
+          [
+            "Tempo Lambat",
+            "Largo / Adagio",
+            "Lambat dan khidmat — \"Mengheningkan Cipta\""
+          ],
+          [
+            "Tempo Sedang",
+            "Andante / Moderato",
+            "Sedang — \"Ibu Kita Kartini\""
+          ],
+          [
+            "Tempo Cepat",
+            "Allegro / Presto",
+            "Cepat & bersemangat — \"Maju Tak Gentar\", \"Rek Ayo Rek\""
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Dinamika: p (Piano) / pp; Dinamika: f (Forte) / mf",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-musik-b3-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mengapa lagu \"Hari Merdeka\" dinyanyikan cepat dan keras, sedangkan lagu \"Syukur\" dinyanyikan lambat dan lembut?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa lagu \"Hari Merdeka\" dinyanyikan cepat dan keras, sedangkan lagu \"Syukur\" dinyanyikan lambat dan lembut?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Dinamika (Keras–Lembut) dan Tempo Lagu, misalnya: Dinamika forte (f = keras/lantang) dipakai saat menyanyikan bagian puncak lagu \"Berkibarlah Benderaku\".",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-musik-b3-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Dinamika (Keras–Lembut) dan Tempo Lagu",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Dinamika (Keras–Lembut) dan Tempo Lagu\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Dinamika (Keras–Lembut) dan Tempo Lagu",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Dinamika (Keras–Lembut) dan Tempo Lagu\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
         "alt": "Ilustrasi materi Dinamika (Keras–Lembut) dan Tempo Lagu untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Dinamika (Keras–Lembut) dan Tempo Lagu berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Dinamika (Keras–Lembut) dan Tempo Lagu, misalnya: Dinamika piano (p = lembut) dipakai saat menyanyikan lagu pengantar tidur \"Nina Bobo\" atau bagian lembut lagu \"Syukur\". dan Tempo cepat (Allegro): lagu \"Maju Tak Gentar\" dan \"Rek Ayo Rek\" khas Jawa Timur..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

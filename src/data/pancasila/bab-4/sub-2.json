@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -149,120 +149,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 4, tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 4, tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pancasila-b4-s2-pg-01",
       "indikator": "Menyebutkan peran BPUPKI, Panitia Sembilan, 1 Juni 1945, 18 Agustus 1945, dan meneladani sikap luhur para tokoh perumus Pancasila.",
       "soal": "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni karena pada tanggal tersebut tahun 1945 ....",
       "pilihan": {
-        "A": "Panitia Sembilan membubarkan BPUPKI",
-        "B": "PPKI menetapkan UUD 1945 setelah Proklamasi",
+        "A": "PPKI menetapkan UUD 1945 setelah Proklamasi",
+        "B": "Ir. Soekarno menyampaikan pidato dan memperkenalkan nama \"Pancasila\" dalam sidang BPUPKI",
         "C": "Sumpah Pemuda dibacakan di Jakarta",
-        "D": "Ir. Soekarno menyampaikan pidato dan memperkenalkan nama \"Pancasila\" dalam sidang BPUPKI"
+        "D": "Panitia Sembilan membubarkan BPUPKI"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Pada 1 Juni 1945, Ir. Soekarno mengusulkan lima asas dasar negara dan menamainya Pancasila.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-02",
       "indikator": "Menyebutkan peran BPUPKI, Panitia Sembilan, 1 Juni 1945, 18 Agustus 1945, dan meneladani sikap luhur para tokoh perumus Pancasila.",
       "soal": "Rumusan resmi Pancasila sebagai dasar negara Republik Indonesia disahkan oleh PPKI pada tanggal ....",
       "pilihan": {
-        "A": "18 Agustus 1945",
+        "A": "1 Juni 1945",
         "B": "17 Agustus 1945",
-        "C": "1 Juni 1945",
+        "C": "18 Agustus 1945",
         "D": "22 Juni 1945"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Sehari setelah Proklamasi, tanggal 18 Agustus 1945 PPKI mengesahkan UUD 1945 beserta Pancasila.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-        "teks": "Dalam sidang pertama BPUPKI (29 Mei–1 Juni 1945) yang diketuai dr. K.R.T. Radjiman Wedyodiningrat, tiga tokoh menyampaikan gagasan dasar negara: Mr. Muhammad Yamin (29 Mei), Prof. Dr. Mr. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni 1945). Pada 1 Juni 1945 inilah istilah \"Pancasila\" lahir dan kini diperingati sebagai Hari Lahir Pancasila. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945."
+        "judul": "Bacaan Panjang: Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\". Secara sederhana, sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa. Dalam sidang pertama BPUPKI (29 Mei–1 Juni 1945) yang diketuai dr. K.R.T. Radjiman Wedyodiningrat, tiga tokoh menyampaikan gagasan dasar negara: Mr. Muhammad Yamin (29 Mei), Prof. Dr. Mr. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni 1945). Pada 1 Juni 1945 inilah istilah \"Pancasila\" lahir dan kini diperingati sebagai Hari Lahir Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setelah Panitia Sembilan merumuskan Piagam Jakarta (22 Juni 1945), pada sidang PPKI tanggal 18 Agustus 1945 para pendiri bangsa menunjukkan kebesaran hati. Untuk menjaga persatuan dari Sabang sampai Merauke, sila pertama disepakati berbunyi \"Ketuhanan Yang Maha Esa\" dan Pancasila resmi disahkan dalam Pembukaan UUD NRI Tahun 1945. Adapun hal penting yang patut diperhatikan antara lain: Teladan karakter tokoh perumus Pancasila: cinta tanah air (nasionalisme), mengutamakan musyawarah, rendah hati, toleran, dan bersedia berkompromi demi keutuhan Indonesia.; Contoh penerapan siswa SD: mendengarkan pendapat seluruh anggota kelompok dan rela mengalah demi keputusan terbaik kelas.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945. Selain itu, contoh lainnya adalah panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. Ditambah lagi, hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945). Misalnya ketika menghadapi situasi seperti pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Anggota Panitia Sembilan berasal dari golongan kebangsaan dan golongan Islam—mereka duduk semeja dan bermusyawarah demi masa depan Indonesia bersama!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa."
+        "A": "Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" adalah: Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" adalah: Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. Mereka juga berlatih melalui contoh nyata, yaitu Panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945.."
+        "judul": "Bacaan Panjang: Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\". Secara sederhana, sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa. Dalam sidang pertama BPUPKI (29 Mei–1 Juni 1945) yang diketuai dr. K.R.T. Radjiman Wedyodiningrat, tiga tokoh menyampaikan gagasan dasar negara: Mr. Muhammad Yamin (29 Mei), Prof. Dr. Mr. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni 1945). Pada 1 Juni 1945 inilah istilah \"Pancasila\" lahir dan kini diperingati sebagai Hari Lahir Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setelah Panitia Sembilan merumuskan Piagam Jakarta (22 Juni 1945), pada sidang PPKI tanggal 18 Agustus 1945 para pendiri bangsa menunjukkan kebesaran hati. Untuk menjaga persatuan dari Sabang sampai Merauke, sila pertama disepakati berbunyi \"Ketuhanan Yang Maha Esa\" dan Pancasila resmi disahkan dalam Pembukaan UUD NRI Tahun 1945. Adapun hal penting yang patut diperhatikan antara lain: Teladan karakter tokoh perumus Pancasila: cinta tanah air (nasionalisme), mengutamakan musyawarah, rendah hati, toleran, dan bersedia berkompromi demi keutuhan Indonesia.; Contoh penerapan siswa SD: mendengarkan pendapat seluruh anggota kelompok dan rela mengalah demi keputusan terbaik kelas.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945. Selain itu, contoh lainnya adalah panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. Ditambah lagi, hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945). Misalnya ketika menghadapi situasi seperti pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Anggota Panitia Sembilan berasal dari golongan kebangsaan dan golongan Islam—mereka duduk semeja dan bermusyawarah demi masa depan Indonesia bersama!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi",
+        "A": "Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno.",
         "D": "Menghina tokoh sejarah yang berjasa memperjuangkan kemerdekaan"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b4-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945)",
-      "soal": "Perhatikan tabel di atas! Pasangan peristiwa / lembaga yang benar untuk \"29 Mei – 1 Juni 1945\" adalah ....",
-      "tabel": {
-        "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
-        "kolom": [
-          "Tanggal",
-          "Peristiwa / Lembaga",
-          "Tokoh & Hasil Utama"
-        ],
-        "baris": [
-          [
-            "29 Mei – 1 Juni 1945",
-            "Sidang I BPUPKI",
-            "Moh. Yamin, Soepomo, dan Ir. Soekarno mengusulkan dasar negara"
-          ],
-          [
-            "1 Juni 1945",
-            "Hari Lahir Pancasila",
-            "Ir. Soekarno memperkenalkan istilah \"Pancasila\""
-          ],
-          [
-            "22 Juni 1945",
-            "Panitia Sembilan",
-            "Menghasilkan naskah Piagam Jakarta (Jakarta Charter)"
-          ],
-          [
-            "18 Agustus 1945",
-            "Sidang PPKI",
-            "Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\". Secara sederhana, sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa. Dalam sidang pertama BPUPKI (29 Mei–1 Juni 1945) yang diketuai dr. K.R.T. Radjiman Wedyodiningrat, tiga tokoh menyampaikan gagasan dasar negara: Mr. Muhammad Yamin (29 Mei), Prof. Dr. Mr. Soepomo (31 Mei), dan Ir. Soekarno (1 Juni 1945). Pada 1 Juni 1945 inilah istilah \"Pancasila\" lahir dan kini diperingati sebagai Hari Lahir Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Setelah Panitia Sembilan merumuskan Piagam Jakarta (22 Juni 1945), pada sidang PPKI tanggal 18 Agustus 1945 para pendiri bangsa menunjukkan kebesaran hati. Untuk menjaga persatuan dari Sabang sampai Merauke, sila pertama disepakati berbunyi \"Ketuhanan Yang Maha Esa\" dan Pancasila resmi disahkan dalam Pembukaan UUD NRI Tahun 1945. Adapun hal penting yang patut diperhatikan antara lain: Teladan karakter tokoh perumus Pancasila: cinta tanah air (nasionalisme), mengutamakan musyawarah, rendah hati, toleran, dan bersedia berkompromi demi keutuhan Indonesia.; Contoh penerapan siswa SD: mendengarkan pendapat seluruh anggota kelompok dan rela mengalah demi keputusan terbaik kelas.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945. Selain itu, contoh lainnya adalah panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. Ditambah lagi, hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945). Misalnya ketika menghadapi situasi seperti pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Anggota Panitia Sembilan berasal dari golongan kebangsaan dan golongan Islam—mereka duduk semeja dan bermusyawarah demi masa depan Indonesia bersama!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Sidang I BPUPKI",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia.",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi"
       },
       "kunci": "B",
-      "pembahasan": "Pada baris tabel \"29 Mei – 1 Juni 1945\", kolom Peristiwa / Lembaga menunjukkan: Sidang I BPUPKI.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s2-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945)",
-      "soal": "Perhatikan tabel di atas! Pasangan peristiwa / lembaga yang benar untuk \"1 Juni 1945\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan peristiwa / lembaga yang tepat untuk \"29 Mei – 1 Juni 1945\" adalah ....",
       "tabel": {
         "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
         "kolom": [
@@ -294,19 +281,21 @@
         ]
       },
       "pilihan": {
-        "A": "Panitia Sembilan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Sidang PPKI",
-        "D": "Hari Lahir Pancasila"
+        "A": "Hari Lahir Pancasila",
+        "B": "Panitia Sembilan",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Sidang I BPUPKI"
       },
       "kunci": "D",
-      "pembahasan": "Pada baris tabel \"1 Juni 1945\", kolom Peristiwa / Lembaga menunjukkan: Hari Lahir Pancasila.",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"29 Mei – 1 Juni 1945\", kolom Peristiwa / Lembaga menunjukkan: Sidang I BPUPKI.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Tonggak Penting Sejarah Perumusan Pancasila (1945)",
-      "soal": "Amati tabel di atas! Tanggal manakah yang paling sesuai dengan keterangan \"Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945)",
+      "soal": "Perhatikan tabel di atas! Pasangan peristiwa / lembaga yang tepat untuk \"1 Juni 1945\" adalah ....",
       "tabel": {
         "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
         "kolom": [
@@ -338,17 +327,65 @@
         ]
       },
       "pilihan": {
-        "A": "1 Juni 1945",
-        "B": "Tidak termasuk materi",
-        "C": "18 Agustus 1945",
-        "D": "29 Mei – 1 Juni 1945"
+        "A": "Sidang I BPUPKI",
+        "B": "Panitia Sembilan",
+        "C": "Hari Lahir Pancasila",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan \"Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara\" pada tabel tersebut merujuk pada 18 Agustus 1945.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"1 Juni 1945\", kolom Peristiwa / Lembaga menunjukkan: Hari Lahir Pancasila.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945)",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Tonggak Penting Sejarah Perumusan Pancasila (1945)\" di atas! Tanggal manakah yang paling sesuai jika diketahui keterangan \"Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara\"?",
+      "tabel": {
+        "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
+        "kolom": [
+          "Tanggal",
+          "Peristiwa / Lembaga",
+          "Tokoh & Hasil Utama"
+        ],
+        "baris": [
+          [
+            "29 Mei – 1 Juni 1945",
+            "Sidang I BPUPKI",
+            "Moh. Yamin, Soepomo, dan Ir. Soekarno mengusulkan dasar negara"
+          ],
+          [
+            "1 Juni 1945",
+            "Hari Lahir Pancasila",
+            "Ir. Soekarno memperkenalkan istilah \"Pancasila\""
+          ],
+          [
+            "22 Juni 1945",
+            "Panitia Sembilan",
+            "Menghasilkan naskah Piagam Jakarta (Jakarta Charter)"
+          ],
+          [
+            "18 Agustus 1945",
+            "Sidang PPKI",
+            "Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "18 Agustus 1945",
+        "B": "Bukan bagian dari tabel",
+        "C": "Kategori lain di luar isi tabel",
+        "D": "29 Mei – 1 Juni 1945"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara\" kembali ke kolom pertama, jawabannya adalah 18 Agustus 1945.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pancasila-b4-s2-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" adalah ....",
       "gambar": {
@@ -357,176 +394,232 @@
         "caption": "Amati ilustrasi tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
         "C": "Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945.",
-        "D": "Lebih mementingkan kelompok sendiri daripada persatuan sekolah"
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
       "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", misalnya: Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pancasila-b4-s2-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pancasila-b4-s2-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945)."
-      },
-      "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" mengingatkan poin penting: Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945).",
-      "level": "sedang"
-    },
-    {
-      "id": "pancasila-b4-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"BPUPKI\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan"
+        "A": "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945).",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"BPUPKI\" berarti: Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" menegaskan prinsip: Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"PPKI\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan",
-        "C": "Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila",
-        "D": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia"
+        "A": "Meneladani tokoh perumus di sekolah: berdiskusi dengan kepala dingin, menghargai suara teman, dan tidak egois.",
+        "B": "Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi",
+        "C": "Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno.",
+        "D": "Panitia Sembilan beranggotakan 9 tokoh dan merumuskan Piagam Jakarta pada 22 Juni 1945."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"PPKI\" berarti: Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila. Pernyataan yang keliru adalah: \"Memaksa seluruh kelompok mengikuti keinginan pribadi tanpa berdiskusi\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b4-s2-pg-12",
-      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Panitia Sembilan\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945",
-        "D": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan"
+        "A": "Meninggalkan rapat kelas karena usulan sendiri tidak terpilih",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Lebih mementingkan kelompok sendiri daripada persatuan sekolah",
+        "D": "Pancasila dirumuskan melalui proses musyawarah panjang oleh para pendiri bangsa di BPUPKI, Panitia Sembilan, dan PPKI."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Panitia Sembilan\" berarti: Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Pancasila dirumuskan melalui proses musyawarah panjang oleh para pendiri bangsa di BPUPKI, Panitia Sembilan, dan PPKI.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Piagam Jakarta\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"BPUPKI\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945",
+        "B": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Piagam Jakarta\" berarti: Naskah rancangan pembukaan UUD hasil Panitia Sembilan.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"BPUPKI\" berarti: Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Rela Berkorban\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"PPKI\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan",
-        "B": "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia",
-        "C": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan",
+        "B": "Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Rela Berkorban\" berarti: Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"PPKI\" berarti: Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Panitia Sembilan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Rela Berkorban",
-        "B": "Catatan",
-        "C": "Piagam Jakarta",
-        "D": "BPUPKI"
+        "A": "Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"BPUPKI\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Panitia Sembilan\" berarti: Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Piagam Jakarta\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "PPKI",
-        "B": "Ringkasan",
-        "C": "BPUPKI",
-        "D": "Catatan"
+        "A": "Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Naskah rancangan pembukaan UUD hasil Panitia Sembilan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"PPKI\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Piagam Jakarta\" berarti: Naskah rancangan pembukaan UUD hasil Panitia Sembilan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Dalam materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\", arti dari istilah \"Rela Berkorban\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "PPKI",
-        "B": "Panitia Sembilan",
-        "C": "Piagam Jakarta",
-        "D": "Ringkasan"
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Panitia Sembilan\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Rela Berkorban\" berarti: Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Naskah rancangan pembukaan UUD hasil Panitia Sembilan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Rela Berkorban",
-        "C": "Piagam Jakarta",
-        "D": "Panitia Sembilan"
+        "A": "Ringkasan",
+        "B": "Panitia Sembilan",
+        "C": "BPUPKI",
+        "D": "Rela Berkorban"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piagam Jakarta\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"BPUPKI\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "PPKI",
-        "B": "Rela Berkorban",
-        "C": "Piagam Jakarta",
-        "D": "Panitia Sembilan"
+        "A": "BPUPKI",
+        "B": "Panitia Sembilan",
+        "C": "Rela Berkorban",
+        "D": "PPKI"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Rela Berkorban\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"PPKI\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Rela Berkorban",
+        "B": "Piagam Jakarta",
+        "C": "Panitia Sembilan",
+        "D": "PPKI"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Panitia Sembilan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Naskah rancangan pembukaan UUD hasil Panitia Sembilan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Piagam Jakarta",
+        "B": "PPKI",
+        "C": "Rela Berkorban",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Piagam Jakarta\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s2-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kesediaan mengutamakan kepentingan umum di atas kepentingan pribadi/golongan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Rela Berkorban",
+        "B": "Catatan",
+        "C": "Panitia Sembilan",
+        "D": "PPKI"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Rela Berkorban\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
       "soal": "Perhatikan tabel \"Tonggak Penting Sejarah Perumusan Pancasila (1945)\" di atas! Data pada kolom peristiwa / lembaga untuk \"22 Juni 1945\" adalah ....",
       "tabel": {
@@ -560,91 +653,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Sidang PPKI",
         "B": "Panitia Sembilan",
-        "C": "Sidang PPKI",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
       "kunci": "B",
       "pembahasan": "Pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945), 22 Juni 1945 memiliki peristiwa / lembaga: Panitia Sembilan.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "pancasila-b4-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali pengertian dari \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b4-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945. 2. Panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945. 3. Pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. 2. Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945). 3. Panitia Sembilan beranggotakan 9 tokoh dan merumuskan Piagam Jakarta pada 22 Juni 1945.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Pancasila disahkan secara resmi sebagai dasar negara oleh PPKI pada tanggal 18 Agustus 1945. 5. Ketua BPUPKI adalah dr. K.R.T. Radjiman Wedyodiningrat; ketua PPKI adalah Ir. Soekarno. 6. Nilai keteladanan para tokoh: bermusyawarah, toleransi, rela berkorban, dan mengutamakan persatuan.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) BPUPKI, (b) PPKI, dan (c) Panitia Sembilan!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) BPUPKI: Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia. (b) PPKI: Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila. (c) Panitia Sembilan: Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Tuliskan kembali rangkuman materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Pancasila dirumuskan melalui proses musyawarah panjang oleh para pendiri bangsa di BPUPKI, Panitia Sembilan, dan PPKI. Kita meneladani para tokoh dengan bersikap toleran, cinta tanah air, dan gemar bermusyawarah.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Piagam Jakarta\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Piagam Jakarta menjadi cikal bakal Pembukaan UUD 1945.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "pancasila-b4-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Perhatikan tabel \"Tonggak Penting Sejarah Perumusan Pancasila (1945)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "pancasila-b4-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Perhatikan tabel \"Tonggak Penting Sejarah Perumusan Pancasila (1945)\" di atas! Data pada kolom peristiwa / lembaga untuk \"18 Agustus 1945\" adalah ....",
       "tabel": {
         "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
         "kolom": [
@@ -675,36 +698,176 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Panitia Sembilan",
+        "B": "Hari Lahir Pancasila",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Sidang PPKI"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Tonggak Penting Sejarah Perumusan Pancasila (1945), 18 Agustus 1945 memiliki peristiwa / lembaga: Sidang PPKI.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s2-pg-25",
+      "indikator": "Menjelaskan pengertian Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"?",
+      "pilihan": {
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Lebih mementingkan kelompok sendiri daripada persatuan sekolah"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b4-s2-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali pengertian dari \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Sejarah perumusan Pancasila dimulai dari sidang BPUPKI (29 Mei–1 Juni 1945) hingga disahkan oleh PPKI pada 18 Agustus 1945 sebagai dasar negara. Para tokoh perumus menunjukkan keteladanan luhur berupa musyawarah, rela berkorban, toleransi, dan mendahulukan persatuan bangsa.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945. 2. Panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945. 3. Pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Tiga tokoh pengusul dasar negara pada Sidang I BPUPKI: Muhammad Yamin, Soepomo, dan Ir. Soekarno. 2. Hari Lahir Pancasila diperingati setiap tanggal 1 Juni (pidato Ir. Soekarno tahun 1945). 3. Panitia Sembilan beranggotakan 9 tokoh dan merumuskan Piagam Jakarta pada 22 Juni 1945.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Pancasila disahkan secara resmi sebagai dasar negara oleh PPKI pada tanggal 18 Agustus 1945. 5. Ketua BPUPKI adalah dr. K.R.T. Radjiman Wedyodiningrat; ketua PPKI adalah Ir. Soekarno. 6. Nilai keteladanan para tokoh: bermusyawarah, toleransi, rela berkorban, dan mengutamakan persatuan.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) BPUPKI, (b) PPKI, dan (c) Panitia Sembilan!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) BPUPKI: Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia. (b) PPKI: Panitia Persiapan Kemerdekaan Indonesia yang mengesahkan UUD 1945 & Pancasila. (c) Panitia Sembilan: Sembilan tokoh yang merumuskan Piagam Jakarta pada 22 Juni 1945.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Tuliskan kembali rangkuman materi \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Pancasila dirumuskan melalui proses musyawarah panjang oleh para pendiri bangsa di BPUPKI, Panitia Sembilan, dan PPKI. Kita meneladani para tokoh dengan bersikap toleran, cinta tanah air, dan gemar bermusyawarah.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Piagam Jakarta\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Piagam Jakarta menjadi cikal bakal Pembukaan UUD 1945.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "pancasila-b4-s2-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Tonggak Penting Sejarah Perumusan Pancasila (1945)\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Tonggak Penting Sejarah Perumusan Pancasila (1945)",
+        "kolom": [
+          "Tanggal",
+          "Peristiwa / Lembaga",
+          "Tokoh & Hasil Utama"
+        ],
+        "baris": [
+          [
+            "29 Mei – 1 Juni 1945",
+            "Sidang I BPUPKI",
+            "Moh. Yamin, Soepomo, dan Ir. Soekarno mengusulkan dasar negara"
+          ],
+          [
+            "1 Juni 1945",
+            "Hari Lahir Pancasila",
+            "Ir. Soekarno memperkenalkan istilah \"Pancasila\""
+          ],
+          [
+            "22 Juni 1945",
+            "Panitia Sembilan",
+            "Menghasilkan naskah Piagam Jakarta (Jakarta Charter)"
+          ],
+          [
+            "18 Agustus 1945",
+            "Sidang PPKI",
+            "Mengesahkan UUD 1945 & rumusan resmi Pancasila sebagai dasar negara"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "29 Mei – 1 Juni 1945: Sidang I BPUPKI; 1 Juni 1945: Hari Lahir Pancasila",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pancasila-b4-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Tahukah kamu mengapa setiap tanggal 1 Juni kita memperingati Hari Lahir Pancasila?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Tahukah kamu mengapa setiap tanggal 1 Juni kita memperingati Hari Lahir Pancasila?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Sejarah Perumusan dan Keteladanan Tokoh Pancasila, misalnya: Ir. Soekarno menyampaikan pidato tentang lima asas dasar negara dan menamakannya \"Pancasila\" pada 1 Juni 1945.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pancasila-b4-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Sejarah Perumusan dan Keteladanan Tokoh Pancasila\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Sejarah Perumusan dan Keteladanan Tokoh Pancasila untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Sejarah Perumusan dan Keteladanan Tokoh Pancasila berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Sejarah Perumusan dan Keteladanan Tokoh Pancasila, misalnya: Panitia Sembilan menghasilkan rumusan Piagam Jakarta pada tanggal 22 Juni 1945. dan Pada 18 Agustus 1945, Drs. Moh. Hatta bersama tokoh PPKI berjiwa besar menyepakati rumusan sila ke-1 menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

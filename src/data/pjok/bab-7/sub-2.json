@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 7, tentang Latihan Kelenturan dan Kelincahan. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 7, tentang Latihan Kelenturan dan Kelincahan. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pjok-b7-s2-pg-01",
       "indikator": "Menyebutkan contoh latihan kelenturan (mencium lutut) dan kelincahan (lari zig-zag, shuttle run).",
       "soal": "Lari berbelok-belok (zig-zag) dan lari bolak-balik (shuttle run) bertujuan utama melatih ....",
       "pilihan": {
-        "A": "Daya tahan napas",
-        "B": "Kelincahan",
-        "C": "Kekuatan otot lengan",
-        "D": "Tinggi badan"
+        "A": "Kelincahan",
+        "B": "Daya tahan napas",
+        "C": "Tinggi badan",
+        "D": "Kekuatan otot lengan"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Keduanya menuntut tubuh cepat mengubah arah tanpa kehilangan keseimbangan (kelincahan).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Latihan Kelenturan dan Kelincahan\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Latihan Kelenturan dan Kelincahan",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Latihan Kelenturan dan Kelincahan\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Latihan Kelenturan dan Kelincahan",
-        "teks": "Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu."
+        "judul": "Bacaan Panjang: Latihan Kelenturan dan Kelincahan",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Latihan Kelenturan dan Kelincahan\". Secara sederhana, kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Selain itu, contoh lainnya adalah kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Ditambah lagi, contoh latihan kelenturan: duduk mencium lutut dan peregangan otot. Misalnya ketika menghadapi situasi seperti kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "B": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "C": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Latihan Kelenturan dan Kelincahan\" adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Latihan Kelenturan dan Kelincahan\" adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b7-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Latihan Kelenturan dan Kelincahan",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Latihan Kelenturan dan Kelincahan\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Latihan Kelenturan dan Kelincahan. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Mereka juga berlatih melalui contoh nyata, yaitu Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.."
+        "judul": "Bacaan Panjang: Latihan Kelenturan dan Kelincahan",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Latihan Kelenturan dan Kelincahan\". Secara sederhana, kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Selain itu, contoh lainnya adalah kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Ditambah lagi, contoh latihan kelenturan: duduk mencium lutut dan peregangan otot. Misalnya ketika menghadapi situasi seperti kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
+        "B": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "C": "Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b7-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang benar untuk \"Kelenturan\" adalah ....",
-      "tabel": {
-        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
-        "kolom": [
-          "Unsur",
-          "Contoh Latihan",
-          "Manfaat"
-        ],
-        "baris": [
-          [
-            "Kelenturan",
-            "Duduk mencium lutut, sikap lilin/kayang ringan",
-            "Sendi lentur, mengurangi risiko cedera"
-          ],
-          [
-            "Kelincahan",
-            "Lari zig-zag, shuttle run (bolak-balik)",
-            "Cepat berbelok tanpa mudah jatuh"
-          ],
-          [
-            "Keseimbangan",
-            "Sikap kapal terbang, jalan di garis lurus",
-            "Tubuh stabil saat berdiri & bergerak"
-          ],
-          [
-            "Kecepatan",
-            "Lari cepat jarak pendek (sprint 30 m)",
-            "Menempuh jarak dalam waktu singkat"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Latihan Kelenturan dan Kelincahan\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Latihan Kelenturan dan Kelincahan",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Latihan Kelenturan dan Kelincahan\". Secara sederhana, kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Selain itu, contoh lainnya adalah kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Ditambah lagi, contoh latihan kelenturan: duduk mencium lutut dan peregangan otot. Misalnya ketika menghadapi situasi seperti kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Sikap kapal terbang, jalan di garis lurus",
-        "C": "Duduk mencium lutut, sikap lilin/kayang ringan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "B": "Kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah.",
+        "C": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "D": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Kelenturan\", kolom Contoh Latihan menunjukkan: Duduk mencium lutut, sikap lilin/kayang ringan.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b7-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang benar untuk \"Kelincahan\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang tepat untuk \"Kelenturan\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
         "kolom": [
@@ -271,19 +256,67 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Lari zig-zag, shuttle run (bolak-balik)",
-        "D": "Sikap kapal terbang, jalan di garis lurus"
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Duduk mencium lutut, sikap lilin/kayang ringan",
+        "C": "Sikap kapal terbang, jalan di garis lurus",
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Kelincahan\", kolom Contoh Latihan menunjukkan: Lari zig-zag, shuttle run (bolak-balik).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Kelenturan\", kolom Contoh Latihan menunjukkan: Duduk mencium lutut, sikap lilin/kayang ringan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b7-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Latihan Kelenturan dan Kelincahan",
-      "soal": "Amati tabel di atas! Unsur manakah yang paling sesuai dengan keterangan \"Menempuh jarak dalam waktu singkat\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh latihan yang tepat untuk \"Kelincahan\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Duduk mencium lutut, sikap lilin/kayang ringan",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Sikap kapal terbang, jalan di garis lurus",
+        "D": "Lari zig-zag, shuttle run (bolak-balik)"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Kelincahan\", kolom Contoh Latihan menunjukkan: Lari zig-zag, shuttle run (bolak-balik).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Perbandingan Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di atas! Unsur manakah yang paling sesuai jika diketahui keterangan \"Menempuh jarak dalam waktu singkat\"?",
       "tabel": {
         "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
         "kolom": [
@@ -316,16 +349,18 @@
       },
       "pilihan": {
         "A": "Kecepatan",
-        "B": "Tidak termasuk materi",
-        "C": "Kategori lain di luar tabel",
-        "D": "Keseimbangan"
+        "B": "Bukan bagian dari tabel",
+        "C": "Kelenturan",
+        "D": "Kelincahan"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan \"Menempuh jarak dalam waktu singkat\" pada tabel tersebut merujuk pada Kecepatan.",
-      "level": "sulit"
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Menempuh jarak dalam waktu singkat\" kembali ke kolom pertama, jawabannya adalah Kecepatan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "pjok-b7-s2-pg-07",
+      "id": "pjok-b7-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Latihan Kelenturan dan Kelincahan",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Latihan Kelenturan dan Kelincahan\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu."
+        "A": "Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Latihan Kelenturan dan Kelincahan\", misalnya: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pjok-b7-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Latihan Kelenturan dan Kelincahan",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Latihan Kelenturan dan Kelincahan\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pjok-b7-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Latihan Kelenturan dan Kelincahan\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Latihan Kelenturan dan Kelincahan untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "B": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "C": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa",
         "D": "Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Latihan Kelenturan dan Kelincahan\" mengingatkan poin penting: Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b7-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelenturan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kemampuan sendi bergerak secara luas dan tidak kaku",
-        "B": "Menarik otot perlahan selama 8–10 hitungan",
-        "C": "Lari berbelok-belok melewati rintangan",
-        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Kelenturan\" berarti: Kemampuan sendi bergerak secara luas dan tidak kaku.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Latihan Kelenturan dan Kelincahan\" menegaskan prinsip: Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b7-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelincahan\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Latihan Kelenturan dan Kelincahan\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Lari bolak-balik cepat antara dua titik berjarak dekat",
-        "B": "Lari berbelok-belok melewati rintangan",
-        "C": "Kemampuan mengubah arah gerak secara cepat dan tepat",
-        "D": "Menarik otot perlahan selama 8–10 hitungan"
+        "A": "Tiga pilar tubuh bugar: olahraga teratur, gizi seimbang, dan tidur cukup.",
+        "B": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "C": "Berdiri satu kaki (sikap kapal terbang) melatih keseimbangan.",
+        "D": "Contoh latihan kelincahan: lari zig-zag dan lari bolak-balik (shuttle run)."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Kelincahan\" berarti: Kemampuan mengubah arah gerak secara cepat dan tepat.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Latihan Kelenturan dan Kelincahan. Pernyataan yang keliru adalah: \"Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b7-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Shuttle Run\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Latihan Kelenturan dan Kelincahan\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kemampuan mengubah arah gerak secara cepat dan tepat",
-        "B": "Lari berbelok-belok melewati rintangan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
+        "A": "Kelenturan menjaga sendi tidak kaku, kelincahan membuat gerak cepat dan sigap.",
+        "B": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "C": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Shuttle Run\" berarti: Lari bolak-balik cepat antara dua titik berjarak dekat.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Kelenturan menjaga sendi tidak kaku, kelincahan membuat gerak cepat dan sigap.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b7-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Lari Zig-Zag\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelenturan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menarik otot perlahan selama 8–10 hitungan",
-        "B": "Lari berbelok-belok melewati rintangan",
-        "C": "Lari bolak-balik cepat antara dua titik berjarak dekat",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Kemampuan sendi bergerak secara luas dan tidak kaku",
+        "C": "Menarik otot perlahan selama 8–10 hitungan",
+        "D": "Lari berbelok-belok melewati rintangan"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Lari Zig-Zag\" berarti: Lari berbelok-belok melewati rintangan.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Kelenturan\" berarti: Kemampuan sendi bergerak secara luas dan tidak kaku.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
-      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Peregangan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Kelincahan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
         "B": "Kemampuan mengubah arah gerak secara cepat dan tepat",
         "C": "Kemampuan sendi bergerak secara luas dan tidak kaku",
-        "D": "Menarik otot perlahan selama 8–10 hitungan"
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Peregangan\" berarti: Menarik otot perlahan selama 8–10 hitungan.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Kelincahan\" berarti: Kemampuan mengubah arah gerak secara cepat dan tepat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kemampuan sendi bergerak secara luas dan tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
+      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Shuttle Run\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kelincahan",
-        "B": "Peregangan",
-        "C": "Lampiran",
-        "D": "Kelenturan"
+        "A": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "B": "Kemampuan sendi bergerak secara luas dan tidak kaku",
+        "C": "Lari berbelok-belok melewati rintangan",
+        "D": "Lari bolak-balik cepat antara dua titik berjarak dekat"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelenturan\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Shuttle Run\" berarti: Lari bolak-balik cepat antara dua titik berjarak dekat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kemampuan mengubah arah gerak secara cepat dan tepat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
+      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Lari Zig-Zag\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Shuttle Run",
-        "B": "Ringkasan",
-        "C": "Kelincahan",
-        "D": "Catatan"
+        "A": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "B": "Kemampuan mengubah arah gerak secara cepat dan tepat",
+        "C": "Lari berbelok-belok melewati rintangan",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelincahan\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Lari Zig-Zag\" berarti: Lari berbelok-belok melewati rintangan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Lari bolak-balik cepat antara dua titik berjarak dekat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Latihan Kelenturan dan Kelincahan",
+      "soal": "Dalam materi \"Latihan Kelenturan dan Kelincahan\", arti dari istilah \"Peregangan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Peregangan",
-        "B": "Kelincahan",
-        "C": "Shuttle Run",
-        "D": "Lari Zig-Zag"
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Menarik otot perlahan selama 8–10 hitungan",
+        "C": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "D": "Lari berbelok-belok melewati rintangan"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Shuttle Run\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Peregangan\" berarti: Menarik otot perlahan selama 8–10 hitungan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b7-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Lari berbelok-belok melewati rintangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kemampuan sendi bergerak secara luas dan tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Kelenturan",
-        "B": "Lari Zig-Zag",
+        "B": "Shuttle Run",
         "C": "Ringkasan",
         "D": "Kelincahan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Lari Zig-Zag\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelenturan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b7-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menarik otot perlahan selama 8–10 hitungan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kemampuan mengubah arah gerak secara cepat dan tepat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Peregangan",
-        "B": "Shuttle Run",
-        "C": "Kelenturan",
-        "D": "Kelincahan"
+        "A": "Catatan",
+        "B": "Kelenturan",
+        "C": "Kelincahan",
+        "D": "Ringkasan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peregangan\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kelincahan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b7-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Lari bolak-balik cepat antara dua titik berjarak dekat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Shuttle Run",
+        "B": "Kelenturan",
+        "C": "Kelincahan",
+        "D": "Lari Zig-Zag"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Shuttle Run\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Lari berbelok-belok melewati rintangan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Kelincahan",
+        "C": "Lari Zig-Zag",
+        "D": "Peregangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Lari Zig-Zag\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Menarik otot perlahan selama 8–10 hitungan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lari Zig-Zag",
+        "B": "Kelenturan",
+        "C": "Shuttle Run",
+        "D": "Peregangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Peregangan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
       "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di atas! Data pada kolom contoh latihan untuk \"Keseimbangan\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Sikap kapal terbang, jalan di garis lurus",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Duduk mencium lutut, sikap lilin/kayang ringan"
+        "A": "Lari cepat jarak pendek (sprint 30 m)",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "D": "Sikap kapal terbang, jalan di garis lurus"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Keseimbangan memiliki contoh latihan: Sikap kapal terbang, jalan di garis lurus.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pjok-b7-s2-pg-20",
+      "id": "pjok-b7-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Latihan Kelenturan dan Kelincahan",
       "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di atas! Data pada kolom contoh latihan untuk \"Kecepatan\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Lari cepat jarak pendek (sprint 30 m)",
-        "B": "Sikap kapal terbang, jalan di garis lurus",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Duduk mencium lutut, sikap lilin/kayang ringan"
+        "A": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "B": "Lari zig-zag, shuttle run (bolak-balik)",
+        "C": "Lari cepat jarak pendek (sprint 30 m)",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Pada tabel Perbandingan Latihan Kelenturan dan Kelincahan, Kecepatan memiliki contoh latihan: Lari cepat jarak pendek (sprint 30 m).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Latihan Kelenturan dan Kelincahan",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Latihan Kelenturan dan Kelincahan\"?",
+      "pilihan": {
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "C": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "D": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b7-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Latihan Kelenturan dan Kelincahan",
+      "soal": "Salah satu contoh penerapan materi \"Latihan Kelenturan dan Kelincahan\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "B": "Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
+        "C": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "D": "Bermain renang di kolam dalam tanpa pengawasan guru atau orang dewasa"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.\" merupakan contoh penerapan nyata dari Latihan Kelenturan dan Kelincahan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pjok-b7-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali pengertian dari \"Latihan Kelenturan dan Kelincahan\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Latihan Kelenturan dan Kelincahan\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Latihan Kelenturan dan Kelincahan\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Latihan Kelenturan dan Kelincahan\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Kelenturan, (b) Kelincahan, dan (c) Shuttle Run!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Tuliskan kembali rangkuman materi \"Latihan Kelenturan dan Kelincahan\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "pjok-b7-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Lari Zig-Zag\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "pjok-b7-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
-      "soal": "Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Kelenturan: Duduk mencium lutut, sikap lilin/kayang ringan; Kelincahan: Lari zig-zag, shuttle run (bolak-balik)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pjok-b7-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Saat bermain kejar-kejaran, kemampuan apa yang membantumu cepat berbelok menghindari teman?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Saat bermain kejar-kejaran, kemampuan apa yang membantumu cepat berbelok menghindari teman?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Latihan Kelenturan dan Kelincahan, misalnya: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pjok-b7-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Latihan Kelenturan dan Kelincahan",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Latihan Kelenturan dan Kelincahan\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Latihan Kelenturan dan Kelincahan\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Latihan Kelenturan dan Kelincahan untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Latihan Kelenturan dan Kelincahan berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Latihan Kelenturan dan Kelincahan, misalnya: Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil. dan Kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

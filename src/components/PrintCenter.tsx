@@ -198,7 +198,7 @@ export function PrintCenter({
                     [
                       ['paket-hafalan', 'Paket Belajar Hafalan (Materi + Uraian)'],
                       ['materi', 'Materi Lengkap Saja'],
-                      ['pilgan', 'Soal Pilihan Ganda (20/sub bab)'],
+                      ['pilgan', 'Soal Pilihan Ganda (25/sub bab)'],
                       ['uraian', 'Soal Uraian Bergaris (10/sub bab)'],
                     ] as Array<[PrintDocType, string]>
                   ).map(([val, label]) => (
@@ -698,9 +698,14 @@ export function PrintCenter({
                     {item.pilgan.map((q, qi) => (
                       <div key={q.id} className="print-avoid-break" style={{ marginBottom: '7pt' }}>
                         {q.bacaan && (
-                          <div style={{ border: '1px solid #555', padding: '4pt 7pt', marginBottom: '3pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
-                            {q.bacaan.judul && <div><strong>{q.bacaan.judul}</strong></div>}
-                            <div>{q.bacaan.teks}</div>
+                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                            {(q.bacaan.judul || q.bacaan.panjang) && (
+                              <div style={{ marginBottom: '2pt' }}>
+                                <strong>{q.bacaan.judul || 'Teks Bacaan'}</strong>
+                                {q.bacaan.panjang && <span style={{ fontSize: '8pt' }}> (Bacaan Panjang)</span>}
+                              </div>
+                            )}
+                            <div style={{ whiteSpace: 'pre-line', lineHeight: 1.4 }}>{q.bacaan.teks}</div>
                           </div>
                         )}
                         {q.gambar && (
@@ -757,9 +762,9 @@ export function PrintCenter({
                     {item.uraian.map((u, ui) => (
                       <div key={u.id} className="print-avoid-break" style={{ marginBottom: '8pt' }}>
                         {u.bacaan && (
-                          <div style={{ border: '1px solid #555', padding: '4pt 7pt', marginBottom: '3pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
                             {u.bacaan.judul && <div><strong>{u.bacaan.judul}</strong></div>}
-                            <div>{u.bacaan.teks}</div>
+                            <div style={{ whiteSpace: 'pre-line', lineHeight: 1.4 }}>{u.bacaan.teks}</div>
                           </div>
                         )}
                         {u.gambar && (
@@ -857,7 +862,10 @@ export function PrintCenter({
                       <>
                         <table>
                           <tbody>
-                            {[0, 5, 10, 15].map((start) => (
+                            {Array.from(
+                              { length: Math.ceil(item.pilgan.length / 5) },
+                              (_, rowIdx) => rowIdx * 5
+                            ).map((start) => (
                               <tr key={start}>
                                 {item.pilgan.slice(start, start + 5).map((q, j) => (
                                   <td key={q.id}>

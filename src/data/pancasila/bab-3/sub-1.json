@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -154,125 +154,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 3, tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 3, tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pancasila-b3-s1-pg-01",
       "indikator": "Mengidentifikasi keberagaman sosial budaya di Sidoarjo/Nusantara dan mempraktikkan gotong royong di rumah, sekolah, dan masyarakat.",
       "soal": "Semboyan \"Bhinneka Tunggal Ika\" diambil dari Kitab Sutasoma karya ....",
       "pilihan": {
-        "A": "Mpu Tantular",
-        "B": "Mpu Gandring",
-        "C": "Mpu Prapanca",
+        "A": "Mpu Gandring",
+        "B": "Mpu Prapanca",
+        "C": "Mpu Tantular",
         "D": "Mpu Sendok"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Mpu Tantular menulis Kitab Sutasoma pada masa Kerajaan Majapahit di Jawa Timur.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s1-pg-02",
       "indikator": "Mengidentifikasi keberagaman sosial budaya di Sidoarjo/Nusantara dan mempraktikkan gotong royong di rumah, sekolah, dan masyarakat.",
       "soal": "Istilah tradisi gotong royong yang berasal dari masyarakat Jawa adalah ....",
       "pilihan": {
-        "A": "Gugur gunung / sambatan",
-        "B": "Mapalus",
-        "C": "Marsiadapari",
-        "D": "Ngayah"
+        "A": "Marsiadapari",
+        "B": "Ngayah",
+        "C": "Gugur gunung / sambatan",
+        "D": "Mapalus"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Gugur gunung/sambatan berasal dari Jawa, Ngayah dari Bali, Mapalus dari Minahasa, dan Marsiadapari dari Batak.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-        "teks": "Indonesia adalah negara kepulauan yang dihuni ratusan suku bangsa dari Sabang sampai Merauke. Perbedaan letak geografis dan tradisi melahirkan keragaman rumah adat, bahasa daerah, tarian, dan kuliner yang indah—termasuk di Kabupaten Sidoarjo. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap."
+        "judul": "Bacaan Panjang: Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\". Secara sederhana, keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama. Indonesia adalah negara kepulauan yang dihuni ratusan suku bangsa dari Sabang sampai Merauke. Perbedaan letak geografis dan tradisi melahirkan keragaman rumah adat, bahasa daerah, tarian, dan kuliner yang indah—termasuk di Kabupaten Sidoarjo.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pepatah Jawa dan Indonesia mengajarkan, \"Berat sama dipikul, ringan sama dijinjing.\" Lewat gotong royong, pekerjaan besar cepat selesai, biaya lebih hemat, dan persaudaraan antarwarga makin erat. Adapun hal penting yang patut diperhatikan antara lain: Nama tradisi gotong royong di daerah Indonesia: Gugur Gunung/Sambatan (Jawa), Ngayah (Bali), Mapalus (Minahasa), Marsiadapari (Batak).; Gotong royong dilakukan dalam kebaikan dan kegiatan bersama—TIDAK boleh dilakukan saat ulangan/ujian karena ujian menuntut kejujuran mandiri.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap. Selain itu, contoh lainnya adalah mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). Ditambah lagi, keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner. Misalnya ketika menghadapi situasi seperti kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Semboyan \"Bhinneka Tunggal Ika\" tertulis di cengkeraman kaki burung Garuda Pancasila dan diambil dari Kitab Sutasoma yang ditulis pada era Majapahit di Jawa Timur!",
+        "panjang": true
       },
       "pilihan": {
         "A": "Menghindar saat jadwal piket kebersihan kelas berlangsung",
-        "B": "Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" adalah: Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" adalah: Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Keberagaman Sosial Budaya dan Semangat Gotong Royong. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). Mereka juga berlatih melalui contoh nyata, yaitu Mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama.."
+        "judul": "Bacaan Panjang: Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\". Secara sederhana, keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama. Indonesia adalah negara kepulauan yang dihuni ratusan suku bangsa dari Sabang sampai Merauke. Perbedaan letak geografis dan tradisi melahirkan keragaman rumah adat, bahasa daerah, tarian, dan kuliner yang indah—termasuk di Kabupaten Sidoarjo.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pepatah Jawa dan Indonesia mengajarkan, \"Berat sama dipikul, ringan sama dijinjing.\" Lewat gotong royong, pekerjaan besar cepat selesai, biaya lebih hemat, dan persaudaraan antarwarga makin erat. Adapun hal penting yang patut diperhatikan antara lain: Nama tradisi gotong royong di daerah Indonesia: Gugur Gunung/Sambatan (Jawa), Ngayah (Bali), Mapalus (Minahasa), Marsiadapari (Batak).; Gotong royong dilakukan dalam kebaikan dan kegiatan bersama—TIDAK boleh dilakukan saat ulangan/ujian karena ujian menuntut kejujuran mandiri.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap. Selain itu, contoh lainnya adalah mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). Ditambah lagi, keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner. Misalnya ketika menghadapi situasi seperti kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Semboyan \"Bhinneka Tunggal Ika\" tertulis di cengkeraman kaki burung Garuda Pancasila dan diambil dari Kitab Sutasoma yang ditulis pada era Majapahit di Jawa Timur!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika sedang ujian di kelas",
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
         "B": "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular).",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Membuang sampah sembarangan ke selokan kampung saat orang lain kerja bakti"
+        "C": "Membuang sampah sembarangan ke selokan kampung saat orang lain kerja bakti",
+        "D": "Mencontek jawaban teman ketika sedang ujian di kelas"
       },
       "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular).",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b3-s1-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
-      "soal": "Perhatikan tabel di atas! Pasangan budaya / rumah adat khas yang benar untuk \"Jawa Timur (Sidoarjo)\" adalah ....",
-      "tabel": {
-        "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
-        "kolom": [
-          "Daerah / Asal",
-          "Budaya / Rumah Adat Khas",
-          "Istilah Gotong Royong"
-        ],
-        "baris": [
-          [
-            "Jawa Timur (Sidoarjo)",
-            "Joglo / Tari Banjar Kemuning / Lontong Kupang",
-            "Gugur gunung / sambatan"
-          ],
-          [
-            "Sumatra Utara (Batak)",
-            "Rumah Bolon / Tari Tor-Tor",
-            "Marsiadapari"
-          ],
-          [
-            "Sulawesi Utara (Minahasa)",
-            "Rumah Walewangko / Tari Maengket",
-            "Mapalus"
-          ],
-          [
-            "Bali",
-            "Gapura Candi Bentar / Tari Pendet",
-            "Ngayah"
-          ],
-          [
-            "Papua",
-            "Rumah Honai / Papeda",
-            "Helem foi kenambai umbai"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\". Secara sederhana, keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama. Indonesia adalah negara kepulauan yang dihuni ratusan suku bangsa dari Sabang sampai Merauke. Perbedaan letak geografis dan tradisi melahirkan keragaman rumah adat, bahasa daerah, tarian, dan kuliner yang indah—termasuk di Kabupaten Sidoarjo.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Pepatah Jawa dan Indonesia mengajarkan, \"Berat sama dipikul, ringan sama dijinjing.\" Lewat gotong royong, pekerjaan besar cepat selesai, biaya lebih hemat, dan persaudaraan antarwarga makin erat. Adapun hal penting yang patut diperhatikan antara lain: Nama tradisi gotong royong di daerah Indonesia: Gugur Gunung/Sambatan (Jawa), Ngayah (Bali), Mapalus (Minahasa), Marsiadapari (Batak).; Gotong royong dilakukan dalam kebaikan dan kegiatan bersama—TIDAK boleh dilakukan saat ulangan/ujian karena ujian menuntut kejujuran mandiri.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap. Selain itu, contoh lainnya adalah mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). Ditambah lagi, keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner. Misalnya ketika menghadapi situasi seperti kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Semboyan \"Bhinneka Tunggal Ika\" tertulis di cengkeraman kaki burung Garuda Pancasila dan diambil dari Kitab Sutasoma yang ditulis pada era Majapahit di Jawa Timur!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Gapura Candi Bentar / Tari Pendet",
-        "B": "Rumah Honai / Papeda",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Joglo / Tari Banjar Kemuning / Lontong Kupang"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong.",
+        "C": "Membuang sampah sembarangan ke selokan kampung saat orang lain kerja bakti",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Jawa Timur (Sidoarjo)\", kolom Budaya / Rumah Adat Khas menunjukkan: Joglo / Tari Banjar Kemuning / Lontong Kupang.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b3-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
-      "soal": "Perhatikan tabel di atas! Pasangan budaya / rumah adat khas yang benar untuk \"Sumatra Utara (Batak)\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan budaya / rumah adat khas yang tepat untuk \"Jawa Timur (Sidoarjo)\" adalah ....",
       "tabel": {
         "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
         "kolom": [
@@ -309,19 +291,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Rumah Bolon / Tari Tor-Tor",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Joglo / Tari Banjar Kemuning / Lontong Kupang"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Sumatra Utara (Batak)\", kolom Budaya / Rumah Adat Khas menunjukkan: Rumah Bolon / Tari Tor-Tor.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Jawa Timur (Sidoarjo)\", kolom Budaya / Rumah Adat Khas menunjukkan: Joglo / Tari Banjar Kemuning / Lontong Kupang.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s1-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
-      "soal": "Amati tabel di atas! Daerah / Asal manakah yang paling sesuai dengan keterangan \"Helem foi kenambai umbai\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
+      "soal": "Perhatikan tabel di atas! Pasangan budaya / rumah adat khas yang tepat untuk \"Sumatra Utara (Batak)\" adalah ....",
       "tabel": {
         "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
         "kolom": [
@@ -358,17 +342,70 @@
         ]
       },
       "pilihan": {
-        "A": "Papua",
-        "B": "Bali",
-        "C": "Tidak termasuk materi",
-        "D": "Sulawesi Utara (Minahasa)"
+        "A": "Rumah Bolon / Tari Tor-Tor",
+        "B": "Gapura Candi Bentar / Tari Pendet",
+        "C": "Rumah Walewangko / Tari Maengket",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan \"Helem foi kenambai umbai\" pada tabel tersebut merujuk pada Papua.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"Sumatra Utara (Batak)\", kolom Budaya / Rumah Adat Khas menunjukkan: Rumah Bolon / Tari Tor-Tor.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s1-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di atas! Daerah / Asal manakah yang paling sesuai jika diketahui keterangan \"Helem foi kenambai umbai\"?",
+      "tabel": {
+        "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
+        "kolom": [
+          "Daerah / Asal",
+          "Budaya / Rumah Adat Khas",
+          "Istilah Gotong Royong"
+        ],
+        "baris": [
+          [
+            "Jawa Timur (Sidoarjo)",
+            "Joglo / Tari Banjar Kemuning / Lontong Kupang",
+            "Gugur gunung / sambatan"
+          ],
+          [
+            "Sumatra Utara (Batak)",
+            "Rumah Bolon / Tari Tor-Tor",
+            "Marsiadapari"
+          ],
+          [
+            "Sulawesi Utara (Minahasa)",
+            "Rumah Walewangko / Tari Maengket",
+            "Mapalus"
+          ],
+          [
+            "Bali",
+            "Gapura Candi Bentar / Tari Pendet",
+            "Ngayah"
+          ],
+          [
+            "Papua",
+            "Rumah Honai / Papeda",
+            "Helem foi kenambai umbai"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Jawa Timur (Sidoarjo)",
+        "B": "Papua",
+        "C": "Sulawesi Utara (Minahasa)",
+        "D": "Semua pilihan tidak cocok"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Helem foi kenambai umbai\" kembali ke kolom pertama, jawabannya adalah Papua.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" adalah ....",
       "gambar": {
@@ -377,176 +414,232 @@
         "caption": "Amati ilustrasi tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap.",
-        "D": "Menertawakan logat bicara teman yang berasal dari suku lain"
+        "A": "Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap.",
+        "B": "Menertawakan logat bicara teman yang berasal dari suku lain",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Membuang sampah sembarangan ke selokan kampung saat orang lain kerja bakti"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", misalnya: Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pancasila-b3-s1-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pancasila-b3-s1-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Keberagaman Sosial Budaya dan Semangat Gotong Royong untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong berikut."
       },
       "pilihan": {
-        "A": "Menertawakan logat bicara teman yang berasal dari suku lain",
-        "B": "Membuang sampah sembarangan ke selokan kampung saat orang lain kerja bakti",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "A": "Mencontek jawaban teman ketika sedang ujian di kelas",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
         "D": "Keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" mengingatkan poin penting: Keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner.",
-      "level": "sedang"
+      "pembahasan": "Ilustrasi dan materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" menegaskan prinsip: Keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
-      "id": "pancasila-b3-s1-pg-10",
+      "id": "pancasila-b3-s1-pg-11",
+      "indikator": "Menganalisis kesalahan konsep pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
+      "pilihan": {
+        "A": "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular).",
+        "B": "Gotong royong adalah bekerja bersama secara sukarela demi kepentingan bersama.",
+        "C": "Menertawakan logat bicara teman yang berasal dari suku lain",
+        "D": "Budaya khas Sidoarjo: Tari Banjar Kemuning, Batik Jetis, kerajinan kulit Tanggulangin, lontong kupang, dan bandeng asap."
+      },
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong. Pernyataan yang keliru adalah: \"Menertawakan logat bicara teman yang berasal dari suku lain\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-12",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
+      "pilihan": {
+        "A": "Keberagaman sosial budaya Indonesia adalah kekayaan bersama yang wajib dihargai.",
+        "B": "Menertawakan logat bicara teman yang berasal dari suku lain",
+        "C": "Menghindar saat jadwal piket kebersihan kelas berlangsung",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
+      },
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Keberagaman sosial budaya Indonesia adalah kekayaan bersama yang wajib dihargai.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
       "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Gotong Royong\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama",
         "B": "Istilah tradisional Jawa untuk kegiatan gotong royong bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"Gotong Royong\" berarti: Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama.",
-      "level": "mudah"
-    },
-    {
-      "id": "pancasila-b3-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Kebinekaan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama",
-        "B": "Istilah tradisional Jawa untuk kegiatan gotong royong bersama",
-        "C": "Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Kebinekaan\" berarti: Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama.",
-      "level": "mudah"
-    },
-    {
-      "id": "pancasila-b3-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Gugur Gunung / Sambatan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Istilah tradisional Jawa untuk kegiatan gotong royong bersama",
-        "D": "Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Gugur Gunung / Sambatan\" berarti: Istilah tradisional Jawa untuk kegiatan gotong royong bersama.",
-      "level": "mudah"
-    },
-    {
-      "id": "pancasila-b3-s1-pg-13",
-      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Toleransi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama",
-        "B": "Istilah tradisional Jawa untuk kegiatan gotong royong bersama",
-        "C": "Sikap saling menghormati dan menghargai perbedaan antarsesama",
-        "D": "Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Toleransi\" berarti: Sikap saling menghormati dan menghargai perbedaan antarsesama.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Tari Banjar Kemuning\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Kebinekaan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sikap saling menghormati dan menghargai perbedaan antarsesama",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir",
-        "D": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama"
+        "A": "Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir",
+        "B": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Sikap saling menghormati dan menghargai perbedaan antarsesama"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Tari Banjar Kemuning\" berarti: Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Kebinekaan\" berarti: Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Gugur Gunung / Sambatan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebinekaan",
-        "B": "Catatan",
-        "C": "Toleransi",
-        "D": "Gotong Royong"
+        "A": "Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Istilah tradisional Jawa untuk kegiatan gotong royong bersama",
+        "D": "Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gotong Royong\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Gugur Gunung / Sambatan\" berarti: Istilah tradisional Jawa untuk kegiatan gotong royong bersama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Toleransi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Toleransi",
-        "B": "Kebinekaan",
-        "C": "Ringkasan",
-        "D": "Tari Banjar Kemuning"
+        "A": "Sikap saling menghormati dan menghargai perbedaan antarsesama",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kebinekaan\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Toleransi\" berarti: Sikap saling menghormati dan menghargai perbedaan antarsesama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s1-pg-17",
+      "indikator": "Memahami kosakata inti pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Dalam materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\", arti dari istilah \"Tari Banjar Kemuning\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Tari Banjar Kemuning\" berarti: Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Gotong Royong",
+        "C": "Ringkasan",
+        "D": "Gugur Gunung / Sambatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gotong Royong\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gugur Gunung / Sambatan",
+        "B": "Ringkasan",
+        "C": "Kebinekaan",
+        "D": "Toleransi"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kebinekaan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Istilah tradisional Jawa untuk kegiatan gotong royong bersama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ringkasan",
-        "B": "Toleransi",
+        "B": "Kebinekaan",
         "C": "Gotong Royong",
         "D": "Gugur Gunung / Sambatan"
       },
       "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gugur Gunung / Sambatan\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s1-pg-18",
+      "id": "pancasila-b3-s1-pg-21",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sikap saling menghormati dan menghargai perbedaan antarsesama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
+        "A": "Tari Banjar Kemuning",
         "B": "Toleransi",
-        "C": "Kebinekaan",
-        "D": "Gotong Royong"
+        "C": "Ringkasan",
+        "D": "Lampiran"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Toleransi\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s1-pg-19",
+      "id": "pancasila-b3-s1-pg-22",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Tarian khas Kabupaten Sidoarjo tentang ketangguhan masyarakat pesisir\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Ringkasan",
-        "B": "Lampiran",
-        "C": "Tari Banjar Kemuning",
-        "D": "Gugur Gunung / Sambatan"
+        "B": "Toleransi",
+        "C": "Gugur Gunung / Sambatan",
+        "D": "Tari Banjar Kemuning"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tari Banjar Kemuning\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s1-pg-20",
+      "id": "pancasila-b3-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
       "soal": "Perhatikan tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di atas! Data pada kolom budaya / rumah adat khas untuk \"Sulawesi Utara (Minahasa)\" adalah ....",
       "tabel": {
@@ -585,91 +678,21 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Rumah Walewangko / Tari Maengket"
+        "A": "Rumah Walewangko / Tari Maengket",
+        "B": "Gapura Candi Bentar / Tari Pendet",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah, Sulawesi Utara (Minahasa) memiliki budaya / rumah adat khas: Rumah Walewangko / Tari Maengket.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "pancasila-b3-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali pengertian dari \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap. 2. Mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama. 3. Kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). 2. Keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner. 3. Budaya khas Sidoarjo: Tari Banjar Kemuning, Batik Jetis, kerajinan kulit Tanggulangin, lontong kupang, dan bandeng asap.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Gotong royong adalah bekerja bersama secara sukarela demi kepentingan bersama. 5. Istilah gotong royong daerah: Gugur Gunung (Jawa), Ngayah (Bali), Mapalus (Minahasa), Marsiadapari (Batak). 6. Manfaat gotong royong: pekerjaan cepat selesai, terasa ringan, hemat biaya, dan memperkuat persatuan.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Gotong Royong, (b) Kebinekaan, dan (c) Gugur Gunung / Sambatan!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Gotong Royong: Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama. (b) Kebinekaan: Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama. (c) Gugur Gunung / Sambatan: Istilah tradisional Jawa untuk kegiatan gotong royong bersama.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Tuliskan kembali rangkuman materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Keberagaman sosial budaya Indonesia adalah kekayaan bersama yang wajib dihargai. Gotong royong menyatukan perbedaan dan mempercepat penyelesaian masalah bersama.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Toleransi\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Toleransi mencegah perselisihan di kelas dan lingkungan.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "pancasila-b3-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Perhatikan tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "pancasila-b3-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Perhatikan tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di atas! Data pada kolom budaya / rumah adat khas untuk \"Bali\" adalah ....",
       "tabel": {
         "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
         "kolom": [
@@ -705,36 +728,216 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Joglo / Tari Banjar Kemuning / Lontong Kupang",
+        "D": "Gapura Candi Bentar / Tari Pendet"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah, Bali memiliki budaya / rumah adat khas: Gapura Candi Bentar / Tari Pendet.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Perhatikan tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di atas! Data pada kolom budaya / rumah adat khas untuk \"Papua\" adalah ....",
+      "tabel": {
+        "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
+        "kolom": [
+          "Daerah / Asal",
+          "Budaya / Rumah Adat Khas",
+          "Istilah Gotong Royong"
+        ],
+        "baris": [
+          [
+            "Jawa Timur (Sidoarjo)",
+            "Joglo / Tari Banjar Kemuning / Lontong Kupang",
+            "Gugur gunung / sambatan"
+          ],
+          [
+            "Sumatra Utara (Batak)",
+            "Rumah Bolon / Tari Tor-Tor",
+            "Marsiadapari"
+          ],
+          [
+            "Sulawesi Utara (Minahasa)",
+            "Rumah Walewangko / Tari Maengket",
+            "Mapalus"
+          ],
+          [
+            "Bali",
+            "Gapura Candi Bentar / Tari Pendet",
+            "Ngayah"
+          ],
+          [
+            "Papua",
+            "Rumah Honai / Papeda",
+            "Helem foi kenambai umbai"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Gapura Candi Bentar / Tari Pendet",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Rumah Honai / Papeda"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Keragaman Nusantara dan Tradisi Gotong Royong Daerah, Papua memiliki budaya / rumah adat khas: Rumah Honai / Papeda.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b3-s1-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali pengertian dari \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Keberagaman sosial budaya adalah kekayaan bangsa Indonesia berupa bermacam-macam suku, bahasa daerah, pakaian adat, rumah adat, tarian, dan tradisi. Untuk menjaga keharmonisan di tengah keberagaman itu, kita menjunjung semangat gotong royong—bekerja bersama secara sukarela demi kepentingan bersama.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap. 2. Mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama. 3. Kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu jua (dari Kitab Sutasoma karya Mpu Tantular). 2. Keragaman Indonesia meliputi suku, bahasa daerah, rumah adat, pakaian adat, tarian, dan kuliner. 3. Budaya khas Sidoarjo: Tari Banjar Kemuning, Batik Jetis, kerajinan kulit Tanggulangin, lontong kupang, dan bandeng asap.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Gotong royong adalah bekerja bersama secara sukarela demi kepentingan bersama. 5. Istilah gotong royong daerah: Gugur Gunung (Jawa), Ngayah (Bali), Mapalus (Minahasa), Marsiadapari (Batak). 6. Manfaat gotong royong: pekerjaan cepat selesai, terasa ringan, hemat biaya, dan memperkuat persatuan.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Gotong Royong, (b) Kebinekaan, dan (c) Gugur Gunung / Sambatan!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Gotong Royong: Bekerja bersama secara sukarela dan saling menolong demi tujuan bersama. (b) Kebinekaan: Keadaan masyarakat yang beraneka ragam budaya, suku, dan agama. (c) Gugur Gunung / Sambatan: Istilah tradisional Jawa untuk kegiatan gotong royong bersama.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Tuliskan kembali rangkuman materi \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Keberagaman sosial budaya Indonesia adalah kekayaan bersama yang wajib dihargai. Gotong royong menyatukan perbedaan dan mempercepat penyelesaian masalah bersama.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Toleransi\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Toleransi mencegah perselisihan di kelas dan lingkungan.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "pancasila-b3-s1-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Keragaman Nusantara dan Tradisi Gotong Royong Daerah\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Keragaman Nusantara dan Tradisi Gotong Royong Daerah",
+        "kolom": [
+          "Daerah / Asal",
+          "Budaya / Rumah Adat Khas",
+          "Istilah Gotong Royong"
+        ],
+        "baris": [
+          [
+            "Jawa Timur (Sidoarjo)",
+            "Joglo / Tari Banjar Kemuning / Lontong Kupang",
+            "Gugur gunung / sambatan"
+          ],
+          [
+            "Sumatra Utara (Batak)",
+            "Rumah Bolon / Tari Tor-Tor",
+            "Marsiadapari"
+          ],
+          [
+            "Sulawesi Utara (Minahasa)",
+            "Rumah Walewangko / Tari Maengket",
+            "Mapalus"
+          ],
+          [
+            "Bali",
+            "Gapura Candi Bentar / Tari Pendet",
+            "Ngayah"
+          ],
+          [
+            "Papua",
+            "Rumah Honai / Papeda",
+            "Helem foi kenambai umbai"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Jawa Timur (Sidoarjo): Joglo / Tari Banjar Kemuning / Lontong Kupang; Sumatra Utara (Batak): Rumah Bolon / Tari Tor-Tor",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pancasila-b3-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Makanan dan tarian khas apa dari Sidoarjo yang paling kamu banggakan?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Makanan dan tarian khas apa dari Sidoarjo yang paling kamu banggakan?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Keberagaman Sosial Budaya dan Semangat Gotong Royong, misalnya: Mengenal budaya lokal Sidoarjo: Tari Banjar Kemuning, Batik Jetis, dan kuliner lontong kupang serta bandeng asap.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pancasila-b3-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keberagaman Sosial Budaya dan Semangat Gotong Royong",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Keberagaman Sosial Budaya dan Semangat Gotong Royong\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Keberagaman Sosial Budaya dan Semangat Gotong Royong untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Keberagaman Sosial Budaya dan Semangat Gotong Royong berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Keberagaman Sosial Budaya dan Semangat Gotong Royong, misalnya: Mengikuti jadwal piket kelas setiap hari bersama teman tanpa membeda-bedakan suku atau agama. dan Kerja bakti membersihkan selokan dan taman desa bersama warga Kecamatan Porong..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

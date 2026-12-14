@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -141,106 +141,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 8, tentang Mengenal dan Menjauhi Ciri-Ciri Munafik. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 8, tentang Mengenal dan Menjauhi Ciri-Ciri Munafik. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pai-b8-s2-pg-01",
       "indikator": "Menyebutkan 3 ciri orang munafik berdasarkan hadis Nabi dan cara menjauhinya.",
       "soal": "Berikut ini yang BUKAN termasuk tiga ciri orang munafik menurut hadis Nabi adalah ....",
       "pilihan": {
-        "A": "Apabila berjanji ia mengingkari",
-        "B": "Apabila berbicara ia berdusta",
+        "A": "Apabila dipercaya ia berkhianat",
+        "B": "Apabila berjanji ia mengingkari",
         "C": "Apabila berbuat salah segera meminta maaf",
-        "D": "Apabila dipercaya ia berkhianat"
+        "D": "Apabila berbicara ia berdusta"
       },
       "kunci": "C",
       "pembahasan": "Meminta maaf saat bersalah adalah sikap terpuji dan rendah hati, bukan ciri munafik.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Mengenal dan Menjauhi Ciri-Ciri Munafik",
-        "teks": "Rasulullah saw. mengingatkan ada tiga tanda orang munafik: (1) apabila berbicara ia berdusta, (2) apabila berjanji ia mengingkari, dan (3) apabila dipercaya ia berkhianat. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Menjauhi dusta: berkata jujur ketika terlambat masuk kelas."
+        "judul": "Bacaan Panjang: Mengenal dan Menjauhi Ciri-Ciri Munafik",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal dan Menjauhi Ciri-Ciri Munafik\". Secara sederhana, munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang). Rasulullah saw. mengingatkan ada tiga tanda orang munafik: (1) apabila berbicara ia berdusta, (2) apabila berjanji ia mengingkari, dan (3) apabila dipercaya ia berkhianat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar terhindar dari sifat munafik, biasakan berbicara jujur, berjanji seperlunya disertai \"Insyaallah\", dan menjaga setiap amanah dengan penuh tanggung jawab. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menjauhi dusta: berkata jujur ketika terlambat masuk kelas. Selain itu, contoh lainnya adalah menepati janji: datang tepat waktu saat berjanji bermain sepeda di lapangan Porong.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya. Ditambah lagi, ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong). Misalnya ketika menghadapi situasi seperti menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sekali seseorang ketahuan berbohong, butuh waktu lama untuk mengembalikan kepercayaan teman dan orang tua.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang)."
+        "A": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "B": "Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang).",
+        "C": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "D": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" adalah: Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" adalah: Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b8-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Mengenal dan Menjauhi Ciri-Ciri Munafik. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya. Mereka juga berlatih melalui contoh nyata, yaitu Menepati janji: datang tepat waktu saat berjanji bermain sepeda di lapangan Porong.."
+        "judul": "Bacaan Panjang: Mengenal dan Menjauhi Ciri-Ciri Munafik",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal dan Menjauhi Ciri-Ciri Munafik\". Secara sederhana, munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang). Rasulullah saw. mengingatkan ada tiga tanda orang munafik: (1) apabila berbicara ia berdusta, (2) apabila berjanji ia mengingkari, dan (3) apabila dipercaya ia berkhianat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar terhindar dari sifat munafik, biasakan berbicara jujur, berjanji seperlunya disertai \"Insyaallah\", dan menjaga setiap amanah dengan penuh tanggung jawab. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menjauhi dusta: berkata jujur ketika terlambat masuk kelas. Selain itu, contoh lainnya adalah menepati janji: datang tepat waktu saat berjanji bermain sepeda di lapangan Porong.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya. Ditambah lagi, ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong). Misalnya ketika menghadapi situasi seperti menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sekali seseorang ketahuan berbohong, butuh waktu lama untuk mengembalikan kepercayaan teman dan orang tua.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya.",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "B": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya."
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b8-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
-      "soal": "Perhatikan tabel di atas! Pasangan akibat buruk yang benar untuk \"Berbicara dusta\" adalah ....",
-      "tabel": {
-        "judul": "Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
-        "kolom": [
-          "Ciri Munafik",
-          "Akibat Buruk",
-          "Sikap Terpuji Penggantinya"
-        ],
-        "baris": [
-          [
-            "Berbicara dusta",
-            "Tidak dipercaya lagi oleh teman",
-            "Selalu berkata jujur (siddiq)"
-          ],
-          [
-            "Ingkar janji",
-            "Membuat orang lain kecewa",
-            "Menepati janji dan tepat waktu"
-          ],
-          [
-            "Berkhianat saat dipercaya",
-            "Merusak persahabatan & amanah",
-            "Menjaga titipan dengan amanah"
-          ],
-          [
-            "Berpura-pura baik",
-            "Hati gelisah dan takut ketahuan",
-            "Berbuat tulus dan ikhlas"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Mengenal dan Menjauhi Ciri-Ciri Munafik\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Mengenal dan Menjauhi Ciri-Ciri Munafik",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal dan Menjauhi Ciri-Ciri Munafik\". Secara sederhana, munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang). Rasulullah saw. mengingatkan ada tiga tanda orang munafik: (1) apabila berbicara ia berdusta, (2) apabila berjanji ia mengingkari, dan (3) apabila dipercaya ia berkhianat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar terhindar dari sifat munafik, biasakan berbicara jujur, berjanji seperlunya disertai \"Insyaallah\", dan menjaga setiap amanah dengan penuh tanggung jawab. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menjauhi dusta: berkata jujur ketika terlambat masuk kelas. Selain itu, contoh lainnya adalah menepati janji: datang tepat waktu saat berjanji bermain sepeda di lapangan Porong.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya. Ditambah lagi, ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong). Misalnya ketika menghadapi situasi seperti menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sekali seseorang ketahuan berbohong, butuh waktu lama untuk mengembalikan kepercayaan teman dan orang tua.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Membuat orang lain kecewa",
-        "C": "Merusak persahabatan & amanah",
-        "D": "Tidak dipercaya lagi oleh teman"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai",
+        "C": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "D": "Menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih."
       },
       "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Berbicara dusta\", kolom Akibat Buruk menunjukkan: Tidak dipercaya lagi oleh teman.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b8-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
-      "soal": "Perhatikan tabel di atas! Pasangan akibat buruk yang benar untuk \"Ingkar janji\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan akibat buruk yang tepat untuk \"Berbicara dusta\" adalah ....",
       "tabel": {
         "judul": "Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
         "kolom": [
@@ -272,19 +257,67 @@
         ]
       },
       "pilihan": {
-        "A": "Membuat orang lain kecewa",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Merusak persahabatan & amanah",
-        "D": "Hati gelisah dan takut ketahuan"
+        "A": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Tidak dipercaya lagi oleh teman"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Ingkar janji\", kolom Akibat Buruk menunjukkan: Membuat orang lain kecewa.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Berbicara dusta\", kolom Akibat Buruk menunjukkan: Tidak dipercaya lagi oleh teman.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b8-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
-      "soal": "Amati tabel di atas! Ciri Munafik manakah yang paling sesuai dengan keterangan \"Berbuat tulus dan ikhlas\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
+      "soal": "Perhatikan tabel di atas! Pasangan akibat buruk yang tepat untuk \"Ingkar janji\" adalah ....",
+      "tabel": {
+        "judul": "Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
+        "kolom": [
+          "Ciri Munafik",
+          "Akibat Buruk",
+          "Sikap Terpuji Penggantinya"
+        ],
+        "baris": [
+          [
+            "Berbicara dusta",
+            "Tidak dipercaya lagi oleh teman",
+            "Selalu berkata jujur (siddiq)"
+          ],
+          [
+            "Ingkar janji",
+            "Membuat orang lain kecewa",
+            "Menepati janji dan tepat waktu"
+          ],
+          [
+            "Berkhianat saat dipercaya",
+            "Merusak persahabatan & amanah",
+            "Menjaga titipan dengan amanah"
+          ],
+          [
+            "Berpura-pura baik",
+            "Hati gelisah dan takut ketahuan",
+            "Berbuat tulus dan ikhlas"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Membuat orang lain kecewa",
+        "C": "Tidak dipercaya lagi oleh teman",
+        "D": "Merusak persahabatan & amanah"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Ingkar janji\", kolom Akibat Buruk menunjukkan: Membuat orang lain kecewa.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b8-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Tiga Ciri Munafik dan Lawan Sikap Terpujinya\" di atas! Ciri Munafik manakah yang paling sesuai jika diketahui keterangan \"Berbuat tulus dan ikhlas\"?",
       "tabel": {
         "judul": "Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
         "kolom": [
@@ -317,16 +350,18 @@
       },
       "pilihan": {
         "A": "Berpura-pura baik",
-        "B": "Berbicara dusta",
-        "C": "Ingkar janji",
-        "D": "Kategori lain di luar tabel"
+        "B": "Berkhianat saat dipercaya",
+        "C": "Berbicara dusta",
+        "D": "Ingkar janji"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan \"Berbuat tulus dan ikhlas\" pada tabel tersebut merujuk pada Berpura-pura baik.",
-      "level": "sulit"
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Berbuat tulus dan ikhlas\" kembali ke kolom pertama, jawabannya adalah Berpura-pura baik.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "pai-b8-s2-pg-07",
+      "id": "pai-b8-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" adalah ....",
       "gambar": {
@@ -335,176 +370,232 @@
         "caption": "Amati ilustrasi tentang Mengenal dan Menjauhi Ciri-Ciri Munafik berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "A": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
         "B": "Menjauhi dusta: berkata jujur ketika terlambat masuk kelas.",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "C": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "D": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami"
       },
       "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", misalnya: Menjauhi dusta: berkata jujur ketika terlambat masuk kelas..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pai-b8-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pai-b8-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Mengenal dan Menjauhi Ciri-Ciri Munafik untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal dan Menjauhi Ciri-Ciri Munafik berikut."
       },
       "pilihan": {
-        "A": "Ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong).",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
-      },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" mengingatkan poin penting: Ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong).",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b8-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Munafik\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Orang yang berbeda antara ucapan di lisan dan isi hatinya",
-        "D": "Tidak menjaga kepercayaan atau titipan orang lain"
+        "A": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "B": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
+        "C": "Ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong).",
+        "D": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Munafik\" berarti: Orang yang berbeda antara ucapan di lisan dan isi hatinya.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" menegaskan prinsip: Ciri munafik ke-1: Apabila berbicara, ia berdusta (berbohong).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b8-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Nifak\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Orang yang berbeda antara ucapan di lisan dan isi hatinya",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Sikap atau perbuatan berpura-pura dan tidak jujur"
+        "A": "Anak saleh selalu menjaga kejujuran, menepati janji, dan dapat dipercaya.",
+        "B": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "C": "Munafik artinya orang yang tidak sesuai antara ucapan dan isi hatinya.",
+        "D": "Ciri munafik ke-2: Apabila berjanji, ia mengingkari."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Nifak\" berarti: Sikap atau perbuatan berpura-pura dan tidak jujur.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Mengenal dan Menjauhi Ciri-Ciri Munafik. Pernyataan yang keliru adalah: \"Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b8-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Dusta\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Mengenal dan Menjauhi Ciri-Ciri Munafik\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Perkataan yang tidak sesuai dengan kenyataan (bohong)",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Sikap atau perbuatan berpura-pura dan tidak jujur",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "B": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "C": "Tiga ciri orang munafik menurut hadis: berdusta, ingkar janji, dan berkhianat.",
+        "D": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Dusta\" berarti: Perkataan yang tidak sesuai dengan kenyataan (bohong).",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Tiga ciri orang munafik menurut hadis: berdusta, ingkar janji, dan berkhianat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b8-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Ingkar Janji\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Munafik\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Tidak menjaga kepercayaan atau titipan orang lain",
-        "C": "Sikap atau perbuatan berpura-pura dan tidak jujur",
-        "D": "Tidak menepati kesepakatan yang sudah diucapkan"
+        "A": "Perkataan yang tidak sesuai dengan kenyataan (bohong)",
+        "B": "Orang yang berbeda antara ucapan di lisan dan isi hatinya",
+        "C": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "D": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Ingkar Janji\" berarti: Tidak menepati kesepakatan yang sudah diucapkan.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Munafik\" berarti: Orang yang berbeda antara ucapan di lisan dan isi hatinya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Khianat\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Nifak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Perkataan yang tidak sesuai dengan kenyataan (bohong)",
-        "C": "Tidak menjaga kepercayaan atau titipan orang lain",
-        "D": "Orang yang berbeda antara ucapan di lisan dan isi hatinya"
+        "A": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "B": "Sikap atau perbuatan berpura-pura dan tidak jujur",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Tidak menjaga kepercayaan atau titipan orang lain"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Khianat\" berarti: Tidak menjaga kepercayaan atau titipan orang lain.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Nifak\" berarti: Sikap atau perbuatan berpura-pura dan tidak jujur.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Orang yang berbeda antara ucapan di lisan dan isi hatinya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Dusta\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dusta",
-        "B": "Catatan",
-        "C": "Munafik",
-        "D": "Lampiran"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Perkataan yang tidak sesuai dengan kenyataan (bohong)",
+        "D": "Orang yang berbeda antara ucapan di lisan dan isi hatinya"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Munafik\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Dusta\" berarti: Perkataan yang tidak sesuai dengan kenyataan (bohong).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sikap atau perbuatan berpura-pura dan tidak jujur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Ingkar Janji\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Nifak",
-        "C": "Munafik",
-        "D": "Ingkar Janji"
+        "A": "Tidak menepati kesepakatan yang sudah diucapkan",
+        "B": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Nifak\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Ingkar Janji\" berarti: Tidak menepati kesepakatan yang sudah diucapkan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perkataan yang tidak sesuai dengan kenyataan (bohong)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Dalam materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\", arti dari istilah \"Khianat\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Dusta",
-        "C": "Khianat",
-        "D": "Ingkar Janji"
+        "A": "Sikap atau perbuatan berpura-pura dan tidak jujur",
+        "B": "Perkataan yang tidak sesuai dengan kenyataan (bohong)",
+        "C": "Tidak menepati kesepakatan yang sudah diucapkan",
+        "D": "Tidak menjaga kepercayaan atau titipan orang lain"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dusta\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Khianat\" berarti: Tidak menjaga kepercayaan atau titipan orang lain.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b8-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tidak menepati kesepakatan yang sudah diucapkan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Orang yang berbeda antara ucapan di lisan dan isi hatinya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Khianat",
-        "B": "Ingkar Janji",
-        "C": "Munafik",
-        "D": "Ringkasan"
+        "A": "Munafik",
+        "B": "Catatan",
+        "C": "Nifak",
+        "D": "Dusta"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ingkar Janji\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Munafik\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b8-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tidak menjaga kepercayaan atau titipan orang lain\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sikap atau perbuatan berpura-pura dan tidak jujur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Khianat",
-        "B": "Nifak",
-        "C": "Ringkasan",
-        "D": "Dusta"
+        "A": "Nifak",
+        "B": "Ringkasan",
+        "C": "Lampiran",
+        "D": "Khianat"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Khianat\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Nifak\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b8-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perkataan yang tidak sesuai dengan kenyataan (bohong)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Dusta",
+        "B": "Khianat",
+        "C": "Munafik",
+        "D": "Nifak"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dusta\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b8-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tidak menepati kesepakatan yang sudah diucapkan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Ingkar Janji",
+        "C": "Khianat",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ingkar Janji\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b8-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tidak menjaga kepercayaan atau titipan orang lain\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Dusta",
+        "C": "Khianat",
+        "D": "Nifak"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Khianat\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b8-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Perhatikan tabel \"Tiga Ciri Munafik dan Lawan Sikap Terpujinya\" di atas! Data pada kolom akibat buruk untuk \"Berkhianat saat dipercaya\" adalah ....",
       "tabel": {
@@ -538,17 +629,19 @@
         ]
       },
       "pilihan": {
-        "A": "Hati gelisah dan takut ketahuan",
+        "A": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
         "B": "Membuat orang lain kecewa",
         "C": "Merusak persahabatan & amanah",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "D": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya, Berkhianat saat dipercaya memiliki akibat buruk: Merusak persahabatan & amanah.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pai-b8-s2-pg-20",
+      "id": "pai-b8-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Perhatikan tabel \"Tiga Ciri Munafik dan Lawan Sikap Terpujinya\" di atas! Data pada kolom akibat buruk untuk \"Berpura-pura baik\" adalah ....",
       "tabel": {
@@ -582,20 +675,54 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak dipercaya lagi oleh teman",
+        "A": "Hati gelisah dan takut ketahuan",
         "B": "Merusak persahabatan & amanah",
-        "C": "Membuat orang lain kecewa",
-        "D": "Hati gelisah dan takut ketahuan"
+        "C": "Tidak dipercaya lagi oleh teman",
+        "D": "Membuat orang lain kecewa"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya, Berpura-pura baik memiliki akibat buruk: Hati gelisah dan takut ketahuan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b8-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Mengenal dan Menjauhi Ciri-Ciri Munafik\"?",
+      "pilihan": {
+        "A": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "B": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang)."
       },
       "kunci": "D",
-      "pembahasan": "Pada tabel Tiga Ciri Munafik dan Lawan Sikap Terpujinya, Berpura-pura baik memiliki akibat buruk: Hati gelisah dan takut ketahuan.",
-      "level": "sedang"
+      "pembahasan": "Pengertian utamanya adalah: Munafik adalah sifat tercela seseorang yang ucapan atau tampilan luarnya berbeda dengan isi hati dan perbuatannya (berpura-pura baik di depan, tetapi tidak jujur di belakang).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pai-b8-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "Salah satu contoh penerapan materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "B": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai",
+        "C": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "D": "Menjauhi dusta: berkata jujur ketika terlambat masuk kelas."
+      },
+      "kunci": "D",
+      "pembahasan": "\"Menjauhi dusta: berkata jujur ketika terlambat masuk kelas.\" merupakan contoh penerapan nyata dari Mengenal dan Menjauhi Ciri-Ciri Munafik.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pai-b8-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali pengertian dari \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -605,7 +732,7 @@
     },
     {
       "id": "pai-b8-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -615,7 +742,7 @@
     },
     {
       "id": "pai-b8-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Mengenal dan Menjauhi Ciri-Ciri Munafik\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -625,7 +752,7 @@
     },
     {
       "id": "pai-b8-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -635,7 +762,7 @@
     },
     {
       "id": "pai-b8-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Munafik, (b) Nifak, dan (c) Dusta!",
       "skor": 9,
       "barisJawaban": 4,
@@ -645,7 +772,7 @@
     },
     {
       "id": "pai-b8-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Tuliskan kembali rangkuman materi \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -655,7 +782,7 @@
     },
     {
       "id": "pai-b8-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Ingkar Janji\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -665,8 +792,8 @@
     },
     {
       "id": "pai-b8-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Perhatikan tabel \"Tiga Ciri Munafik dan Lawan Sikap Terpujinya\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Tiga Ciri Munafik dan Lawan Sikap Terpujinya\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Tiga Ciri Munafik dan Lawan Sikap Terpujinya",
         "kolom": [
@@ -697,36 +824,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Berbicara dusta: Tidak dipercaya lagi oleh teman; Ingkar janji: Membuat orang lain kecewa",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pai-b8-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Bagaimana perasaanmu jika teman berjanji datang belajar kelompok lalu tidak datang tanpa alasan?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Bagaimana perasaanmu jika teman berjanji datang belajar kelompok lalu tidak datang tanpa alasan?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal dan Menjauhi Ciri-Ciri Munafik, misalnya: Menjauhi dusta: berkata jujur ketika terlambat masuk kelas.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pai-b8-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal dan Menjauhi Ciri-Ciri Munafik",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Mengenal dan Menjauhi Ciri-Ciri Munafik\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Mengenal dan Menjauhi Ciri-Ciri Munafik untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal dan Menjauhi Ciri-Ciri Munafik berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal dan Menjauhi Ciri-Ciri Munafik, misalnya: Menepati janji: datang tepat waktu saat berjanji bermain sepeda di lapangan Porong. dan Menjaga amanah: mengembalikan buku cerita milik teman dalam keadaan bersih..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

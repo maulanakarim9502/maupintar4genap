@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -135,101 +135,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 8, tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 8, tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-rupa-b8-s1-pg-01",
       "indikator": "Menjelaskan ciri karya 3 dimensi, prinsip 3R, dan contoh bahan bekas aman untuk celengan.",
       "soal": "Karya seni rupa yang memiliki ukuran panjang, lebar, dan tinggi serta dapat dilihat dari segala arah disebut karya ....",
       "pilihan": {
-        "A": "Dua dimensi (2D)",
-        "B": "Satu dimensi (1D)",
-        "C": "Tiga dimensi (3D)",
-        "D": "Teks narasi"
+        "A": "Teks narasi",
+        "B": "Dua dimensi (2D)",
+        "C": "Satu dimensi (1D)",
+        "D": "Tiga dimensi (3D)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Ciri utama karya 3 dimensi adalah memiliki volume (ruang/tinggi).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-        "teks": "Membuat celengan sendiri menggabungkan dua manfaat sekaligus: mengurangi sampah plastik di lingkungan Sidoarjo dan menumbuhkan semangat menabung setiap hari. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing."
+        "judul": "Bacaan Panjang: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\". Secara sederhana, karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Membuat celengan sendiri menggabungkan dua manfaat sekaligus: mengurangi sampah plastik di lingkungan Sidoarjo dan menumbuhkan semangat menabung setiap hari.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 8, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Selain itu, contoh lainnya adalah kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume. Ditambah lagi, celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna). Misalnya ketika menghadapi situasi seperti kardus bekas sepatu dibentuk menjadi celengan rumah kotak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai."
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai.",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
       },
-      "kunci": "D",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" adalah: Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" adalah: Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Karya 3 Dimensi dan Bahan Daur Ulang (3R). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume. Mereka juga berlatih melalui contoh nyata, yaitu Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.."
+        "judul": "Bacaan Panjang: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\". Secara sederhana, karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Membuat celengan sendiri menggabungkan dua manfaat sekaligus: mengurangi sampah plastik di lingkungan Sidoarjo dan menumbuhkan semangat menabung setiap hari.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 8, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Selain itu, contoh lainnya adalah kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume. Ditambah lagi, celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna). Misalnya ketika menghadapi situasi seperti kardus bekas sepatu dibentuk menjadi celengan rumah kotak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
         "C": "Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume.",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
       "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Prinsip 3R dalam Seni Daur Ulang",
-      "soal": "Perhatikan tabel di atas! Pasangan arti yang benar untuk \"Reduce\" adalah ....",
-      "tabel": {
-        "judul": "Prinsip 3R dalam Seni Daur Ulang",
-        "kolom": [
-          "Prinsip",
-          "Arti",
-          "Contoh oleh Siswa"
-        ],
-        "baris": [
-          [
-            "Reduce",
-            "Mengurangi sampah",
-            "Bawa kotak makan & botol minum sendiri"
-          ],
-          [
-            "Reuse",
-            "Memakai ulang",
-            "Pakai sisi kosong kertas bekas untuk coretan"
-          ],
-          [
-            "Recycle",
-            "Mendaur ulang",
-            "Ubah botol plastik/kaleng menjadi celengan hias"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\". Secara sederhana, karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Membuat celengan sendiri menggabungkan dua manfaat sekaligus: mengurangi sampah plastik di lingkungan Sidoarjo dan menumbuhkan semangat menabung setiap hari.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 8, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Selain itu, contoh lainnya adalah kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume. Ditambah lagi, celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna). Misalnya ketika menghadapi situasi seperti kardus bekas sepatu dibentuk menjadi celengan rumah kotak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mendaur ulang",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Mengurangi sampah"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Kardus bekas sepatu dibentuk menjadi celengan rumah kotak.",
+        "D": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Reduce\", kolom Arti menunjukkan: Mengurangi sampah.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Kardus bekas sepatu dibentuk menjadi celengan rumah kotak.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Prinsip 3R dalam Seni Daur Ulang",
-      "soal": "Perhatikan tabel di atas! Pasangan arti yang benar untuk \"Reuse\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan arti yang tepat untuk \"Reduce\" adalah ....",
       "tabel": {
         "judul": "Prinsip 3R dalam Seni Daur Ulang",
         "kolom": [
@@ -256,19 +246,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Mengurangi sampah",
-        "C": "Memakai ulang",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Mengurangi sampah"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Reuse\", kolom Arti menunjukkan: Memakai ulang.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Reduce\", kolom Arti menunjukkan: Mengurangi sampah.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Prinsip 3R dalam Seni Daur Ulang",
-      "soal": "Amati tabel di atas! Prinsip manakah yang paling sesuai dengan keterangan \"Ubah botol plastik/kaleng menjadi celengan hias\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Prinsip 3R dalam Seni Daur Ulang",
+      "soal": "Perhatikan tabel di atas! Pasangan arti yang tepat untuk \"Reuse\" adalah ....",
       "tabel": {
         "judul": "Prinsip 3R dalam Seni Daur Ulang",
         "kolom": [
@@ -295,17 +287,60 @@
         ]
       },
       "pilihan": {
-        "A": "Reduce",
-        "B": "Recycle",
-        "C": "Semua pilihan salah",
-        "D": "Kategori lain di luar tabel"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Mengurangi sampah",
+        "D": "Memakai ulang"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"Ubah botol plastik/kaleng menjadi celengan hias\" pada tabel tersebut merujuk pada Recycle.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Reuse\", kolom Arti menunjukkan: Memakai ulang.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Prinsip 3R dalam Seni Daur Ulang",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Prinsip 3R dalam Seni Daur Ulang\" di atas! Prinsip manakah yang paling sesuai jika diketahui keterangan \"Ubah botol plastik/kaleng menjadi celengan hias\"?",
+      "tabel": {
+        "judul": "Prinsip 3R dalam Seni Daur Ulang",
+        "kolom": [
+          "Prinsip",
+          "Arti",
+          "Contoh oleh Siswa"
+        ],
+        "baris": [
+          [
+            "Reduce",
+            "Mengurangi sampah",
+            "Bawa kotak makan & botol minum sendiri"
+          ],
+          [
+            "Reuse",
+            "Memakai ulang",
+            "Pakai sisi kosong kertas bekas untuk coretan"
+          ],
+          [
+            "Recycle",
+            "Mendaur ulang",
+            "Ubah botol plastik/kaleng menjadi celengan hias"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Semua pilihan tidak cocok",
+        "B": "Kategori lain di luar isi tabel",
+        "C": "Reduce",
+        "D": "Recycle"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Ubah botol plastik/kaleng menjadi celengan hias\" kembali ke kolom pertama, jawabannya adalah Recycle.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" adalah ....",
       "gambar": {
@@ -314,176 +349,232 @@
         "caption": "Amati ilustrasi tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R) berikut."
       },
       "pilihan": {
-        "A": "Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", misalnya: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-rupa-b8-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-rupa-b8-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Karya 3 Dimensi dan Bahan Daur Ulang (3R) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R) berikut."
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna).",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "D": "Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna)."
       },
-      "kunci": "C",
-      "pembahasan": "Ilustrasi dan materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" mengingatkan poin penting: Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna).",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b8-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"3 Dimensi (3D)\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Karya yang punya panjang, lebar, tinggi, dan volume",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"3 Dimensi (3D)\" berarti: Karya yang punya panjang, lebar, tinggi, dan volume.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" menegaskan prinsip: Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Kriya / Seni Terapan\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Mengurangi penggunaan barang yang cepat menjadi sampah"
+        "A": "Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna).",
+        "B": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "C": "Celengan daur ulang melatih kreativitas 3D, kepedulian lingkungan, dan kebiasaan hemat.",
+        "D": "Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel."
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Kriya / Seni Terapan\" berarti: Karya seni yang indah sekaligus berguna dipakai sehari-hari.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R). Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Reduce\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Mengurangi penggunaan barang yang cepat menjadi sampah",
-        "C": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "D": "Celengan daur ulang melatih kreativitas 3D, kepedulian lingkungan, dan kebiasaan hemat."
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Reduce\" berarti: Mengurangi penggunaan barang yang cepat menjadi sampah.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Celengan daur ulang melatih kreativitas 3D, kepedulian lingkungan, dan kebiasaan hemat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Reuse\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"3 Dimensi (3D)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Menggunakan kembali barang bekas yang masih layak",
-        "B": "Mengurangi penggunaan barang yang cepat menjadi sampah",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Karya yang punya panjang, lebar, tinggi, dan volume",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Mengurangi penggunaan barang yang cepat menjadi sampah"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Reuse\" berarti: Menggunakan kembali barang bekas yang masih layak.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"3 Dimensi (3D)\" berarti: Karya yang punya panjang, lebar, tinggi, dan volume.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Recycle\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Kriya / Seni Terapan\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Mendaur ulang barang bekas menjadi karya atau produk baru",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "B": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Recycle\" berarti: Mendaur ulang barang bekas menjadi karya atau produk baru.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Kriya / Seni Terapan\" berarti: Karya seni yang indah sekaligus berguna dipakai sehari-hari.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Karya yang punya panjang, lebar, tinggi, dan volume\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Reduce\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Recycle",
-        "B": "3 Dimensi (3D)",
-        "C": "Catatan",
-        "D": "Lampiran"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Karya yang punya panjang, lebar, tinggi, dan volume",
+        "C": "Mendaur ulang barang bekas menjadi karya atau produk baru",
+        "D": "Mengurangi penggunaan barang yang cepat menjadi sampah"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"3 Dimensi (3D)\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Reduce\" berarti: Mengurangi penggunaan barang yang cepat menjadi sampah.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Karya seni yang indah sekaligus berguna dipakai sehari-hari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Reuse\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Reuse",
-        "C": "3 Dimensi (3D)",
-        "D": "Kriya / Seni Terapan"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Menggunakan kembali barang bekas yang masih layak",
+        "C": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
+        "D": "Mendaur ulang barang bekas menjadi karya atau produk baru"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kriya / Seni Terapan\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Reuse\" berarti: Menggunakan kembali barang bekas yang masih layak.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Mengurangi penggunaan barang yang cepat menjadi sampah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Dalam materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", arti dari istilah \"Recycle\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Catatan",
-        "C": "Reduce",
-        "D": "Lampiran"
+        "A": "Mendaur ulang barang bekas menjadi karya atau produk baru",
+        "B": "Karya seni yang indah sekaligus berguna dipakai sehari-hari",
+        "C": "Karya yang punya panjang, lebar, tinggi, dan volume",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Reduce\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Recycle\" berarti: Mendaur ulang barang bekas menjadi karya atau produk baru.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menggunakan kembali barang bekas yang masih layak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Karya yang punya panjang, lebar, tinggi, dan volume\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Reduce",
-        "B": "Reuse",
-        "C": "Ringkasan",
-        "D": "Recycle"
+        "A": "Catatan",
+        "B": "Ringkasan",
+        "C": "3 Dimensi (3D)",
+        "D": "Kriya / Seni Terapan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Reuse\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"3 Dimensi (3D)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Mendaur ulang barang bekas menjadi karya atau produk baru\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Karya seni yang indah sekaligus berguna dipakai sehari-hari\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Recycle",
+        "A": "Kriya / Seni Terapan",
         "B": "Reduce",
-        "C": "Lampiran",
-        "D": "Catatan"
+        "C": "Catatan",
+        "D": "3 Dimensi (3D)"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Recycle\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kriya / Seni Terapan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b8-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mengurangi penggunaan barang yang cepat menjadi sampah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Reuse",
+        "C": "Reduce",
+        "D": "Kriya / Seni Terapan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Reduce\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Menggunakan kembali barang bekas yang masih layak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Kriya / Seni Terapan",
+        "C": "Reuse",
+        "D": "Reduce"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Reuse\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Mendaur ulang barang bekas menjadi karya atau produk baru\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Recycle",
+        "B": "Reuse",
+        "C": "Reduce",
+        "D": "3 Dimensi (3D)"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Recycle\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Perhatikan tabel \"Prinsip 3R dalam Seni Daur Ulang\" di atas! Data pada kolom arti untuk \"Recycle\" adalah ....",
       "tabel": {
@@ -512,34 +603,70 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Mengurangi sampah",
-        "D": "Mendaur ulang"
+        "A": "Mendaur ulang",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Memakai ulang"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pada tabel Prinsip 3R dalam Seni Daur Ulang, Recycle memiliki arti: Mendaur ulang.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b8-s1-pg-20",
+      "id": "seni-rupa-b8-s1-pg-23",
       "indikator": "Menjelaskan pengertian Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\"?",
       "pilihan": {
-        "A": "Suatu aktivitas tanpa aturan yang dilakukan sendirian saja",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai."
+        "A": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai.",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pengertian utamanya adalah: Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-24",
+      "indikator": "Menentukan contoh nyata Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Salah satu contoh penerapan materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "D": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.\" merupakan contoh penerapan nyata dari Karya 3 Dimensi dan Bahan Daur Ulang (3R).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-rupa-b8-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "Salah satu contoh penerapan materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" dalam kehidupan sehari-hari (kasus 2) adalah ....",
+      "pilihan": {
+        "A": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "B": "Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.",
+        "C": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.\" merupakan contoh penerapan nyata dari Karya 3 Dimensi dan Bahan Daur Ulang (3R).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "seni-rupa-b8-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali pengertian dari \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -549,7 +676,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -559,7 +686,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -569,7 +696,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -579,7 +706,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) 3 Dimensi (3D), (b) Kriya / Seni Terapan, dan (c) Reduce!",
       "skor": 9,
       "barisJawaban": 4,
@@ -589,7 +716,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Tuliskan kembali rangkuman materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -599,7 +726,7 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Reuse\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -609,8 +736,8 @@
     },
     {
       "id": "seni-rupa-b8-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Perhatikan tabel \"Prinsip 3R dalam Seni Daur Ulang\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Prinsip 3R dalam Seni Daur Ulang\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Prinsip 3R dalam Seni Daur Ulang",
         "kolom": [
@@ -636,36 +763,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Reduce: Mengurangi sampah; Reuse: Memakai ulang",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-rupa-b8-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Barang bekas apa di rumahmu yang bisa diubah menjadi tempat menabung yang lucu?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Barang bekas apa di rumahmu yang bisa diubah menjadi tempat menabung yang lucu?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R), misalnya: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-rupa-b8-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Karya 3 Dimensi dan Bahan Daur Ulang (3R) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Karya 3 Dimensi dan Bahan Daur Ulang (3R), misalnya: Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel. dan Kardus bekas sepatu dibentuk menjadi celengan rumah kotak..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 9, tentang Using \"Before\" and \"After\" in Daily Routines. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 9, tentang Using \"Before\" and \"After\" in Daily Routines. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-inggris-b9-s2-pg-01",
       "indikator": "Menyusun kalimat sederhana menggunakan before (sebelum) dan after (sesudah).",
       "soal": "Complete the sentence: \"I always brush my teeth ... going to bed at night.\"",
       "pilihan": {
-        "A": "under",
-        "B": "before",
-        "C": "inside",
-        "D": "at"
+        "A": "at",
+        "B": "inside",
+        "C": "under",
+        "D": "before"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Kita menggosok gigi SEBELUM (before) tidur malam.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Using \"Before\" and \"After\" in Daily Routines\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Using \"Before\" and \"After\" in Daily Routines\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Using \"Before\" and \"After\" in Daily Routines",
-        "teks": "Jika setelah \"before\" atau \"after\" langsung diikuti kata kerja, tambahkan akhiran -ing! Contoh: after having breakfast, before going to bed, after studying. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa I wash my hands before eating. (Saya cuci tangan sebelum makan.)"
+        "judul": "Bacaan Panjang: Using \"Before\" and \"After\" in Daily Routines",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Using \"Before\" and \"After\" in Daily Routines\". Secara sederhana, \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat. Jika setelah \"before\" atau \"after\" langsung diikuti kata kerja, tambahkan akhiran -ing! Contoh: after having breakfast, before going to bed, after studying.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika i wash my hands before eating. (Saya cuci tangan sebelum makan.) Selain itu, contoh lainnya adalah i go to school after having breakfast. (Saya berangkat sekolah setelah sarapan.)\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Before = sebelum; After = sesudah/setelah. Ditambah lagi, setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping). Misalnya ketika menghadapi situasi seperti i pray before going to bed. (Saya berdoa sebelum tidur.), keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam Bahasa Inggris, kita juga bisa meletakkan \"After ...\" di awal kalimat diikuti koma: \"After having breakfast, I go to school.\"",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "\"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "A": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "B": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas",
+        "C": "\"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Using \"Before\" and \"After\" in Daily Routines\" adalah: \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Using \"Before\" and \"After\" in Daily Routines\" adalah: \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Using \"Before\" and \"After\" in Daily Routines\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Using \"Before\" and \"After\" in Daily Routines. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Before = sebelum; After = sesudah/setelah. Mereka juga berlatih melalui contoh nyata, yaitu I go to school after having breakfast. (Saya berangkat sekolah setelah sarapan.)."
+        "judul": "Bacaan Panjang: Using \"Before\" and \"After\" in Daily Routines",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Using \"Before\" and \"After\" in Daily Routines\". Secara sederhana, \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat. Jika setelah \"before\" atau \"after\" langsung diikuti kata kerja, tambahkan akhiran -ing! Contoh: after having breakfast, before going to bed, after studying.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika i wash my hands before eating. (Saya cuci tangan sebelum makan.) Selain itu, contoh lainnya adalah i go to school after having breakfast. (Saya berangkat sekolah setelah sarapan.)\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Before = sebelum; After = sesudah/setelah. Ditambah lagi, setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping). Misalnya ketika menghadapi situasi seperti i pray before going to bed. (Saya berdoa sebelum tidur.), keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam Bahasa Inggris, kita juga bisa meletakkan \"After ...\" di awal kalimat diikuti koma: \"After having breakfast, I go to school.\"",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Before = sebelum; After = sesudah/setelah.",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "A": "Before = sebelum; After = sesudah/setelah.",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas",
+        "D": "Memakai \"How do you go\" lalu menjawab dengan nama makanan, bukan alat transportasi"
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Before = sebelum; After = sesudah/setelah.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Before = sebelum; After = sesudah/setelah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Kalimat Before & After",
-      "soal": "Perhatikan tabel di atas! Pasangan urutan pertama yang benar untuk \"I go to school after having breakfast.\" adalah ....",
-      "tabel": {
-        "judul": "Contoh Kalimat Before & After",
-        "kolom": [
-          "Kalimat Bahasa Inggris",
-          "Urutan Pertama",
-          "Urutan Kedua"
-        ],
-        "baris": [
-          [
-            "I go to school after having breakfast.",
-            "Have breakfast",
-            "Go to school"
-          ],
-          [
-            "I pray before having lunch.",
-            "Pray",
-            "Have lunch"
-          ],
-          [
-            "I wash my hands before eating.",
-            "Wash hands",
-            "Eat"
-          ],
-          [
-            "I watch TV after doing homework.",
-            "Do homework",
-            "Watch TV"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Using \"Before\" and \"After\" in Daily Routines\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Using \"Before\" and \"After\" in Daily Routines",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Using \"Before\" and \"After\" in Daily Routines\". Secara sederhana, \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat. Jika setelah \"before\" atau \"after\" langsung diikuti kata kerja, tambahkan akhiran -ing! Contoh: after having breakfast, before going to bed, after studying.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika i wash my hands before eating. (Saya cuci tangan sebelum makan.) Selain itu, contoh lainnya adalah i go to school after having breakfast. (Saya berangkat sekolah setelah sarapan.)\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Before = sebelum; After = sesudah/setelah. Ditambah lagi, setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping). Misalnya ketika menghadapi situasi seperti i pray before going to bed. (Saya berdoa sebelum tidur.), keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Dalam Bahasa Inggris, kita juga bisa meletakkan \"After ...\" di awal kalimat diikuti koma: \"After having breakfast, I go to school.\"",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Have breakfast",
-        "C": "Wash hands",
-        "D": "Do homework"
+        "A": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas",
+        "D": "I pray before going to bed. (Saya berdoa sebelum tidur.)"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"I go to school after having breakfast.\", kolom Urutan Pertama menunjukkan: Have breakfast.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: I pray before going to bed. (Saya berdoa sebelum tidur.)",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Contoh Kalimat Before & After",
-      "soal": "Perhatikan tabel di atas! Pasangan urutan pertama yang benar untuk \"I pray before having lunch.\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan urutan pertama yang tepat untuk \"I go to school after having breakfast.\" adalah ....",
       "tabel": {
         "judul": "Contoh Kalimat Before & After",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "Have breakfast",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Pray"
+        "A": "Wash hands",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Have breakfast",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"I pray before having lunch.\", kolom Urutan Pertama menunjukkan: Pray.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"I go to school after having breakfast.\", kolom Urutan Pertama menunjukkan: Have breakfast.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Kalimat Before & After",
-      "soal": "Amati tabel di atas! Kalimat Bahasa Inggris manakah yang paling sesuai dengan keterangan \"Watch TV\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Kalimat Before & After",
+      "soal": "Perhatikan tabel di atas! Pasangan urutan pertama yang tepat untuk \"I pray before having lunch.\" adalah ....",
       "tabel": {
         "judul": "Contoh Kalimat Before & After",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "I pray before having lunch.",
-        "B": "I watch TV after doing homework.",
-        "C": "Semua pilihan salah",
-        "D": "I go to school after having breakfast."
+        "A": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "B": "Pray",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Have breakfast"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan \"Watch TV\" pada tabel tersebut merujuk pada I watch TV after doing homework..",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"I pray before having lunch.\", kolom Urutan Pertama menunjukkan: Pray.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Contoh Kalimat Before & After",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Contoh Kalimat Before & After\" di atas! Kalimat Bahasa Inggris manakah yang paling sesuai jika diketahui keterangan \"Watch TV\"?",
+      "tabel": {
+        "judul": "Contoh Kalimat Before & After",
+        "kolom": [
+          "Kalimat Bahasa Inggris",
+          "Urutan Pertama",
+          "Urutan Kedua"
+        ],
+        "baris": [
+          [
+            "I go to school after having breakfast.",
+            "Have breakfast",
+            "Go to school"
+          ],
+          [
+            "I pray before having lunch.",
+            "Pray",
+            "Have lunch"
+          ],
+          [
+            "I wash my hands before eating.",
+            "Wash hands",
+            "Eat"
+          ],
+          [
+            "I watch TV after doing homework.",
+            "Do homework",
+            "Watch TV"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bukan bagian dari tabel",
+        "B": "I watch TV after doing homework.",
+        "C": "Semua pilihan tidak cocok",
+        "D": "I wash my hands before eating."
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Watch TV\" kembali ke kolom pertama, jawabannya adalah I watch TV after doing homework..",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Using \"Before\" and \"After\" in Daily Routines\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Using \"Before\" and \"After\" in Daily Routines berikut."
       },
       "pilihan": {
-        "A": "I wash my hands before eating. (Saya cuci tangan sebelum makan.)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "B": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "C": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "D": "I wash my hands before eating. (Saya cuci tangan sebelum makan.)"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Using \"Before\" and \"After\" in Daily Routines\", misalnya: I wash my hands before eating. (Saya cuci tangan sebelum makan.).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Using \"Before\" and \"After\" in Daily Routines\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-inggris-b9-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Using \"Before\" and \"After\" in Daily Routines\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Using \"Before\" and \"After\" in Daily Routines untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Using \"Before\" and \"After\" in Daily Routines berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping).",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "B": "Setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping).",
+        "C": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "D": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense"
       },
-      "kunci": "C",
-      "pembahasan": "Ilustrasi dan materi \"Using \"Before\" and \"After\" in Daily Routines\" mengingatkan poin penting: Setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Using \"Before\" and \"After\" in Daily Routines\" menegaskan prinsip: Setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-09",
+      "id": "bahasa-inggris-b9-s2-pg-10",
+      "indikator": "Menganalisis kesalahan konsep pada Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Using \"Before\" and \"After\" in Daily Routines\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
+      "pilihan": {
+        "A": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "B": "Setelah before/after + kata kerja, tambahkan -ing (contoh: before sleeping).",
+        "C": "then = lalu / kemudian.",
+        "D": "Joshua plays football after school. (Joshua bermain bola sepulang sekolah.)"
+      },
+      "kunci": "A",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Using \"Before\" and \"After\" in Daily Routines. Pernyataan yang keliru adalah: \"Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-11",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Using \"Before\" and \"After\" in Daily Routines\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
+      "pilihan": {
+        "A": "Before (sebelum) dan after (sesudah) menjelaskan urutan dua aktivitas.",
+        "B": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\""
+      },
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Before (sebelum) dan after (sesudah) menjelaskan urutan dua aktivitas.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"before\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Tidur siang",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "B": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "C": "Tidur siang",
         "D": "Sebelum"
       },
       "kunci": "D",
       "pembahasan": "Istilah \"before\" berarti: Sebelum.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-10",
+      "id": "bahasa-inggris-b9-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"after\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Kemudian / lalu",
-        "C": "Merapikan tempat tidur",
-        "D": "Sesudah / setelah"
+        "A": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "B": "Sesudah / setelah",
+        "C": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "D": "Sebelum"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Istilah \"after\" berarti: Sesudah / setelah.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-11",
+      "id": "bahasa-inggris-b9-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"then\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kemudian / lalu",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "B": "Sesudah / setelah",
+        "C": "Kemudian / lalu",
+        "D": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Istilah \"then\" berarti: Kemudian / lalu.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-12",
+      "id": "bahasa-inggris-b9-s2-pg-15",
       "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"take a nap\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Tidur siang",
         "B": "Sebelum",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Sesudah / setelah"
+        "C": "Kemudian / lalu",
+        "D": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari"
       },
       "kunci": "A",
       "pembahasan": "Istilah \"take a nap\" berarti: Tidur siang.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b9-s2-pg-13",
-      "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"make the bed\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Sebelum",
-        "D": "Merapikan tempat tidur"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"make the bed\" berarti: Merapikan tempat tidur.",
-      "level": "mudah"
-    },
-    {
-      "id": "bahasa-inggris-b9-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sebelum\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Ringkasan",
-        "B": "then",
-        "C": "before",
-        "D": "Lampiran"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"before\".",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b9-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sesudah / setelah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "take a nap",
-        "B": "make the bed",
-        "C": "after",
-        "D": "before"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"after\".",
-      "level": "sedang"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kemudian / lalu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "Dalam materi \"Using \"Before\" and \"After\" in Daily Routines\", arti dari istilah \"make the bed\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "then",
-        "B": "Catatan",
-        "C": "take a nap",
-        "D": "after"
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "Sebelum",
+        "C": "Merapikan tempat tidur",
+        "D": "Tidur siang"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"then\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"make the bed\" berarti: Merapikan tempat tidur.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tidur siang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sebelum\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "take a nap",
+        "A": "Lampiran",
         "B": "before",
-        "C": "then",
-        "D": "Lampiran"
+        "C": "take a nap",
+        "D": "make the bed"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"take a nap\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"before\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Merapikan tempat tidur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sesudah / setelah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "after",
-        "B": "take a nap",
-        "C": "make the bed",
-        "D": "Lampiran"
+        "A": "before",
+        "B": "Ringkasan",
+        "C": "after",
+        "D": "take a nap"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"make the bed\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"after\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b9-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kemudian / lalu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "take a nap",
+        "B": "then",
+        "C": "make the bed",
+        "D": "before"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"then\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tidur siang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "then",
+        "B": "take a nap",
+        "C": "Lampiran",
+        "D": "make the bed"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"take a nap\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Merapikan tempat tidur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "take a nap",
+        "B": "before",
+        "C": "Lampiran",
+        "D": "make the bed"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"make the bed\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Perhatikan tabel \"Contoh Kalimat Before & After\" di atas! Data pada kolom urutan pertama untuk \"I wash my hands before eating.\" adalah ....",
       "tabel": {
@@ -538,16 +629,18 @@
       },
       "pilihan": {
         "A": "Have breakfast",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Pray",
+        "B": "Do homework",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
         "D": "Wash hands"
       },
       "kunci": "D",
       "pembahasan": "Pada tabel Contoh Kalimat Before & After, I wash my hands before eating. memiliki urutan pertama: Wash hands.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-inggris-b9-s2-pg-20",
+      "id": "bahasa-inggris-b9-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Perhatikan tabel \"Contoh Kalimat Before & After\" di atas! Data pada kolom urutan pertama untuk \"I watch TV after doing homework.\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Do homework",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Pray"
+        "A": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Do homework",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Contoh Kalimat Before & After, I watch TV after doing homework. memiliki urutan pertama: Do homework.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Using \"Before\" and \"After\" in Daily Routines\"?",
+      "pilihan": {
+        "A": "\"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
+        "B": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "C": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu",
+        "D": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengertian utamanya adalah: \"Before\" artinya sebelum, dan \"after\" artinya sesudah/setelah. Keduanya dipakai untuk menunjukkan urutan dua kegiatan dalam kalimat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-inggris-b9-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "Salah satu contoh penerapan materi \"Using \"Before\" and \"After\" in Daily Routines\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "I wash my hands before eating. (Saya cuci tangan sebelum makan.)",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
+      },
+      "kunci": "A",
+      "pembahasan": "\"I wash my hands before eating. (Saya cuci tangan sebelum makan.)\" merupakan contoh penerapan nyata dari Using \"Before\" and \"After\" in Daily Routines.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-inggris-b9-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali pengertian dari \"Using \"Before\" and \"After\" in Daily Routines\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Using \"Before\" and \"After\" in Daily Routines\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Using \"Before\" and \"After\" in Daily Routines\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Using \"Before\" and \"After\" in Daily Routines\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) before, (b) after, dan (c) then!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Tuliskan kembali rangkuman materi \"Using \"Before\" and \"After\" in Daily Routines\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"take a nap\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Perhatikan tabel \"Contoh Kalimat Before & After\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Contoh Kalimat Before & After\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Contoh Kalimat Before & After",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "I go to school after having breakfast.: Have breakfast; I pray before having lunch.: Pray",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mana yang kamu lakukan lebih dulu: sarapan atau berangkat sekolah?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mana yang kamu lakukan lebih dulu: sarapan atau berangkat sekolah?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Using \"Before\" and \"After\" in Daily Routines, misalnya: I wash my hands before eating. (Saya cuci tangan sebelum makan.)",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-inggris-b9-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Using \"Before\" and \"After\" in Daily Routines",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Using \"Before\" and \"After\" in Daily Routines\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Using \"Before\" and \"After\" in Daily Routines",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Using \"Before\" and \"After\" in Daily Routines\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Using \"Before\" and \"After\" in Daily Routines untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Using \"Before\" and \"After\" in Daily Routines berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Using \"Before\" and \"After\" in Daily Routines, misalnya: I go to school after having breakfast. (Saya berangkat sekolah setelah sarapan.) dan I pray before going to bed. (Saya berdoa sebelum tidur.).",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

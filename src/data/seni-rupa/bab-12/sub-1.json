@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -144,106 +144,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 12, tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 12, tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-rupa-b12-s1-pg-01",
       "indikator": "Membedakan karya seni murni dan seni kriya serta menyebut contoh sentra pengrajin Sidoarjo (Batik Jetis, tas kulit Tanggulangin).",
       "soal": "Berikut ini yang merupakan contoh karya seni kriya dari pengrajin setempat di Kabupaten Sidoarjo adalah ....",
       "pilihan": {
-        "A": "Kain batik tulis motif udang-bandeng dari Kampung Jetis dan tas kulit Tanggulangin",
-        "B": "Patung salju dari Kutub Utara",
-        "C": "Menara Eiffel dari besi baja di Prancis",
-        "D": "Mesin pesawat terbang jet otomatis"
+        "A": "Mesin pesawat terbang jet otomatis",
+        "B": "Kain batik tulis motif udang-bandeng dari Kampung Jetis dan tas kulit Tanggulangin",
+        "C": "Patung salju dari Kutub Utara",
+        "D": "Menara Eiffel dari besi baja di Prancis"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Batik Jetis dan kerajinan kulit Tanggulangin merupakan kebanggaan kriya asli Sidoarjo.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-        "teks": "Ketika kelas mengunjungi bengkel kerja (sanggar/workshop) pengrajin atau mengundang pengrajin ke sekolah, kita wajib menyapa dengan santun, menyiapkan pertanyaan singkat (bahan baku, alat, lama pengerjaan, makna motif), meminta izin sebelum menyentuh karya, dan tidak berlari-larian dekat bahan atau alat tajam. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting."
+        "judul": "Bacaan Panjang: Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\". Secara sederhana, seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah). Ketika kelas mengunjungi bengkel kerja (sanggar/workshop) pengrajin atau mengundang pengrajin ke sekolah, kita wajib menyapa dengan santun, menyiapkan pertanyaan singkat (bahan baku, alat, lama pengerjaan, makna motif), meminta izin sebelum menyentuh karya, dan tidak berlari-larian dekat bahan atau alat tajam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting. Selain itu, contoh lainnya adalah pengrajin Tas dan Sepatu Kulit Tanggulangin (dekat Porong) menjahit tas kulit berkualitas ekspor.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional. Ditambah lagi, sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin. Misalnya ketika menghadapi situasi seperti pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Batik Jetis Sidoarjo sudah ada sejak tahun 1675 dan terkenal dengan warna cerah serta motif ikonik seperti Udang-Bandeng dan Beras Wutah!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah).",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "B": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "C": "Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah).",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" adalah: Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" adalah: Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional. Mereka juga berlatih melalui contoh nyata, yaitu Pengrajin Tas dan Sepatu Kulit Tanggulangin (dekat Porong) menjahit tas kulit berkualitas ekspor.."
+        "judul": "Bacaan Panjang: Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\". Secara sederhana, seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah). Ketika kelas mengunjungi bengkel kerja (sanggar/workshop) pengrajin atau mengundang pengrajin ke sekolah, kita wajib menyapa dengan santun, menyiapkan pertanyaan singkat (bahan baku, alat, lama pengerjaan, makna motif), meminta izin sebelum menyentuh karya, dan tidak berlari-larian dekat bahan atau alat tajam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting. Selain itu, contoh lainnya adalah pengrajin Tas dan Sepatu Kulit Tanggulangin (dekat Porong) menjahit tas kulit berkualitas ekspor.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional. Ditambah lagi, sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin. Misalnya ketika menghadapi situasi seperti pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Batik Jetis Sidoarjo sudah ada sejak tahun 1675 dan terkenal dengan warna cerah serta motif ikonik seperti Udang-Bandeng dan Beras Wutah!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional.",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional.",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Seniman dan Pengrajin Lokal",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh profesi yang benar untuk \"Seni Murni\" adalah ....",
-      "tabel": {
-        "judul": "Perbandingan Seniman dan Pengrajin Lokal",
-        "kolom": [
-          "Bidang",
-          "Contoh Profesi",
-          "Hasil Karya & Sentra Contoh"
-        ],
-        "baris": [
-          [
-            "Seni Murni",
-            "Pelukis, pematung",
-            "Lukisan kanvas, patung kayu/batu"
-          ],
-          [
-            "Kriya Batik",
-            "Pembatik tulis",
-            "Kain motif udang-bandeng (Jetis, Sidoarjo)"
-          ],
-          [
-            "Kriya Kulit",
-            "Pengrajin kulit",
-            "Tas, dompet, ikat pinggang (Tanggulangin)"
-          ],
-          [
-            "Kriya Tanah Liat",
-            "Pengrajin gerabah",
-            "Kendi, pot bunga, celengan tradisional"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\". Secara sederhana, seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah). Ketika kelas mengunjungi bengkel kerja (sanggar/workshop) pengrajin atau mengundang pengrajin ke sekolah, kita wajib menyapa dengan santun, menyiapkan pertanyaan singkat (bahan baku, alat, lama pengerjaan, makna motif), meminta izin sebelum menyentuh karya, dan tidak berlari-larian dekat bahan atau alat tajam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 12, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting. Selain itu, contoh lainnya adalah pengrajin Tas dan Sepatu Kulit Tanggulangin (dekat Porong) menjahit tas kulit berkualitas ekspor.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Seniman mencipta karya seni ekspresi (seperti lukisan); pengrajin membuat karya kriya fungsional. Ditambah lagi, sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin. Misalnya ketika menghadapi situasi seperti pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Batik Jetis Sidoarjo sudah ada sejak tahun 1675 dan terkenal dengan warna cerah serta motif ikonik seperti Udang-Bandeng dan Beras Wutah!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Pengrajin kulit",
-        "C": "Pelukis, pematung",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional."
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Seni Murni\", kolom Contoh Profesi menunjukkan: Pelukis, pematung.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Seniman dan Pengrajin Lokal",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh profesi yang benar untuk \"Kriya Batik\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh profesi yang tepat untuk \"Seni Murni\" adalah ....",
       "tabel": {
         "judul": "Perbandingan Seniman dan Pengrajin Lokal",
         "kolom": [
@@ -275,19 +260,67 @@
         ]
       },
       "pilihan": {
-        "A": "Pembatik tulis",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Pelukis, pematung",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Pelukis, pematung"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Kriya Batik\", kolom Contoh Profesi menunjukkan: Pembatik tulis.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Seni Murni\", kolom Contoh Profesi menunjukkan: Pelukis, pematung.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Perbandingan Seniman dan Pengrajin Lokal",
-      "soal": "Amati tabel di atas! Bidang manakah yang paling sesuai dengan keterangan \"Kendi, pot bunga, celengan tradisional\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Perbandingan Seniman dan Pengrajin Lokal",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh profesi yang tepat untuk \"Kriya Batik\" adalah ....",
+      "tabel": {
+        "judul": "Perbandingan Seniman dan Pengrajin Lokal",
+        "kolom": [
+          "Bidang",
+          "Contoh Profesi",
+          "Hasil Karya & Sentra Contoh"
+        ],
+        "baris": [
+          [
+            "Seni Murni",
+            "Pelukis, pematung",
+            "Lukisan kanvas, patung kayu/batu"
+          ],
+          [
+            "Kriya Batik",
+            "Pembatik tulis",
+            "Kain motif udang-bandeng (Jetis, Sidoarjo)"
+          ],
+          [
+            "Kriya Kulit",
+            "Pengrajin kulit",
+            "Tas, dompet, ikat pinggang (Tanggulangin)"
+          ],
+          [
+            "Kriya Tanah Liat",
+            "Pengrajin gerabah",
+            "Kendi, pot bunga, celengan tradisional"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Pelukis, pematung",
+        "B": "Pembatik tulis",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Kriya Batik\", kolom Contoh Profesi menunjukkan: Pembatik tulis.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Perbandingan Seniman dan Pengrajin Lokal",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Perbandingan Seniman dan Pengrajin Lokal\" di atas! Bidang manakah yang paling sesuai jika diketahui keterangan \"Kendi, pot bunga, celengan tradisional\"?",
       "tabel": {
         "judul": "Perbandingan Seniman dan Pengrajin Lokal",
         "kolom": [
@@ -320,16 +353,18 @@
       },
       "pilihan": {
         "A": "Kriya Tanah Liat",
-        "B": "Kategori lain di luar tabel",
-        "C": "Semua pilihan salah",
+        "B": "Kriya Batik",
+        "C": "Bukan bagian dari tabel",
         "D": "Seni Murni"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan \"Kendi, pot bunga, celengan tradisional\" pada tabel tersebut merujuk pada Kriya Tanah Liat.",
-      "level": "sulit"
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Kendi, pot bunga, celengan tradisional\" kembali ke kolom pertama, jawabannya adalah Kriya Tanah Liat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "seni-rupa-b12-s1-pg-07",
+      "id": "seni-rupa-b12-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" adalah ....",
       "gambar": {
@@ -338,176 +373,232 @@
         "caption": "Amati ilustrasi tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
         "C": "Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting.",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "D": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya"
       },
       "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", misalnya: Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-rupa-b12-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-rupa-b12-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara berikut."
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin.",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin."
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" mengingatkan poin penting: Sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b12-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seniman\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Seniman\" berarti: Orang yang mencipta karya seni murni (lukisan, patung, musik, tari).",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" menegaskan prinsip: Sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Pengrajin (Perajin)\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
-        "B": "Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai",
-        "C": "Pembuat karya kerajinan tangan (kriya) yang indah dan berguna",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Sentra pengrajin terkenal di Sidoarjo: Kampung Batik Jetis dan Kerajinan Kulit Tanggulangin.",
+        "C": "Indonesia dan Sidoarjo kaya akan seniman serta pengrajin berbakat.",
+        "D": "Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Pengrajin (Perajin)\" berarti: Pembuat karya kerajinan tangan (kriya) yang indah dan berguna.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seni Murni\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Karya seni yang dibuat terutama untuk dinikmati keindahannya"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Indonesia dan Sidoarjo kaya akan seniman serta pengrajin berbakat.",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Seni Murni\" berarti: Karya seni yang dibuat terutama untuk dinikmati keindahannya.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Indonesia dan Sidoarjo kaya akan seniman serta pengrajin berbakat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seni Kriya\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seniman\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
-        "B": "Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Karya seni yang dibuat terutama untuk dinikmati keindahannya"
+        "A": "Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai",
+        "B": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Pembuat karya kerajinan tangan (kriya) yang indah dan berguna"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Seni Kriya\" berarti: Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Seniman\" berarti: Orang yang mencipta karya seni murni (lukisan, patung, musik, tari).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Wawancara\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Pengrajin (Perajin)\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Tanya jawab langsung dengan narasumber untuk menggali informasi",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "B": "Pembuat karya kerajinan tangan (kriya) yang indah dan berguna",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Wawancara\" berarti: Tanya jawab langsung dengan narasumber untuk menggali informasi.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Pengrajin (Perajin)\" berarti: Pembuat karya kerajinan tangan (kriya) yang indah dan berguna.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seni Murni\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Seni Murni",
-        "B": "Lampiran",
-        "C": "Catatan",
-        "D": "Seniman"
+        "A": "Karya seni yang dibuat terutama untuk dinikmati keindahannya",
+        "B": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Tanya jawab langsung dengan narasumber untuk menggali informasi"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seniman\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Seni Murni\" berarti: Karya seni yang dibuat terutama untuk dinikmati keindahannya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pembuat karya kerajinan tangan (kriya) yang indah dan berguna\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Seni Kriya\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Seni Kriya",
-        "B": "Seniman",
-        "C": "Lampiran",
-        "D": "Pengrajin (Perajin)"
+        "A": "Pembuat karya kerajinan tangan (kriya) yang indah dan berguna",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pengrajin (Perajin)\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Seni Kriya\" berarti: Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Karya seni yang dibuat terutama untuk dinikmati keindahannya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Dalam materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\", arti dari istilah \"Wawancara\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Pengrajin (Perajin)",
-        "C": "Seni Kriya",
-        "D": "Seni Murni"
+        "A": "Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)",
+        "B": "Tanya jawab langsung dengan narasumber untuk menggali informasi",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Pembuat karya kerajinan tangan (kriya) yang indah dan berguna"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seni Murni\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Wawancara\" berarti: Tanya jawab langsung dengan narasumber untuk menggali informasi.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Orang yang mencipta karya seni murni (lukisan, patung, musik, tari)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Seniman",
-        "B": "Ringkasan",
-        "C": "Pengrajin (Perajin)",
-        "D": "Seni Kriya"
+        "A": "Wawancara",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Seniman"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seni Kriya\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seniman\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tanya jawab langsung dengan narasumber untuk menggali informasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Pembuat karya kerajinan tangan (kriya) yang indah dan berguna\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Wawancara",
+        "A": "Catatan",
         "B": "Pengrajin (Perajin)",
-        "C": "Ringkasan",
-        "D": "Seni Kriya"
+        "C": "Seni Murni",
+        "D": "Wawancara"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wawancara\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pengrajin (Perajin)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b12-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Karya seni yang dibuat terutama untuk dinikmati keindahannya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Seni Murni",
+        "B": "Wawancara",
+        "C": "Pengrajin (Perajin)",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seni Murni\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Karya kerajinan tangan bernilai seni yang juga memiliki fungsi pakai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Wawancara",
+        "B": "Seniman",
+        "C": "Seni Kriya",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Seni Kriya\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tanya jawab langsung dengan narasumber untuk menggali informasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Catatan",
+        "C": "Wawancara",
+        "D": "Pengrajin (Perajin)"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wawancara\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Perhatikan tabel \"Perbandingan Seniman dan Pengrajin Lokal\" di atas! Data pada kolom contoh profesi untuk \"Kriya Kulit\" adalah ....",
       "tabel": {
@@ -541,17 +632,19 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Pengrajin kulit",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Pembatik tulis"
+        "A": "Pengrajin kulit",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Pada tabel Perbandingan Seniman dan Pengrajin Lokal, Kriya Kulit memiliki contoh profesi: Pengrajin kulit.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b12-s1-pg-20",
+      "id": "seni-rupa-b12-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Perhatikan tabel \"Perbandingan Seniman dan Pengrajin Lokal\" di atas! Data pada kolom contoh profesi untuk \"Kriya Tanah Liat\" adalah ....",
       "tabel": {
@@ -585,20 +678,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Pengrajin gerabah",
-        "D": "Pengrajin kulit"
+        "A": "Pengrajin gerabah",
+        "B": "Pelukis, pematung",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Perbandingan Seniman dan Pengrajin Lokal, Kriya Tanah Liat memiliki contoh profesi: Pengrajin gerabah.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\"?",
+      "pilihan": {
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah)."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Seniman adalah pencipta karya seni yang mengekspresikan ide dan keindahan (seperti pelukis dan pematung), sedangkan pengrajin (perajin) adalah pembuat karya kriya terapan yang indah sekaligus dipakai sehari-hari (seperti pembatik, pengrajin kulit, dan pembuat gerabah).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-rupa-b12-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "Salah satu contoh penerapan materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting.",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
       "kunci": "C",
-      "pembahasan": "Pada tabel Perbandingan Seniman dan Pengrajin Lokal, Kriya Tanah Liat memiliki contoh profesi: Pengrajin gerabah.",
-      "level": "sedang"
+      "pembahasan": "\"Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting.\" merupakan contoh penerapan nyata dari Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "seni-rupa-b12-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali pengertian dari \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -608,7 +735,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -618,7 +745,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -628,7 +755,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -638,7 +765,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Seniman, (b) Pengrajin (Perajin), dan (c) Seni Murni!",
       "skor": 9,
       "barisJawaban": 4,
@@ -648,7 +775,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Tuliskan kembali rangkuman materi \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -658,7 +785,7 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Seni Kriya\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -668,8 +795,8 @@
     },
     {
       "id": "seni-rupa-b12-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Perhatikan tabel \"Perbandingan Seniman dan Pengrajin Lokal\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Perbandingan Seniman dan Pengrajin Lokal\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Perbandingan Seniman dan Pengrajin Lokal",
         "kolom": [
@@ -700,36 +827,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Seni Murni: Pelukis, pematung; Kriya Batik: Pembatik tulis",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-rupa-b12-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Pernahkah kamu berkunjung ke perajin batik di Jetis atau pengrajin tas kulit di Tanggulangin, Sidoarjo?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu berkunjung ke perajin batik di Jetis atau pengrajin tas kulit di Tanggulangin, Sidoarjo?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara, misalnya: Pengrajin Batik Tulis Kampung Jetis Sidoarjo membuat kain bermotif udang, bandeng, dan beras wutah memakai canting.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-rupa-b12-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal Seniman dan Pengrajin Lokal Sidoarjo & Nusantara, misalnya: Pengrajin Tas dan Sepatu Kulit Tanggulangin (dekat Porong) menjahit tas kulit berkualitas ekspor. dan Pengrajin Gerabah (tanah liat) di Kasongan atau Dinoyo membuat guci dan celengan tradisional..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

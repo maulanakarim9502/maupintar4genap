@@ -39,6 +39,11 @@ export function TeacherAuthModal({
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ passcode: passcode.trim() }),
       });
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        setError(`Layanan verifikasi server belum aktif (kode ${res.status}).`);
+        return;
+      }
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.token) {
         setError(data.error || 'Sandi guru tidak sesuai.');

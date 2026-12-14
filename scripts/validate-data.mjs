@@ -39,9 +39,9 @@ for (const mapel of kurikulum.mapel) {
 
       const d = JSON.parse(raw);
 
-      // 1. Check PG count = 20, valid choices, balanced keys (3..7 each)
-      if (!Array.isArray(d.pilgan) || d.pilgan.length !== 20) {
-        errors.push(`[PG_COUNT] ${sub.id}: expected 20, got ${d.pilgan?.length}`);
+      // 1. Check PG count = 25, valid choices, balanced keys (5..8 each)
+      if (!Array.isArray(d.pilgan) || d.pilgan.length !== 25) {
+        errors.push(`[PG_COUNT] ${sub.id}: expected 25, got ${d.pilgan?.length}`);
         mErr++;
       } else {
         mPg += d.pilgan.length;
@@ -75,16 +75,24 @@ for (const mapel of kurikulum.mapel) {
           }
         }
         for (const k of ['A', 'B', 'C', 'D']) {
-          if (keyDist[k] < 3 || keyDist[k] > 7) {
-            errors.push(`[PG_DIST] ${sub.id}: key ${k} count = ${keyDist[k]} (expected 3..7)`);
+          if (keyDist[k] < 5 || keyDist[k] > 8) {
+            errors.push(`[PG_DIST] ${sub.id}: key ${k} count = ${keyDist[k]} (expected 5..8)`);
             mErr++;
           }
         }
         const bacaanCount = d.pilgan.filter((q) => Boolean(q.bacaan)).length;
+        const longBacaanCount = d.pilgan.filter(
+          (q) => Boolean(q.bacaan?.teks && q.bacaan.teks.length >= 450 && q.bacaan.panjang)
+        ).length;
         const tabelCount = d.pilgan.filter((q) => Boolean(q.tabel)).length;
         const visualCount = d.pilgan.filter((q) => Boolean(q.gambar || q.svgVisual)).length;
-        if (bacaanCount < 2) {
-          errors.push(`[PG_BACAAN] ${sub.id}: minimal 2 soal berbasis teks bacaan (ditemukan ${bacaanCount})`);
+        const hotsCount = d.pilgan.filter((q) => Boolean(q.hots || q.level === 'sulit')).length;
+        if (bacaanCount < 3) {
+          errors.push(`[PG_BACAAN] ${sub.id}: minimal 3 soal berbasis teks bacaan (ditemukan ${bacaanCount})`);
+          mErr++;
+        }
+        if (longBacaanCount < 2) {
+          errors.push(`[PG_BACAAN_PANJANG] ${sub.id}: minimal 2 soal berbasis bacaan panjang >= 450 karakter (ditemukan ${longBacaanCount})`);
           mErr++;
         }
         if (tabelCount < 2) {
@@ -93,6 +101,10 @@ for (const mapel of kurikulum.mapel) {
         }
         if (visualCount < 1) {
           errors.push(`[PG_VISUAL] ${sub.id}: minimal 1 soal berbasis gambar/SVG (ditemukan ${visualCount})`);
+          mErr++;
+        }
+        if (hotsCount < 5) {
+          errors.push(`[PG_HOTS] ${sub.id}: minimal 5 soal HOTS per sub-bab (ditemukan ${hotsCount})`);
           mErr++;
         }
       }

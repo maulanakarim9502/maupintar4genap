@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -156,7 +156,7 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 4, tentang Makna dan Pengamalan Sila-Sila Pancasila. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 4, tentang Makna dan Pengamalan Sila-Sila Pancasila. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pancasila-b4-s1-pg-01",
@@ -164,117 +164,99 @@
       "soal": "Jumlah bulu sayap, ekor, pangkal ekor, dan leher pada Garuda Pancasila (17, 8, 19, 45) melambangkan ....",
       "pilihan": {
         "A": "Banyaknya pulau besar di Negara Kesatuan Republik Indonesia",
-        "B": "Tanggal Proklamasi Kemerdekaan Indonesia (17 Agustus 1945)",
-        "C": "Jumlah provinsi awal ketika Indonesia merdeka",
-        "D": "Tanggal pengesahan Sumpah Pemuda"
+        "B": "Jumlah provinsi awal ketika Indonesia merdeka",
+        "C": "Tanggal pengesahan Sumpah Pemuda",
+        "D": "Tanggal Proklamasi Kemerdekaan Indonesia (17 Agustus 1945)"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "17 sayap = tanggal 17, 8 ekor = bulan ke-8 (Agustus), 19 pangkal ekor + 45 leher = tahun 1945.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s1-pg-02",
       "indikator": "Menghubungkan 5 simbol perisai Garuda Pancasila dengan bunyi, makna, dan pengamalan sila ke-1 hingga ke-5.",
       "soal": "Kelas 4 SD di Porong memilih ketua kelas dengan berdiskusi lalu mengambil suara terbanyak ketika belum sepakat. Perilaku tersebut mengamalkan sila ....",
       "pilihan": {
-        "A": "Kelima (Padi dan Kapas)",
-        "B": "Keempat (Kepala Banteng)",
-        "C": "Kesatu (Bintang)",
-        "D": "Kedua (Rantai)"
+        "A": "Keempat (Kepala Banteng)",
+        "B": "Kesatu (Bintang)",
+        "C": "Kedua (Rantai)",
+        "D": "Kelima (Padi dan Kapas)"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Musyawarah untuk mufakat maupun pemungutan suara secara adil merupakan pengamalan sila ke-4.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Makna dan Pengamalan Sila-Sila Pancasila\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Makna dan Pengamalan Sila-Sila Pancasila\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Cara Cepat Mengingat 5 Simbol & Inti Sila Pancasila",
-        "teks": "Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila."
+        "judul": "Bacaan Panjang: Makna dan Pengamalan Sila-Sila Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Makna dan Pengamalan Sila-Sila Pancasila\". Secara sederhana, pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat. Perhatikan lambang Garuda Pancasila: jumlah bulunya melambangkan hari kemerdekaan 17 Agustus 1945 (17 bulu sayap, 8 bulu ekor, 19 pangkal ekor, dan 45 bulu leher). Di dadanya terdapat perisai berisi lima simbol yang mewakili kelima sila Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Selain itu, contoh lainnya adalah sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. Ditambah lagi, bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher). Misalnya ketika menghadapi situasi seperti sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pada sila kedua, mata rantai berbentuk persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling terkait tanpa putus!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung",
-        "B": "Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
+        "A": "Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
+        "B": "Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung",
         "C": "Menghamburkan uang jajan dan merusak fasilitas kelas secara sengaja",
         "D": "Mengejek teman yang berbeda agama atau menghalangi ibadahnya"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Makna dan Pengamalan Sila-Sila Pancasila\" adalah: Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Makna dan Pengamalan Sila-Sila Pancasila\" adalah: Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Makna dan Pengamalan Sila-Sila Pancasila\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Makna dan Pengamalan Sila-Sila Pancasila. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. Mereka juga berlatih melalui contoh nyata, yaitu Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.."
+        "judul": "Bacaan Panjang: Makna dan Pengamalan Sila-Sila Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Makna dan Pengamalan Sila-Sila Pancasila\". Secara sederhana, pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat. Perhatikan lambang Garuda Pancasila: jumlah bulunya melambangkan hari kemerdekaan 17 Agustus 1945 (17 bulu sayap, 8 bulu ekor, 19 pangkal ekor, dan 45 bulu leher). Di dadanya terdapat perisai berisi lima simbol yang mewakili kelima sila Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Selain itu, contoh lainnya adalah sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. Ditambah lagi, bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher). Misalnya ketika menghadapi situasi seperti sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pada sila kedua, mata rantai berbentuk persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling terkait tanpa putus!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Mengejek teman yang berbeda agama atau menghalangi ibadahnya",
-        "C": "Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas.",
+        "A": "Mengejek teman yang berbeda agama atau menghalangi ibadahnya",
+        "B": "Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas.",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
         "D": "Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung"
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b4-s1-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
-      "soal": "Perhatikan tabel di atas! Pasangan bunyi sila yang benar untuk \"Sila 1 — Bintang Emas\" adalah ....",
-      "tabel": {
-        "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
-        "kolom": [
-          "Sila & Simbol",
-          "Bunyi Sila",
-          "Contoh Pengamalan Siswa"
-        ],
-        "baris": [
-          [
-            "Sila 1 — Bintang Emas",
-            "Ketuhanan Yang Maha Esa",
-            "Rajin beribadah, jujur, tidak mengganggu ibadah teman"
-          ],
-          [
-            "Sila 2 — Rantai Emas",
-            "Kemanusiaan yang Adil dan Beradab",
-            "Menolong teman jatuh, tidak merundung (anti-bullying)"
-          ],
-          [
-            "Sila 3 — Pohon Beringin",
-            "Persatuan Indonesia",
-            "Rukun dengan semua suku, cinta tanah air & produk lokal"
-          ],
-          [
-            "Sila 4 — Kepala Banteng",
-            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
-            "Musyawarah mufakat, menghargai pendapat teman"
-          ],
-          [
-            "Sila 5 — Padi dan Kapas",
-            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
-            "Berbagi adil, rajin menabung, menghargai hasil karya teman"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Makna dan Pengamalan Sila-Sila Pancasila\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Makna dan Pengamalan Sila-Sila Pancasila",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Makna dan Pengamalan Sila-Sila Pancasila\". Secara sederhana, pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat. Perhatikan lambang Garuda Pancasila: jumlah bulunya melambangkan hari kemerdekaan 17 Agustus 1945 (17 bulu sayap, 8 bulu ekor, 19 pangkal ekor, dan 45 bulu leher). Di dadanya terdapat perisai berisi lima simbol yang mewakili kelima sila Pancasila.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Selain itu, contoh lainnya adalah sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. Ditambah lagi, bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher). Misalnya ketika menghadapi situasi seperti sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pada sila kedua, mata rantai berbentuk persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling terkait tanpa putus!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Ketuhanan Yang Maha Esa",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo.",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Mengejek teman yang berbeda agama atau menghalangi ibadahnya"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Sila 1 — Bintang Emas\", kolom Bunyi Sila menunjukkan: Ketuhanan Yang Maha Esa.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
-      "soal": "Perhatikan tabel di atas! Pasangan bunyi sila yang benar untuk \"Sila 2 — Rantai Emas\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan bunyi sila yang tepat untuk \"Sila 1 — Bintang Emas\" adalah ....",
       "tabel": {
         "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
         "kolom": [
@@ -311,19 +293,21 @@
         ]
       },
       "pilihan": {
-        "A": "Kemanusiaan yang Adil dan Beradab",
-        "B": "Ketuhanan Yang Maha Esa",
-        "C": "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Ketuhanan Yang Maha Esa"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Sila 2 — Rantai Emas\", kolom Bunyi Sila menunjukkan: Kemanusiaan yang Adil dan Beradab.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Sila 1 — Bintang Emas\", kolom Bunyi Sila menunjukkan: Ketuhanan Yang Maha Esa.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s1-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
-      "soal": "Amati tabel di atas! Sila & Simbol manakah yang paling sesuai dengan keterangan \"Berbagi adil, rajin menabung, menghargai hasil karya teman\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+      "soal": "Perhatikan tabel di atas! Pasangan bunyi sila yang tepat untuk \"Sila 2 — Rantai Emas\" adalah ....",
       "tabel": {
         "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
         "kolom": [
@@ -360,17 +344,70 @@
         ]
       },
       "pilihan": {
-        "A": "Sila 2 — Rantai Emas",
-        "B": "Sila 5 — Padi dan Kapas",
-        "C": "Sila 4 — Kepala Banteng",
-        "D": "Semua pilihan salah"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Kemanusiaan yang Adil dan Beradab"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"Berbagi adil, rajin menabung, menghargai hasil karya teman\" pada tabel tersebut merujuk pada Sila 5 — Padi dan Kapas.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Sila 2 — Rantai Emas\", kolom Bunyi Sila menunjukkan: Kemanusiaan yang Adil dan Beradab.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b4-s1-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di atas! Sila & Simbol manakah yang paling sesuai jika diketahui keterangan \"Berbagi adil, rajin menabung, menghargai hasil karya teman\"?",
+      "tabel": {
+        "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+        "kolom": [
+          "Sila & Simbol",
+          "Bunyi Sila",
+          "Contoh Pengamalan Siswa"
+        ],
+        "baris": [
+          [
+            "Sila 1 — Bintang Emas",
+            "Ketuhanan Yang Maha Esa",
+            "Rajin beribadah, jujur, tidak mengganggu ibadah teman"
+          ],
+          [
+            "Sila 2 — Rantai Emas",
+            "Kemanusiaan yang Adil dan Beradab",
+            "Menolong teman jatuh, tidak merundung (anti-bullying)"
+          ],
+          [
+            "Sila 3 — Pohon Beringin",
+            "Persatuan Indonesia",
+            "Rukun dengan semua suku, cinta tanah air & produk lokal"
+          ],
+          [
+            "Sila 4 — Kepala Banteng",
+            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+            "Musyawarah mufakat, menghargai pendapat teman"
+          ],
+          [
+            "Sila 5 — Padi dan Kapas",
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+            "Berbagi adil, rajin menabung, menghargai hasil karya teman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Sila 1 — Bintang Emas",
+        "B": "Sila 5 — Padi dan Kapas",
+        "C": "Sila 3 — Pohon Beringin",
+        "D": "Sila 4 — Kepala Banteng"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Berbagi adil, rajin menabung, menghargai hasil karya teman\" kembali ke kolom pertama, jawabannya adalah Sila 5 — Padi dan Kapas.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pancasila-b4-s1-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Makna dan Pengamalan Sila-Sila Pancasila",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Makna dan Pengamalan Sila-Sila Pancasila\" adalah ....",
       "gambar": {
@@ -379,176 +416,232 @@
         "caption": "Amati ilustrasi tentang Makna dan Pengamalan Sila-Sila Pancasila berikut."
       },
       "pilihan": {
-        "A": "Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
-        "B": "Memilih teman hanya berdasarkan kekayaan atau suku yang sama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung"
+        "A": "Menghamburkan uang jajan dan merusak fasilitas kelas secara sengaja",
+        "B": "Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Memilih teman hanya berdasarkan kekayaan atau suku yang sama"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Makna dan Pengamalan Sila-Sila Pancasila\", misalnya: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pancasila-b4-s1-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Makna dan Pengamalan Sila-Sila Pancasila\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pancasila-b4-s1-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Makna dan Pengamalan Sila-Sila Pancasila\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Makna dan Pengamalan Sila-Sila Pancasila untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Makna dan Pengamalan Sila-Sila Pancasila berikut."
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Memilih teman hanya berdasarkan kekayaan atau suku yang sama",
-        "C": "Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
-        "D": "Menghamburkan uang jajan dan merusak fasilitas kelas secara sengaja"
+        "A": "Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
+        "B": "Mengejek teman yang berbeda agama atau menghalangi ibadahnya",
+        "C": "Memilih teman hanya berdasarkan kekayaan atau suku yang sama",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "C",
-      "pembahasan": "Ilustrasi dan materi \"Makna dan Pengamalan Sila-Sila Pancasila\" mengingatkan poin penting: Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
-      "level": "sedang"
-    },
-    {
-      "id": "pancasila-b4-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Pancasila\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Berdiskusi bersama untuk mencapai kesepakatan (mufakat)",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Pancasila\" berarti: Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Makna dan Pengamalan Sila-Sila Pancasila\" menegaskan prinsip: Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Garuda Pancasila\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Makna dan Pengamalan Sila-Sila Pancasila\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu",
-        "B": "Berdiskusi bersama untuk mencapai kesepakatan (mufakat)",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia"
+        "A": "Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung",
+        "B": "Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
+        "C": "Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.",
+        "D": "Sila 3 (Pohon Beringin): persatuan, kerja bakti, dan cinta tanah air."
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Garuda Pancasila\" berarti: Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Makna dan Pengamalan Sila-Sila Pancasila. Pernyataan yang keliru adalah: \"Memaksakan pendapat sendiri ketika diskusi kelas sedang berlangsung\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b4-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Musyawarah\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Makna dan Pengamalan Sila-Sila Pancasila\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Berdiskusi bersama untuk mencapai kesepakatan (mufakat)",
-        "C": "Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Memilih teman hanya berdasarkan kekayaan atau suku yang sama",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Setiap sila Pancasila memiliki simbol dan nilai luhur yang harus diterapkan setiap hari.",
+        "D": "Menghamburkan uang jajan dan merusak fasilitas kelas secara sengaja"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Musyawarah\" berarti: Berdiskusi bersama untuk mencapai kesepakatan (mufakat).",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Setiap sila Pancasila memiliki simbol dan nilai luhur yang harus diterapkan setiap hari.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b4-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Kemanusiaan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Pancasila\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu",
-        "B": "Perlakuan adil atas hak dan kewajiban seluruh warga",
-        "C": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia",
-        "D": "Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama"
+        "A": "Berdiskusi bersama untuk mencapai kesepakatan (mufakat)",
+        "B": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia",
+        "C": "Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Kemanusiaan\" berarti: Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Pancasila\" berarti: Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Keadilan Sosial\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Garuda Pancasila\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Perlakuan adil atas hak dan kewajiban seluruh warga",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Perlakuan adil atas hak dan kewajiban seluruh warga",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Keadilan Sosial\" berarti: Perlakuan adil atas hak dan kewajiban seluruh warga.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Garuda Pancasila\" berarti: Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Musyawarah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Garuda Pancasila",
-        "B": "Keadilan Sosial",
-        "C": "Lampiran",
-        "D": "Pancasila"
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia",
+        "C": "Berdiskusi bersama untuk mencapai kesepakatan (mufakat)",
+        "D": "Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pancasila\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Musyawarah\" berarti: Berdiskusi bersama untuk mencapai kesepakatan (mufakat).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Kemanusiaan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Garuda Pancasila",
-        "B": "Musyawarah",
-        "C": "Catatan",
-        "D": "Pancasila"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama",
+        "C": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Garuda Pancasila\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Kemanusiaan\" berarti: Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b4-s1-pg-17",
+      "indikator": "Memahami kosakata inti pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Dalam materi \"Makna dan Pengamalan Sila-Sila Pancasila\", arti dari istilah \"Keadilan Sosial\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Perlakuan adil atas hak dan kewajiban seluruh warga",
+        "D": "Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia"
+      },
+      "kunci": "C",
+      "pembahasan": "Istilah \"Keadilan Sosial\" berarti: Perlakuan adil atas hak dan kewajiban seluruh warga.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pancasila-b4-s1-pg-18",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Kemanusiaan",
+        "C": "Pancasila",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pancasila\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pancasila",
+        "B": "Kemanusiaan",
+        "C": "Ringkasan",
+        "D": "Garuda Pancasila"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Garuda Pancasila\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s1-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Berdiskusi bersama untuk mencapai kesepakatan (mufakat)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Keadilan Sosial",
         "B": "Catatan",
         "C": "Musyawarah",
-        "D": "Ringkasan"
+        "D": "Pancasila"
       },
       "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Musyawarah\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b4-s1-pg-18",
+      "id": "pancasila-b4-s1-pg-21",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sikap saling menyayangi, menghormati hak, dan menjunjung martabat sesama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Keadilan Sosial",
-        "B": "Ringkasan",
-        "C": "Musyawarah",
-        "D": "Kemanusiaan"
+        "A": "Kemanusiaan",
+        "B": "Keadilan Sosial",
+        "C": "Pancasila",
+        "D": "Garuda Pancasila"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kemanusiaan\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b4-s1-pg-19",
+      "id": "pancasila-b4-s1-pg-22",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Perlakuan adil atas hak dan kewajiban seluruh warga\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Musyawarah",
-        "B": "Lampiran",
-        "C": "Keadilan Sosial",
-        "D": "Garuda Pancasila"
+        "A": "Keadilan Sosial",
+        "B": "Ringkasan",
+        "C": "Pancasila",
+        "D": "Musyawarah"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keadilan Sosial\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b4-s1-pg-20",
+      "id": "pancasila-b4-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Makna dan Pengamalan Sila-Sila Pancasila",
       "soal": "Perhatikan tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di atas! Data pada kolom bunyi sila untuk \"Sila 3 — Pohon Beringin\" adalah ....",
       "tabel": {
@@ -587,91 +680,21 @@
         ]
       },
       "pilihan": {
-        "A": "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
-        "B": "Kemanusiaan yang Adil dan Beradab",
-        "C": "Ketuhanan Yang Maha Esa",
-        "D": "Persatuan Indonesia"
+        "A": "Persatuan Indonesia",
+        "B": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila, Sila 3 — Pohon Beringin memiliki bunyi sila: Persatuan Indonesia.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "pancasila-b4-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali pengertian dari \"Makna dan Pengamalan Sila-Sila Pancasila\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b4-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Makna dan Pengamalan Sila-Sila Pancasila\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. 2. Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. 3. Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Makna dan Pengamalan Sila-Sila Pancasila\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. 2. Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher). 3. Sila 1 (Bintang): ketuhanan, ibadah, doa, dan toleransi beragama.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Makna dan Pengamalan Sila-Sila Pancasila\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Sila 2 (Rantai): kemanusiaan, sopan santun, empati, dan saling menolong. 5. Sila 3 (Pohon Beringin): persatuan, kerja bakti, dan cinta tanah air. 6. Sila 4 (Kepala Banteng): musyawarah mufakat dan menghormati pendapat.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Pancasila, (b) Garuda Pancasila, dan (c) Musyawarah!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Pancasila: Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia. (b) Garuda Pancasila: Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu. (c) Musyawarah: Berdiskusi bersama untuk mencapai kesepakatan (mufakat).",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Tuliskan kembali rangkuman materi \"Makna dan Pengamalan Sila-Sila Pancasila\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Setiap sila Pancasila memiliki simbol dan nilai luhur yang harus diterapkan setiap hari. Menghafal Pancasila harus diiringi dengan mempraktikkannya dalam tindakan nyata.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Kemanusiaan\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Sila kedua mengajarkan kemanusiaan yang adil dan beradab.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "pancasila-b4-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Perhatikan tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "pancasila-b4-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Perhatikan tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di atas! Data pada kolom bunyi sila untuk \"Sila 4 — Kepala Banteng\" adalah ....",
       "tabel": {
         "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
         "kolom": [
@@ -707,36 +730,216 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Persatuan Indonesia",
+        "C": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila, Sila 4 — Kepala Banteng memiliki bunyi sila: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b4-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Perhatikan tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di atas! Data pada kolom bunyi sila untuk \"Sila 5 — Padi dan Kapas\" adalah ....",
+      "tabel": {
+        "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+        "kolom": [
+          "Sila & Simbol",
+          "Bunyi Sila",
+          "Contoh Pengamalan Siswa"
+        ],
+        "baris": [
+          [
+            "Sila 1 — Bintang Emas",
+            "Ketuhanan Yang Maha Esa",
+            "Rajin beribadah, jujur, tidak mengganggu ibadah teman"
+          ],
+          [
+            "Sila 2 — Rantai Emas",
+            "Kemanusiaan yang Adil dan Beradab",
+            "Menolong teman jatuh, tidak merundung (anti-bullying)"
+          ],
+          [
+            "Sila 3 — Pohon Beringin",
+            "Persatuan Indonesia",
+            "Rukun dengan semua suku, cinta tanah air & produk lokal"
+          ],
+          [
+            "Sila 4 — Kepala Banteng",
+            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+            "Musyawarah mufakat, menghargai pendapat teman"
+          ],
+          [
+            "Sila 5 — Padi dan Kapas",
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+            "Berbagi adil, rajin menabung, menghargai hasil karya teman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Kemanusiaan yang Adil dan Beradab",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila, Sila 5 — Padi dan Kapas memiliki bunyi sila: Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b4-s1-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali pengertian dari \"Makna dan Pengamalan Sila-Sila Pancasila\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Makna dan Pengamalan Sila-Sila Pancasila\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. 2. Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. 3. Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Makna dan Pengamalan Sila-Sila Pancasila\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. 2. Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher). 3. Sila 1 (Bintang): ketuhanan, ibadah, doa, dan toleransi beragama.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Makna dan Pengamalan Sila-Sila Pancasila\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Sila 2 (Rantai): kemanusiaan, sopan santun, empati, dan saling menolong. 5. Sila 3 (Pohon Beringin): persatuan, kerja bakti, dan cinta tanah air. 6. Sila 4 (Kepala Banteng): musyawarah mufakat dan menghormati pendapat.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Pancasila, (b) Garuda Pancasila, dan (c) Musyawarah!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Pancasila: Lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia. (b) Garuda Pancasila: Lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu. (c) Musyawarah: Berdiskusi bersama untuk mencapai kesepakatan (mufakat).",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Tuliskan kembali rangkuman materi \"Makna dan Pengamalan Sila-Sila Pancasila\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Setiap sila Pancasila memiliki simbol dan nilai luhur yang harus diterapkan setiap hari. Menghafal Pancasila harus diiringi dengan mempraktikkannya dalam tindakan nyata.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Kemanusiaan\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Sila kedua mengajarkan kemanusiaan yang adil dan beradab.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "pancasila-b4-s1-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+        "kolom": [
+          "Sila & Simbol",
+          "Bunyi Sila",
+          "Contoh Pengamalan Siswa"
+        ],
+        "baris": [
+          [
+            "Sila 1 — Bintang Emas",
+            "Ketuhanan Yang Maha Esa",
+            "Rajin beribadah, jujur, tidak mengganggu ibadah teman"
+          ],
+          [
+            "Sila 2 — Rantai Emas",
+            "Kemanusiaan yang Adil dan Beradab",
+            "Menolong teman jatuh, tidak merundung (anti-bullying)"
+          ],
+          [
+            "Sila 3 — Pohon Beringin",
+            "Persatuan Indonesia",
+            "Rukun dengan semua suku, cinta tanah air & produk lokal"
+          ],
+          [
+            "Sila 4 — Kepala Banteng",
+            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+            "Musyawarah mufakat, menghargai pendapat teman"
+          ],
+          [
+            "Sila 5 — Padi dan Kapas",
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+            "Berbagi adil, rajin menabung, menghargai hasil karya teman"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Sila 1 — Bintang Emas: Ketuhanan Yang Maha Esa; Sila 2 — Rantai Emas: Kemanusiaan yang Adil dan Beradab",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pancasila-b4-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Gambar apa saja yang terdapat pada perisai di dada burung Garuda Pancasila?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Gambar apa saja yang terdapat pada perisai di dada burung Garuda Pancasila?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Makna dan Pengamalan Sila-Sila Pancasila, misalnya: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pancasila-b4-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Makna dan Pengamalan Sila-Sila Pancasila\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Makna dan Pengamalan Sila-Sila Pancasila\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Makna dan Pengamalan Sila-Sila Pancasila untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Makna dan Pengamalan Sila-Sila Pancasila berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Makna dan Pengamalan Sila-Sila Pancasila, misalnya: Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. dan Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

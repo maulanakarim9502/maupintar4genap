@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -149,125 +149,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 5, tentang Paugeran Tembang Macapat Gambuh. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 5, tentang Paugeran Tembang Macapat Gambuh. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-jawa-b5-s1-pg-01",
       "indikator": "Menyebutkan guru gatra, guru wilangan, dan guru lagu Tembang Gambuh (7u, 10u, 12i, 8u, 8o).",
       "soal": "Guru gatra (cacahing larik) ing sapada Tembang Macapat Gambuh ana ....",
       "pilihan": {
-        "A": "6 gatra",
-        "B": "7 gatra",
-        "C": "4 gatra",
-        "D": "5 gatra"
+        "A": "4 gatra",
+        "B": "5 gatra",
+        "C": "6 gatra",
+        "D": "7 gatra"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Tembang Gambuh duweni 5 larik: 7u, 10u, 12i, 8u, 8o.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-02",
       "indikator": "Menyebutkan guru gatra, guru wilangan, dan guru lagu Tembang Gambuh (7u, 10u, 12i, 8u, 8o).",
       "soal": "Paugeran guru wilangan lan guru lagu Tembang Gambuh kang bener yaiku ....",
       "pilihan": {
-        "A": "7u, 10u, 12i, 8u, 8o",
+        "A": "12u, 6a, 8i, 12a",
         "B": "10i, 6o, 10e, 10i",
         "C": "8a, 11i, 8u, 7a",
-        "D": "12u, 6a, 8i, 12a"
+        "D": "7u, 10u, 12i, 8u, 8o"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "7u, 10u, 12i, 8u, 8o minangka paugeran baku Tembang Gambuh (12u, 6a, 8i, 12a iku Pocung).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Paugeran Tembang Macapat Gambuh",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Paugeran Tembang Macapat Gambuh\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Paugeran Tembang Macapat Gambuh",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Paugeran Tembang Macapat Gambuh\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Cara Ngapalke Cepet Gambuh: 7u – 10u – 12i – 8u – 8o",
-        "teks": "Tembang Macapat Gambuh ing Serat Wulangreh cacahe ana 5 larik (5 guru gatra). Cara ngitung guru wilangan yaiku misahake saben suku kata (wanda), dene guru lagu yaiku huruf vokal paling mburi saben larik. Wacanen sapada Gambuh iki: \"Sekar gambuh ping catur (7u) / Kang cinatur polah kang kalantur (10u) / Tanpa tutur katula-tula katali (12i) / Kadaluwarsa kapatuh (8u) / Kapatuh pan dadi awon (8o).\""
+        "judul": "Bacaan Panjang: Paugeran Tembang Macapat Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paugeran Tembang Macapat Gambuh\". Secara sederhana, tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat). Carane ngétung guru wilangan yaiku misahake tembung miturut wanda (suku kata). Tuladha: Se-kar gam-buh ping ca-tur = 7 wanda. Swara vokal paling mburi saka \"catur\" yaiku \"u\" (guru lagu = u).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Tembang Macapat Gambuh ing Serat Wulangreh cacahe ana 5 larik (5 guru gatra). Cara ngitung guru wilangan yaiku misahake saben suku kata (wanda), dene guru lagu yaiku huruf vokal paling mburi saben larik. Wacanen sapada Gambuh iki: \"Sekar gambuh ping catur (7u) / Kang cinatur polah kang kalantur (10u) / Tanpa tutur katula-tula katali (12i) / Kadaluwarsa kapatuh (8u) / Kapatuh pan dadi awon (8o).\" Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u). Selain itu, contoh lainnya adalah gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. Ditambah lagi, guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra). Misalnya ketika menghadapi situasi seperti gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembang Macapat cacahé ana 11, wiwit saka Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, nganti Pocung!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
+        "D": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Paugeran Tembang Macapat Gambuh\" adalah: Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Paugeran Tembang Macapat Gambuh\" adalah: Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Paugeran Tembang Macapat Gambuh",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Paugeran Tembang Macapat Gambuh\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Paugeran Tembang Macapat Gambuh. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. Mereka juga berlatih melalui contoh nyata, yaitu Gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u).."
+        "judul": "Bacaan Panjang: Paugeran Tembang Macapat Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paugeran Tembang Macapat Gambuh\". Secara sederhana, tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat). Carane ngétung guru wilangan yaiku misahake tembung miturut wanda (suku kata). Tuladha: Se-kar gam-buh ping ca-tur = 7 wanda. Swara vokal paling mburi saka \"catur\" yaiku \"u\" (guru lagu = u).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Tembang Macapat Gambuh ing Serat Wulangreh cacahe ana 5 larik (5 guru gatra). Cara ngitung guru wilangan yaiku misahake saben suku kata (wanda), dene guru lagu yaiku huruf vokal paling mburi saben larik. Wacanen sapada Gambuh iki: \"Sekar gambuh ping catur (7u) / Kang cinatur polah kang kalantur (10u) / Tanpa tutur katula-tula katali (12i) / Kadaluwarsa kapatuh (8u) / Kapatuh pan dadi awon (8o).\" Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u). Selain itu, contoh lainnya adalah gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. Ditambah lagi, guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra). Misalnya ketika menghadapi situasi seperti gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembang Macapat cacahé ana 11, wiwit saka Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, nganti Pocung!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "C": "Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu.",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu.",
+        "B": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan",
+        "C": "Nulis tembang Gambuh tanpa nggatekake cacahing gatra saben sapada (5 gatra)",
+        "D": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng"
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Paugeran Tembang Macapat Gambuh",
-      "soal": "Perhatikan tabel di atas! Pasangan lirik (serat wulangreh) yang benar untuk \"Gatra 1\" adalah ....",
-      "tabel": {
-        "judul": "Paugeran Tembang Macapat Gambuh",
-        "kolom": [
-          "Gatra",
-          "Lirik (Serat Wulangreh)",
-          "Paugeran"
-        ],
-        "baris": [
-          [
-            "Gatra 1",
-            "Sekar gambuh ping catur",
-            "7u"
-          ],
-          [
-            "Gatra 2",
-            "Kang cinatur polah kang kalantur",
-            "10u"
-          ],
-          [
-            "Gatra 3",
-            "Tanpa tutur katula-tula katali",
-            "12i"
-          ],
-          [
-            "Gatra 4",
-            "Kadaluwarsa kapatuh",
-            "8u"
-          ],
-          [
-            "Gatra 5",
-            "Kapatuh pan dadi awon",
-            "8o"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Paugeran Tembang Macapat Gambuh\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Paugeran Tembang Macapat Gambuh",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Paugeran Tembang Macapat Gambuh\". Secara sederhana, tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat). Carane ngétung guru wilangan yaiku misahake tembung miturut wanda (suku kata). Tuladha: Se-kar gam-buh ping ca-tur = 7 wanda. Swara vokal paling mburi saka \"catur\" yaiku \"u\" (guru lagu = u).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Tembang Macapat Gambuh ing Serat Wulangreh cacahe ana 5 larik (5 guru gatra). Cara ngitung guru wilangan yaiku misahake saben suku kata (wanda), dene guru lagu yaiku huruf vokal paling mburi saben larik. Wacanen sapada Gambuh iki: \"Sekar gambuh ping catur (7u) / Kang cinatur polah kang kalantur (10u) / Tanpa tutur katula-tula katali (12i) / Kadaluwarsa kapatuh (8u) / Kapatuh pan dadi awon (8o).\" Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u). Selain itu, contoh lainnya adalah gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. Ditambah lagi, guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra). Misalnya ketika menghadapi situasi seperti gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Tembang Macapat cacahé ana 11, wiwit saka Maskumambang, Mijil, Sinom, Kinanthi, Asmaradana, Gambuh, Dhandhanggula, Durma, Pangkur, Megatruh, nganti Pocung!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Sekar gambuh ping catur",
-        "C": "Kang cinatur polah kang kalantur",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "C": "Gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i).",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Gatra 1\", kolom Lirik (Serat Wulangreh) menunjukkan: Sekar gambuh ping catur.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Paugeran Tembang Macapat Gambuh",
-      "soal": "Perhatikan tabel di atas! Pasangan lirik (serat wulangreh) yang benar untuk \"Gatra 2\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan lirik (serat wulangreh) yang tepat untuk \"Gatra 1\" adalah ....",
       "tabel": {
         "judul": "Paugeran Tembang Macapat Gambuh",
         "kolom": [
@@ -305,18 +287,20 @@
       },
       "pilihan": {
         "A": "Kapatuh pan dadi awon",
-        "B": "Kang cinatur polah kang kalantur",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Tanpa tutur katula-tula katali"
+        "B": "Tanpa tutur katula-tula katali",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "D": "Sekar gambuh ping catur"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Gatra 2\", kolom Lirik (Serat Wulangreh) menunjukkan: Kang cinatur polah kang kalantur.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Gatra 1\", kolom Lirik (Serat Wulangreh) menunjukkan: Sekar gambuh ping catur.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Paugeran Tembang Macapat Gambuh",
-      "soal": "Amati tabel di atas! Gatra manakah yang paling sesuai dengan keterangan \"8o\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Paugeran Tembang Macapat Gambuh",
+      "soal": "Perhatikan tabel di atas! Pasangan lirik (serat wulangreh) yang tepat untuk \"Gatra 2\" adalah ....",
       "tabel": {
         "judul": "Paugeran Tembang Macapat Gambuh",
         "kolom": [
@@ -353,17 +337,70 @@
         ]
       },
       "pilihan": {
-        "A": "Kategori lain di luar tabel",
-        "B": "Gatra 3",
-        "C": "Gatra 5",
-        "D": "Gatra 4"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Kadaluwarsa kapatuh",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Kang cinatur polah kang kalantur"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"8o\" pada tabel tersebut merujuk pada Gatra 5.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Gatra 2\", kolom Lirik (Serat Wulangreh) menunjukkan: Kang cinatur polah kang kalantur.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Paugeran Tembang Macapat Gambuh\" di atas! Gatra manakah yang paling sesuai jika diketahui keterangan \"8o\"?",
+      "tabel": {
+        "judul": "Paugeran Tembang Macapat Gambuh",
+        "kolom": [
+          "Gatra",
+          "Lirik (Serat Wulangreh)",
+          "Paugeran"
+        ],
+        "baris": [
+          [
+            "Gatra 1",
+            "Sekar gambuh ping catur",
+            "7u"
+          ],
+          [
+            "Gatra 2",
+            "Kang cinatur polah kang kalantur",
+            "10u"
+          ],
+          [
+            "Gatra 3",
+            "Tanpa tutur katula-tula katali",
+            "12i"
+          ],
+          [
+            "Gatra 4",
+            "Kadaluwarsa kapatuh",
+            "8u"
+          ],
+          [
+            "Gatra 5",
+            "Kapatuh pan dadi awon",
+            "8o"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Gatra 4",
+        "B": "Gatra 3",
+        "C": "Gatra 5",
+        "D": "Semua pilihan tidak cocok"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"8o\" kembali ke kolom pertama, jawabannya adalah Gatra 5.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Paugeran Tembang Macapat Gambuh",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Paugeran Tembang Macapat Gambuh\" adalah ....",
       "gambar": {
@@ -372,176 +409,232 @@
         "caption": "Amati ilustrasi tentang Paugeran Tembang Macapat Gambuh berikut."
       },
       "pilihan": {
-        "A": "Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u).",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "B": "Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u).",
+        "C": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Paugeran Tembang Macapat Gambuh\", misalnya: Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u)..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-jawa-b5-s1-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Paugeran Tembang Macapat Gambuh",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Paugeran Tembang Macapat Gambuh\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-jawa-b5-s1-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Paugeran Tembang Macapat Gambuh\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Paugeran Tembang Macapat Gambuh untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Paugeran Tembang Macapat Gambuh berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "A": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "B": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "C": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
         "D": "Guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra)."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Paugeran Tembang Macapat Gambuh\" mengingatkan poin penting: Guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra).",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
-      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Gatra\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Sabait (satu bait) tembang utawa geguritan",
-        "C": "Cacahe wanda (suku kata) saben sagatra",
-        "D": "Cacahe larik (baris) saben sapada (sabait) tembang"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Guru Gatra\" berarti: Cacahe larik (baris) saben sapada (sabait) tembang.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Paugeran Tembang Macapat Gambuh\" menegaskan prinsip: Guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
-      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Wilangan\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Paugeran Tembang Macapat Gambuh\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Cacahe larik (baris) saben sapada (sabait) tembang",
-        "B": "Sabait (satu bait) tembang utawa geguritan",
-        "C": "Cacahe wanda (suku kata) saben sagatra",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Gatra 4: \"Kadaluwarsa kapatuh\" (8u), Gatra 5: \"Kapatuh pan dadi awon\" (8o).",
+        "B": "Rumus Tembang Gambuh: 7u, 10u, 12i, 8u, 8o.",
+        "C": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "D": "Isine ngelingake supaya kita tansah ngrungokake nasihat becik."
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Guru Wilangan\" berarti: Cacahe wanda (suku kata) saben sagatra.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Paugeran Tembang Macapat Gambuh. Pernyataan yang keliru adalah: \"Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
-      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Lagu\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Paugeran Tembang Macapat Gambuh\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Cacahe larik (baris) saben sapada (sabait) tembang",
-        "B": "Cacahe wanda (suku kata) saben sagatra",
-        "C": "Nasihat utawa pesen becik kanggo panguripan",
-        "D": "Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra"
+        "A": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "B": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Tembang Gambuh duwe 5 gatra kanthi paugeran 7u, 10u, 12i, 8u, 8o."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Guru Lagu\" berarti: Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Tembang Gambuh duwe 5 gatra kanthi paugeran 7u, 10u, 12i, 8u, 8o.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
-      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Pada / Sapada\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Gatra\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Sabait (satu bait) tembang utawa geguritan",
-        "C": "Cacahe wanda (suku kata) saben sagatra",
-        "D": "Nasihat utawa pesen becik kanggo panguripan"
+        "A": "Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra",
+        "B": "Cacahe larik (baris) saben sapada (sabait) tembang",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Pada / Sapada\" berarti: Sabait (satu bait) tembang utawa geguritan.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Guru Gatra\" berarti: Cacahe larik (baris) saben sapada (sabait) tembang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
-      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Pitutur Luhur\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Wilangan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cacahe wanda (suku kata) saben sagatra",
-        "B": "Cacahe larik (baris) saben sapada (sabait) tembang",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Nasihat utawa pesen becik kanggo panguripan"
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Nasihat utawa pesen becik kanggo panguripan",
+        "C": "Cacahe wanda (suku kata) saben sagatra",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Pitutur Luhur\" berarti: Nasihat utawa pesen becik kanggo panguripan.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Guru Wilangan\" berarti: Cacahe wanda (suku kata) saben sagatra.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Cacahe larik (baris) saben sapada (sabait) tembang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
+      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Guru Lagu\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Guru Gatra",
-        "B": "Guru Lagu",
-        "C": "Pada / Sapada",
-        "D": "Lampiran"
+        "A": "Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra",
+        "B": "Cacahe larik (baris) saben sapada (sabait) tembang",
+        "C": "Cacahe wanda (suku kata) saben sagatra",
+        "D": "Sabait (satu bait) tembang utawa geguritan"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Gatra\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Guru Lagu\" berarti: Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Cacahe wanda (suku kata) saben sagatra\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
+      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Pada / Sapada\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Guru Wilangan",
-        "B": "Catatan",
-        "C": "Guru Lagu",
-        "D": "Ringkasan"
+        "A": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "B": "Nasihat utawa pesen becik kanggo panguripan",
+        "C": "Sabait (satu bait) tembang utawa geguritan",
+        "D": "Cacahe larik (baris) saben sapada (sabait) tembang"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Wilangan\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Pada / Sapada\" berarti: Sabait (satu bait) tembang utawa geguritan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Paugeran Tembang Macapat Gambuh",
+      "soal": "Dalam materi \"Paugeran Tembang Macapat Gambuh\", arti dari istilah \"Pitutur Luhur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Guru Lagu",
-        "C": "Guru Wilangan",
-        "D": "Guru Gatra"
+        "A": "Nasihat utawa pesen becik kanggo panguripan",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Lagu\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Pitutur Luhur\" berarti: Nasihat utawa pesen becik kanggo panguripan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sabait (satu bait) tembang utawa geguritan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Cacahe larik (baris) saben sapada (sabait) tembang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Guru Gatra",
-        "B": "Ringkasan",
-        "C": "Pada / Sapada",
-        "D": "Pitutur Luhur"
+        "A": "Guru Wilangan",
+        "B": "Guru Gatra",
+        "C": "Pitutur Luhur",
+        "D": "Lampiran"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pada / Sapada\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Gatra\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Nasihat utawa pesen becik kanggo panguripan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Cacahe wanda (suku kata) saben sagatra\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pada / Sapada",
-        "B": "Pitutur Luhur",
-        "C": "Guru Gatra",
-        "D": "Ringkasan"
+        "A": "Guru Gatra",
+        "B": "Guru Wilangan",
+        "C": "Pitutur Luhur",
+        "D": "Guru Lagu"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pitutur Luhur\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Wilangan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b5-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Guru Wilangan",
+        "C": "Pitutur Luhur",
+        "D": "Guru Lagu"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Guru Lagu\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sabait (satu bait) tembang utawa geguritan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pada / Sapada",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "Guru Gatra"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pada / Sapada\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Nasihat utawa pesen becik kanggo panguripan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pitutur Luhur",
+        "B": "Guru Lagu",
+        "C": "Catatan",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pitutur Luhur\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Paugeran Tembang Macapat Gambuh",
       "soal": "Perhatikan tabel \"Paugeran Tembang Macapat Gambuh\" di atas! Data pada kolom lirik (serat wulangreh) untuk \"Gatra 3\" adalah ....",
       "tabel": {
@@ -580,91 +673,21 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "A": "Kadaluwarsa kapatuh",
+        "B": "Kang cinatur polah kang kalantur",
         "C": "Tanpa tutur katula-tula katali",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Paugeran Tembang Macapat Gambuh, Gatra 3 memiliki lirik (serat wulangreh): Tanpa tutur katula-tula katali.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "bahasa-jawa-b5-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali pengertian dari \"Paugeran Tembang Macapat Gambuh\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b5-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Paugeran Tembang Macapat Gambuh\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u). 2. Gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u). 3. Gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i).",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Paugeran Tembang Macapat Gambuh\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. 2. Guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra). 3. Guru wilangan = cacahe suku kata (wanda) saben sagatra.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Paugeran Tembang Macapat Gambuh\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Guru lagu = swara vokal (a, i, u, e, o) ing pungkasaning gatra. 5. Rumus Tembang Gambuh: 7u, 10u, 12i, 8u, 8o. 6. Watake Tembang Gambuh yaiku grapyak, sumanak, lan nyenengake kanggo pitutur.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Guru Gatra, (b) Guru Wilangan, dan (c) Guru Lagu!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Guru Gatra: Cacahe larik (baris) saben sapada (sabait) tembang. (b) Guru Wilangan: Cacahe wanda (suku kata) saben sagatra. (c) Guru Lagu: Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Tuliskan kembali rangkuman materi \"Paugeran Tembang Macapat Gambuh\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Tembang Gambuh duwe 5 gatra kanthi paugeran 7u, 10u, 12i, 8u, 8o. Isine ngelingake supaya kita tansah ngrungokake nasihat becik.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Pada / Sapada\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Siswa nyinau sapada tembang Gambuh.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "bahasa-jawa-b5-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Perhatikan tabel \"Paugeran Tembang Macapat Gambuh\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "bahasa-jawa-b5-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Paugeran Tembang Macapat Gambuh",
+      "soal": "Perhatikan tabel \"Paugeran Tembang Macapat Gambuh\" di atas! Data pada kolom lirik (serat wulangreh) untuk \"Gatra 4\" adalah ....",
       "tabel": {
         "judul": "Paugeran Tembang Macapat Gambuh",
         "kolom": [
@@ -700,36 +723,216 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Kadaluwarsa kapatuh",
+        "B": "Kapatuh pan dadi awon",
+        "C": "Tanpa tutur katula-tula katali",
+        "D": "Kang cinatur polah kang kalantur"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Paugeran Tembang Macapat Gambuh, Gatra 4 memiliki lirik (serat wulangreh): Kadaluwarsa kapatuh.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Paugeran Tembang Macapat Gambuh",
+      "soal": "Perhatikan tabel \"Paugeran Tembang Macapat Gambuh\" di atas! Data pada kolom lirik (serat wulangreh) untuk \"Gatra 5\" adalah ....",
+      "tabel": {
+        "judul": "Paugeran Tembang Macapat Gambuh",
+        "kolom": [
+          "Gatra",
+          "Lirik (Serat Wulangreh)",
+          "Paugeran"
+        ],
+        "baris": [
+          [
+            "Gatra 1",
+            "Sekar gambuh ping catur",
+            "7u"
+          ],
+          [
+            "Gatra 2",
+            "Kang cinatur polah kang kalantur",
+            "10u"
+          ],
+          [
+            "Gatra 3",
+            "Tanpa tutur katula-tula katali",
+            "12i"
+          ],
+          [
+            "Gatra 4",
+            "Kadaluwarsa kapatuh",
+            "8u"
+          ],
+          [
+            "Gatra 5",
+            "Kapatuh pan dadi awon",
+            "8o"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Tanpa tutur katula-tula katali",
+        "B": "Kapatuh pan dadi awon",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel Paugeran Tembang Macapat Gambuh, Gatra 5 memiliki lirik (serat wulangreh): Kapatuh pan dadi awon.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bahasa-jawa-b5-s1-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali pengertian dari \"Paugeran Tembang Macapat Gambuh\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Tembang Macapat yaiku tembang tradhisional Jawa kang kaiket dening paugeran (aturan) tartamtu, yaiku guru gatra, guru wilangan, lan guru lagu. Tembang Gambuh nduweni watak grapyak, sumanak, lan cocok kanggo pitutur (nasihat).",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Paugeran Tembang Macapat Gambuh\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u). 2. Gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u). 3. Gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i).",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Paugeran Tembang Macapat Gambuh\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Tembang Macapat kaiket telung paugeran: guru gatra, guru wilangan, lan guru lagu. 2. Guru gatra = cacahe baris saben sapada (Gambuh = 5 gatra). 3. Guru wilangan = cacahe suku kata (wanda) saben sagatra.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Paugeran Tembang Macapat Gambuh\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Guru lagu = swara vokal (a, i, u, e, o) ing pungkasaning gatra. 5. Rumus Tembang Gambuh: 7u, 10u, 12i, 8u, 8o. 6. Watake Tembang Gambuh yaiku grapyak, sumanak, lan nyenengake kanggo pitutur.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Guru Gatra, (b) Guru Wilangan, dan (c) Guru Lagu!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Guru Gatra: Cacahe larik (baris) saben sapada (sabait) tembang. (b) Guru Wilangan: Cacahe wanda (suku kata) saben sagatra. (c) Guru Lagu: Tibaning swara vokal (a, i, u, e, o) ing pungkasaning gatra.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Tuliskan kembali rangkuman materi \"Paugeran Tembang Macapat Gambuh\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Tembang Gambuh duwe 5 gatra kanthi paugeran 7u, 10u, 12i, 8u, 8o. Isine ngelingake supaya kita tansah ngrungokake nasihat becik.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Pada / Sapada\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Siswa nyinau sapada tembang Gambuh.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "bahasa-jawa-b5-s1-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Paugeran Tembang Macapat Gambuh\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Paugeran Tembang Macapat Gambuh",
+        "kolom": [
+          "Gatra",
+          "Lirik (Serat Wulangreh)",
+          "Paugeran"
+        ],
+        "baris": [
+          [
+            "Gatra 1",
+            "Sekar gambuh ping catur",
+            "7u"
+          ],
+          [
+            "Gatra 2",
+            "Kang cinatur polah kang kalantur",
+            "10u"
+          ],
+          [
+            "Gatra 3",
+            "Tanpa tutur katula-tula katali",
+            "12i"
+          ],
+          [
+            "Gatra 4",
+            "Kadaluwarsa kapatuh",
+            "8u"
+          ],
+          [
+            "Gatra 5",
+            "Kapatuh pan dadi awon",
+            "8o"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Gatra 1: Sekar gambuh ping catur; Gatra 2: Kang cinatur polah kang kalantur",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b5-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa kowe tau krungu simbah utawa guru nembang Macapat ing sekolahan?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa kowe tau krungu simbah utawa guru nembang Macapat ing sekolahan?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Paugeran Tembang Macapat Gambuh, misalnya: Gatra 1: \"Sekar gambuh ping catur\" → 7 wanda, vokal pungkasan u (7u).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-jawa-b5-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Paugeran Tembang Macapat Gambuh",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Paugeran Tembang Macapat Gambuh\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paugeran Tembang Macapat Gambuh",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Paugeran Tembang Macapat Gambuh\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Paugeran Tembang Macapat Gambuh untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Paugeran Tembang Macapat Gambuh berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Paugeran Tembang Macapat Gambuh, misalnya: Gatra 2: \"Kang cinatur polah kang kalantur\" → 10 wanda, vokal u (10u). dan Gatra 3: \"Tanpa tutur katula-tula katali\" → 12 wanda, vokal i (12i)..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

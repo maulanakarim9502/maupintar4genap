@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -160,7 +160,7 @@
     "keterangan": "Persegi, Persegi Panjang, Segitiga Siku-Siku, Trapesium, dan Belah Ketupat.",
     "data": {}
   },
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "matematika-b5-s1-pg-01",
@@ -173,28 +173,32 @@
         "data": {}
       },
       "pilihan": {
-        "A": "Persegi panjang",
-        "B": "Trapesium",
-        "C": "Persegi",
-        "D": "Segitiga siku-siku"
+        "A": "Trapesium",
+        "B": "Segitiga siku-siku",
+        "C": "Persegi panjang",
+        "D": "Persegi"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Hanya persegi pada diagram tersebut yang keempat sisinya sama panjang sekaligus keempat sudutnya siku-siku.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-02",
       "indikator": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan serta menghitung keliling persegi, persegi panjang, dan segitiga.",
       "soal": "Bangun datar segi empat yang memiliki TEPAT sepasang sisi sejajar adalah ....",
       "pilihan": {
-        "A": "Belah ketupat",
-        "B": "Persegi",
-        "C": "Jajar genjang",
-        "D": "Trapesium"
+        "A": "Trapesium",
+        "B": "Jajar genjang",
+        "C": "Persegi",
+        "D": "Belah ketupat"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Trapesium hanya memiliki 1 pasang sisi sejajar, sedangkan persegi, jajar genjang, dan belah ketupat punya 2 pasang.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-03",
@@ -203,130 +207,114 @@
       "pilihan": {
         "A": "400 cm",
         "B": "20.000 cm",
-        "C": "300 cm",
-        "D": "600 cm"
+        "C": "600 cm",
+        "D": "300 cm"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keliling = 2 × (p + l) = 2 × (200 + 100) = 2 × 300 = 600 cm.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-04",
       "indikator": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan serta menghitung keliling persegi, persegi panjang, dan segitiga.",
       "soal": "Keliling sebuah taman kecil berbentuk persegi adalah 48 m. Panjang setiap sisi taman itu adalah ....",
       "pilihan": {
-        "A": "24 m",
-        "B": "16 m",
+        "A": "16 m",
+        "B": "12 m",
         "C": "8 m",
-        "D": "12 m"
+        "D": "24 m"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Sisi persegi = Keliling ÷ 4 = 48 ÷ 4 = 12 m.",
-      "level": "sulit"
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s1-pg-05",
       "indikator": "Mengelompokkan segitiga, segi empat, dan segi banyak beraturan/tidak beraturan serta menghitung keliling persegi, persegi panjang, dan segitiga.",
       "soal": "Manakah pasangan bangun datar yang termasuk segi banyak BERATURAN?",
       "pilihan": {
-        "A": "Segitiga sama sisi dan persegi",
-        "B": "Belah ketupat dan jajar genjang",
-        "C": "Persegi panjang dan trapesium",
-        "D": "Lingkaran dan elips"
+        "A": "Belah ketupat dan jajar genjang",
+        "B": "Segitiga sama sisi dan persegi",
+        "C": "Lingkaran dan elips",
+        "D": "Persegi panjang dan trapesium"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Segitiga sama sisi dan persegi memiliki seluruh sisi sama panjang dan seluruh sudut sama besar.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-06",
-      "indikator": "Menemukan informasi utama dari teks bacaan Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Rumus Cepat Keliling vs Luas (Jangan Tertukar!)",
-        "teks": "Di modul SIBER Sidoarjo, keliling selalu berarti menjumlahkan seluruh sisi tepi (seperti memasang pagar kebun): Keliling Persegi = 4 × sisi (4 × s); Keliling Persegi Panjang = 2 × (p + l); Keliling Segitiga = sisi 1 + sisi 2 + sisi 3. Ingat: keliling satuannya cm atau m (bukan cm²)!"
+        "judul": "Bacaan Panjang: Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\". Secara sederhana, bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut. Berdasarkan panjang sisinya, segitiga terbagi menjadi sama sisi (3 sisi sama), sama kaki (2 sisi sama), dan sembarang. Bangun bersisi lengkung seperti lingkaran BUKAN segi banyak.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Di modul SIBER Sidoarjo, keliling selalu berarti menjumlahkan seluruh sisi tepi (seperti memasang pagar kebun): Keliling Persegi = 4 × sisi (4 × s); Keliling Persegi Panjang = 2 × (p + l); Keliling Segitiga = sisi 1 + sisi 2 + sisi 3. Ingat: keliling satuannya cm atau m (bukan cm²)! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika segi banyak beraturan: segitiga sama sisi, persegi, segi lima beraturan (semua sisi dan sudut sama besar). Selain itu, contoh lainnya adalah segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°. Ditambah lagi, segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus. Misalnya ketika menghadapi situasi seperti keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sarang lebah berbentuk segi enam (heksagon) beraturan karena bentuk ini paling kuat sekaligus paling hemat lilin dibanding bangun lain!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "A": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
         "C": "Bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut.",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
       "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" adalah: Bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" adalah: Bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-07",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°. Mereka juga berlatih melalui contoh nyata, yaitu Segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku.."
+        "judul": "Bacaan Panjang: Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\". Secara sederhana, bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut. Berdasarkan panjang sisinya, segitiga terbagi menjadi sama sisi (3 sisi sama), sama kaki (2 sisi sama), dan sembarang. Bangun bersisi lengkung seperti lingkaran BUKAN segi banyak.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Di modul SIBER Sidoarjo, keliling selalu berarti menjumlahkan seluruh sisi tepi (seperti memasang pagar kebun): Keliling Persegi = 4 × sisi (4 × s); Keliling Persegi Panjang = 2 × (p + l); Keliling Segitiga = sisi 1 + sisi 2 + sisi 3. Ingat: keliling satuannya cm atau m (bukan cm²)! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika segi banyak beraturan: segitiga sama sisi, persegi, segi lima beraturan (semua sisi dan sudut sama besar). Selain itu, contoh lainnya adalah segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°. Ditambah lagi, segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus. Misalnya ketika menghadapi situasi seperti keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sarang lebah berbentuk segi enam (heksagon) beraturan karena bentuk ini paling kuat sekaligus paling hemat lilin dibanding bangun lain!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°.",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°.",
+        "B": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b5-s1-pg-08",
-      "indikator": "Membaca dan menafsirkan data pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
-      "soal": "Perhatikan tabel di atas! Pasangan ciri sisi & sudut yang benar untuk \"Persegi\" adalah ....",
-      "tabel": {
-        "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
-        "kolom": [
-          "Nama Bangun",
-          "Ciri Sisi & Sudut",
-          "Rumus Keliling"
-        ],
-        "baris": [
-          [
-            "Persegi",
-            "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
-            "K = 4 × sisi"
-          ],
-          [
-            "Persegi Panjang",
-            "2 pasang sisi sejajar sama panjang, 4 sudut 90°",
-            "K = 2 × (p + l)"
-          ],
-          [
-            "Segitiga Sama Sisi",
-            "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
-            "K = 3 × sisi"
-          ],
-          [
-            "Trapesium",
-            "Tepat 1 pasang sisi sejajar",
-            "K = jumlah keempat sisinya"
-          ],
-          [
-            "Belah Ketupat",
-            "4 sisi sama panjang, sudut berhadapan sama",
-            "K = 4 × sisi"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\". Secara sederhana, bangun datar adalah bangun dua dimensi tertutup yang memiliki sisi dan sudut. Segi banyak (poligon) bersisi garis lurus seluruhnya, sedangkan Keliling bangun datar adalah jumlah panjang seluruh sisi terluar yang membatasi bangun tersebut. Berdasarkan panjang sisinya, segitiga terbagi menjadi sama sisi (3 sisi sama), sama kaki (2 sisi sama), dan sembarang. Bangun bersisi lengkung seperti lingkaran BUKAN segi banyak.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Di modul SIBER Sidoarjo, keliling selalu berarti menjumlahkan seluruh sisi tepi (seperti memasang pagar kebun): Keliling Persegi = 4 × sisi (4 × s); Keliling Persegi Panjang = 2 × (p + l); Keliling Segitiga = sisi 1 + sisi 2 + sisi 3. Ingat: keliling satuannya cm atau m (bukan cm²)! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika segi banyak beraturan: segitiga sama sisi, persegi, segi lima beraturan (semua sisi dan sudut sama besar). Selain itu, contoh lainnya adalah segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Segitiga punya 3 sisi & 3 sudut; jumlah ketiga sudut segitiga selalu 180°. Ditambah lagi, segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus. Misalnya ketika menghadapi situasi seperti keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Sarang lebah berbentuk segi enam (heksagon) beraturan karena bentuk ini paling kuat sekaligus paling hemat lilin dibanding bangun lain!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "4 sisi sama panjang, sudut berhadapan sama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
-        "D": "2 pasang sisi sejajar sama panjang, 4 sudut 90°"
+        "A": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "B": "Keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²).",
+        "C": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "D": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Persegi\", kolom Ciri Sisi & Sudut menunjukkan: 4 sisi sama panjang, 4 sudut 90° (Beraturan).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s1-pg-09",
       "indikator": "Membaca dan menafsirkan data pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
-      "soal": "Perhatikan tabel di atas! Pasangan ciri sisi & sudut yang benar untuk \"Persegi Panjang\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan ciri sisi & sudut yang tepat untuk \"Persegi\" adalah ....",
       "tabel": {
         "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
         "kolom": [
@@ -363,19 +351,21 @@
         ]
       },
       "pilihan": {
-        "A": "2 pasang sisi sejajar sama panjang, 4 sudut 90°",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "4 sisi sama panjang, sudut berhadapan sama",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+        "B": "4 sisi sama panjang, sudut berhadapan sama",
+        "C": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "D": "2 pasang sisi sejajar sama panjang, 4 sudut 90°"
       },
       "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Persegi Panjang\", kolom Ciri Sisi & Sudut menunjukkan: 2 pasang sisi sejajar sama panjang, 4 sudut 90°.",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"Persegi\", kolom Ciri Sisi & Sudut menunjukkan: 4 sisi sama panjang, 4 sudut 90° (Beraturan).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-10",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
-      "soal": "Amati tabel di atas! Nama Bangun manakah yang paling sesuai dengan keterangan \"K = 4 × sisi\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
+      "soal": "Perhatikan tabel di atas! Pasangan ciri sisi & sudut yang tepat untuk \"Persegi Panjang\" adalah ....",
       "tabel": {
         "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
         "kolom": [
@@ -412,165 +402,372 @@
         ]
       },
       "pilihan": {
-        "A": "Belah Ketupat",
-        "B": "Persegi",
-        "C": "Trapesium",
-        "D": "Persegi Panjang"
+        "A": "Tepat 1 pasang sisi sejajar",
+        "B": "4 sisi sama panjang, sudut berhadapan sama",
+        "C": "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+        "D": "2 pasang sisi sejajar sama panjang, 4 sudut 90°"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan \"K = 4 × sisi\" pada tabel tersebut merujuk pada Belah Ketupat.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Persegi Panjang\", kolom Ciri Sisi & Sudut menunjukkan: 2 pasang sisi sejajar sama panjang, 4 sudut 90°.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-11",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", pernyataan yang paling tepat diingat adalah ....",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Ciri Utama Bangun Datar Segi Empat & Rumus Keliling\" di atas! Nama Bangun manakah yang paling sesuai jika diketahui keterangan \"K = 4 × sisi\"?",
+      "tabel": {
+        "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
+        "kolom": [
+          "Nama Bangun",
+          "Ciri Sisi & Sudut",
+          "Rumus Keliling"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+            "K = 4 × sisi"
+          ],
+          [
+            "Persegi Panjang",
+            "2 pasang sisi sejajar sama panjang, 4 sudut 90°",
+            "K = 2 × (p + l)"
+          ],
+          [
+            "Segitiga Sama Sisi",
+            "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
+            "K = 3 × sisi"
+          ],
+          [
+            "Trapesium",
+            "Tepat 1 pasang sisi sejajar",
+            "K = jumlah keempat sisinya"
+          ],
+          [
+            "Belah Ketupat",
+            "4 sisi sama panjang, sudut berhadapan sama",
+            "K = 4 × sisi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Trapesium",
+        "B": "Belah Ketupat",
+        "C": "Bukan bagian dari tabel",
+        "D": "Persegi"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"K = 4 × sisi\" kembali ke kolom pertama, jawabannya adalah Belah Ketupat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-12",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun berikut."
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
-      },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" mengingatkan poin penting: Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b5-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sisi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Ruas garis lurus yang membatasi bangun datar",
-        "B": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan",
-        "C": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
-        "D": "Sudut yang besarnya tepat 90° (seperti pojok buku)"
+        "A": "Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.",
+        "B": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "C": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "D": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Sisi\" berarti: Ruas garis lurus yang membatasi bangun datar.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" menegaskan prinsip: Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s1-pg-13",
-      "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Keliling\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
-        "B": "Jumlah seluruh panjang sisi tepi luar suatu bangun datar",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Segi banyak adalah bangun datar tertutup yang seluruh sisinya berupa garis lurus.",
+        "B": "Segitiga, segi empat, dan segi banyak dikenali dari jumlah sisi, panjang sisi, kesejajaran, dan sudutnya.",
+        "C": "Rumus Keliling Persegi = 4 × s; mencari sisi dari keliling: s = Keliling ÷ 4.",
+        "D": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Keliling\" berarti: Jumlah seluruh panjang sisi tepi luar suatu bangun datar.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun. Pernyataan yang keliru adalah: \"Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b5-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sudut Siku-Siku\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sisi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Ruas garis lurus yang membatasi bangun datar",
-        "D": "Sudut yang besarnya tepat 90° (seperti pojok buku)"
+        "A": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
+        "B": "Ruas garis lurus yang membatasi bangun datar",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Sudut Siku-Siku\" berarti: Sudut yang besarnya tepat 90° (seperti pojok buku).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Sisi\" berarti: Ruas garis lurus yang membatasi bangun datar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-15",
       "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sejajar\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Keliling\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan"
+        "A": "Jumlah seluruh panjang sisi tepi luar suatu bangun datar",
+        "B": "Sudut yang besarnya tepat 90° (seperti pojok buku)",
+        "C": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Sejajar\" berarti: Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Keliling\" berarti: Jumlah seluruh panjang sisi tepi luar suatu bangun datar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-16",
       "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Segi Banyak Beraturan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sudut Siku-Siku\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ruas garis lurus yang membatasi bangun datar",
-        "B": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan"
+        "A": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
+        "B": "Jumlah seluruh panjang sisi tepi luar suatu bangun datar",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Sudut yang besarnya tepat 90° (seperti pojok buku)"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Segi Banyak Beraturan\" berarti: Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Sudut Siku-Siku\" berarti: Sudut yang besarnya tepat 90° (seperti pojok buku).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Ruas garis lurus yang membatasi bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Sejajar\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sisi",
-        "B": "Sudut Siku-Siku",
-        "C": "Ringkasan",
-        "D": "Keliling"
+        "A": "Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan",
+        "B": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "C": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "D": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sisi\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Sejajar\" berarti: Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-18",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Jumlah seluruh panjang sisi tepi luar suatu bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "Dalam materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\", arti dari istilah \"Segi Banyak Beraturan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Sisi",
-        "C": "Keliling",
-        "D": "Sudut Siku-Siku"
+        "A": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "B": "Ruas garis lurus yang membatasi bangun datar",
+        "C": "Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar",
+        "D": "Jumlah seluruh panjang sisi tepi luar suatu bangun datar"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keliling\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Segi Banyak Beraturan\" berarti: Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sudut yang besarnya tepat 90° (seperti pojok buku)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Ruas garis lurus yang membatasi bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Lampiran",
-        "B": "Sisi",
-        "C": "Sudut Siku-Siku",
-        "D": "Keliling"
+        "B": "Segi Banyak Beraturan",
+        "C": "Sejajar",
+        "D": "Sisi"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sudut Siku-Siku\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sisi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s1-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Jumlah seluruh panjang sisi tepi luar suatu bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Keliling",
-        "B": "Sejajar",
-        "C": "Segi Banyak Beraturan",
-        "D": "Catatan"
+        "A": "Lampiran",
+        "B": "Keliling",
+        "C": "Sisi",
+        "D": "Sudut Siku-Siku"
       },
       "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keliling\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sudut yang besarnya tepat 90° (seperti pojok buku)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Sejajar",
+        "B": "Keliling",
+        "C": "Sudut Siku-Siku",
+        "D": "Sisi"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sudut Siku-Siku\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Dua garis yang jaraknya selalu sama dan tidak pernah berpotongan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Sisi",
+        "B": "Lampiran",
+        "C": "Sejajar",
+        "D": "Ringkasan"
+      },
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sejajar\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-23",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bangun datar tertutup bersisi lurus yang semua sisi dan sudutnya sama besar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Sudut Siku-Siku",
+        "C": "Sejajar",
+        "D": "Segi Banyak Beraturan"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Segi Banyak Beraturan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "Perhatikan tabel \"Ciri Utama Bangun Datar Segi Empat & Rumus Keliling\" di atas! Data pada kolom ciri sisi & sudut untuk \"Segitiga Sama Sisi\" adalah ....",
+      "tabel": {
+        "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
+        "kolom": [
+          "Nama Bangun",
+          "Ciri Sisi & Sudut",
+          "Rumus Keliling"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+            "K = 4 × sisi"
+          ],
+          [
+            "Persegi Panjang",
+            "2 pasang sisi sejajar sama panjang, 4 sudut 90°",
+            "K = 2 × (p + l)"
+          ],
+          [
+            "Segitiga Sama Sisi",
+            "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
+            "K = 3 × sisi"
+          ],
+          [
+            "Trapesium",
+            "Tepat 1 pasang sisi sejajar",
+            "K = jumlah keempat sisinya"
+          ],
+          [
+            "Belah Ketupat",
+            "4 sisi sama panjang, sudut berhadapan sama",
+            "K = 4 × sisi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
+        "D": "4 sisi sama panjang, 4 sudut 90° (Beraturan)"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling, Segitiga Sama Sisi memiliki ciri sisi & sudut: 3 sisi sama panjang, 3 sudut 60° (Beraturan).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "Perhatikan tabel \"Ciri Utama Bangun Datar Segi Empat & Rumus Keliling\" di atas! Data pada kolom ciri sisi & sudut untuk \"Trapesium\" adalah ....",
+      "tabel": {
+        "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
+        "kolom": [
+          "Nama Bangun",
+          "Ciri Sisi & Sudut",
+          "Rumus Keliling"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+            "K = 4 × sisi"
+          ],
+          [
+            "Persegi Panjang",
+            "2 pasang sisi sejajar sama panjang, 4 sudut 90°",
+            "K = 2 × (p + l)"
+          ],
+          [
+            "Segitiga Sama Sisi",
+            "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
+            "K = 3 × sisi"
+          ],
+          [
+            "Trapesium",
+            "Tepat 1 pasang sisi sejajar",
+            "K = jumlah keempat sisinya"
+          ],
+          [
+            "Belah Ketupat",
+            "4 sisi sama panjang, sudut berhadapan sama",
+            "K = 4 × sisi"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "3 sisi sama panjang, 3 sudut 60° (Beraturan)",
+        "B": "4 sisi sama panjang, 4 sudut 90° (Beraturan)",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Tepat 1 pasang sisi sejajar"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Ciri Utama Bangun Datar Segi Empat & Rumus Keliling, Trapesium memiliki ciri sisi & sudut: Tepat 1 pasang sisi sejajar.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     }
   ],
   "uraian": [
     {
       "id": "matematika-b5-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali pengertian dari \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -580,7 +777,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -590,7 +787,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -600,7 +797,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -610,7 +807,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Sisi, (b) Keliling, dan (c) Sudut Siku-Siku!",
       "skor": 9,
       "barisJawaban": 4,
@@ -620,7 +817,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Tuliskan kembali rangkuman materi \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -630,7 +827,7 @@
     },
     {
       "id": "matematika-b5-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Sejajar\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -640,8 +837,8 @@
     },
     {
       "id": "matematika-b5-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Perhatikan tabel \"Ciri Utama Bangun Datar Segi Empat & Rumus Keliling\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Ciri Utama Bangun Datar Segi Empat & Rumus Keliling\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Ciri Utama Bangun Datar Segi Empat & Rumus Keliling",
         "kolom": [
@@ -677,36 +874,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Persegi: 4 sisi sama panjang, 4 sudut 90° (Beraturan); Persegi Panjang: 2 pasang sisi sejajar sama panjang, 4 sudut 90°",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "matematika-b5-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Bentuk bangun datar apa saja yang terlihat pada layang-layang, sarang lebah (segi enam), dan rambu lalu lintas?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Bentuk bangun datar apa saja yang terlihat pada layang-layang, sarang lebah (segi enam), dan rambu lalu lintas?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun, misalnya: Segi banyak beraturan: segitiga sama sisi, persegi, segi lima beraturan (semua sisi dan sudut sama besar).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "matematika-b5-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Ciri-Ciri Segitiga, Segi Empat, Segi Banyak, dan Keliling Bangun, misalnya: Segi banyak tidak beraturan: persegi panjang, trapesium, belah ketupat, segitiga siku-siku. dan Keliling persegi bersisi 9 cm = 4 × 9 = 36 cm (sedangkan luasnya 9 × 9 = 81 cm²)..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

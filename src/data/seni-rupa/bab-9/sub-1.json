@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 9, tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 9, tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-rupa-b9-s1-pg-01",
       "indikator": "Menyebutkan bagian layang-layang (rangka, sayap, tali goci, ekor) serta bahan ringan yang tepat.",
       "soal": "Fungsi utama pita ekor pada bagian bawah layang-layang adalah ....",
       "pilihan": {
-        "A": "Menjaga keseimbangan dan kestabilan layang-layang saat terbang",
+        "A": "Membuat layang-layang sangat berat agar jatuh",
         "B": "Menggantikan seluruh rangka bambu",
-        "C": "Membuat layang-layang sangat berat agar jatuh",
+        "C": "Menjaga keseimbangan dan kestabilan layang-layang saat terbang",
         "D": "Menahan layang-layang agar tidak terkena angin"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Ekor memberikan hambatan angin ringan di bagian bawah sehingga layang-layang stabil.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-        "teks": "Layang-layang membutuhkan dua hal utama: bahan yang RINGAN dan keseimbangan SIMETRIS kiri-kanan. Cara mengetes keseimbangan: gantung rangka melintang di tengah; jika tidak miring ke satu sisi, artinya sudah seimbang! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang."
+        "judul": "Bacaan Panjang: Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\". Secara sederhana, layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin. Layang-layang membutuhkan dua hal utama: bahan yang RINGAN dan keseimbangan SIMETRIS kiri-kanan. Cara mengetes keseimbangan: gantung rangka melintang di tengah; jika tidak miring ke satu sisi, artinya sudah seimbang!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang. Selain itu, contoh lainnya adalah sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan). Ditambah lagi, syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan. Misalnya ketika menghadapi situasi seperti ekor pita panjang untuk menjaga kestabilan layang-layang di udara., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Indonesia memiliki festival layang-layang terkenal di Bali, Yogyakarta, dan pesisir Jawa Timur dengan layang-layang hias raksasa berbentuk naga, ikan, dan perahu!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
+        "C": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "D": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" adalah: Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" adalah: Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Bentuk, Rangka, dan Keseimbangan Layang-Layang. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan). Mereka juga berlatih melalui contoh nyata, yaitu Sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan.."
+        "judul": "Bacaan Panjang: Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\". Secara sederhana, layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin. Layang-layang membutuhkan dua hal utama: bahan yang RINGAN dan keseimbangan SIMETRIS kiri-kanan. Cara mengetes keseimbangan: gantung rangka melintang di tengah; jika tidak miring ke satu sisi, artinya sudah seimbang!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang. Selain itu, contoh lainnya adalah sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan). Ditambah lagi, syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan. Misalnya ketika menghadapi situasi seperti ekor pita panjang untuk menjaga kestabilan layang-layang di udara., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Indonesia memiliki festival layang-layang terkenal di Bali, Yogyakarta, dan pesisir Jawa Timur dengan layang-layang hias raksasa berbentuk naga, ikan, dan perahu!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan).",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan).",
+        "C": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Bagian Utama Layang-Layang dan Fungsinya",
-      "soal": "Perhatikan tabel di atas! Pasangan bahan umum yang benar untuk \"Rangka\" adalah ....",
-      "tabel": {
-        "judul": "Bagian Utama Layang-Layang dan Fungsinya",
-        "kolom": [
-          "Bagian",
-          "Bahan Umum",
-          "Fungsi"
-        ],
-        "baris": [
-          [
-            "Rangka",
-            "Bambu tipis / lidi",
-            "Menopang bentuk layang-layang"
-          ],
-          [
-            "Sayap (layar)",
-            "Kertas minyak / plastik tipis",
-            "Menangkap dorongan angin"
-          ],
-          [
-            "Tali goci",
-            "Benang katun/jahit kuat",
-            "Mengatur keseimbangan sudut angin"
-          ],
-          [
-            "Ekor pita",
-            "Kertas krep / plastik",
-            "Menstabilkan arah saat terbang"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\". Secara sederhana, layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin. Layang-layang membutuhkan dua hal utama: bahan yang RINGAN dan keseimbangan SIMETRIS kiri-kanan. Cara mengetes keseimbangan: gantung rangka melintang di tengah; jika tidak miring ke satu sisi, artinya sudah seimbang!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 9, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang. Selain itu, contoh lainnya adalah sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Layang-layang memadukan unsur seni rupa (hiasan) dan sains (gaya angin & keseimbangan). Ditambah lagi, syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan. Misalnya ketika menghadapi situasi seperti ekor pita panjang untuk menjaga kestabilan layang-layang di udara., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Indonesia memiliki festival layang-layang terkenal di Bali, Yogyakarta, dan pesisir Jawa Timur dengan layang-layang hias raksasa berbentuk naga, ikan, dan perahu!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Bambu tipis / lidi",
-        "B": "Kertas minyak / plastik tipis",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Ekor pita panjang untuk menjaga kestabilan layang-layang di udara."
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Rangka\", kolom Bahan Umum menunjukkan: Bambu tipis / lidi.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Ekor pita panjang untuk menjaga kestabilan layang-layang di udara.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Bagian Utama Layang-Layang dan Fungsinya",
-      "soal": "Perhatikan tabel di atas! Pasangan bahan umum yang benar untuk \"Sayap (layar)\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan bahan umum yang tepat untuk \"Rangka\" adalah ....",
       "tabel": {
         "judul": "Bagian Utama Layang-Layang dan Fungsinya",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "Bambu tipis / lidi",
-        "B": "Kertas krep / plastik",
-        "C": "Kertas minyak / plastik tipis",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Bambu tipis / lidi",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Sayap (layar)\", kolom Bahan Umum menunjukkan: Kertas minyak / plastik tipis.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Rangka\", kolom Bahan Umum menunjukkan: Bambu tipis / lidi.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Bagian Utama Layang-Layang dan Fungsinya",
-      "soal": "Amati tabel di atas! Bagian manakah yang paling sesuai dengan keterangan \"Menstabilkan arah saat terbang\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Bagian Utama Layang-Layang dan Fungsinya",
+      "soal": "Perhatikan tabel di atas! Pasangan bahan umum yang tepat untuk \"Sayap (layar)\" adalah ....",
       "tabel": {
         "judul": "Bagian Utama Layang-Layang dan Fungsinya",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "Semua pilihan salah",
-        "B": "Tali goci",
-        "C": "Tidak termasuk materi",
-        "D": "Ekor pita"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Kertas minyak / plastik tipis",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan \"Menstabilkan arah saat terbang\" pada tabel tersebut merujuk pada Ekor pita.",
-      "level": "sulit"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Sayap (layar)\", kolom Bahan Umum menunjukkan: Kertas minyak / plastik tipis.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Bagian Utama Layang-Layang dan Fungsinya",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Bagian Utama Layang-Layang dan Fungsinya\" di atas! Bagian manakah yang paling sesuai jika diketahui keterangan \"Menstabilkan arah saat terbang\"?",
+      "tabel": {
+        "judul": "Bagian Utama Layang-Layang dan Fungsinya",
+        "kolom": [
+          "Bagian",
+          "Bahan Umum",
+          "Fungsi"
+        ],
+        "baris": [
+          [
+            "Rangka",
+            "Bambu tipis / lidi",
+            "Menopang bentuk layang-layang"
+          ],
+          [
+            "Sayap (layar)",
+            "Kertas minyak / plastik tipis",
+            "Menangkap dorongan angin"
+          ],
+          [
+            "Tali goci",
+            "Benang katun/jahit kuat",
+            "Mengatur keseimbangan sudut angin"
+          ],
+          [
+            "Ekor pita",
+            "Kertas krep / plastik",
+            "Menstabilkan arah saat terbang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Bukan bagian dari tabel",
+        "B": "Ekor pita",
+        "C": "Kategori lain di luar isi tabel",
+        "D": "Tali goci"
+      },
+      "kunci": "B",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Menstabilkan arah saat terbang\" kembali ke kolom pertama, jawabannya adalah Ekor pita.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang berikut."
       },
       "pilihan": {
-        "A": "Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang.",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "C": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "D": "Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang."
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", misalnya: Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-rupa-b9-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-rupa-b9-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Bentuk, Rangka, dan Keseimbangan Layang-Layang untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang berikut."
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan.",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan.",
+        "D": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya"
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" mengingatkan poin penting: Syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b9-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Simetris\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Potongan bambu tipis, lurus, ringan, dan lentur"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Simetris\" berarti: Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" menegaskan prinsip: Syarat layang-layang terbang stabil: ringan dan simetris kiri-kanan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Kertas Minyak\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Hiasan pita di bagian bawah sebagai penyeimbang terbang",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan",
-        "D": "Kertas tipis, ringan, dan agak licin untuk sayap layang-layang"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Bentuk umum: belah ketupat/layang-layang simetris kanan dan kiri.",
+        "C": "Sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan.",
+        "D": "Bahan sayap sebaiknya kertas minyak atau plastik tipis, bukan karton tebal."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Kertas Minyak\" berarti: Kertas tipis, ringan, dan agak licin untuk sayap layang-layang.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Tali Goci / Kama\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Tali pengikat di rangka depan yang disambung ke benang utama"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Keseimbangan simetris dan bahan ringan adalah kunci sukses layang-layang.",
+        "C": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Tali Goci / Kama\" berarti: Tali pengikat di rangka depan yang disambung ke benang utama.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Keseimbangan simetris dan bahan ringan adalah kunci sukses layang-layang.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Ekor / Buntut\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Simetris\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Hiasan pita di bagian bawah sebagai penyeimbang terbang",
-        "C": "Potongan bambu tipis, lurus, ringan, dan lentur",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan",
+        "D": "Hiasan pita di bagian bawah sebagai penyeimbang terbang"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Ekor / Buntut\" berarti: Hiasan pita di bagian bawah sebagai penyeimbang terbang.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Simetris\" berarti: Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Bilah Bambu\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Kertas Minyak\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Potongan bambu tipis, lurus, ringan, dan lentur",
-        "C": "Kertas tipis, ringan, dan agak licin untuk sayap layang-layang",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Hiasan pita di bagian bawah sebagai penyeimbang terbang",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Kertas tipis, ringan, dan agak licin untuk sayap layang-layang"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Bilah Bambu\" berarti: Potongan bambu tipis, lurus, ringan, dan lentur.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Kertas Minyak\" berarti: Kertas tipis, ringan, dan agak licin untuk sayap layang-layang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Tali Goci / Kama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Simetris",
-        "C": "Kertas Minyak",
-        "D": "Lampiran"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Tali pengikat di rangka depan yang disambung ke benang utama",
+        "C": "Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan",
+        "D": "Kertas tipis, ringan, dan agak licin untuk sayap layang-layang"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Simetris\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Tali Goci / Kama\" berarti: Tali pengikat di rangka depan yang disambung ke benang utama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kertas tipis, ringan, dan agak licin untuk sayap layang-layang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Ekor / Buntut\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Ekor / Buntut",
-        "C": "Kertas Minyak",
-        "D": "Simetris"
+        "A": "Potongan bambu tipis, lurus, ringan, dan lentur",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Hiasan pita di bagian bawah sebagai penyeimbang terbang",
+        "D": "Kertas tipis, ringan, dan agak licin untuk sayap layang-layang"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kertas Minyak\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Ekor / Buntut\" berarti: Hiasan pita di bagian bawah sebagai penyeimbang terbang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Tali pengikat di rangka depan yang disambung ke benang utama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Dalam materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\", arti dari istilah \"Bilah Bambu\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Bilah Bambu",
-        "C": "Simetris",
-        "D": "Tali Goci / Kama"
+        "A": "Hiasan pita di bagian bawah sebagai penyeimbang terbang",
+        "B": "Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan",
+        "C": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "D": "Potongan bambu tipis, lurus, ringan, dan lentur"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tali Goci / Kama\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Bilah Bambu\" berarti: Potongan bambu tipis, lurus, ringan, dan lentur.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Hiasan pita di bagian bawah sebagai penyeimbang terbang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sama bentuk, ukuran, dan berat antara sisi kiri dan kanan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Simetris",
-        "B": "Ringkasan",
-        "C": "Ekor / Buntut",
-        "D": "Bilah Bambu"
+        "B": "Tali Goci / Kama",
+        "C": "Bilah Bambu",
+        "D": "Lampiran"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekor / Buntut\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Simetris\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Potongan bambu tipis, lurus, ringan, dan lentur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kertas tipis, ringan, dan agak licin untuk sayap layang-layang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Simetris",
-        "B": "Ekor / Buntut",
-        "C": "Ringkasan",
-        "D": "Bilah Bambu"
+        "A": "Catatan",
+        "B": "Kertas Minyak",
+        "C": "Tali Goci / Kama",
+        "D": "Ringkasan"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bilah Bambu\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kertas Minyak\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b9-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Tali pengikat di rangka depan yang disambung ke benang utama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Bilah Bambu",
+        "B": "Kertas Minyak",
+        "C": "Lampiran",
+        "D": "Tali Goci / Kama"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tali Goci / Kama\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Hiasan pita di bagian bawah sebagai penyeimbang terbang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ekor / Buntut",
+        "B": "Tali Goci / Kama",
+        "C": "Bilah Bambu",
+        "D": "Lampiran"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekor / Buntut\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Potongan bambu tipis, lurus, ringan, dan lentur\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Bilah Bambu",
+        "B": "Catatan",
+        "C": "Ringkasan",
+        "D": "Tali Goci / Kama"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bilah Bambu\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Perhatikan tabel \"Bagian Utama Layang-Layang dan Fungsinya\" di atas! Data pada kolom bahan umum untuk \"Tali goci\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Benang katun/jahit kuat",
-        "D": "Bambu tipis / lidi"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Bambu tipis / lidi",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Benang katun/jahit kuat"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Pada tabel Bagian Utama Layang-Layang dan Fungsinya, Tali goci memiliki bahan umum: Benang katun/jahit kuat.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b9-s1-pg-20",
+      "id": "seni-rupa-b9-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Perhatikan tabel \"Bagian Utama Layang-Layang dan Fungsinya\" di atas! Data pada kolom bahan umum untuk \"Ekor pita\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Benang katun/jahit kuat",
-        "B": "Kertas krep / plastik",
-        "C": "Kertas minyak / plastik tipis",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Kertas krep / plastik",
+        "B": "Bambu tipis / lidi",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Pada tabel Bagian Utama Layang-Layang dan Fungsinya, Ekor pita memiliki bahan umum: Kertas krep / plastik.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\"?",
+      "pilihan": {
+        "A": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "B": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "C": "Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengertian utamanya adalah: Layang-layang adalah karya seni rupa sekaligus mainan tradisional berbentuk bangun datar bersayap ringan dan berangka bambu yang diterbangkan ke udara menggunakan benang dengan bantuan angin.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-rupa-b9-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "Salah satu contoh penerapan materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang.",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang.\" merupakan contoh penerapan nyata dari Bentuk, Rangka, dan Keseimbangan Layang-Layang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "seni-rupa-b9-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali pengertian dari \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Simetris, (b) Kertas Minyak, dan (c) Tali Goci / Kama!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Tuliskan kembali rangkuman materi \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Ekor / Buntut\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "seni-rupa-b9-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Perhatikan tabel \"Bagian Utama Layang-Layang dan Fungsinya\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Bagian Utama Layang-Layang dan Fungsinya\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Bagian Utama Layang-Layang dan Fungsinya",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Rangka: Bambu tipis / lidi; Sayap (layar): Kertas minyak / plastik tipis",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-rupa-b9-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Mengapa layang-layang bisa terbang tinggi di udara saat angin bertiup?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa layang-layang bisa terbang tinggi di udara saat angin bertiup?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Bentuk, Rangka, dan Keseimbangan Layang-Layang, misalnya: Rangka utama dari dua bilah bambu tipis (tegak dan melintang) yang diikat menyilang.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-rupa-b9-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk, Rangka, dan Keseimbangan Layang-Layang",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Bentuk, Rangka, dan Keseimbangan Layang-Layang\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Bentuk, Rangka, dan Keseimbangan Layang-Layang untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Bentuk, Rangka, dan Keseimbangan Layang-Layang berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Bentuk, Rangka, dan Keseimbangan Layang-Layang, misalnya: Sayap dari kertas minyak (kertas wajik) atau plastik tipis yang ringan. dan Ekor pita panjang untuk menjaga kestabilan layang-layang di udara..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

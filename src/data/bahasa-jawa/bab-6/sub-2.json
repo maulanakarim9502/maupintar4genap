@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 6, tentang Maca lan Nulis Geguritan (Puisi Jawa). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bahasa Jawa, Bab 6, tentang Maca lan Nulis Geguritan (Puisi Jawa). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-jawa-b6-s2-pg-01",
       "indikator": "Menyebutkan ciri geguritan lan patang perkara penting maca geguritan (wirama, wirasa, wiraga, wicara).",
       "soal": "Sajroning maca geguritan, penghayatan rasa (seneng, sedhih, semangat) diarani ....",
       "pilihan": {
-        "A": "Wiraga",
-        "B": "Wicara",
-        "C": "Wirama",
-        "D": "Wirasa"
+        "A": "Wicara",
+        "B": "Wirama",
+        "C": "Wirasa",
+        "D": "Wiraga"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Rasa = wirasa (penghayatan emosi isi geguritan).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Maca lan Nulis Geguritan (Puisi Jawa)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Maca lan Nulis Geguritan (Puisi Jawa)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Maca lan Nulis Geguritan (Puisi Jawa)",
-        "teks": "Macapat ditembangake (dinyanyikan) lan kaiket aturan guru gatra, guru wilangan, guru lagu. Geguritan diwaca (dideklamasikan) kanthi endah lan bebas cacahing larike. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\"."
+        "judul": "Bacaan Panjang: Maca lan Nulis Geguritan (Puisi Jawa)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Maca lan Nulis Geguritan (Puisi Jawa)\". Secara sederhana, geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa. Macapat ditembangake (dinyanyikan) lan kaiket aturan guru gatra, guru wilangan, guru lagu. Geguritan diwaca (dideklamasikan) kanthi endah lan bebas cacahing larike.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\". Selain itu, contoh lainnya adalah maca geguritan kanthi swara cetha (wicara) lan nada munggah-mudhun (wirama).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu). Ditambah lagi, irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan. Misalnya ketika menghadapi situasi seperti nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Geguritan gagrag lawas (kuno) biyen biasane diwiwiti tembung \"Sun gegurit...\", dene geguritan modern wis bebas!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "C": "Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa.",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan",
+        "B": "Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa.",
+        "C": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "D": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana"
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Maca lan Nulis Geguritan (Puisi Jawa)\" adalah: Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Maca lan Nulis Geguritan (Puisi Jawa)\" adalah: Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Maca lan Nulis Geguritan (Puisi Jawa)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Maca lan Nulis Geguritan (Puisi Jawa). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu). Mereka juga berlatih melalui contoh nyata, yaitu Maca geguritan kanthi swara cetha (wicara) lan nada munggah-mudhun (wirama).."
+        "judul": "Bacaan Panjang: Maca lan Nulis Geguritan (Puisi Jawa)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Maca lan Nulis Geguritan (Puisi Jawa)\". Secara sederhana, geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa. Macapat ditembangake (dinyanyikan) lan kaiket aturan guru gatra, guru wilangan, guru lagu. Geguritan diwaca (dideklamasikan) kanthi endah lan bebas cacahing larike.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\". Selain itu, contoh lainnya adalah maca geguritan kanthi swara cetha (wicara) lan nada munggah-mudhun (wirama).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu). Ditambah lagi, irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan. Misalnya ketika menghadapi situasi seperti nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Geguritan gagrag lawas (kuno) biyen biasane diwiwiti tembung \"Sun gegurit...\", dene geguritan modern wis bebas!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu)."
+        "A": "Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu).",
+        "B": "Ora ngetrapake wignyan, layar, utawa cecak nalika ana sigeg h, r, lan ng",
+        "C": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "D": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/"
       },
-      "kunci": "D",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Patang Perkara Penting Maca Geguritan (4W)",
-      "soal": "Perhatikan tabel di atas! Pasangan teges indonesia yang benar untuk \"Wicara\" adalah ....",
-      "tabel": {
-        "judul": "Patang Perkara Penting Maca Geguritan (4W)",
-        "kolom": [
-          "Istilah",
-          "Teges Indonesia",
-          "Tuladha Praktik"
-        ],
-        "baris": [
-          [
-            "Wicara",
-            "Lafal / pelafalan",
-            "Mbedakake swara d/dh, t/th, a/o kanthi cetha"
-          ],
-          [
-            "Wirama",
-            "Intonasi / irama",
-            "Mandheg sedhela ing tandha koma lan titik"
-          ],
-          [
-            "Wirasa",
-            "Penghayatan / emosi",
-            "Swara alus yen sedhih, tegas yen semangat"
-          ],
-          [
-            "Wiraga",
-            "Gerak tubuh / gestur",
-            "Ngadeg jejeg, tangan obah wajar"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Maca lan Nulis Geguritan (Puisi Jawa)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Maca lan Nulis Geguritan (Puisi Jawa)",
+        "teks": "Pada pelajaran Bahasa Jawa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Maca lan Nulis Geguritan (Puisi Jawa)\". Secara sederhana, geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa. Macapat ditembangake (dinyanyikan) lan kaiket aturan guru gatra, guru wilangan, guru lagu. Geguritan diwaca (dideklamasikan) kanthi endah lan bebas cacahing larike.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bahasa Jawa Bab 6, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\". Selain itu, contoh lainnya adalah maca geguritan kanthi swara cetha (wicara) lan nada munggah-mudhun (wirama).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Geguritan yaiku puisi Jawa modern (ora kaiket guru gatra, wilangan, lan lagu). Ditambah lagi, irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan. Misalnya ketika menghadapi situasi seperti nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Geguritan gagrag lawas (kuno) biyen biasane diwiwiti tembung \"Sun gegurit...\", dene geguritan modern wis bebas!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Gerak tubuh / gestur",
-        "D": "Lafal / pelafalan"
+        "A": "Nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa).",
+        "B": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah",
+        "C": "Nulis tembang Gambuh tanpa nggatekake cacahing gatra saben sapada (5 gatra)",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Wicara\", kolom Teges Indonesia menunjukkan: Lafal / pelafalan.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Patang Perkara Penting Maca Geguritan (4W)",
-      "soal": "Perhatikan tabel di atas! Pasangan teges indonesia yang benar untuk \"Wirama\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan teges indonesia yang tepat untuk \"Wicara\" adalah ....",
       "tabel": {
         "judul": "Patang Perkara Penting Maca Geguritan (4W)",
         "kolom": [
@@ -271,19 +256,67 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Penghayatan / emosi",
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Penghayatan / emosi",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Lafal / pelafalan"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Wicara\", kolom Teges Indonesia menunjukkan: Lafal / pelafalan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Patang Perkara Penting Maca Geguritan (4W)",
+      "soal": "Perhatikan tabel di atas! Pasangan teges indonesia yang tepat untuk \"Wirama\" adalah ....",
+      "tabel": {
+        "judul": "Patang Perkara Penting Maca Geguritan (4W)",
+        "kolom": [
+          "Istilah",
+          "Teges Indonesia",
+          "Tuladha Praktik"
+        ],
+        "baris": [
+          [
+            "Wicara",
+            "Lafal / pelafalan",
+            "Mbedakake swara d/dh, t/th, a/o kanthi cetha"
+          ],
+          [
+            "Wirama",
+            "Intonasi / irama",
+            "Mandheg sedhela ing tandha koma lan titik"
+          ],
+          [
+            "Wirasa",
+            "Penghayatan / emosi",
+            "Swara alus yen sedhih, tegas yen semangat"
+          ],
+          [
+            "Wiraga",
+            "Gerak tubuh / gestur",
+            "Ngadeg jejeg, tangan obah wajar"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Lafal / pelafalan",
+        "B": "Penghayatan / emosi",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
         "D": "Intonasi / irama"
       },
       "kunci": "D",
       "pembahasan": "Pada baris tabel \"Wirama\", kolom Teges Indonesia menunjukkan: Intonasi / irama.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b6-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Patang Perkara Penting Maca Geguritan (4W)",
-      "soal": "Amati tabel di atas! Istilah manakah yang paling sesuai dengan keterangan \"Ngadeg jejeg, tangan obah wajar\"?",
+      "id": "bahasa-jawa-b6-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Patang Perkara Penting Maca Geguritan (4W)",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Patang Perkara Penting Maca Geguritan (4W)\" di atas! Istilah manakah yang paling sesuai jika diketahui keterangan \"Ngadeg jejeg, tangan obah wajar\"?",
       "tabel": {
         "judul": "Patang Perkara Penting Maca Geguritan (4W)",
         "kolom": [
@@ -317,15 +350,17 @@
       "pilihan": {
         "A": "Wicara",
         "B": "Wiraga",
-        "C": "Kategori lain di luar tabel",
-        "D": "Wirama"
+        "C": "Kategori lain di luar isi tabel",
+        "D": "Semua pilihan tidak cocok"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan \"Ngadeg jejeg, tangan obah wajar\" pada tabel tersebut merujuk pada Wiraga.",
-      "level": "sulit"
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Ngadeg jejeg, tangan obah wajar\" kembali ke kolom pertama, jawabannya adalah Wiraga.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "bahasa-jawa-b6-s2-pg-07",
+      "id": "bahasa-jawa-b6-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Maca lan Nulis Geguritan (Puisi Jawa)\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Maca lan Nulis Geguritan (Puisi Jawa) berikut."
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\"."
+        "A": "Nulis tembang Gambuh tanpa nggatekake cacahing gatra saben sapada (5 gatra)",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\".",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Maca lan Nulis Geguritan (Puisi Jawa)\", misalnya: Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\"..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-jawa-b6-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-jawa-b6-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Maca lan Nulis Geguritan (Puisi Jawa)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Maca lan Nulis Geguritan (Puisi Jawa) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Maca lan Nulis Geguritan (Puisi Jawa) berikut."
       },
       "pilihan": {
-        "A": "Irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan.",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "B": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "C": "Irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan.",
+        "D": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/"
       },
-      "kunci": "A",
-      "pembahasan": "Ilustrasi dan materi \"Maca lan Nulis Geguritan (Puisi Jawa)\" mengingatkan poin penting: Irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-jawa-b6-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Geguritan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Puisi Jawa modern kang bebas saka paugeran Macapat",
-        "B": "Cetha lan benere pangucapan tembung (lafal)",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Geguritan\" berarti: Puisi Jawa modern kang bebas saka paugeran Macapat.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Ilustrasi dan materi \"Maca lan Nulis Geguritan (Puisi Jawa)\" menegaskan prinsip: Irah-irahan tegese judul geguritan; penggurit tegese pengarang geguritan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wicara\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Maca lan Nulis Geguritan (Puisi Jawa)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cetha lan benere pangucapan tembung (lafal)",
-        "C": "Puisi Jawa modern kang bebas saka paugeran Macapat",
-        "D": "Penghayatan rasa/emosi (seneng, sedhih, semangat)"
+        "A": "Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\".",
+        "B": "Maca geguritan kanthi becik nggatekake 4W: wicara, wirama, wirasa, wiraga.",
+        "C": "Wirasa = penghayatan rasa; Wiraga = gerak tubuh/ekspresi.",
+        "D": "Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Wicara\" berarti: Cetha lan benere pangucapan tembung (lafal).",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Maca lan Nulis Geguritan (Puisi Jawa). Pernyataan yang keliru adalah: \"Ngomong nganggo basa ngoko lugu marang bapak ibu guru utawa simbah ing omah\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wirama\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Maca lan Nulis Geguritan (Puisi Jawa)\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Penghayatan rasa/emosi (seneng, sedhih, semangat)"
+        "A": "Geguritan iku puisi Jawa bebas sing ngutamakake kaendahan tembung.",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/",
+        "D": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Wirama\" berarti: Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi).",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Geguritan iku puisi Jawa bebas sing ngutamakake kaendahan tembung.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wirasa\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Geguritan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Penghayatan rasa/emosi (seneng, sedhih, semangat)",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Polahing awak lan obahe tangan sing selaras"
+        "A": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "B": "Puisi Jawa modern kang bebas saka paugeran Macapat",
+        "C": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "D": "Cetha lan benere pangucapan tembung (lafal)"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Wirasa\" berarti: Penghayatan rasa/emosi (seneng, sedhih, semangat).",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Geguritan\" berarti: Puisi Jawa modern kang bebas saka paugeran Macapat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wiraga\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wicara\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Polahing awak lan obahe tangan sing selaras",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Puisi Jawa modern kang bebas saka paugeran Macapat",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Cetha lan benere pangucapan tembung (lafal)",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Wiraga\" berarti: Polahing awak lan obahe tangan sing selaras.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Wicara\" berarti: Cetha lan benere pangucapan tembung (lafal).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Puisi Jawa modern kang bebas saka paugeran Macapat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wirama\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wicara",
-        "B": "Geguritan",
-        "C": "Catatan",
-        "D": "Wiraga"
+        "A": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi)",
+        "D": "Puisi Jawa modern kang bebas saka paugeran Macapat"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Geguritan\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Wirama\" berarti: Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Cetha lan benere pangucapan tembung (lafal)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wirasa\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wirasa",
-        "B": "Wicara",
-        "C": "Wiraga",
-        "D": "Lampiran"
+        "A": "Penghayatan rasa/emosi (seneng, sedhih, semangat)",
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Crita rakyat kang diowahi isine nganti ngilangake piwulang becik lan tata krama",
+        "D": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wicara\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Wirasa\" berarti: Penghayatan rasa/emosi (seneng, sedhih, semangat).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Dalam materi \"Maca lan Nulis Geguritan (Puisi Jawa)\", arti dari istilah \"Wiraga\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Wiraga",
-        "B": "Lampiran",
-        "C": "Wirama",
-        "D": "Ringkasan"
+        "A": "Puisi Jawa modern kang bebas saka paugeran Macapat",
+        "B": "Cetha lan benere pangucapan tembung (lafal)",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "D": "Polahing awak lan obahe tangan sing selaras"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirama\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Wiraga\" berarti: Polahing awak lan obahe tangan sing selaras.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Penghayatan rasa/emosi (seneng, sedhih, semangat)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Puisi Jawa modern kang bebas saka paugeran Macapat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Geguritan",
-        "B": "Lampiran",
-        "C": "Wirasa",
+        "A": "Catatan",
+        "B": "Geguritan",
+        "C": "Wirama",
         "D": "Wicara"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirasa\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Geguritan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Polahing awak lan obahe tangan sing selaras\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Cetha lan benere pangucapan tembung (lafal)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Wiraga",
+        "A": "Lampiran",
         "B": "Wicara",
         "C": "Wirasa",
-        "D": "Lampiran"
+        "D": "Ringkasan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wiraga\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wicara\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-jawa-b6-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Endhek-dhuwur, cepet-alon, lan mandhege swara (intonasi)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Wirasa",
+        "B": "Ringkasan",
+        "C": "Wirama",
+        "D": "Lampiran"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirama\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Penghayatan rasa/emosi (seneng, sedhih, semangat)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Wirasa",
+        "C": "Wiraga",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wirasa\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Polahing awak lan obahe tangan sing selaras\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Wirasa",
+        "C": "Ringkasan",
+        "D": "Wiraga"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Wiraga\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Perhatikan tabel \"Patang Perkara Penting Maca Geguritan (4W)\" di atas! Data pada kolom teges indonesia untuk \"Wirasa\" adalah ....",
       "tabel": {
@@ -538,16 +629,18 @@
       },
       "pilihan": {
         "A": "Penghayatan / emosi",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Gerak tubuh / gestur",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "C": "Intonasi / irama",
+        "D": "Lafal / pelafalan"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Patang Perkara Penting Maca Geguritan (4W), Wirasa memiliki teges indonesia: Penghayatan / emosi.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-jawa-b6-s2-pg-20",
+      "id": "bahasa-jawa-b6-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Perhatikan tabel \"Patang Perkara Penting Maca Geguritan (4W)\" di atas! Data pada kolom teges indonesia untuk \"Wiraga\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Gerak tubuh / gestur",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Gerak tubuh / gestur",
+        "B": "Lafal / pelafalan",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "D": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Pada tabel Patang Perkara Penting Maca Geguritan (4W), Wiraga memiliki teges indonesia: Gerak tubuh / gestur.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Maca lan Nulis Geguritan (Puisi Jawa)\"?",
+      "pilihan": {
+        "A": "Panganggone tembung ngoko kasar marang wong tuwa utawa guru ing sekolah",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Tembang macapat sing guru gatra, guru wilangan, lan guru lagune ora cocog paugeran",
+        "D": "Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Geguritan yaiku puisi Jawa gagrag anyar (modern) kang ora kaiket dening paugeran guru gatra, guru wilangan, lan guru lagu, nanging tetep ngutamakake kaendahan basa lan rasa.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-jawa-b6-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "Salah satu contoh penerapan materi \"Maca lan Nulis Geguritan (Puisi Jawa)\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\".",
+        "B": "Aturan nulis aksara Jawa tanpa nggatekake sandhangan swara, panyigeg wanda, utawa wyanjana",
+        "C": "Maca geguritan kanthi cepet banget tanpa ekspresi lan tanpa mandheg ing tandha wacan",
+        "D": "Masang sandhangan suku kanggo swara /e/ pepet padahal kudune kanggo swara /u/"
+      },
+      "kunci": "A",
+      "pembahasan": "\"Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\".\" merupakan contoh penerapan nyata dari Maca lan Nulis Geguritan (Puisi Jawa).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-jawa-b6-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali pengertian dari \"Maca lan Nulis Geguritan (Puisi Jawa)\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Maca lan Nulis Geguritan (Puisi Jawa)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Maca lan Nulis Geguritan (Puisi Jawa)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Maca lan Nulis Geguritan (Puisi Jawa)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Geguritan, (b) Wicara, dan (c) Wirama!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Tuliskan kembali rangkuman materi \"Maca lan Nulis Geguritan (Puisi Jawa)\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Wirasa\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Perhatikan tabel \"Patang Perkara Penting Maca Geguritan (4W)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Patang Perkara Penting Maca Geguritan (4W)\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Patang Perkara Penting Maca Geguritan (4W)",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Wicara: Lafal / pelafalan; Wirama: Intonasi / irama",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa bedane tembang Macapat karo geguritan?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa bedane tembang Macapat karo geguritan?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Maca lan Nulis Geguritan (Puisi Jawa), misalnya: Geguritan kanthi irah-irahan (judul) \"Sekolahanku\", \"Kali Porong\", utawa \"Ibu\".",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-jawa-b6-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Maca lan Nulis Geguritan (Puisi Jawa)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Maca lan Nulis Geguritan (Puisi Jawa)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Maca lan Nulis Geguritan (Puisi Jawa)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Maca lan Nulis Geguritan (Puisi Jawa)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
         "alt": "Ilustrasi materi Maca lan Nulis Geguritan (Puisi Jawa) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Maca lan Nulis Geguritan (Puisi Jawa) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Maca lan Nulis Geguritan (Puisi Jawa), misalnya: Maca geguritan kanthi swara cetha (wicara) lan nada munggah-mudhun (wirama). dan Nuduhake ekspresi pasuryan mesem yen isi geguritane bungah (wirasa)..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -154,125 +154,107 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 3, tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Pend. Pancasila, Bab 3, tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pancasila-b3-s2-pg-01",
       "indikator": "Menjelaskan peran Sumpah Pemuda, Bahasa Indonesia sebagai bahasa persatuan, dan identitas pemersatu NKRI.",
       "soal": "Bahasa persatuan yang disepakati para pemuda Indonesia dalam Sumpah Pemuda tanggal 28 Oktober 1928 adalah ....",
       "pilihan": {
-        "A": "Bahasa Jawa",
-        "B": "Bahasa Indonesia",
-        "C": "Bahasa Melayu Kuno",
-        "D": "Bahasa Sunda"
+        "A": "Bahasa Sunda",
+        "B": "Bahasa Jawa",
+        "C": "Bahasa Indonesia",
+        "D": "Bahasa Melayu Kuno"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Butir ketiga Sumpah Pemuda berbunyi menjunjung bahasa persatuan, Bahasa Indonesia.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-02",
       "indikator": "Menjelaskan peran Sumpah Pemuda, Bahasa Indonesia sebagai bahasa persatuan, dan identitas pemersatu NKRI.",
       "soal": "Saat berdiskusi kelompok dengan teman yang berasal dari suku berbeda, sebaiknya kamu menggunakan ....",
       "pilihan": {
-        "A": "Kata-kata ejekan untuk menguji kesabaran teman",
-        "B": "Bahasa daerah sendiri dengan nada keras supaya teman bingung",
-        "C": "Bahasa Indonesia yang sopan agar semua teman mengerti",
-        "D": "Diam saja dan menolak berbicara selama diskusi"
+        "A": "Bahasa Indonesia yang sopan agar semua teman mengerti",
+        "B": "Diam saja dan menolak berbicara selama diskusi",
+        "C": "Bahasa daerah sendiri dengan nada keras supaya teman bingung",
+        "D": "Kata-kata ejekan untuk menguji kesabaran teman"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Bahasa Indonesia berfungsi sebagai alat komunikasi pemersatu antarsuku.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-03",
-      "indikator": "Menemukan informasi utama dari teks bacaan Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-        "teks": "Indonesia memiliki lebih dari 700 bahasa daerah. Agar seluruh warga negara tetap kompak dan saling memahami, para pemuda Nusantara mengucapkan ikrar Sumpah Pemuda pada 28 Oktober 1928 untuk menjunjung Bahasa Indonesia sebagai bahasa persatuan—kemudian dikukuhkan dalam Pasal 36 UUD NRI Tahun 1945 sebagai bahasa negara. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal."
+        "judul": "Bacaan Panjang: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\". Secara sederhana, kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Agar seluruh warga negara tetap kompak dan saling memahami, para pemuda Nusantara mengucapkan ikrar Sumpah Pemuda pada 28 Oktober 1928 untuk menjunjung Bahasa Indonesia sebagai bahasa persatuan—kemudian dikukuhkan dalam Pasal 36 UUD NRI Tahun 1945 sebagai bahasa negara.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Selain Bahasa Indonesia, alat pemersatu NKRI mencakup Dasar Negara Pancasila, UUD 1945, Bendera Sang Merah Putih, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya ciptaan W.R. Supratman. Adapun hal penting yang patut diperhatikan antara lain: Tiga isi Sumpah Pemuda (28 Oktober 1928): Satu Tanah Air Indonesia, Satu Bangsa Indonesia, dan Menjunjung Bahasa Persatuan Bahasa Indonesia.; Tetap bangga berbicara bahasa daerah (seperti Bahasa Jawa di rumah), sambil terampil berbahasa Indonesia yang sopan di sekolah.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Selain itu, contoh lainnya adalah mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. Ditambah lagi, sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa. Misalnya ketika menghadapi situasi seperti membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Hari Sumpah Pemuda diperingati setiap tanggal 28 Oktober, dan bulan Oktober juga diperingati sebagai Bulan Bahasa dan Sastra Indonesia!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
         "B": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara.",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
       "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" adalah: Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" adalah: Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s2-pg-04",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. Mereka juga berlatih melalui contoh nyata, yaitu Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat.."
+        "judul": "Bacaan Panjang: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\". Secara sederhana, kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Agar seluruh warga negara tetap kompak dan saling memahami, para pemuda Nusantara mengucapkan ikrar Sumpah Pemuda pada 28 Oktober 1928 untuk menjunjung Bahasa Indonesia sebagai bahasa persatuan—kemudian dikukuhkan dalam Pasal 36 UUD NRI Tahun 1945 sebagai bahasa negara.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Selain Bahasa Indonesia, alat pemersatu NKRI mencakup Dasar Negara Pancasila, UUD 1945, Bendera Sang Merah Putih, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya ciptaan W.R. Supratman. Adapun hal penting yang patut diperhatikan antara lain: Tiga isi Sumpah Pemuda (28 Oktober 1928): Satu Tanah Air Indonesia, Satu Bangsa Indonesia, dan Menjunjung Bahasa Persatuan Bahasa Indonesia.; Tetap bangga berbicara bahasa daerah (seperti Bahasa Jawa di rumah), sambil terampil berbahasa Indonesia yang sopan di sekolah.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Selain itu, contoh lainnya adalah mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. Ditambah lagi, sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa. Misalnya ketika menghadapi situasi seperti membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Hari Sumpah Pemuda diperingati setiap tanggal 28 Oktober, dan bulan Oktober juga diperingati sebagai Bulan Bahasa dan Sastra Indonesia!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah.",
-        "D": "Menganggap budaya daerah sendiri paling unggul sambil mengejek daerah lain"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah.",
+        "C": "Menganggap budaya daerah sendiri paling unggul sambil mengejek daerah lain",
+        "D": "Menolak bekerja sama dalam kelompok piket yang berbeda suku"
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b3-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia",
-      "soal": "Perhatikan tabel di atas! Pasangan nama / simbol resmi yang benar untuk \"Dasar Negara\" adalah ....",
-      "tabel": {
-        "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
-        "kolom": [
-          "Alat Pemersatu",
-          "Nama / Simbol Resmi",
-          "Dasar / Keterangan"
-        ],
-        "baris": [
-          [
-            "Dasar Negara",
-            "Pancasila",
-            "Disahkan 18 Agustus 1945"
-          ],
-          [
-            "Bahasa Persatuan",
-            "Bahasa Indonesia",
-            "Ikrar Sumpah Pemuda 28 Okt 1928 & Pasal 36 UUD 1945"
-          ],
-          [
-            "Bendera Negara",
-            "Sang Merah Putih",
-            "Merah (berani) dan Putih (suci)"
-          ],
-          [
-            "Lambang Negara",
-            "Garuda Pancasila",
-            "Semboyan Bhinneka Tunggal Ika"
-          ],
-          [
-            "Lagu Kebangsaan",
-            "Indonesia Raya",
-            "Ciptaan Wage Rudolf Supratman"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+        "teks": "Pada pelajaran Pend. Pancasila di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\". Secara sederhana, kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Agar seluruh warga negara tetap kompak dan saling memahami, para pemuda Nusantara mengucapkan ikrar Sumpah Pemuda pada 28 Oktober 1928 untuk menjunjung Bahasa Indonesia sebagai bahasa persatuan—kemudian dikukuhkan dalam Pasal 36 UUD NRI Tahun 1945 sebagai bahasa negara.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Selain Bahasa Indonesia, alat pemersatu NKRI mencakup Dasar Negara Pancasila, UUD 1945, Bendera Sang Merah Putih, Lambang Garuda Pancasila, dan Lagu Kebangsaan Indonesia Raya ciptaan W.R. Supratman. Adapun hal penting yang patut diperhatikan antara lain: Tiga isi Sumpah Pemuda (28 Oktober 1928): Satu Tanah Air Indonesia, Satu Bangsa Indonesia, dan Menjunjung Bahasa Persatuan Bahasa Indonesia.; Tetap bangga berbicara bahasa daerah (seperti Bahasa Jawa di rumah), sambil terampil berbahasa Indonesia yang sopan di sekolah.. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Selain itu, contoh lainnya adalah mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. Ditambah lagi, sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa. Misalnya ketika menghadapi situasi seperti membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Hari Sumpah Pemuda diperingati setiap tanggal 28 Oktober, dan bulan Oktober juga diperingati sebagai Bulan Bahasa dan Sastra Indonesia!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Garuda Pancasila",
-        "C": "Pancasila",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Mengobrol dan bercanda saat upacara bendera hari Senin berlangsung",
+        "B": "Menganggap budaya daerah sendiri paling unggul sambil mengejek daerah lain",
+        "C": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
+        "D": "Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo."
       },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Dasar Negara\", kolom Nama / Simbol Resmi menunjukkan: Pancasila.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b3-s2-pg-06",
       "indikator": "Membaca dan menafsirkan data pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia",
-      "soal": "Perhatikan tabel di atas! Pasangan nama / simbol resmi yang benar untuk \"Bahasa Persatuan\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan nama / simbol resmi yang tepat untuk \"Dasar Negara\" adalah ....",
       "tabel": {
         "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
         "kolom": [
@@ -309,19 +291,21 @@
         ]
       },
       "pilihan": {
-        "A": "Bahasa Indonesia",
-        "B": "Sang Merah Putih",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Indonesia Raya",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Pancasila"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Bahasa Persatuan\", kolom Nama / Simbol Resmi menunjukkan: Bahasa Indonesia.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Dasar Negara\", kolom Nama / Simbol Resmi menunjukkan: Pancasila.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s2-pg-07",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Alat Pemersatu Negara Kesatuan Republik Indonesia",
-      "soal": "Amati tabel di atas! Alat Pemersatu manakah yang paling sesuai dengan keterangan \"Ciptaan Wage Rudolf Supratman\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia",
+      "soal": "Perhatikan tabel di atas! Pasangan nama / simbol resmi yang tepat untuk \"Bahasa Persatuan\" adalah ....",
       "tabel": {
         "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
         "kolom": [
@@ -358,17 +342,70 @@
         ]
       },
       "pilihan": {
-        "A": "Lambang Negara",
-        "B": "Semua pilihan salah",
-        "C": "Tidak termasuk materi",
-        "D": "Lagu Kebangsaan"
+        "A": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "B": "Bahasa Indonesia",
+        "C": "Garuda Pancasila",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan \"Ciptaan Wage Rudolf Supratman\" pada tabel tersebut merujuk pada Lagu Kebangsaan.",
-      "level": "sulit"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Bahasa Persatuan\", kolom Nama / Simbol Resmi menunjukkan: Bahasa Indonesia.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s2-pg-08",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di atas! Alat Pemersatu manakah yang paling sesuai jika diketahui keterangan \"Ciptaan Wage Rudolf Supratman\"?",
+      "tabel": {
+        "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
+        "kolom": [
+          "Alat Pemersatu",
+          "Nama / Simbol Resmi",
+          "Dasar / Keterangan"
+        ],
+        "baris": [
+          [
+            "Dasar Negara",
+            "Pancasila",
+            "Disahkan 18 Agustus 1945"
+          ],
+          [
+            "Bahasa Persatuan",
+            "Bahasa Indonesia",
+            "Ikrar Sumpah Pemuda 28 Okt 1928 & Pasal 36 UUD 1945"
+          ],
+          [
+            "Bendera Negara",
+            "Sang Merah Putih",
+            "Merah (berani) dan Putih (suci)"
+          ],
+          [
+            "Lambang Negara",
+            "Garuda Pancasila",
+            "Semboyan Bhinneka Tunggal Ika"
+          ],
+          [
+            "Lagu Kebangsaan",
+            "Indonesia Raya",
+            "Ciptaan Wage Rudolf Supratman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Dasar Negara",
+        "C": "Lambang Negara",
+        "D": "Lagu Kebangsaan"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Ciptaan Wage Rudolf Supratman\" kembali ke kolom pertama, jawabannya adalah Lagu Kebangsaan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pancasila-b3-s2-pg-09",
       "indikator": "Mengamati gambar ilustrasi materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" adalah ....",
       "gambar": {
@@ -377,176 +414,232 @@
         "caption": "Amati ilustrasi tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu berikut."
       },
       "pilihan": {
-        "A": "Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
-        "B": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Mengucilkan siswa pindahan karena berbeda logat bicara",
+        "B": "Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Menolak bekerja sama dalam kelompok piket yang berbeda suku"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", misalnya: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pancasila-b3-s2-pg-09",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pancasila-b3-s2-pg-10",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu berikut."
       },
       "pilihan": {
-        "A": "Mengucilkan siswa pindahan karena berbeda logat bicara",
-        "B": "Menolak bekerja sama dalam kelompok piket yang berbeda suku",
-        "C": "Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa.",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa.",
+        "B": "Mengobrol dan bercanda saat upacara bendera hari Senin berlangsung",
+        "C": "Menganggap budaya daerah sendiri paling unggul sambil mengejek daerah lain",
+        "D": "Menolak bekerja sama dalam kelompok piket yang berbeda suku"
       },
-      "kunci": "C",
-      "pembahasan": "Ilustrasi dan materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" mengingatkan poin penting: Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa.",
-      "level": "sedang"
-    },
-    {
-      "id": "pancasila-b3-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Bahasa Persatuan\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Sikap cinta tanah air dan rela membela kehormatan bangsa",
-        "C": "Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras",
-        "D": "Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Bahasa Persatuan\" berarti: Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" menegaskan prinsip: Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b3-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"NKRI\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Bahasa Indonesia memudahkan komunikasi antarsuku sehingga menjaga kekompakan NKRI.",
+        "B": "Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo.",
+        "C": "Mengucilkan siswa pindahan karena berbeda logat bicara",
+        "D": "Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat."
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"NKRI\" berarti: Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu. Pernyataan yang keliru adalah: \"Mengucilkan siswa pindahan karena berbeda logat bicara\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pancasila-b3-s2-pg-12",
-      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Sumpah Pemuda\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945",
-        "C": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928",
-        "D": "Sikap cinta tanah air dan rela membela kehormatan bangsa"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Mengucilkan siswa pindahan karena berbeda logat bicara",
+        "C": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "D": "Bahasa Indonesia memudahkan komunikasi antarsuku sehingga menjaga kekompakan NKRI."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Sumpah Pemuda\" berarti: Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Bahasa Indonesia memudahkan komunikasi antarsuku sehingga menjaga kekompakan NKRI.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pancasila-b3-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Diskriminasi\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Bahasa Persatuan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sikap cinta tanah air dan rela membela kehormatan bangsa",
-        "B": "Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras"
+        "A": "Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia",
+        "B": "Sikap cinta tanah air dan rela membela kehormatan bangsa",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Diskriminasi\" berarti: Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Bahasa Persatuan\" berarti: Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Patriotisme\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"NKRI\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Sikap cinta tanah air dan rela membela kehormatan bangsa",
-        "C": "Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia",
-        "D": "Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945"
+        "A": "Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia",
+        "B": "Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945",
+        "C": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928",
+        "D": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Patriotisme\" berarti: Sikap cinta tanah air dan rela membela kehormatan bangsa.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"NKRI\" berarti: Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Sumpah Pemuda\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bahasa Persatuan",
-        "B": "Patriotisme",
-        "C": "Sumpah Pemuda",
-        "D": "Catatan"
+        "A": "Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras",
+        "B": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928",
+        "C": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "D": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bahasa Persatuan\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Sumpah Pemuda\" berarti: Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Diskriminasi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Diskriminasi",
-        "B": "NKRI",
-        "C": "Sumpah Pemuda",
-        "D": "Ringkasan"
+        "A": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras",
+        "D": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"NKRI\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Diskriminasi\" berarti: Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Dalam materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", arti dari istilah \"Patriotisme\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Bahasa Persatuan",
-        "C": "Patriotisme",
-        "D": "Sumpah Pemuda"
+        "A": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "B": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "C": "Sikap cinta tanah air dan rela membela kehormatan bangsa",
+        "D": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sumpah Pemuda\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Patriotisme\" berarti: Sikap cinta tanah air dan rela membela kehormatan bangsa.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pancasila-b3-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Diskriminasi",
-        "B": "Lampiran",
+        "A": "Bahasa Persatuan",
+        "B": "Catatan",
         "C": "Ringkasan",
-        "D": "Patriotisme"
+        "D": "Diskriminasi"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Diskriminasi\".",
-      "level": "sedang"
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bahasa Persatuan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pancasila-b3-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "NKRI",
+        "B": "Catatan",
+        "C": "Bahasa Persatuan",
+        "D": "Diskriminasi"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"NKRI\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "Patriotisme",
+        "C": "Sumpah Pemuda",
+        "D": "NKRI"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sumpah Pemuda\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perlakuan membeda-bedakan orang secara tidak adil berdasarkan suku/agama/ras\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Lampiran",
+        "B": "NKRI",
+        "C": "Diskriminasi",
+        "D": "Patriotisme"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Diskriminasi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s2-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Sikap cinta tanah air dan rela membela kehormatan bangsa\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Lampiran",
+        "B": "Lampiran",
+        "C": "Ringkasan",
         "D": "Patriotisme"
       },
       "kunci": "D",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Patriotisme\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s2-pg-20",
+      "id": "pancasila-b3-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
       "soal": "Perhatikan tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di atas! Data pada kolom nama / simbol resmi untuk \"Bendera Negara\" adalah ....",
       "tabel": {
@@ -585,91 +678,21 @@
         ]
       },
       "pilihan": {
-        "A": "Sang Merah Putih",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Pancasila",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "D": "Sang Merah Putih"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia, Bendera Negara memiliki nama / simbol resmi: Sang Merah Putih.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "pancasila-b3-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali pengertian dari \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pancasila-b3-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. 2. Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. 3. Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. 2. Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa. 3. Indonesia memproklamasikan kemerdekaan pada 17 Agustus 1945 oleh Soekarno–Hatta.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Pasal 1 Ayat (1) UUD 1945: Indonesia adalah negara kesatuan yang berbentuk republik (NKRI). 5. Enam pemersatu bangsa: Pancasila, UUD 1945, Merah Putih, Bahasa Indonesia, Garuda Pancasila, Indonesia Raya. 6. Sikap kompak menjaga keutuhan bangsa dimulai dengan hidup rukun di rumah dan sekolah.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Bahasa Persatuan, (b) NKRI, dan (c) Sumpah Pemuda!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Bahasa Persatuan: Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia. (b) NKRI: Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945. (c) Sumpah Pemuda: Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Tuliskan kembali rangkuman materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Bahasa Indonesia memudahkan komunikasi antarsuku sehingga menjaga kekompakan NKRI. Nilai Sumpah Pemuda dan alat pemersatu negara harus dijaga oleh setiap pelajar.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Diskriminasi\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Sekolah ramah anak menolak segala bentuk diskriminasi.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "pancasila-b3-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Perhatikan tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "pancasila-b3-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Perhatikan tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di atas! Data pada kolom nama / simbol resmi untuk \"Lambang Negara\" adalah ....",
       "tabel": {
         "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
         "kolom": [
@@ -705,36 +728,216 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Pancasila",
+        "B": "Sikap tertutup yang menolak berdiskusi, membaca teliti, dan bekerja sama",
+        "C": "Aturan yang hanya memikirkan kepentingan pribadi dan mengabaikan kepentingan bersama",
+        "D": "Garuda Pancasila"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia, Lambang Negara memiliki nama / simbol resmi: Garuda Pancasila.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pancasila-b3-s2-pg-25",
+      "indikator": "Membaca informasi tabel pada Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Perhatikan tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di atas! Data pada kolom nama / simbol resmi untuk \"Lagu Kebangsaan\" adalah ....",
+      "tabel": {
+        "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
+        "kolom": [
+          "Alat Pemersatu",
+          "Nama / Simbol Resmi",
+          "Dasar / Keterangan"
+        ],
+        "baris": [
+          [
+            "Dasar Negara",
+            "Pancasila",
+            "Disahkan 18 Agustus 1945"
+          ],
+          [
+            "Bahasa Persatuan",
+            "Bahasa Indonesia",
+            "Ikrar Sumpah Pemuda 28 Okt 1928 & Pasal 36 UUD 1945"
+          ],
+          [
+            "Bendera Negara",
+            "Sang Merah Putih",
+            "Merah (berani) dan Putih (suci)"
+          ],
+          [
+            "Lambang Negara",
+            "Garuda Pancasila",
+            "Semboyan Bhinneka Tunggal Ika"
+          ],
+          [
+            "Lagu Kebangsaan",
+            "Indonesia Raya",
+            "Ciptaan Wage Rudolf Supratman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Indonesia Raya",
+        "B": "Kebiasaan menunda tanggung jawab hingga menimbulkan masalah bagi lingkungan sekitar",
+        "C": "Garuda Pancasila",
+        "D": "Kegiatan yang dilakukan tanpa tujuan jelas dan merugikan ketertiban bersama"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Alat Pemersatu Negara Kesatuan Republik Indonesia, Lagu Kebangsaan memiliki nama / simbol resmi: Indonesia Raya.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b3-s2-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali pengertian dari \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. 2. Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. 3. Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. 2. Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa. 3. Indonesia memproklamasikan kemerdekaan pada 17 Agustus 1945 oleh Soekarno–Hatta.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Pasal 1 Ayat (1) UUD 1945: Indonesia adalah negara kesatuan yang berbentuk republik (NKRI). 5. Enam pemersatu bangsa: Pancasila, UUD 1945, Merah Putih, Bahasa Indonesia, Garuda Pancasila, Indonesia Raya. 6. Sikap kompak menjaga keutuhan bangsa dimulai dengan hidup rukun di rumah dan sekolah.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Bahasa Persatuan, (b) NKRI, dan (c) Sumpah Pemuda!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Bahasa Persatuan: Bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia. (b) NKRI: Negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945. (c) Sumpah Pemuda: Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Tuliskan kembali rangkuman materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Bahasa Indonesia memudahkan komunikasi antarsuku sehingga menjaga kekompakan NKRI. Nilai Sumpah Pemuda dan alat pemersatu negara harus dijaga oleh setiap pelajar.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Diskriminasi\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Sekolah ramah anak menolak segala bentuk diskriminasi.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "pancasila-b3-s2-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
+        "kolom": [
+          "Alat Pemersatu",
+          "Nama / Simbol Resmi",
+          "Dasar / Keterangan"
+        ],
+        "baris": [
+          [
+            "Dasar Negara",
+            "Pancasila",
+            "Disahkan 18 Agustus 1945"
+          ],
+          [
+            "Bahasa Persatuan",
+            "Bahasa Indonesia",
+            "Ikrar Sumpah Pemuda 28 Okt 1928 & Pasal 36 UUD 1945"
+          ],
+          [
+            "Bendera Negara",
+            "Sang Merah Putih",
+            "Merah (berani) dan Putih (suci)"
+          ],
+          [
+            "Lambang Negara",
+            "Garuda Pancasila",
+            "Semboyan Bhinneka Tunggal Ika"
+          ],
+          [
+            "Lagu Kebangsaan",
+            "Indonesia Raya",
+            "Ciptaan Wage Rudolf Supratman"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Dasar Negara: Pancasila; Bahasa Persatuan: Bahasa Indonesia",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pancasila-b3-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Jika dua anak dari suku Jawa dan suku Bugis bertemu di kelas, bahasa apa yang memudahkan mereka berkomunikasi?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika dua anak dari suku Jawa dan suku Bugis bertemu di kelas, bahasa apa yang memudahkan mereka berkomunikasi?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu, misalnya: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pancasila-b3-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
         "alt": "Ilustrasi materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu, misalnya: Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. dan Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

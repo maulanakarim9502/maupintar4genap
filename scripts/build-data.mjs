@@ -130,7 +130,7 @@ const suara = {
   },
   ujian: {
     aturan:
-      'Halo! [tenang] Sebelum mulai ujian, dengarkan aturannya ya. Kerjakan dua puluh soal ini dengan jujur dan layar penuh. Jangan pindah tab, jangan keluar layar penuh, jangan menyalin teks, dan jangan membuka aplikasi lain. Jika terjadi pelanggaran, layar langsung terkunci otomatis dan soal akan diacak untuk percobaan berikutnya. Tarik napas, berdoa, lalu tekan Saya Siap!',
+      'Halo! [tenang] Sebelum mulai ujian, dengarkan aturannya ya. Kerjakan dua puluh lima soal ini dengan jujur dan layar penuh. Jangan pindah tab, jangan keluar layar penuh, jangan menyalin teks, dan jangan membuka aplikasi lain. Jika terjadi pelanggaran, layar langsung terkunci otomatis dan soal akan diacak untuk percobaan berikutnya. Tarik napas, berdoa, lalu tekan Saya Siap!',
     pelanggaran: 'Eh, hati-hati! [lembut] Kamu terdeteksi keluar dari area ujian. Sistem segera mengunci layar untuk menjaga kejujuran ujian.',
     terkunci: 'Akses ujian terkunci otomatis karena terdeteksi pelanggaran. [tenang] Silakan panggil Bapak atau Ibu Guru untuk membuka kunci perangkat.',
     selesaiTinggi: 'Wah, hebat sekali! [semangat] Nilaimu sangat tinggi dan kamu mengerjakannya dengan jujur. Pertahankan prestasimu ya!',

@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -160,7 +160,7 @@
       "t": 2
     }
   },
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 4, tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter). [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 4, tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter). [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "matematika-b4-s2-pg-01",
@@ -178,41 +178,47 @@
       },
       "pilihan": {
         "A": "7 kubus satuan",
-        "B": "12 kubus satuan (3 × 2 × 2)",
-        "C": "10 kubus satuan",
+        "B": "10 kubus satuan",
+        "C": "12 kubus satuan (3 × 2 × 2)",
         "D": "18 kubus satuan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Panjang = 3 kubus, lebar = 2 kubus, tinggi = 2 lapis → 3 × 2 × 2 = 12 kubus satuan.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-02",
       "indikator": "Menghitung volume dengan kubus satuan serta mengubah satuan baku liter (L) dan mililiter (mL).",
       "soal": "3 liter + 450 mililiter sama dengan ... mililiter.",
       "pilihan": {
-        "A": "750 mL",
-        "B": "34.500 mL",
-        "C": "3.045 mL",
-        "D": "3.450 mL"
+        "A": "3.450 mL",
+        "B": "3.045 mL",
+        "C": "34.500 mL",
+        "D": "750 mL"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "3 L = 3.000 mL. Jadi 3.000 + 450 = 3.450 mL.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-03",
       "indikator": "Menghitung volume dengan kubus satuan serta mengubah satuan baku liter (L) dan mililiter (mL).",
       "soal": "Ibu menuang 2 liter jus jambu ke dalam gelas-gelas berkapasitas 250 mL. Banyak gelas yang terisi penuh adalah ....",
       "pilihan": {
-        "A": "8 gelas",
-        "B": "6 gelas",
-        "C": "10 gelas",
-        "D": "4 gelas"
+        "A": "6 gelas",
+        "B": "8 gelas",
+        "C": "4 gelas",
+        "D": "10 gelas"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "2 L = 2.000 mL. 2.000 ÷ 250 = 8 gelas.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-04",
@@ -220,117 +226,99 @@
       "soal": "Sebuah kotak mainan berisi susunan kubus satuan: panjang 4 kubus, lebar 3 kubus, tinggi 2 kubus. Volume kotak itu adalah ....",
       "pilihan": {
         "A": "9 kubus satuan",
-        "B": "14 kubus satuan",
-        "C": "36 kubus satuan",
+        "B": "36 kubus satuan",
+        "C": "14 kubus satuan",
         "D": "24 kubus satuan"
       },
       "kunci": "D",
       "pembahasan": "Volume = 4 × 3 × 2 = 24 kubus satuan.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-05",
       "indikator": "Menghitung volume dengan kubus satuan serta mengubah satuan baku liter (L) dan mililiter (mL).",
       "soal": "Sebuah ember berisi 5.000 mL air. Jika digunakan menyiram tanaman sebanyak 1.750 mL, sisa air di ember adalah ....",
       "pilihan": {
-        "A": "4.250 mL",
+        "A": "3.750 mL",
         "B": "2.250 mL",
-        "C": "3.250 mL",
-        "D": "3.750 mL"
+        "C": "4.250 mL",
+        "D": "3.250 mL"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "5.000 − 1.750 = 3.250 mL.",
-      "level": "sulit"
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b4-s2-pg-06",
-      "indikator": "Menemukan informasi utama dari teks bacaan Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-        "teks": "Ingat kunci utamanya: 1 L = 1.000 mL. Jadi, mengubah liter ke mililiter tinggal dikali 1.000. Sebaliknya, mengubah mililiter ke liter dibagi 1.000. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa 1 liter (L) = 1.000 mililiter (mL)."
+        "judul": "Bacaan Panjang: Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\". Secara sederhana, volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL). Ingat kunci utamanya: 1 L = 1.000 mL. Jadi, mengubah liter ke mililiter tinggal dikali 1.000. Sebaliknya, mengubah mililiter ke liter dibagi 1.000.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Contoh: 3 L 250 mL = 3.000 mL + 250 mL = 3.250 mL. Untuk wadah penuh tanpa alat ukur baku, kita bisa membandingkan banyak gelas atau Gayung (satuan tidak baku). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika 1 liter (L) = 1.000 mililiter (mL). Selain itu, contoh lainnya adalah dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah. Ditambah lagi, 1 liter (L) = 1.000 mililiter (mL). Misalnya ketika menghadapi situasi seperti sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Satu liter air murni memiliki berat (massa) hampir tepat 1 kilogram!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "A": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
         "B": "Volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL).",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "C": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "D": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar"
       },
       "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" adalah: Volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL).",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" adalah: Volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-07",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter). Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah. Mereka juga berlatih melalui contoh nyata, yaitu Dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter.."
+        "judul": "Bacaan Panjang: Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\". Secara sederhana, volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL). Ingat kunci utamanya: 1 L = 1.000 mL. Jadi, mengubah liter ke mililiter tinggal dikali 1.000. Sebaliknya, mengubah mililiter ke liter dibagi 1.000.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Contoh: 3 L 250 mL = 3.000 mL + 250 mL = 3.250 mL. Untuk wadah penuh tanpa alat ukur baku, kita bisa membandingkan banyak gelas atau Gayung (satuan tidak baku). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika 1 liter (L) = 1.000 mililiter (mL). Selain itu, contoh lainnya adalah dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah. Ditambah lagi, 1 liter (L) = 1.000 mililiter (mL). Misalnya ketika menghadapi situasi seperti sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Satu liter air murni memiliki berat (massa) hampir tepat 1 kilogram!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah.",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "A": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "B": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "C": "Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah.",
+        "D": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar"
       },
-      "kunci": "B",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b4-s2-pg-08",
-      "indikator": "Membaca dan menafsirkan data pada tabel Konversi Volume Liter (L) dan Mililiter (mL)",
-      "soal": "Perhatikan tabel di atas! Pasangan mililiter (ml) yang benar untuk \"0,25 L (¼ L)\" adalah ....",
-      "tabel": {
-        "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
-        "kolom": [
-          "Liter (L)",
-          "Mililiter (mL)",
-          "Contoh Wadah"
-        ],
-        "baris": [
-          [
-            "0,25 L (¼ L)",
-            "250 mL",
-            "Satu gelas belimbing / susu kotak"
-          ],
-          [
-            "0,5 L (½ L)",
-            "500 mL",
-            "Botol minum sedang"
-          ],
-          [
-            "1 L",
-            "1.000 mL",
-            "Satu kotak besar susu / minyak 1 L"
-          ],
-          [
-            "2 L",
-            "2.000 mL",
-            "Satu teko besar air minum"
-          ],
-          [
-            "5 L",
-            "5.000 mL",
-            "Jeriken sedang"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\". Secara sederhana, volume (isi/kapasitas) adalah besarnya ruang yang dapat ditempati oleh suatu benda atau zat cair di dalam wadah. Satuan baku volume cairan yang umum dipakai adalah liter (L) dan mililiter (mL). Ingat kunci utamanya: 1 L = 1.000 mL. Jadi, mengubah liter ke mililiter tinggal dikali 1.000. Sebaliknya, mengubah mililiter ke liter dibagi 1.000.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Contoh: 3 L 250 mL = 3.000 mL + 250 mL = 3.250 mL. Untuk wadah penuh tanpa alat ukur baku, kita bisa membandingkan banyak gelas atau Gayung (satuan tidak baku). Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika 1 liter (L) = 1.000 mililiter (mL). Selain itu, contoh lainnya adalah dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Volume adalah besarnya ruang atau isi yang dapat ditampung suatu wadah. Ditambah lagi, 1 liter (L) = 1.000 mililiter (mL). Misalnya ketika menghadapi situasi seperti sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Satu liter air murni memiliki berat (massa) hampir tepat 1 kilogram!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "2.000 mL",
-        "C": "250 mL",
-        "D": "5.000 mL"
+        "A": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "C": "Sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan.",
+        "D": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis"
       },
       "kunci": "C",
-      "pembahasan": "Pada baris tabel \"0,25 L (¼ L)\", kolom Mililiter (mL) menunjukkan: 250 mL.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b4-s2-pg-09",
       "indikator": "Membaca dan menafsirkan data pada tabel Konversi Volume Liter (L) dan Mililiter (mL)",
-      "soal": "Perhatikan tabel di atas! Pasangan mililiter (ml) yang benar untuk \"0,5 L (½ L)\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan mililiter (ml) yang tepat untuk \"0,25 L (¼ L)\" adalah ....",
       "tabel": {
         "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
         "kolom": [
@@ -367,19 +355,21 @@
         ]
       },
       "pilihan": {
-        "A": "500 mL",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "C": "250 mL",
+        "D": "500 mL"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"0,5 L (½ L)\", kolom Mililiter (mL) menunjukkan: 500 mL.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"0,25 L (¼ L)\", kolom Mililiter (mL) menunjukkan: 250 mL.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-10",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Konversi Volume Liter (L) dan Mililiter (mL)",
-      "soal": "Amati tabel di atas! Liter (L) manakah yang paling sesuai dengan keterangan \"Jeriken sedang\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Konversi Volume Liter (L) dan Mililiter (mL)",
+      "soal": "Perhatikan tabel di atas! Pasangan mililiter (ml) yang tepat untuk \"0,5 L (½ L)\" adalah ....",
       "tabel": {
         "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
         "kolom": [
@@ -416,165 +406,372 @@
         ]
       },
       "pilihan": {
-        "A": "5 L",
-        "B": "1 L",
-        "C": "Tidak termasuk materi",
-        "D": "Kategori lain di luar tabel"
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "2.000 mL",
+        "D": "500 mL"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan \"Jeriken sedang\" pada tabel tersebut merujuk pada 5 L.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"0,5 L (½ L)\", kolom Mililiter (mL) menunjukkan: 500 mL.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-11",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", pernyataan yang paling tepat diingat adalah ....",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Konversi Volume Liter (L) dan Mililiter (mL)",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Konversi Volume Liter (L) dan Mililiter (mL)\" di atas! Liter (L) manakah yang paling sesuai jika diketahui keterangan \"Jeriken sedang\"?",
+      "tabel": {
+        "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
+        "kolom": [
+          "Liter (L)",
+          "Mililiter (mL)",
+          "Contoh Wadah"
+        ],
+        "baris": [
+          [
+            "0,25 L (¼ L)",
+            "250 mL",
+            "Satu gelas belimbing / susu kotak"
+          ],
+          [
+            "0,5 L (½ L)",
+            "500 mL",
+            "Botol minum sedang"
+          ],
+          [
+            "1 L",
+            "1.000 mL",
+            "Satu kotak besar susu / minyak 1 L"
+          ],
+          [
+            "2 L",
+            "2.000 mL",
+            "Satu teko besar air minum"
+          ],
+          [
+            "5 L",
+            "5.000 mL",
+            "Jeriken sedang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "0,5 L (½ L)",
+        "B": "Kategori lain di luar isi tabel",
+        "C": "1 L",
+        "D": "5 L"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Jeriken sedang\" kembali ke kolom pertama, jawabannya adalah 5 L.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-12",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter) berikut."
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "1 liter (L) = 1.000 mililiter (mL).",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "B": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "C": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "D": "1 liter (L) = 1.000 mililiter (mL)."
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" mengingatkan poin penting: 1 liter (L) = 1.000 mililiter (mL).",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b4-s2-pg-12",
-      "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Volume\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
-        "C": "Banyaknya isi atau ruang yang ditempati suatu benda/cairan",
-        "D": "Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Volume\" berarti: Banyaknya isi atau ruang yang ditempati suatu benda/cairan.",
-      "level": "mudah"
+      "kunci": "D",
+      "pembahasan": "Ilustrasi dan materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" menegaskan prinsip: 1 liter (L) = 1.000 mililiter (mL).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b4-s2-pg-13",
-      "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Liter (L)\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Satuan baku volume untuk cairan dalam jumlah sedang–besar"
+        "A": "Dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter.",
+        "B": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "C": "½ liter = 500 mL, dan ¼ liter = 250 mL.",
+        "D": "Volume mengukur isi suatu wadah memakai satuan tidak baku maupun baku (L dan mL)."
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Liter (L)\" berarti: Satuan baku volume untuk cairan dalam jumlah sedang–besar.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter). Pernyataan yang keliru adalah: \"Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b4-s2-pg-14",
       "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Mililiter (mL)\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Volume\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)",
-        "B": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Kubus kecil berukuran sama untuk menghitung volume ruang",
+        "B": "Banyaknya isi atau ruang yang ditempati suatu benda/cairan",
+        "C": "Satuan baku volume untuk cairan dalam jumlah sedang–besar",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Mililiter (mL)\" berarti: Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL).",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Volume\" berarti: Banyaknya isi atau ruang yang ditempati suatu benda/cairan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-15",
       "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Kubus Satuan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Liter (L)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)",
-        "C": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
-        "D": "Kubus kecil berukuran sama untuk menghitung volume ruang"
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Kubus kecil berukuran sama untuk menghitung volume ruang",
+        "D": "Satuan baku volume untuk cairan dalam jumlah sedang–besar"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Kubus Satuan\" berarti: Kubus kecil berukuran sama untuk menghitung volume ruang.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Liter (L)\" berarti: Satuan baku volume untuk cairan dalam jumlah sedang–besar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-16",
       "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Gelas Ukur\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Mililiter (mL)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
         "B": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
         "C": "Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Gelas Ukur\" berarti: Alat bertanda skala untuk mengukur volume cairan secara tepat.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Mililiter (mL)\" berarti: Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Banyaknya isi atau ruang yang ditempati suatu benda/cairan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Kubus Satuan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Liter (L)",
-        "B": "Gelas Ukur",
-        "C": "Volume",
-        "D": "Catatan"
+        "A": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "C": "Kubus kecil berukuran sama untuk menghitung volume ruang",
+        "D": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi"
       },
       "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Volume\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Kubus Satuan\" berarti: Kubus kecil berukuran sama untuk menghitung volume ruang.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-18",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satuan baku volume untuk cairan dalam jumlah sedang–besar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "Dalam materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\", arti dari istilah \"Gelas Ukur\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Gelas Ukur",
-        "B": "Ringkasan",
-        "C": "Volume",
-        "D": "Liter (L)"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Alat bertanda skala untuk mengukur volume cairan secara tepat",
+        "C": "Kubus kecil berukuran sama untuk menghitung volume ruang",
+        "D": "Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Liter (L)\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Gelas Ukur\" berarti: Alat bertanda skala untuk mengukur volume cairan secara tepat.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b4-s2-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Banyaknya isi atau ruang yang ditempati suatu benda/cairan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ringkasan",
-        "B": "Liter (L)",
-        "C": "Mililiter (mL)",
-        "D": "Kubus Satuan"
+        "A": "Mililiter (mL)",
+        "B": "Volume",
+        "C": "Catatan",
+        "D": "Gelas Ukur"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mililiter (mL)\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Volume\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b4-s2-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kubus kecil berukuran sama untuk menghitung volume ruang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Satuan baku volume untuk cairan dalam jumlah sedang–besar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kubus Satuan",
-        "B": "Volume",
-        "C": "Gelas Ukur",
+        "A": "Liter (L)",
+        "B": "Lampiran",
+        "C": "Volume",
         "D": "Catatan"
       },
       "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Liter (L)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Satuan baku volume untuk cairan berjumlah sedikit (1 L = 1.000 mL)\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Mililiter (mL)",
+        "B": "Ringkasan",
+        "C": "Volume",
+        "D": "Liter (L)"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Mililiter (mL)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kubus kecil berukuran sama untuk menghitung volume ruang\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gelas Ukur",
+        "B": "Liter (L)",
+        "C": "Kubus Satuan",
+        "D": "Mililiter (mL)"
+      },
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kubus Satuan\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-23",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Alat bertanda skala untuk mengukur volume cairan secara tepat\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Gelas Ukur",
+        "B": "Catatan",
+        "C": "Volume",
+        "D": "Mililiter (mL)"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Gelas Ukur\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "Perhatikan tabel \"Konversi Volume Liter (L) dan Mililiter (mL)\" di atas! Data pada kolom mililiter (ml) untuk \"1 L\" adalah ....",
+      "tabel": {
+        "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
+        "kolom": [
+          "Liter (L)",
+          "Mililiter (mL)",
+          "Contoh Wadah"
+        ],
+        "baris": [
+          [
+            "0,25 L (¼ L)",
+            "250 mL",
+            "Satu gelas belimbing / susu kotak"
+          ],
+          [
+            "0,5 L (½ L)",
+            "500 mL",
+            "Botol minum sedang"
+          ],
+          [
+            "1 L",
+            "1.000 mL",
+            "Satu kotak besar susu / minyak 1 L"
+          ],
+          [
+            "2 L",
+            "2.000 mL",
+            "Satu teko besar air minum"
+          ],
+          [
+            "5 L",
+            "5.000 mL",
+            "Jeriken sedang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "1.000 mL",
+        "B": "2.000 mL",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Konversi Volume Liter (L) dan Mililiter (mL), 1 L memiliki mililiter (ml): 1.000 mL.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b4-s2-pg-25",
+      "indikator": "Membaca informasi tabel pada Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "Perhatikan tabel \"Konversi Volume Liter (L) dan Mililiter (mL)\" di atas! Data pada kolom mililiter (ml) untuk \"2 L\" adalah ....",
+      "tabel": {
+        "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
+        "kolom": [
+          "Liter (L)",
+          "Mililiter (mL)",
+          "Contoh Wadah"
+        ],
+        "baris": [
+          [
+            "0,25 L (¼ L)",
+            "250 mL",
+            "Satu gelas belimbing / susu kotak"
+          ],
+          [
+            "0,5 L (½ L)",
+            "500 mL",
+            "Botol minum sedang"
+          ],
+          [
+            "1 L",
+            "1.000 mL",
+            "Satu kotak besar susu / minyak 1 L"
+          ],
+          [
+            "2 L",
+            "2.000 mL",
+            "Satu teko besar air minum"
+          ],
+          [
+            "5 L",
+            "5.000 mL",
+            "Jeriken sedang"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "2.000 mL",
+        "B": "1.000 mL",
+        "C": "5.000 mL",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Konversi Volume Liter (L) dan Mililiter (mL), 2 L memiliki mililiter (ml): 2.000 mL.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     }
   ],
   "uraian": [
     {
       "id": "matematika-b4-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali pengertian dari \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -584,7 +781,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -594,7 +791,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -604,7 +801,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +811,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Volume, (b) Liter (L), dan (c) Mililiter (mL)!",
       "skor": 9,
       "barisJawaban": 4,
@@ -624,7 +821,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Tuliskan kembali rangkuman materi \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -634,7 +831,7 @@
     },
     {
       "id": "matematika-b4-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Kubus Satuan\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -644,8 +841,8 @@
     },
     {
       "id": "matematika-b4-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Perhatikan tabel \"Konversi Volume Liter (L) dan Mililiter (mL)\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Konversi Volume Liter (L) dan Mililiter (mL)\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Konversi Volume Liter (L) dan Mililiter (mL)",
         "kolom": [
@@ -681,36 +878,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "0,25 L (¼ L): 250 mL; 0,5 L (½ L): 500 mL",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "matematika-b4-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Pernahkah kamu melihat tulisan \"600 mL\" atau \"1 L\" pada botol air mineral?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu melihat tulisan \"600 mL\" atau \"1 L\" pada botol air mineral?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter), misalnya: 1 liter (L) = 1.000 mililiter (mL).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "matematika-b4-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter)\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter) untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter) berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pengukuran Volume (Satuan Tidak Baku, Liter, dan Mililiter), misalnya: Dua botol air mineral ukuran 500 mL setara dengan 1.000 mL = 1 liter. dan Sebuah balok tersusun dari 4 × 3 × 2 = 24 kubus satuan..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

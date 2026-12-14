@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -168,21 +168,23 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 6, tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PAI & Budi Pekerti, Bab 6, tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pai-b6-s1-pg-01",
       "indikator": "Menjelaskan identitas, hukum bacaan dasar, dan pesan pokok Q.S. At-Tin (8 ayat).",
       "soal": "Q.S. At-Tin terletak pada urutan ke-... dalam Al-Qur’an.",
       "pilihan": {
-        "A": "95",
-        "B": "93",
-        "C": "96",
-        "D": "94"
+        "A": "93",
+        "B": "95",
+        "C": "94",
+        "D": "96"
       },
-      "kunci": "A",
+      "kunci": "B",
       "pembahasan": "Q.S. At-Tin adalah surah ke-95 yang terletak di juz ke-30.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-02",
@@ -190,27 +192,31 @@
       "soal": "Jumlah ayat dalam Q.S. At-Tin adalah ....",
       "pilihan": {
         "A": "6 ayat",
-        "B": "7 ayat",
-        "C": "8 ayat",
-        "D": "9 ayat"
+        "B": "9 ayat",
+        "C": "7 ayat",
+        "D": "8 ayat"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Q.S. At-Tin terdiri atas tepat 8 ayat.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-03",
       "indikator": "Menjelaskan identitas, hukum bacaan dasar, dan pesan pokok Q.S. At-Tin (8 ayat).",
       "soal": "Negeri yang aman (al-baladil amin) yang disebut pada Q.S. At-Tin ayat 3 adalah Kota ....",
       "pilihan": {
-        "A": "Kairo",
-        "B": "Damaskus",
-        "C": "Makkah",
-        "D": "Baghdad"
+        "A": "Makkah",
+        "B": "Baghdad",
+        "C": "Damaskus",
+        "D": "Kairo"
       },
-      "kunci": "C",
+      "kunci": "A",
       "pembahasan": "Kota Makkah disebut negeri yang aman karena terdapat Ka’bah dan dilindungi Allah.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-04",
@@ -219,102 +225,82 @@
       "pilihan": {
         "A": "Iqlab",
         "B": "Izhar halqi",
-        "C": "Idgam bilagunnah",
-        "D": "Ikhfa haqiqi"
+        "C": "Ikhfa haqiqi",
+        "D": "Idgam bilagunnah"
       },
       "kunci": "B",
       "pembahasan": "Izhar berarti jelas, berlaku saat nun sukun/tanwin bertemu huruf tenggorokan (alif, ha, kha, ain, gain, ha).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b6-s1-pg-05",
-      "indikator": "Menemukan informasi utama dari teks bacaan Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Ringkasan Cepat Q.S. At-Tin (Surah ke-95, 8 Ayat)",
-        "teks": "Dalam Q.S. At-Tin, Allah bersumpah dengan 4 hal mulia: buah tin, buah zaitun, Bukit Sinai (tempat Nabi Musa menerima wahyu), dan Kota Makkah yang aman. Inti pesannya: manusia diciptakan paling sempurna (ahsani taqwim), tetapi derajatnya bisa jatuh jika melupakan iman. Hanya orang beriman dan beramal saleh yang mendapat pahala tanpa putus di sisi Allah Hakim Yang Paling Adil."
+        "judul": "Bacaan Panjang: Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\". Secara sederhana, q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh. Ayo kita mengenal Q.S. At-Tin! Nama At-Tin diambil dari ayat pertama yang artinya buah tin. Surah ini berada di urutan ke-95 dalam Al-Qur’an dan memiliki 8 ayat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam Q.S. At-Tin, Allah bersumpah dengan 4 hal mulia: buah tin, buah zaitun, Bukit Sinai (tempat Nabi Musa menerima wahyu), dan Kota Makkah yang aman. Inti pesannya: manusia diciptakan paling sempurna (ahsani taqwim), tetapi derajatnya bisa jatuh jika melupakan iman. Hanya orang beriman dan beramal saleh yang mendapat pahala tanpa putus di sisi Allah Hakim Yang Paling Adil. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong. Selain itu, contoh lainnya adalah bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat. Ditambah lagi, at-Tin artinya buah tin, dan termasuk golongan surah Makkiyah. Misalnya ketika menghadapi situasi seperti berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pohon zaitun dikenal sangat kuat dan bisa hidup hingga ratusan tahun, sedangkan buah tin dan zaitun banyak tumbuh subur di kawasan Syam dan Timur Tengah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "B": "Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh.",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai",
+        "B": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "C": "Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh.",
+        "D": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" adalah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" adalah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b6-s1-pg-06",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat. Mereka juga berlatih melalui contoh nyata, yaitu Bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat.."
+        "judul": "Bacaan Panjang: Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\". Secara sederhana, q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh. Ayo kita mengenal Q.S. At-Tin! Nama At-Tin diambil dari ayat pertama yang artinya buah tin. Surah ini berada di urutan ke-95 dalam Al-Qur’an dan memiliki 8 ayat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam Q.S. At-Tin, Allah bersumpah dengan 4 hal mulia: buah tin, buah zaitun, Bukit Sinai (tempat Nabi Musa menerima wahyu), dan Kota Makkah yang aman. Inti pesannya: manusia diciptakan paling sempurna (ahsani taqwim), tetapi derajatnya bisa jatuh jika melupakan iman. Hanya orang beriman dan beramal saleh yang mendapat pahala tanpa putus di sisi Allah Hakim Yang Paling Adil. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong. Selain itu, contoh lainnya adalah bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat. Ditambah lagi, at-Tin artinya buah tin, dan termasuk golongan surah Makkiyah. Misalnya ketika menghadapi situasi seperti berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pohon zaitun dikenal sangat kuat dan bisa hidup hingga ratusan tahun, sedangkan buah tin dan zaitun banyak tumbuh subur di kawasan Syam dan Timur Tengah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat.",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Memotong antrean saat membeli kerupuk udang di warung sekolah"
+        "A": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
+        "B": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "C": "Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat.",
+        "D": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b6-s1-pg-07",
-      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pokok Kandungan Q.S. At-Tin",
-      "soal": "Perhatikan tabel di atas! Pasangan isi singkat yang benar untuk \"Ayat 1–2\" adalah ....",
-      "tabel": {
-        "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
-        "kolom": [
-          "Ayat",
-          "Isi Singkat",
-          "Contoh Sikap"
-        ],
-        "baris": [
-          [
-            "Ayat 1–2",
-            "Demi buah tin, buah zaitun, dan Bukit Sinai",
-            "Bersyukur atas nikmat alam ciptaan Allah"
-          ],
-          [
-            "Ayat 3",
-            "Demi negeri yang aman (Kota Makkah)",
-            "Menjaga keamanan dan ketertiban lingkungan"
-          ],
-          [
-            "Ayat 4",
-            "Manusia diciptakan sebaik-baik bentuk",
-            "Merawat akal dan tubuh dengan hal baik"
-          ],
-          [
-            "Ayat 5–6",
-            "Balasan pahala abadi bagi yang beriman & beramal saleh",
-            "Rajin salat, jujur, dan suka menolong"
-          ],
-          [
-            "Ayat 7–8",
-            "Allah adalah hakim yang paling adil",
-            "Berlaku adil saat bermain bersama teman"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+        "teks": "Pada pelajaran PAI & Budi Pekerti di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\". Secara sederhana, q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an yang terdiri atas 8 ayat, termasuk golongan surah Makkiyah, dan berisi pesan bahwa manusia diciptakan dalam bentuk terbaik serta dimuliakan karena iman dan amal saleh. Ayo kita mengenal Q.S. At-Tin! Nama At-Tin diambil dari ayat pertama yang artinya buah tin. Surah ini berada di urutan ke-95 dalam Al-Qur’an dan memiliki 8 ayat.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam Q.S. At-Tin, Allah bersumpah dengan 4 hal mulia: buah tin, buah zaitun, Bukit Sinai (tempat Nabi Musa menerima wahyu), dan Kota Makkah yang aman. Inti pesannya: manusia diciptakan paling sempurna (ahsani taqwim), tetapi derajatnya bisa jatuh jika melupakan iman. Hanya orang beriman dan beramal saleh yang mendapat pahala tanpa putus di sisi Allah Hakim Yang Paling Adil. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong. Selain itu, contoh lainnya adalah bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Q.S. At-Tin adalah surah ke-95 dalam Al-Qur’an dan terdiri atas 8 ayat. Ditambah lagi, at-Tin artinya buah tin, dan termasuk golongan surah Makkiyah. Misalnya ketika menghadapi situasi seperti berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pohon zaitun dikenal sangat kuat dan bisa hidup hingga ratusan tahun, sedangkan buah tin dan zaitun banyak tumbuh subur di kawasan Syam dan Timur Tengah.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Allah adalah hakim yang paling adil",
-        "B": "Demi buah tin, buah zaitun, dan Bukit Sinai",
-        "C": "Manusia diciptakan sebaik-baik bentuk",
-        "D": "Balasan pahala abadi bagi yang beriman & beramal saleh"
+        "A": "Menganggap sifat munafik sebagai kebiasaan baik dalam berteman",
+        "B": "Berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh.",
+        "C": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "D": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah"
       },
       "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Ayat 1–2\", kolom Isi Singkat menunjukkan: Demi buah tin, buah zaitun, dan Bukit Sinai.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b6-s1-pg-08",
       "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pokok Kandungan Q.S. At-Tin",
-      "soal": "Perhatikan tabel di atas! Pasangan isi singkat yang benar untuk \"Ayat 3\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan isi singkat yang tepat untuk \"Ayat 1–2\" adalah ....",
       "tabel": {
         "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
         "kolom": [
@@ -352,18 +338,20 @@
       },
       "pilihan": {
         "A": "Demi negeri yang aman (Kota Makkah)",
-        "B": "Allah adalah hakim yang paling adil",
-        "C": "Manusia diciptakan sebaik-baik bentuk",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Demi buah tin, buah zaitun, dan Bukit Sinai",
+        "D": "Manusia diciptakan sebaik-baik bentuk"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Ayat 3\", kolom Isi Singkat menunjukkan: Demi negeri yang aman (Kota Makkah).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Ayat 1–2\", kolom Isi Singkat menunjukkan: Demi buah tin, buah zaitun, dan Bukit Sinai.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b6-s1-pg-09",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Ringkasan Pokok Kandungan Q.S. At-Tin",
-      "soal": "Amati tabel di atas! Ayat manakah yang paling sesuai dengan keterangan \"Berlaku adil saat bermain bersama teman\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pokok Kandungan Q.S. At-Tin",
+      "soal": "Perhatikan tabel di atas! Pasangan isi singkat yang tepat untuk \"Ayat 3\" adalah ....",
       "tabel": {
         "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
         "kolom": [
@@ -400,17 +388,70 @@
         ]
       },
       "pilihan": {
-        "A": "Semua pilihan salah",
-        "B": "Ayat 7–8",
-        "C": "Ayat 3",
-        "D": "Tidak termasuk materi"
+        "A": "Demi negeri yang aman (Kota Makkah)",
+        "B": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "C": "Demi buah tin, buah zaitun, dan Bukit Sinai",
+        "D": "Manusia diciptakan sebaik-baik bentuk"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan \"Berlaku adil saat bermain bersama teman\" pada tabel tersebut merujuk pada Ayat 7–8.",
-      "level": "sulit"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Ayat 3\", kolom Isi Singkat menunjukkan: Demi negeri yang aman (Kota Makkah).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pai-b6-s1-pg-10",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Ringkasan Pokok Kandungan Q.S. At-Tin",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Ringkasan Pokok Kandungan Q.S. At-Tin\" di atas! Ayat manakah yang paling sesuai jika diketahui keterangan \"Berlaku adil saat bermain bersama teman\"?",
+      "tabel": {
+        "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
+        "kolom": [
+          "Ayat",
+          "Isi Singkat",
+          "Contoh Sikap"
+        ],
+        "baris": [
+          [
+            "Ayat 1–2",
+            "Demi buah tin, buah zaitun, dan Bukit Sinai",
+            "Bersyukur atas nikmat alam ciptaan Allah"
+          ],
+          [
+            "Ayat 3",
+            "Demi negeri yang aman (Kota Makkah)",
+            "Menjaga keamanan dan ketertiban lingkungan"
+          ],
+          [
+            "Ayat 4",
+            "Manusia diciptakan sebaik-baik bentuk",
+            "Merawat akal dan tubuh dengan hal baik"
+          ],
+          [
+            "Ayat 5–6",
+            "Balasan pahala abadi bagi yang beriman & beramal saleh",
+            "Rajin salat, jujur, dan suka menolong"
+          ],
+          [
+            "Ayat 7–8",
+            "Allah adalah hakim yang paling adil",
+            "Berlaku adil saat bermain bersama teman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Ayat 1–2",
+        "C": "Ayat 7–8",
+        "D": "Ayat 3"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Berlaku adil saat bermain bersama teman\" kembali ke kolom pertama, jawabannya adalah Ayat 7–8.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pai-b6-s1-pg-11",
       "indikator": "Mengamati gambar ilustrasi materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" adalah ....",
       "gambar": {
@@ -419,165 +460,286 @@
         "caption": "Amati ilustrasi tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong."
+        "A": "Menunda waktu salat hingga habis waktunya karena terlalu asyik bermain gawai",
+        "B": "Membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong.",
+        "C": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "D": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi"
       },
-      "kunci": "D",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", misalnya: Membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pai-b6-s1-pg-11",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pai-b6-s1-pg-12",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
+        "A": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "B": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "C": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
         "D": "At-Tin artinya buah tin, dan termasuk golongan surah Makkiyah."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" mengingatkan poin penting: At-Tin artinya buah tin, dan termasuk golongan surah Makkiyah.",
-      "level": "sedang"
-    },
-    {
-      "id": "pai-b6-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"At-Tin\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Para hakim; Allah adalah hakim yang paling adil",
-        "C": "Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95",
-        "D": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"At-Tin\" berarti: Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" menegaskan prinsip: At-Tin artinya buah tin, dan termasuk golongan surah Makkiyah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b6-s1-pg-13",
-      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Makkiyah\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah",
-        "B": "Bentuk penciptaan yang sebaik-baiknya bagi manusia",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama"
+        "A": "Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi",
+        "B": "At-Tin artinya buah tin, dan termasuk golongan surah Makkiyah.",
+        "C": "Orang yang beriman dan beramal saleh memperoleh pahala yang tidak terputus.",
+        "D": "Berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh."
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Makkiyah\" berarti: Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin. Pernyataan yang keliru adalah: \"Mendoakan keburukan atau mengejek teman sekolah yang berbeda pendapat saat diskusi\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pai-b6-s1-pg-14",
-      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Ahsani Taqwim\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Bentuk penciptaan yang sebaik-baiknya bagi manusia",
-        "B": "Para hakim; Allah adalah hakim yang paling adil",
-        "C": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama",
-        "D": "Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah"
+        "A": "Mengabaikan anak yatim dan enggan menyisihkan sebagian rezeki untuk bersedekah",
+        "B": "Q.S. At-Tin merupakan surah Makkiyah urutan ke-95 berjumlah 8 ayat.",
+        "C": "Mengucapkan salam kepada teman dengan nada membentak dan tidak ramah",
+        "D": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi"
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Ahsani Taqwim\" berarti: Bentuk penciptaan yang sebaik-baiknya bagi manusia.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Q.S. At-Tin merupakan surah Makkiyah urutan ke-95 berjumlah 8 ayat.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pai-b6-s1-pg-15",
       "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Amal Saleh\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"At-Tin\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah",
-        "B": "Para hakim; Allah adalah hakim yang paling adil",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "C": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "D": "Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Amal Saleh\" berarti: Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"At-Tin\" berarti: Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-16",
       "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Al-Hakimin\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Makkiyah\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Bentuk penciptaan yang sebaik-baiknya bagi manusia",
-        "B": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama",
-        "C": "Para hakim; Allah adalah hakim yang paling adil",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Para hakim; Allah adalah hakim yang paling adil",
+        "B": "Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah",
+        "C": "Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95",
+        "D": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Al-Hakimin\" berarti: Para hakim; Allah adalah hakim yang paling adil.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Makkiyah\" berarti: Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Ahsani Taqwim\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Al-Hakimin",
-        "C": "At-Tin",
-        "D": "Ringkasan"
+        "A": "Kebiasaan meninggalkan ibadah wajib atau meremehkan aturan salat dan silaturahmi",
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "D": "Bentuk penciptaan yang sebaik-baiknya bagi manusia"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"At-Tin\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Ahsani Taqwim\" berarti: Bentuk penciptaan yang sebaik-baiknya bagi manusia.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-18",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Amal Saleh\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Al-Hakimin",
-        "B": "Makkiyah",
-        "C": "Ringkasan",
-        "D": "Ahsani Taqwim"
+        "A": "Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama",
+        "B": "Perbuatan atau ibadah yang dilakukan tanpa niat ikhlas dan tidak mengikuti tuntunan syariat",
+        "C": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "D": "Bentuk penciptaan yang sebaik-baiknya bagi manusia"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Makkiyah\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Amal Saleh\" berarti: Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-19",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bentuk penciptaan yang sebaik-baiknya bagi manusia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "Dalam materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\", arti dari istilah \"Al-Hakimin\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Makkiyah",
-        "B": "Ringkasan",
-        "C": "Catatan",
-        "D": "Ahsani Taqwim"
+        "A": "Tindakan membalas keburukan dengan kemarahan tanpa mengutamakan adab Islami",
+        "B": "Sikap tergesa-gesa, sombong, dan tidak peduli saat berinteraksi dengan teman atau tetangga",
+        "C": "Bentuk penciptaan yang sebaik-baiknya bagi manusia",
+        "D": "Para hakim; Allah adalah hakim yang paling adil"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ahsani Taqwim\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Al-Hakimin\" berarti: Para hakim; Allah adalah hakim yang paling adil.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pai-b6-s1-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Nama buah tin yang dijadikan sumpah Allah pada ayat pertama surah ke-95\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Catatan",
+        "A": "At-Tin",
         "B": "Ahsani Taqwim",
-        "C": "Makkiyah",
+        "C": "Al-Hakimin",
         "D": "Amal Saleh"
       },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"At-Tin\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b6-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Golongan surah Al-Qur’an yang diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Amal Saleh",
+        "C": "At-Tin",
+        "D": "Makkiyah"
+      },
       "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Makkiyah\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b6-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bentuk penciptaan yang sebaik-baiknya bagi manusia\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ahsani Taqwim",
+        "B": "Ringkasan",
+        "C": "Catatan",
+        "D": "Amal Saleh"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ahsani Taqwim\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b6-s1-pg-23",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perbuatan baik yang sesuai ajaran agama dan bermanfaat bagi sesama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Al-Hakimin",
+        "B": "Ahsani Taqwim",
+        "C": "Amal Saleh",
+        "D": "Ringkasan"
+      },
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Amal Saleh\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b6-s1-pg-24",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Para hakim; Allah adalah hakim yang paling adil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ahsani Taqwim",
+        "B": "Al-Hakimin",
+        "C": "At-Tin",
+        "D": "Lampiran"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Al-Hakimin\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pai-b6-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "Perhatikan tabel \"Ringkasan Pokok Kandungan Q.S. At-Tin\" di atas! Data pada kolom isi singkat untuk \"Ayat 4\" adalah ....",
+      "tabel": {
+        "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
+        "kolom": [
+          "Ayat",
+          "Isi Singkat",
+          "Contoh Sikap"
+        ],
+        "baris": [
+          [
+            "Ayat 1–2",
+            "Demi buah tin, buah zaitun, dan Bukit Sinai",
+            "Bersyukur atas nikmat alam ciptaan Allah"
+          ],
+          [
+            "Ayat 3",
+            "Demi negeri yang aman (Kota Makkah)",
+            "Menjaga keamanan dan ketertiban lingkungan"
+          ],
+          [
+            "Ayat 4",
+            "Manusia diciptakan sebaik-baik bentuk",
+            "Merawat akal dan tubuh dengan hal baik"
+          ],
+          [
+            "Ayat 5–6",
+            "Balasan pahala abadi bagi yang beriman & beramal saleh",
+            "Rajin salat, jujur, dan suka menolong"
+          ],
+          [
+            "Ayat 7–8",
+            "Allah adalah hakim yang paling adil",
+            "Berlaku adil saat bermain bersama teman"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Demi negeri yang aman (Kota Makkah)",
+        "B": "Balasan pahala abadi bagi yang beriman & beramal saleh",
+        "C": "Manusia diciptakan sebaik-baik bentuk",
+        "D": "Demi buah tin, buah zaitun, dan Bukit Sinai"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Ringkasan Pokok Kandungan Q.S. At-Tin, Ayat 4 memiliki isi singkat: Manusia diciptakan sebaik-baik bentuk.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     }
   ],
   "uraian": [
     {
       "id": "pai-b6-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali pengertian dari \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -587,7 +749,7 @@
     },
     {
       "id": "pai-b6-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -597,7 +759,7 @@
     },
     {
       "id": "pai-b6-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -607,7 +769,7 @@
     },
     {
       "id": "pai-b6-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -617,7 +779,7 @@
     },
     {
       "id": "pai-b6-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) At-Tin, (b) Makkiyah, dan (c) Ahsani Taqwim!",
       "skor": 9,
       "barisJawaban": 4,
@@ -627,7 +789,7 @@
     },
     {
       "id": "pai-b6-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Tuliskan kembali rangkuman materi \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -637,7 +799,7 @@
     },
     {
       "id": "pai-b6-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Amal Saleh\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -647,8 +809,8 @@
     },
     {
       "id": "pai-b6-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Perhatikan tabel \"Ringkasan Pokok Kandungan Q.S. At-Tin\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Ringkasan Pokok Kandungan Q.S. At-Tin\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Ringkasan Pokok Kandungan Q.S. At-Tin",
         "kolom": [
@@ -684,36 +846,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Ayat 1–2: Demi buah tin, buah zaitun, dan Bukit Sinai; Ayat 3: Demi negeri yang aman (Kota Makkah)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pai-b6-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Pernahkah kamu mendengar nama buah tin dan buah zaitun saat mengaji di TPQ Porong?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu mendengar nama buah tin dan buah zaitun saat mengaji di TPQ Porong?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Membaca, Arti, dan Pesan Pokok Q.S. At-Tin, misalnya: Membaca Q.S. At-Tin dengan tartil bersama teman saat tadarus pagi di SD/MI Kecamatan Porong.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pai-b6-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Membaca, Arti, dan Pesan Pokok Q.S. At-Tin\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
         "alt": "Ilustrasi materi Membaca, Arti, dan Pesan Pokok Q.S. At-Tin untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Membaca, Arti, dan Pesan Pokok Q.S. At-Tin berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Membaca, Arti, dan Pesan Pokok Q.S. At-Tin, misalnya: Bersyukur atas nikmat tubuh yang sehat dengan menjaga kebersihan diri dan rajin salat. dan Berbuat baik kepada orang tua, guru, dan tetangga sebagai wujud amal saleh..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

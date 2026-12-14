@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -144,7 +144,7 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Komposisi dan Dekomposisi Bangun Datar. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 5, tentang Komposisi dan Dekomposisi Bangun Datar. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "matematika-b5-s2-pg-01",
@@ -152,98 +152,83 @@
       "soal": "Dua buah persegi dengan sisi masing-masing 5 cm digabungkan berdampingan tanpa celah. Bangun baru dan luas totalnya adalah ....",
       "pilihan": {
         "A": "Persegi dengan luas 25 cm²",
-        "B": "Persegi panjang dengan luas 50 cm²",
+        "B": "Segitiga dengan luas 50 cm²",
         "C": "Trapesium dengan luas 40 cm²",
-        "D": "Segitiga dengan luas 50 cm²"
+        "D": "Persegi panjang dengan luas 50 cm²"
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Luas 1 persegi = 5 × 5 = 25 cm². Dua persegi = 25 + 25 = 50 cm² berbentuk persegi panjang (10 cm × 5 cm).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Komposisi dan Dekomposisi Bangun Datar\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Komposisi dan Dekomposisi Bangun Datar\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Komposisi dan Dekomposisi Bangun Datar",
-        "teks": "Saat menemui bentuk halaman yang tidak biasa (seperti huruf L), gunakan dekomposisi: potong menjadi dua persegi panjang, hitung luas masing-masing, lalu jumlahkan! Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang."
+        "judul": "Bacaan Panjang: Komposisi dan Dekomposisi Bangun Datar",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Komposisi dan Dekomposisi Bangun Datar\". Secara sederhana, komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Saat menemui bentuk halaman yang tidak biasa (seperti huruf L), gunakan dekomposisi: potong menjadi dua persegi panjang, hitung luas masing-masing, lalu jumlahkan!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Matematika Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Selain itu, contoh lainnya adalah komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru. Ditambah lagi, dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana. Misalnya ketika menghadapi situasi seperti dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana.",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
+        "B": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana.",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar"
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Komposisi dan Dekomposisi Bangun Datar\" adalah: Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Komposisi dan Dekomposisi Bangun Datar\" adalah: Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Komposisi dan Dekomposisi Bangun Datar\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Komposisi dan Dekomposisi Bangun Datar. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru. Mereka juga berlatih melalui contoh nyata, yaitu Komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah.."
+        "judul": "Bacaan Panjang: Komposisi dan Dekomposisi Bangun Datar",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Komposisi dan Dekomposisi Bangun Datar\". Secara sederhana, komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Saat menemui bentuk halaman yang tidak biasa (seperti huruf L), gunakan dekomposisi: potong menjadi dua persegi panjang, hitung luas masing-masing, lalu jumlahkan!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Matematika Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Selain itu, contoh lainnya adalah komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru. Ditambah lagi, dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana. Misalnya ketika menghadapi situasi seperti dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru.",
+        "C": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b5-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Komposisi dan Dekomposisi Bangun",
-      "soal": "Perhatikan tabel di atas! Pasangan proses yang benar untuk \"2 segitiga siku-siku sama kaki\" adalah ....",
-      "tabel": {
-        "judul": "Contoh Komposisi dan Dekomposisi Bangun",
-        "kolom": [
-          "Bangun Awal",
-          "Proses",
-          "Hasil Bangun"
-        ],
-        "baris": [
-          [
-            "2 segitiga siku-siku sama kaki",
-            "Komposisi (digabung)",
-            "1 persegi"
-          ],
-          [
-            "1 persegi panjang + 1 segitiga",
-            "Komposisi (digabung)",
-            "Bentuk rumah / panah"
-          ],
-          [
-            "1 belah ketupat (potong 2 diagonal)",
-            "Dekomposisi (diurai)",
-            "4 segitiga siku-siku"
-          ],
-          [
-            "1 trapesium sama kaki",
-            "Dekomposisi (diurai)",
-            "1 persegi panjang + 2 segitiga siku-siku"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Komposisi dan Dekomposisi Bangun Datar\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Komposisi dan Dekomposisi Bangun Datar",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Komposisi dan Dekomposisi Bangun Datar\". Secara sederhana, komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Saat menemui bentuk halaman yang tidak biasa (seperti huruf L), gunakan dekomposisi: potong menjadi dua persegi panjang, hitung luas masing-masing, lalu jumlahkan!\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Matematika Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Selain itu, contoh lainnya adalah komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru. Ditambah lagi, dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana. Misalnya ketika menghadapi situasi seperti dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Dekomposisi (diurai)",
-        "D": "Komposisi (digabung)"
+        "A": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "B": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "C": "Dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku.",
+        "D": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)"
       },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"2 segitiga siku-siku sama kaki\", kolom Proses menunjukkan: Komposisi (digabung).",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Contoh Komposisi dan Dekomposisi Bangun",
-      "soal": "Perhatikan tabel di atas! Pasangan proses yang benar untuk \"1 persegi panjang + 1 segitiga\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan proses yang tepat untuk \"2 segitiga siku-siku sama kaki\" adalah ....",
       "tabel": {
         "judul": "Contoh Komposisi dan Dekomposisi Bangun",
         "kolom": [
@@ -276,18 +261,20 @@
       },
       "pilihan": {
         "A": "Komposisi (digabung)",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Dekomposisi (diurai)"
+        "B": "Dekomposisi (diurai)",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
       },
       "kunci": "A",
-      "pembahasan": "Pada baris tabel \"1 persegi panjang + 1 segitiga\", kolom Proses menunjukkan: Komposisi (digabung).",
-      "level": "sedang"
+      "pembahasan": "Pada baris tabel \"2 segitiga siku-siku sama kaki\", kolom Proses menunjukkan: Komposisi (digabung).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Contoh Komposisi dan Dekomposisi Bangun",
-      "soal": "Amati tabel di atas! Bangun Awal manakah yang paling sesuai dengan keterangan \"1 persegi panjang + 2 segitiga siku-siku\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Contoh Komposisi dan Dekomposisi Bangun",
+      "soal": "Perhatikan tabel di atas! Pasangan proses yang tepat untuk \"1 persegi panjang + 1 segitiga\" adalah ....",
       "tabel": {
         "judul": "Contoh Komposisi dan Dekomposisi Bangun",
         "kolom": [
@@ -319,17 +306,65 @@
         ]
       },
       "pilihan": {
-        "A": "1 trapesium sama kaki",
-        "B": "1 belah ketupat (potong 2 diagonal)",
-        "C": "Kategori lain di luar tabel",
-        "D": "2 segitiga siku-siku sama kaki"
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "C": "Dekomposisi (diurai)",
+        "D": "Komposisi (digabung)"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan \"1 persegi panjang + 2 segitiga siku-siku\" pada tabel tersebut merujuk pada 1 trapesium sama kaki.",
-      "level": "sulit"
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"1 persegi panjang + 1 segitiga\", kolom Proses menunjukkan: Komposisi (digabung).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Contoh Komposisi dan Dekomposisi Bangun",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Contoh Komposisi dan Dekomposisi Bangun\" di atas! Bangun Awal manakah yang paling sesuai jika diketahui keterangan \"1 persegi panjang + 2 segitiga siku-siku\"?",
+      "tabel": {
+        "judul": "Contoh Komposisi dan Dekomposisi Bangun",
+        "kolom": [
+          "Bangun Awal",
+          "Proses",
+          "Hasil Bangun"
+        ],
+        "baris": [
+          [
+            "2 segitiga siku-siku sama kaki",
+            "Komposisi (digabung)",
+            "1 persegi"
+          ],
+          [
+            "1 persegi panjang + 1 segitiga",
+            "Komposisi (digabung)",
+            "Bentuk rumah / panah"
+          ],
+          [
+            "1 belah ketupat (potong 2 diagonal)",
+            "Dekomposisi (diurai)",
+            "4 segitiga siku-siku"
+          ],
+          [
+            "1 trapesium sama kaki",
+            "Dekomposisi (diurai)",
+            "1 persegi panjang + 2 segitiga siku-siku"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "1 persegi panjang + 1 segitiga",
+        "B": "1 belah ketupat (potong 2 diagonal)",
+        "C": "1 trapesium sama kaki",
+        "D": "Semua pilihan tidak cocok"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"1 persegi panjang + 2 segitiga siku-siku\" kembali ke kolom pertama, jawabannya adalah 1 trapesium sama kaki.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Komposisi dan Dekomposisi Bangun Datar\" adalah ....",
       "gambar": {
@@ -338,176 +373,232 @@
         "caption": "Amati ilustrasi tentang Komposisi dan Dekomposisi Bangun Datar berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Komposisi dan Dekomposisi Bangun Datar\", misalnya: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "matematika-b5-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Komposisi dan Dekomposisi Bangun Datar\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "matematika-b5-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Komposisi dan Dekomposisi Bangun Datar\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Komposisi dan Dekomposisi Bangun Datar untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Komposisi dan Dekomposisi Bangun Datar berikut."
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana."
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana.",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
-      "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Komposisi dan Dekomposisi Bangun Datar\" mengingatkan poin penting: Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b5-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Komposisi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Menggabungkan beberapa bangun datar menjadi bangun baru"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Komposisi\" berarti: Menggabungkan beberapa bangun datar menjadi bangun baru.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Ilustrasi dan materi \"Komposisi dan Dekomposisi Bangun Datar\" menegaskan prinsip: Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Dekomposisi\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Komposisi dan Dekomposisi Bangun Datar\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Dua bangun yang bentuk dan ukurannya tepat sama",
-        "B": "Memecah atau menguraikan satu bangun menjadi beberapa bagian",
-        "C": "Menggabungkan beberapa bangun datar menjadi bangun baru",
-        "D": "Permainan puzzle tradisional terdiri atas 7 keping bangun datar"
+        "A": "Tangram klasik memiliki 7 keping bangun datar (5 segitiga, 1 persegi, 1 jajar genjang).",
+        "B": "Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana.",
+        "C": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "D": "Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang."
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Dekomposisi\" berarti: Memecah atau menguraikan satu bangun menjadi beberapa bagian.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Komposisi dan Dekomposisi Bangun Datar. Pernyataan yang keliru adalah: \"Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b5-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Tangram\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Komposisi dan Dekomposisi Bangun Datar\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Dua bangun yang bentuk dan ukurannya tepat sama",
-        "C": "Permainan puzzle tradisional terdiri atas 7 keping bangun datar",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "C": "Komposisi menggabungkan bangun; dekomposisi menguraikan bangun.",
+        "D": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Tangram\" berarti: Permainan puzzle tradisional terdiri atas 7 keping bangun datar.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Komposisi menggabungkan bangun; dekomposisi menguraikan bangun.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Kongruen / Identik\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Komposisi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Memecah atau menguraikan satu bangun menjadi beberapa bagian",
+        "A": "Satu bidang datar yang tersusun dari lebih dari satu bangun dasar",
         "B": "Dua bangun yang bentuk dan ukurannya tepat sama",
-        "C": "Satu bidang datar yang tersusun dari lebih dari satu bangun dasar",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Menggabungkan beberapa bangun datar menjadi bangun baru",
+        "D": "Permainan puzzle tradisional terdiri atas 7 keping bangun datar"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Kongruen / Identik\" berarti: Dua bangun yang bentuk dan ukurannya tepat sama.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Komposisi\" berarti: Menggabungkan beberapa bangun datar menjadi bangun baru.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Bangun Gabungan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Dekomposisi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Satu bidang datar yang tersusun dari lebih dari satu bangun dasar",
-        "B": "Memecah atau menguraikan satu bangun menjadi beberapa bagian",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Memecah atau menguraikan satu bangun menjadi beberapa bagian",
+        "B": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "C": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "D": "Dua bangun yang bentuk dan ukurannya tepat sama"
       },
       "kunci": "A",
-      "pembahasan": "Istilah \"Bangun Gabungan\" berarti: Satu bidang datar yang tersusun dari lebih dari satu bangun dasar.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Dekomposisi\" berarti: Memecah atau menguraikan satu bangun menjadi beberapa bagian.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Menggabungkan beberapa bangun datar menjadi bangun baru\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Tangram\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kongruen / Identik",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "Komposisi"
+        "A": "Dua bangun yang bentuk dan ukurannya tepat sama",
+        "B": "Permainan puzzle tradisional terdiri atas 7 keping bangun datar",
+        "C": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Komposisi\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Tangram\" berarti: Permainan puzzle tradisional terdiri atas 7 keping bangun datar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Memecah atau menguraikan satu bangun menjadi beberapa bagian\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Kongruen / Identik\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Ringkasan",
-        "C": "Catatan",
-        "D": "Dekomposisi"
+        "A": "Dua bangun yang bentuk dan ukurannya tepat sama",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Memecah atau menguraikan satu bangun menjadi beberapa bagian"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dekomposisi\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Kongruen / Identik\" berarti: Dua bangun yang bentuk dan ukurannya tepat sama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Permainan puzzle tradisional terdiri atas 7 keping bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Dalam materi \"Komposisi dan Dekomposisi Bangun Datar\", arti dari istilah \"Bangun Gabungan\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Dekomposisi",
-        "B": "Kongruen / Identik",
-        "C": "Tangram",
-        "D": "Ringkasan"
+        "A": "Satu bidang datar yang tersusun dari lebih dari satu bangun dasar",
+        "B": "Dua bangun yang bentuk dan ukurannya tepat sama",
+        "C": "Permainan puzzle tradisional terdiri atas 7 keping bangun datar",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tangram\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Bangun Gabungan\" berarti: Satu bidang datar yang tersusun dari lebih dari satu bangun dasar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Dua bangun yang bentuk dan ukurannya tepat sama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Menggabungkan beberapa bangun datar menjadi bangun baru\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
+        "A": "Komposisi",
         "B": "Kongruen / Identik",
-        "C": "Bangun Gabungan",
-        "D": "Dekomposisi"
+        "C": "Lampiran",
+        "D": "Bangun Gabungan"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kongruen / Identik\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Komposisi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Satu bidang datar yang tersusun dari lebih dari satu bangun dasar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Memecah atau menguraikan satu bangun menjadi beberapa bagian\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Kongruen / Identik",
-        "B": "Tangram",
-        "C": "Bangun Gabungan",
+        "A": "Dekomposisi",
+        "B": "Lampiran",
+        "C": "Tangram",
         "D": "Komposisi"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bangun Gabungan\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Dekomposisi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b5-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Permainan puzzle tradisional terdiri atas 7 keping bangun datar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Bangun Gabungan",
+        "C": "Lampiran",
+        "D": "Tangram"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Tangram\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Dua bangun yang bentuk dan ukurannya tepat sama\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Ringkasan",
+        "C": "Dekomposisi",
+        "D": "Kongruen / Identik"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kongruen / Identik\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Satu bidang datar yang tersusun dari lebih dari satu bangun dasar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Tangram",
+        "B": "Bangun Gabungan",
+        "C": "Kongruen / Identik",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Bangun Gabungan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Perhatikan tabel \"Contoh Komposisi dan Dekomposisi Bangun\" di atas! Data pada kolom proses untuk \"1 belah ketupat (potong 2 diagonal)\" adalah ....",
       "tabel": {
@@ -542,16 +633,18 @@
       },
       "pilihan": {
         "A": "Komposisi (digabung)",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
         "C": "Dekomposisi (diurai)",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "D": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Contoh Komposisi dan Dekomposisi Bangun, 1 belah ketupat (potong 2 diagonal) memiliki proses: Dekomposisi (diurai).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "matematika-b5-s2-pg-20",
+      "id": "matematika-b5-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Perhatikan tabel \"Contoh Komposisi dan Dekomposisi Bangun\" di atas! Data pada kolom proses untuk \"1 trapesium sama kaki\" adalah ....",
       "tabel": {
@@ -585,20 +678,54 @@
         ]
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Dekomposisi (diurai)",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "B": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "C": "Komposisi (digabung)",
+        "D": "Dekomposisi (diurai)"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Pada tabel Contoh Komposisi dan Dekomposisi Bangun, 1 trapesium sama kaki memiliki proses: Dekomposisi (diurai).",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Komposisi dan Dekomposisi Bangun Datar\"?",
+      "pilihan": {
+        "A": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "B": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "C": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "D": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "matematika-b5-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "Salah satu contoh penerapan materi \"Komposisi dan Dekomposisi Bangun Datar\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "B": "Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
+        "C": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.\" merupakan contoh penerapan nyata dari Komposisi dan Dekomposisi Bangun Datar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "matematika-b5-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali pengertian dari \"Komposisi dan Dekomposisi Bangun Datar\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -608,7 +735,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Komposisi dan Dekomposisi Bangun Datar\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -618,7 +745,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Komposisi dan Dekomposisi Bangun Datar\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -628,7 +755,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Komposisi dan Dekomposisi Bangun Datar\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -638,7 +765,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Komposisi, (b) Dekomposisi, dan (c) Tangram!",
       "skor": 9,
       "barisJawaban": 4,
@@ -648,7 +775,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Tuliskan kembali rangkuman materi \"Komposisi dan Dekomposisi Bangun Datar\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -658,7 +785,7 @@
     },
     {
       "id": "matematika-b5-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Kongruen / Identik\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -668,8 +795,8 @@
     },
     {
       "id": "matematika-b5-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Perhatikan tabel \"Contoh Komposisi dan Dekomposisi Bangun\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Contoh Komposisi dan Dekomposisi Bangun\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Contoh Komposisi dan Dekomposisi Bangun",
         "kolom": [
@@ -700,36 +827,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "2 segitiga siku-siku sama kaki: Komposisi (digabung); 1 persegi panjang + 1 segitiga: Komposisi (digabung)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "matematika-b5-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Jika kamu memotong kertas persegi menurut garis diagonalnya, bangun apa yang terbentuk?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika kamu memotong kertas persegi menurut garis diagonalnya, bangun apa yang terbentuk?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Komposisi dan Dekomposisi Bangun Datar, misalnya: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "matematika-b5-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Komposisi dan Dekomposisi Bangun Datar\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Komposisi dan Dekomposisi Bangun Datar\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
         "alt": "Ilustrasi materi Komposisi dan Dekomposisi Bangun Datar untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Komposisi dan Dekomposisi Bangun Datar berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Komposisi dan Dekomposisi Bangun Datar, misalnya: Komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah. dan Dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

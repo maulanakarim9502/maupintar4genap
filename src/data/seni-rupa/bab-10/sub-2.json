@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,62 +140,137 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 10, tentang Membuat dan Memainkan Shadow Puppet Sederhana. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 10, tentang Membuat dan Memainkan Shadow Puppet Sederhana. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-rupa-b10-s2-pg-01",
       "indikator": "Menyebutkan bahan, langkah membuat wayang karton bersendi, dan kerja sama pementasan.",
       "soal": "Mengapa tokoh shadow puppet biasanya digambar dari tampak samping (profil)?",
       "pilihan": {
-        "A": "Agar kertas tidak perlu digunting sama sekali",
-        "B": "Agar bentuk wajah, paruh, atau tubuh tokoh terlihat jelas pada siluet bayangan",
+        "A": "Agar bentuk wajah, paruh, atau tubuh tokoh terlihat jelas pada siluet bayangan",
+        "B": "Agar kertas tidak perlu digunting sama sekali",
         "C": "Supaya wayang tidak menghasilkan bayangan",
         "D": "Karena kertas karton hanya bisa dilipat satu kali"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Pada bayangan gelap (siluet), bentuk wajah tampak depan sulit dibedakan dibandingkan tampak samping.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Membuat dan Memainkan Shadow Puppet Sederhana\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Membuat dan Memainkan Shadow Puppet Sederhana\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Membuat dan Memainkan Shadow Puppet Sederhana",
-        "teks": "Pementasan singkat 2–3 menit di dalam ruangan redup akan terasa ajaib! Pastikan dialog diucapkan lantang dan bergantian sesuai karakter tokoh. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari."
+        "judul": "Bacaan Panjang: Membuat dan Memainkan Shadow Puppet Sederhana",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membuat dan Memainkan Shadow Puppet Sederhana\". Secara sederhana, pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya. Pementasan singkat 2–3 menit di dalam ruangan redup akan terasa ajaib! Pastikan dialog diucapkan lantang dan bergantian sesuai karakter tokoh.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 10, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari. Selain itu, contoh lainnya adalah menggambar tokoh tampak samping (profil) agar bentuk hidung, paruh, atau ekor terlihat jelas di bayangan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali. Ditambah lagi, bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu. Misalnya ketika menghadapi situasi seperti memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain di Indonesia, tradisi shadow puppet juga populer di Tiongkok, India, Turki, dan Thailand dengan keunikan masing-masing!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya.",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya."
       },
-      "kunci": "A",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Membuat dan Memainkan Shadow Puppet Sederhana\" adalah: Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Membuat dan Memainkan Shadow Puppet Sederhana\" adalah: Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Membuat dan Memainkan Shadow Puppet Sederhana\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Membuat dan Memainkan Shadow Puppet Sederhana. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali. Mereka juga berlatih melalui contoh nyata, yaitu Menggambar tokoh tampak samping (profil) agar bentuk hidung, paruh, atau ekor terlihat jelas di bayangan.."
+        "judul": "Bacaan Panjang: Membuat dan Memainkan Shadow Puppet Sederhana",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membuat dan Memainkan Shadow Puppet Sederhana\". Secara sederhana, pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya. Pementasan singkat 2–3 menit di dalam ruangan redup akan terasa ajaib! Pastikan dialog diucapkan lantang dan bergantian sesuai karakter tokoh.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 10, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari. Selain itu, contoh lainnya adalah menggambar tokoh tampak samping (profil) agar bentuk hidung, paruh, atau ekor terlihat jelas di bayangan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali. Ditambah lagi, bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu. Misalnya ketika menghadapi situasi seperti memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain di Indonesia, tradisi shadow puppet juga populer di Tiongkok, India, Turki, dan Thailand dengan keunikan masing-masing!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali.",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali.",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
       },
-      "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-04",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Membuat dan Memainkan Shadow Puppet Sederhana\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Membuat dan Memainkan Shadow Puppet Sederhana",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Membuat dan Memainkan Shadow Puppet Sederhana\". Secara sederhana, pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya. Pementasan singkat 2–3 menit di dalam ruangan redup akan terasa ajaib! Pastikan dialog diucapkan lantang dan bergantian sesuai karakter tokoh.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 10, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari. Selain itu, contoh lainnya adalah menggambar tokoh tampak samping (profil) agar bentuk hidung, paruh, atau ekor terlihat jelas di bayangan.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Gambar tokoh wayang sebaiknya tampak samping (profil) agar siluet mudah dikenali. Ditambah lagi, bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu. Misalnya ketika menghadapi situasi seperti memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain di Indonesia, tradisi shadow puppet juga populer di Tiongkok, India, Turki, dan Thailand dengan keunikan masing-masing!",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak.",
+        "D": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama"
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Pembagian Peran Pementasan Shadow Puppet",
-      "soal": "Perhatikan tabel di atas! Pasangan tugas utama yang benar untuk \"Dalang / Pemain\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan tugas utama yang tepat untuk \"Dalang / Pemain\" adalah ....",
+      "tabel": {
+        "judul": "Pembagian Peran Pementasan Shadow Puppet",
+        "kolom": [
+          "Peran",
+          "Tugas Utama",
+          "Sikap Penting"
+        ],
+        "baris": [
+          [
+            "Dalang / Pemain",
+            "Menggerakkan tangkai wayang & dialog",
+            "Ekspresif & lancar"
+          ],
+          [
+            "Narator",
+            "Membaca pembuka & penutup cerita",
+            "Suara jelas & intonasi tepat"
+          ],
+          [
+            "Penata Cahaya",
+            "Menyorotkan senter stabil ke layar",
+            "Tenang & fokus"
+          ],
+          [
+            "Penata Suara",
+            "Memberi bunyi musik/efek sederhana",
+            "Peka terhadap adegan"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Menyorotkan senter stabil ke layar",
+        "D": "Menggerakkan tangkai wayang & dialog"
+      },
+      "kunci": "D",
+      "pembahasan": "Pada baris tabel \"Dalang / Pemain\", kolom Tugas Utama menunjukkan: Menggerakkan tangkai wayang & dialog.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-06",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pembagian Peran Pementasan Shadow Puppet",
+      "soal": "Perhatikan tabel di atas! Pasangan tugas utama yang tepat untuk \"Narator\" adalah ....",
       "tabel": {
         "judul": "Pembagian Peran Pementasan Shadow Puppet",
         "kolom": [
@@ -228,62 +303,20 @@
       },
       "pilihan": {
         "A": "Memberi bunyi musik/efek sederhana",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Menggerakkan tangkai wayang & dialog"
-      },
-      "kunci": "D",
-      "pembahasan": "Pada baris tabel \"Dalang / Pemain\", kolom Tugas Utama menunjukkan: Menggerakkan tangkai wayang & dialog.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b10-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel Pembagian Peran Pementasan Shadow Puppet",
-      "soal": "Perhatikan tabel di atas! Pasangan tugas utama yang benar untuk \"Narator\" adalah ....",
-      "tabel": {
-        "judul": "Pembagian Peran Pementasan Shadow Puppet",
-        "kolom": [
-          "Peran",
-          "Tugas Utama",
-          "Sikap Penting"
-        ],
-        "baris": [
-          [
-            "Dalang / Pemain",
-            "Menggerakkan tangkai wayang & dialog",
-            "Ekspresif & lancar"
-          ],
-          [
-            "Narator",
-            "Membaca pembuka & penutup cerita",
-            "Suara jelas & intonasi tepat"
-          ],
-          [
-            "Penata Cahaya",
-            "Menyorotkan senter stabil ke layar",
-            "Tenang & fokus"
-          ],
-          [
-            "Penata Suara",
-            "Memberi bunyi musik/efek sederhana",
-            "Peka terhadap adegan"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
         "B": "Membaca pembuka & penutup cerita",
-        "C": "Menggerakkan tangkai wayang & dialog",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
       "kunci": "B",
       "pembahasan": "Pada baris tabel \"Narator\", kolom Tugas Utama menunjukkan: Membaca pembuka & penutup cerita.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b10-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Pembagian Peran Pementasan Shadow Puppet",
-      "soal": "Amati tabel di atas! Peran manakah yang paling sesuai dengan keterangan \"Peka terhadap adegan\"?",
+      "id": "seni-rupa-b10-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Pembagian Peran Pementasan Shadow Puppet",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Pembagian Peran Pementasan Shadow Puppet\" di atas! Peran manakah yang paling sesuai jika diketahui keterangan \"Peka terhadap adegan\"?",
       "tabel": {
         "judul": "Pembagian Peran Pementasan Shadow Puppet",
         "kolom": [
@@ -315,17 +348,19 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
+        "A": "Semua pilihan tidak cocok",
         "B": "Penata Cahaya",
-        "C": "Narator",
+        "C": "Bukan bagian dari tabel",
         "D": "Penata Suara"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan \"Peka terhadap adegan\" pada tabel tersebut merujuk pada Penata Suara.",
-      "level": "sulit"
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Peka terhadap adegan\" kembali ke kolom pertama, jawabannya adalah Penata Suara.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
-      "id": "seni-rupa-b10-s2-pg-07",
+      "id": "seni-rupa-b10-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Membuat dan Memainkan Shadow Puppet Sederhana\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Membuat dan Memainkan Shadow Puppet Sederhana berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari.",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari."
       },
-      "kunci": "B",
+      "kunci": "D",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Membuat dan Memainkan Shadow Puppet Sederhana\", misalnya: Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-rupa-b10-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-rupa-b10-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Membuat dan Memainkan Shadow Puppet Sederhana\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Membuat dan Memainkan Shadow Puppet Sederhana untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Membuat dan Memainkan Shadow Puppet Sederhana berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "D": "Bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu."
-      },
-      "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Membuat dan Memainkan Shadow Puppet Sederhana\" mengingatkan poin penting: Bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b10-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Profil (Tampak Samping)\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Bentuk gambar dari sisi samping",
-        "C": "Pembaca jalannya cerita dalam pertunjukan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu.",
+        "C": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
       "kunci": "B",
-      "pembahasan": "Istilah \"Profil (Tampak Samping)\" berarti: Bentuk gambar dari sisi samping.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Membuat dan Memainkan Shadow Puppet Sederhana\" menegaskan prinsip: Bahan utama shadow puppet kelas: karton tebal tidak tembus cahaya dan tangkai bambu.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Karton Duplex / Hitam\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Membuat dan Memainkan Shadow Puppet Sederhana\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Pembaca jalannya cerita dalam pertunjukan",
-        "B": "Bentuk gambar dari sisi samping",
-        "C": "Kertas tebal tidak tembus cahaya",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Melubangi sedikit bagian mata atau motif baju membuat cahaya tembus lebih artistik.",
+        "B": "Profil yang jelas dan karton gelap menghasilkan siluet shadow puppet yang bagus.",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Ujung tusuk sate/bambu yang runcing harus dipotong tumpul demi keselamatan."
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Karton Duplex / Hitam\" berarti: Kertas tebal tidak tembus cahaya.",
-      "level": "mudah"
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Membuat dan Memainkan Shadow Puppet Sederhana. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Sendi Wayang\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Membuat dan Memainkan Shadow Puppet Sederhana\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kertas tebal tidak tembus cahaya",
-        "D": "Sambungan lengan yang bisa digerakkan bebas"
+        "A": "Profil yang jelas dan karton gelap menghasilkan siluet shadow puppet yang bagus.",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "C": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "D": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang"
       },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Sendi Wayang\" berarti: Sambungan lengan yang bisa digerakkan bebas.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Profil yang jelas dan karton gelap menghasilkan siluet shadow puppet yang bagus.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Narator\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Profil (Tampak Samping)\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kertas tebal tidak tembus cahaya",
-        "B": "Pembaca jalannya cerita dalam pertunjukan",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Bunyi tiruan pendukung suasana pementasan"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Bentuk gambar dari sisi samping",
+        "D": "Sambungan lengan yang bisa digerakkan bebas"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Narator\" berarti: Pembaca jalannya cerita dalam pertunjukan.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Profil (Tampak Samping)\" berarti: Bentuk gambar dari sisi samping.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Efek Suara\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Karton Duplex / Hitam\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Bunyi tiruan pendukung suasana pementasan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Bunyi tiruan pendukung suasana pementasan",
+        "B": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "C": "Kertas tebal tidak tembus cahaya",
+        "D": "Bentuk gambar dari sisi samping"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Efek Suara\" berarti: Bunyi tiruan pendukung suasana pementasan.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Karton Duplex / Hitam\" berarti: Kertas tebal tidak tembus cahaya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bentuk gambar dari sisi samping\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Sendi Wayang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Profil (Tampak Samping)",
-        "B": "Lampiran",
-        "C": "Karton Duplex / Hitam",
-        "D": "Efek Suara"
+        "A": "Sambungan lengan yang bisa digerakkan bebas",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Kertas tebal tidak tembus cahaya",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
       "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Profil (Tampak Samping)\".",
-      "level": "sedang"
+      "pembahasan": "Istilah \"Sendi Wayang\" berarti: Sambungan lengan yang bisa digerakkan bebas.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kertas tebal tidak tembus cahaya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Narator\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Efek Suara",
-        "B": "Lampiran",
-        "C": "Karton Duplex / Hitam",
-        "D": "Narator"
+        "A": "Pembaca jalannya cerita dalam pertunjukan",
+        "B": "Kertas tebal tidak tembus cahaya",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Karton Duplex / Hitam\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Narator\" berarti: Pembaca jalannya cerita dalam pertunjukan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sambungan lengan yang bisa digerakkan bebas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Dalam materi \"Membuat dan Memainkan Shadow Puppet Sederhana\", arti dari istilah \"Efek Suara\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "Ringkasan",
-        "C": "Sendi Wayang",
-        "D": "Karton Duplex / Hitam"
+        "A": "Bentuk gambar dari sisi samping",
+        "B": "Bunyi tiruan pendukung suasana pementasan",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Kertas tebal tidak tembus cahaya"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sendi Wayang\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Efek Suara\" berarti: Bunyi tiruan pendukung suasana pementasan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pembaca jalannya cerita dalam pertunjukan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Bentuk gambar dari sisi samping\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Profil (Tampak Samping)",
+        "A": "Narator",
         "B": "Karton Duplex / Hitam",
-        "C": "Narator",
-        "D": "Ringkasan"
+        "C": "Lampiran",
+        "D": "Profil (Tampak Samping)"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Narator\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Profil (Tampak Samping)\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bunyi tiruan pendukung suasana pementasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kertas tebal tidak tembus cahaya\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Karton Duplex / Hitam",
-        "B": "Ringkasan",
-        "C": "Profil (Tampak Samping)",
-        "D": "Efek Suara"
+        "A": "Catatan",
+        "B": "Karton Duplex / Hitam",
+        "C": "Efek Suara",
+        "D": "Ringkasan"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Efek Suara\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Karton Duplex / Hitam\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b10-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Sambungan lengan yang bisa digerakkan bebas\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Lampiran",
+        "C": "Sendi Wayang",
+        "D": "Profil (Tampak Samping)"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sendi Wayang\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pembaca jalannya cerita dalam pertunjukan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Narator",
+        "B": "Karton Duplex / Hitam",
+        "C": "Profil (Tampak Samping)",
+        "D": "Catatan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Narator\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bunyi tiruan pendukung suasana pementasan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Efek Suara",
+        "C": "Karton Duplex / Hitam",
+        "D": "Sendi Wayang"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Efek Suara\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Perhatikan tabel \"Pembagian Peran Pementasan Shadow Puppet\" di atas! Data pada kolom tugas utama untuk \"Penata Cahaya\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "Menyorotkan senter stabil ke layar",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menggerakkan tangkai wayang & dialog",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Membaca pembuka & penutup cerita",
+        "D": "Menyorotkan senter stabil ke layar"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Pada tabel Pembagian Peran Pementasan Shadow Puppet, Penata Cahaya memiliki tugas utama: Menyorotkan senter stabil ke layar.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b10-s2-pg-20",
+      "id": "seni-rupa-b10-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Perhatikan tabel \"Pembagian Peran Pementasan Shadow Puppet\" di atas! Data pada kolom tugas utama untuk \"Penata Suara\" adalah ....",
       "tabel": {
@@ -582,19 +675,53 @@
       },
       "pilihan": {
         "A": "Memberi bunyi musik/efek sederhana",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
         "C": "Menggerakkan tangkai wayang & dialog",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "D": "Membaca pembuka & penutup cerita"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Pembagian Peran Pementasan Shadow Puppet, Penata Suara memiliki tugas utama: Memberi bunyi musik/efek sederhana.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Membuat dan Memainkan Shadow Puppet Sederhana\"?",
+      "pilihan": {
+        "A": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "B": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "C": "Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya.",
+        "D": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengertian utamanya adalah: Pembuatan shadow puppet kelas 4 dilakukan dengan menggambar profil (tampak samping) tokoh di atas karton tebal, menggunting rapi, melubangi motif kecil agar cahaya tembus, memasang sendi/tangkai bambu, lalu mementaskannya.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "seni-rupa-b10-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "Salah satu contoh penerapan materi \"Membuat dan Memainkan Shadow Puppet Sederhana\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari.",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari.\" merupakan contoh penerapan nyata dari Membuat dan Memainkan Shadow Puppet Sederhana.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "seni-rupa-b10-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali pengertian dari \"Membuat dan Memainkan Shadow Puppet Sederhana\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Membuat dan Memainkan Shadow Puppet Sederhana\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Membuat dan Memainkan Shadow Puppet Sederhana\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Membuat dan Memainkan Shadow Puppet Sederhana\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Profil (Tampak Samping), (b) Karton Duplex / Hitam, dan (c) Sendi Wayang!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Tuliskan kembali rangkuman materi \"Membuat dan Memainkan Shadow Puppet Sederhana\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Narator\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "seni-rupa-b10-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Perhatikan tabel \"Pembagian Peran Pementasan Shadow Puppet\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Pembagian Peran Pementasan Shadow Puppet\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Pembagian Peran Pementasan Shadow Puppet",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Dalang / Pemain: Menggerakkan tangkai wayang & dialog; Narator: Membaca pembuka & penutup cerita",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-rupa-b10-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Tokoh fabel atau cerita rakyat Jawa Timur apa yang seru dimainkan dengan wayang?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Tokoh fabel atau cerita rakyat Jawa Timur apa yang seru dimainkan dengan wayang?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Membuat dan Memainkan Shadow Puppet Sederhana, misalnya: Tokoh fabel (kancil, buaya, ikan bandeng) atau cerita rakyat asal-usul Candi Pari.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-rupa-b10-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Membuat dan Memainkan Shadow Puppet Sederhana",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Membuat dan Memainkan Shadow Puppet Sederhana\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membuat dan Memainkan Shadow Puppet Sederhana",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Membuat dan Memainkan Shadow Puppet Sederhana\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Membuat dan Memainkan Shadow Puppet Sederhana untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Membuat dan Memainkan Shadow Puppet Sederhana berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Membuat dan Memainkan Shadow Puppet Sederhana, misalnya: Menggambar tokoh tampak samping (profil) agar bentuk hidung, paruh, atau ekor terlihat jelas di bayangan. dan Memakai paku belah (paper fastener/brad) atau ikatan benang agar lengan wayang bisa bergerak..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

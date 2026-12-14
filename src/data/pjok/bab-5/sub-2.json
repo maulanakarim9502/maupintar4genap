@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 5, tentang Kombinasi Ayunan Lengan dan Langkah Kaki. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar PJOK, Bab 5, tentang Kombinasi Ayunan Lengan dan Langkah Kaki. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "pjok-b5-s2-pg-01",
       "indikator": "Menjelaskan teknik ayunan satu lengan, dua lengan, dan kombinasi langkah kaki.",
       "soal": "Kemampuan menggerakkan langkah kaki dan ayunan lengan secara serasi mengikuti musik disebut ....",
       "pilihan": {
-        "A": "Ketahanan napas",
+        "A": "Daya ledak",
         "B": "Kecepatan lari",
-        "C": "Daya ledak",
+        "C": "Ketahanan napas",
         "D": "Koordinasi gerak"
       },
       "kunci": "D",
       "pembahasan": "Koordinasi menyelaraskan beberapa anggota tubuh (tangan dan kaki) secara bersamaan.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Kombinasi Ayunan Lengan dan Langkah Kaki\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Kombinasi Ayunan Lengan dan Langkah Kaki\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Kombinasi Ayunan Lengan dan Langkah Kaki",
-        "teks": "Mulailah berlatih langkah kaki dahulu sampai lancar, lalu tambahkan ayunan lengan pelan-pelan. Jaga pandangan lurus ke depan, bahu rileks, dan dengarkan hitungan pemimpin senam. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat."
+        "judul": "Bacaan Panjang: Kombinasi Ayunan Lengan dan Langkah Kaki",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kombinasi Ayunan Lengan dan Langkah Kaki\". Secara sederhana, kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama. Mulailah berlatih langkah kaki dahulu sampai lancar, lalu tambahkan ayunan lengan pelan-pelan. Jaga pandangan lurus ke depan, bahu rileks, dan dengarkan hitungan pemimpin senam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat. Selain itu, contoh lainnya adalah ayunan dua lengan ke samping kanan dan kiri bersamaan dengan langkah samping.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan. Ditambah lagi, kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan. Misalnya ketika menghadapi situasi seperti mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain musik, senam irama dapat memakai alat sederhana seperti pita, simpai (hula hoop), gada, atau bola!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
+        "A": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
         "B": "Kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama.",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "C": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "D": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu"
       },
       "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\" adalah: Kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama.",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Kombinasi Ayunan Lengan dan Langkah Kaki\" adalah: Kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Kombinasi Ayunan Lengan dan Langkah Kaki\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Kombinasi Ayunan Lengan dan Langkah Kaki. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan. Mereka juga berlatih melalui contoh nyata, yaitu Ayunan dua lengan ke samping kanan dan kiri bersamaan dengan langkah samping.."
+        "judul": "Bacaan Panjang: Kombinasi Ayunan Lengan dan Langkah Kaki",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kombinasi Ayunan Lengan dan Langkah Kaki\". Secara sederhana, kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama. Mulailah berlatih langkah kaki dahulu sampai lancar, lalu tambahkan ayunan lengan pelan-pelan. Jaga pandangan lurus ke depan, bahu rileks, dan dengarkan hitungan pemimpin senam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat. Selain itu, contoh lainnya adalah ayunan dua lengan ke samping kanan dan kiri bersamaan dengan langkah samping.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan. Ditambah lagi, kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan. Misalnya ketika menghadapi situasi seperti mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain musik, senam irama dapat memakai alat sederhana seperti pita, simpai (hula hoop), gada, atau bola!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan."
+        "A": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "B": "Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan.",
+        "C": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "D": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut"
       },
-      "kunci": "D",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b5-s2-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Variasi Ayunan Lengan Dasar",
-      "soal": "Perhatikan tabel di atas! Pasangan arah gerak yang benar untuk \"Ayun 1 lengan depan-belakang\" adalah ....",
-      "tabel": {
-        "judul": "Variasi Ayunan Lengan Dasar",
-        "kolom": [
-          "Jenis Ayunan",
-          "Arah Gerak",
-          "Manfaat Utama"
-        ],
-        "baris": [
-          [
-            "Ayun 1 lengan depan-belakang",
-            "Bergantian kanan & kiri",
-            "Melenturkan sendi bahu"
-          ],
-          [
-            "Ayun 2 lengan ke samping",
-            "Serentak kanan lalu kiri",
-            "Melatih keseimbangan pinggang"
-          ],
-          [
-            "Ayun 2 lengan ke atas-bawah",
-            "Lurus di atas kepala lalu turun",
-            "Melatih otot lengan & dada"
-          ],
-          [
-            "Putar lengan melingkar",
-            "Melingkar ke depan/belakang",
-            "Peregangan bahu & punggung atas"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Kombinasi Ayunan Lengan dan Langkah Kaki\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Kombinasi Ayunan Lengan dan Langkah Kaki",
+        "teks": "Pada pelajaran PJOK di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Kombinasi Ayunan Lengan dan Langkah Kaki\". Secara sederhana, kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama. Mulailah berlatih langkah kaki dahulu sampai lancar, lalu tambahkan ayunan lengan pelan-pelan. Jaga pandangan lurus ke depan, bahu rileks, dan dengarkan hitungan pemimpin senam.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran PJOK Bab 5, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat. Selain itu, contoh lainnya adalah ayunan dua lengan ke samping kanan dan kiri bersamaan dengan langkah samping.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Sikap awal ayunan lengan: berdiri tegak, pandangan ke depan, lengan di samping badan. Ditambah lagi, kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan. Misalnya ketika menghadapi situasi seperti mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Selain musik, senam irama dapat memakai alat sederhana seperti pita, simpai (hula hoop), gada, atau bola!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Bergantian kanan & kiri",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Serentak kanan lalu kiri",
-        "D": "Lurus di atas kepala lalu turun"
+        "A": "Mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8.",
+        "B": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "C": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
       "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Ayun 1 lengan depan-belakang\", kolom Arah Gerak menunjukkan: Bergantian kanan & kiri.",
-      "level": "sedang"
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b5-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Variasi Ayunan Lengan Dasar",
-      "soal": "Perhatikan tabel di atas! Pasangan arah gerak yang benar untuk \"Ayun 2 lengan ke samping\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan arah gerak yang tepat untuk \"Ayun 1 lengan depan-belakang\" adalah ....",
       "tabel": {
         "judul": "Variasi Ayunan Lengan Dasar",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Serentak kanan lalu kiri",
+        "A": "Lurus di atas kepala lalu turun",
+        "B": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
         "C": "Bergantian kanan & kiri",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Ayun 2 lengan ke samping\", kolom Arah Gerak menunjukkan: Serentak kanan lalu kiri.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada baris tabel \"Ayun 1 lengan depan-belakang\", kolom Arah Gerak menunjukkan: Bergantian kanan & kiri.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Variasi Ayunan Lengan Dasar",
-      "soal": "Amati tabel di atas! Jenis Ayunan manakah yang paling sesuai dengan keterangan \"Peregangan bahu & punggung atas\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Variasi Ayunan Lengan Dasar",
+      "soal": "Perhatikan tabel di atas! Pasangan arah gerak yang tepat untuk \"Ayun 2 lengan ke samping\" adalah ....",
       "tabel": {
         "judul": "Variasi Ayunan Lengan Dasar",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "Ayun 1 lengan depan-belakang",
-        "B": "Ayun 2 lengan ke samping",
-        "C": "Tidak termasuk materi",
-        "D": "Putar lengan melingkar"
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Lurus di atas kepala lalu turun",
+        "C": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "D": "Serentak kanan lalu kiri"
       },
       "kunci": "D",
-      "pembahasan": "Keterangan \"Peregangan bahu & punggung atas\" pada tabel tersebut merujuk pada Putar lengan melingkar.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"Ayun 2 lengan ke samping\", kolom Arah Gerak menunjukkan: Serentak kanan lalu kiri.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Variasi Ayunan Lengan Dasar",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Variasi Ayunan Lengan Dasar\" di atas! Jenis Ayunan manakah yang paling sesuai jika diketahui keterangan \"Peregangan bahu & punggung atas\"?",
+      "tabel": {
+        "judul": "Variasi Ayunan Lengan Dasar",
+        "kolom": [
+          "Jenis Ayunan",
+          "Arah Gerak",
+          "Manfaat Utama"
+        ],
+        "baris": [
+          [
+            "Ayun 1 lengan depan-belakang",
+            "Bergantian kanan & kiri",
+            "Melenturkan sendi bahu"
+          ],
+          [
+            "Ayun 2 lengan ke samping",
+            "Serentak kanan lalu kiri",
+            "Melatih keseimbangan pinggang"
+          ],
+          [
+            "Ayun 2 lengan ke atas-bawah",
+            "Lurus di atas kepala lalu turun",
+            "Melatih otot lengan & dada"
+          ],
+          [
+            "Putar lengan melingkar",
+            "Melingkar ke depan/belakang",
+            "Peregangan bahu & punggung atas"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Putar lengan melingkar",
+        "B": "Bukan bagian dari tabel",
+        "C": "Ayun 2 lengan ke samping",
+        "D": "Ayun 1 lengan depan-belakang"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Peregangan bahu & punggung atas\" kembali ke kolom pertama, jawabannya adalah Putar lengan melingkar.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Kombinasi Ayunan Lengan dan Langkah Kaki\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Kombinasi Ayunan Lengan dan Langkah Kaki berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "C": "Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat.",
-        "D": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan"
+        "A": "Mendarat dengan lutut kaku lurus saat melompat sehingga membebani sendi lutut",
+        "B": "Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat.",
+        "C": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "D": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Kombinasi Ayunan Lengan dan Langkah Kaki\", misalnya: Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "pjok-b5-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "pjok-b5-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Kombinasi Ayunan Lengan dan Langkah Kaki\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Kombinasi Ayunan Lengan dan Langkah Kaki untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Kombinasi Ayunan Lengan dan Langkah Kaki berikut."
       },
       "pilihan": {
-        "A": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak",
+        "C": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
         "D": "Kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\" mengingatkan poin penting: Kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan.",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Kombinasi\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kemampuan tubuh menggerakkan tangan dan kaki secara serasi",
-        "B": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
-      },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Kombinasi\" berarti: Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\" menegaskan prinsip: Kombinasi memadukan langkah kaki dan ayunan lengan secara bersamaan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b5-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Koordinasi\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Kombinasi Ayunan Lengan dan Langkah Kaki\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Posisi tubuh berdiri tegak siap sebelum mulai hitungan",
-        "B": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
-        "C": "Kemampuan tubuh menggerakkan tangan dan kaki secara serasi",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8.",
+        "B": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "C": "Pendinginan menurunkan detak jantung secara bertahap setelah senam.",
+        "D": "Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat."
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Koordinasi\" berarti: Kemampuan tubuh menggerakkan tangan dan kaki secara serasi.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Kombinasi Ayunan Lengan dan Langkah Kaki. Pernyataan yang keliru adalah: \"Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "pjok-b5-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Pendinginan\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Kombinasi Ayunan Lengan dan Langkah Kaki\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Posisi tubuh berdiri tegak siap sebelum mulai hitungan",
-        "B": "Gerakan yang mengalir lembut, tidak kaku",
-        "C": "Gerakan pelan dan tarik napas setelah latihan inti selesai",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Kombinasi langkah kaki dan ayunan lengan membuat senam lebih dinamis dan menyehatkan.",
+        "D": "Membiarkan genangan air di kaleng bekas sekitar rumah sehingga nyamuk Aedes aegypti berkembang biak"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"Pendinginan\" berarti: Gerakan pelan dan tarik napas setelah latihan inti selesai.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Kombinasi langkah kaki dan ayunan lengan membuat senam lebih dinamis dan menyehatkan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "pjok-b5-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Sikap Awal\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Kombinasi\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Gerakan yang mengalir lembut, tidak kaku",
-        "B": "Posisi tubuh berdiri tegak siap sebelum mulai hitungan",
-        "C": "Kemampuan tubuh menggerakkan tangan dan kaki secara serasi",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "C": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Sikap Awal\" berarti: Posisi tubuh berdiri tegak siap sebelum mulai hitungan.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Istilah \"Kombinasi\" berarti: Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b5-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Keluwesan\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Koordinasi\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Kemampuan tubuh menggerakkan tangan dan kaki secara serasi",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
+        "B": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh",
+        "C": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Koordinasi\" berarti: Kemampuan tubuh menggerakkan tangan dan kaki secara serasi.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-14",
+      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Pendinginan\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Gerakan pelan dan tarik napas setelah latihan inti selesai",
+        "B": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "C": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
+        "D": "Posisi tubuh berdiri tegak siap sebelum mulai hitungan"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Pendinginan\" berarti: Gerakan pelan dan tarik napas setelah latihan inti selesai.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-15",
+      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Sikap Awal\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
+        "B": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "C": "Kemampuan tubuh menggerakkan tangan dan kaki secara serasi",
+        "D": "Posisi tubuh berdiri tegak siap sebelum mulai hitungan"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Sikap Awal\" berarti: Posisi tubuh berdiri tegak siap sebelum mulai hitungan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-16",
+      "indikator": "Memahami kosakata inti pada Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Dalam materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\", arti dari istilah \"Keluwesan\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Gerakan pelan dan tarik napas setelah latihan inti selesai",
+        "B": "Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian",
+        "C": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
         "D": "Gerakan yang mengalir lembut, tidak kaku"
       },
       "kunci": "D",
       "pembahasan": "Istilah \"Keluwesan\" berarti: Gerakan yang mengalir lembut, tidak kaku.",
-      "level": "mudah"
-    },
-    {
-      "id": "pjok-b5-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Kombinasi",
-        "B": "Sikap Awal",
-        "C": "Ringkasan",
-        "D": "Pendinginan"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kombinasi\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kemampuan tubuh menggerakkan tangan dan kaki secara serasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Koordinasi",
-        "B": "Lampiran",
-        "C": "Kombinasi",
-        "D": "Ringkasan"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Koordinasi\".",
-      "level": "sedang"
-    },
-    {
-      "id": "pjok-b5-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Gerakan pelan dan tarik napas setelah latihan inti selesai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pendinginan",
-        "B": "Lampiran",
-        "C": "Koordinasi",
-        "D": "Catatan"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pendinginan\".",
-      "level": "sedang"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "pjok-b5-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Posisi tubuh berdiri tegak siap sebelum mulai hitungan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Penggabungan dua atau lebih jenis gerakan menjadi satu rangkaian\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Pendinginan",
-        "B": "Catatan",
-        "C": "Sikap Awal",
-        "D": "Kombinasi"
+        "A": "Catatan",
+        "B": "Kombinasi",
+        "C": "Lampiran",
+        "D": "Keluwesan"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sikap Awal\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Kombinasi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Gerakan yang mengalir lembut, tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Kemampuan tubuh menggerakkan tangan dan kaki secara serasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Keluwesan",
-        "B": "Koordinasi",
-        "C": "Ringkasan",
-        "D": "Lampiran"
+        "A": "Ringkasan",
+        "B": "Keluwesan",
+        "C": "Koordinasi",
+        "D": "Pendinginan"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keluwesan\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Koordinasi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "pjok-b5-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Gerakan pelan dan tarik napas setelah latihan inti selesai\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pendinginan",
+        "B": "Kombinasi",
+        "C": "Koordinasi",
+        "D": "Ringkasan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pendinginan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Posisi tubuh berdiri tegak siap sebelum mulai hitungan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Sikap Awal",
+        "B": "Pendinginan",
+        "C": "Lampiran",
+        "D": "Keluwesan"
+      },
+      "kunci": "A",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sikap Awal\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Gerakan yang mengalir lembut, tidak kaku\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Kombinasi",
+        "B": "Ringkasan",
+        "C": "Sikap Awal",
+        "D": "Keluwesan"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Keluwesan\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Perhatikan tabel \"Variasi Ayunan Lengan Dasar\" di atas! Data pada kolom arah gerak untuk \"Ayun 2 lengan ke atas-bawah\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Lurus di atas kepala lalu turun",
-        "C": "Bergantian kanan & kiri",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja",
+        "B": "Bergantian kanan & kiri",
+        "C": "Lurus di atas kepala lalu turun",
+        "D": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "Pada tabel Variasi Ayunan Lengan Dasar, Ayun 2 lengan ke atas-bawah memiliki arah gerak: Lurus di atas kepala lalu turun.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "pjok-b5-s2-pg-20",
+      "id": "pjok-b5-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Perhatikan tabel \"Variasi Ayunan Lengan Dasar\" di atas! Data pada kolom arah gerak untuk \"Putar lengan melingkar\" adalah ....",
       "tabel": {
@@ -581,20 +674,54 @@
         ]
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Serentak kanan lalu kiri",
+        "A": "Bergantian kanan & kiri",
+        "B": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
         "C": "Melingkar ke depan/belakang",
-        "D": "Bergantian kanan & kiri"
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
       },
       "kunci": "C",
       "pembahasan": "Pada tabel Variasi Ayunan Lengan Dasar, Putar lengan melingkar memiliki arah gerak: Melingkar ke depan/belakang.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-24",
+      "indikator": "Menjelaskan pengertian Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Kombinasi Ayunan Lengan dan Langkah Kaki\"?",
+      "pilihan": {
+        "A": "Gerakan olahraga yang dilakukan langsung secara berat tanpa pemanasan dan pendinginan",
+        "B": "Kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama.",
+        "C": "Langsung melakukan lari cepat atau berguling tanpa pemanasan peregangan otot terlebih dahulu",
+        "D": "Kebiasaan menjaga kebersihan dan kebugaran yang hanya dilakukan saat sakit saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengertian utamanya adalah: Kombinasi gerak berirama adalah memadukan gerak ayunan lengan (ke depan, belakang, samping, atau atas) bersama langkah kaki secara serempak mengikuti irama.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "pjok-b5-s2-pg-25",
+      "indikator": "Menentukan contoh nyata Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "Salah satu contoh penerapan materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Aktivitas fisik yang mengabaikan keselamatan diri, teman, dan aturan lapangan",
+        "B": "Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat.",
+        "C": "Menggosok gigi hanya di pagi hari dan tidak pernah sebelum tidur malam",
+        "D": "Teknik dasar olahraga yang mengutamakan tenaga besar tanpa koordinasi tubuh"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat.\" merupakan contoh penerapan nyata dari Kombinasi Ayunan Lengan dan Langkah Kaki.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "pjok-b5-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali pengertian dari \"Kombinasi Ayunan Lengan dan Langkah Kaki\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Kombinasi Ayunan Lengan dan Langkah Kaki\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Kombinasi Ayunan Lengan dan Langkah Kaki\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Kombinasi, (b) Koordinasi, dan (c) Pendinginan!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Tuliskan kembali rangkuman materi \"Kombinasi Ayunan Lengan dan Langkah Kaki\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "pjok-b5-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Sikap Awal\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "pjok-b5-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Perhatikan tabel \"Variasi Ayunan Lengan Dasar\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Variasi Ayunan Lengan Dasar\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Variasi Ayunan Lengan Dasar",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Ayun 1 lengan depan-belakang: Bergantian kanan & kiri; Ayun 2 lengan ke samping: Serentak kanan lalu kiri",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "pjok-b5-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Apa yang terjadi jika saat senam kaki melangkah tetapi tangan diam kaku?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa yang terjadi jika saat senam kaki melangkah tetapi tangan diam kaku?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Kombinasi Ayunan Lengan dan Langkah Kaki, misalnya: Ayunan satu lengan ke depan dan belakang bergantian sambil berjalan di tempat.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "pjok-b5-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Kombinasi Ayunan Lengan dan Langkah Kaki",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Kombinasi Ayunan Lengan dan Langkah Kaki\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kombinasi Ayunan Lengan dan Langkah Kaki",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Kombinasi Ayunan Lengan dan Langkah Kaki\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
         "alt": "Ilustrasi materi Kombinasi Ayunan Lengan dan Langkah Kaki untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Kombinasi Ayunan Lengan dan Langkah Kaki berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Kombinasi Ayunan Lengan dan Langkah Kaki, misalnya: Ayunan dua lengan ke samping kanan dan kiri bersamaan dengan langkah samping. dan Mengangkat kedua lengan ke atas sambil bertepuk tangan pada hitungan ke-4 dan ke-8..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

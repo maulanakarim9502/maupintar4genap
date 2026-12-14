@@ -35,9 +35,17 @@ export interface TabelMateri {
   baris: string[][];
 }
 
+export type CognitiveTag =
+  | 'LOTS (C1-C2)'
+  | 'MOTS (C3)'
+  | 'HOTS (C4)'
+  | 'HOTS (C5)'
+  | 'HOTS (C6)';
+
 export interface QuestionBacaan {
   judul?: string;
   teks: string;
+  panjang?: boolean;
 }
 
 export interface QuestionGambar {
@@ -82,6 +90,8 @@ export interface PilganItem {
   kunci: ChoiceKey;
   pembahasan: string;
   level: QuestionLevel;
+  hots?: boolean;
+  kognitif?: CognitiveTag;
 }
 
 export interface PublicPilganItem {
@@ -94,6 +104,8 @@ export interface PublicPilganItem {
   svgVisual?: SvgVisualConfig;
   pilihan: Record<ChoiceKey, string>;
   level: QuestionLevel;
+  hots?: boolean;
+  kognitif?: CognitiveTag;
 }
 
 export interface UraianItem {
@@ -109,6 +121,8 @@ export interface UraianItem {
   tulisKembali: boolean;
   kunci: string;
   pedoman: string;
+  hots?: boolean;
+  kognitif?: CognitiveTag;
 }
 
 export interface PublicUraianItem {
@@ -122,6 +136,8 @@ export interface PublicUraianItem {
   skor: number;
   barisJawaban: number;
   tulisKembali: boolean;
+  hots?: boolean;
+  kognitif?: CognitiveTag;
 }
 
 export interface SubBabData {
@@ -151,6 +167,7 @@ export interface SubBabData {
   svgVisual?: SvgVisualConfig;
   naskahPengantar: string;
   pilgan: PilganItem[];
+  pilganCount?: number;
   uraian: UraianItem[];
 }
 
@@ -275,6 +292,8 @@ export interface GradedQuestionDetail {
   benar: boolean;
   pembahasan: string;
   level: QuestionLevel;
+  hots?: boolean;
+  kognitif?: CognitiveTag;
   waktuDetik: number;
 }
 

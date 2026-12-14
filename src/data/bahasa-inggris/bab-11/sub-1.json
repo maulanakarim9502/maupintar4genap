@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -140,106 +140,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 11, tentang Land, Water, and Air Transportation. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Bhs. Inggris, Bab 11, tentang Land, Water, and Air Transportation. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "bahasa-inggris-b11-s1-pg-01",
       "indikator": "Mengelompokkan kendaraan darat (land), air (water), dan udara (air).",
       "soal": "Which one is WATER transportation?",
       "pilihan": {
-        "A": "Train and bus",
-        "B": "Pedicab and bicycle",
-        "C": "Plane and helicopter",
-        "D": "Ship and boat"
+        "A": "Ship and boat",
+        "B": "Train and bus",
+        "C": "Pedicab and bicycle",
+        "D": "Plane and helicopter"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Ship (kapal laut) dan boat (perahu) bergerak di air.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Land, Water, and Air Transportation",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Land, Water, and Air Transportation\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Land, Water, and Air Transportation",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Land, Water, and Air Transportation\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Land, Water, and Air Transportation",
-        "teks": "Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan). Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak)."
+        "judul": "Bacaan Panjang: Land, Water, and Air Transportation",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Land, Water, and Air Transportation\". Secara sederhana, transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 11, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Selain itu, contoh lainnya adalah water (air): boat (perahu), ship (kapal laut), ferry (kapal feri).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train. Ditambah lagi, water transportation: boat (perahu), ship (kapal besar), ferry. Misalnya ketika menghadapi situasi seperti air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Bandara Internasional Juanda yang melayani Surabaya dan Jawa Timur sebenarnya terletak di Kecamatan Sedati, Kabupaten Sidoarjo!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
+        "B": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Land, Water, and Air Transportation\" adalah: Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Land, Water, and Air Transportation\" adalah: Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Land, Water, and Air Transportation",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Land, Water, and Air Transportation",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Land, Water, and Air Transportation\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Land, Water, and Air Transportation. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train. Mereka juga berlatih melalui contoh nyata, yaitu Water (air): boat (perahu), ship (kapal laut), ferry (kapal feri).."
+        "judul": "Bacaan Panjang: Land, Water, and Air Transportation",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Land, Water, and Air Transportation\". Secara sederhana, transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 11, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Selain itu, contoh lainnya adalah water (air): boat (perahu), ship (kapal laut), ferry (kapal feri).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train. Ditambah lagi, water transportation: boat (perahu), ship (kapal besar), ferry. Misalnya ketika menghadapi situasi seperti air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Bandara Internasional Juanda yang melayani Surabaya dan Jawa Timur sebenarnya terletak di Kecamatan Sedati, Kabupaten Sidoarjo!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train.",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "B": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train."
       },
-      "kunci": "C",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train.",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-04",
-      "indikator": "Membaca dan menafsirkan data pada tabel Pengelompokan Alat Transportasi",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh (bahasa inggris) yang benar untuk \"Land (Darat)\" adalah ....",
-      "tabel": {
-        "judul": "Pengelompokan Alat Transportasi",
-        "kolom": [
-          "Jalur",
-          "Contoh (Bahasa Inggris)",
-          "Tempat Berhenti"
-        ],
-        "baris": [
-          [
-            "Land (Darat)",
-            "car, bus, bike, motorcycle, pedicab, truck",
-            "Road / bus station"
-          ],
-          [
-            "Rail (Rel Darat)",
-            "train (kereta api)",
-            "Railway station (Stasiun)"
-          ],
-          [
-            "Water (Air)",
-            "boat, ship, ferry, canoe",
-            "Harbor / port (Pelabuhan)"
-          ],
-          [
-            "Air (Udara)",
-            "plane, helicopter, hot air balloon",
-            "Airport (Bandara)"
-          ]
-        ]
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Land, Water, and Air Transportation",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Land, Water, and Air Transportation\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Land, Water, and Air Transportation",
+        "teks": "Pada pelajaran Bhs. Inggris di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Land, Water, and Air Transportation\". Secara sederhana, transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Bhs. Inggris Bab 11, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Selain itu, contoh lainnya adalah water (air): boat (perahu), ship (kapal laut), ferry (kapal feri).\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train. Ditambah lagi, water transportation: boat (perahu), ship (kapal besar), ferry. Misalnya ketika menghadapi situasi seperti air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Bandara Internasional Juanda yang melayani Surabaya dan Jawa Timur sebenarnya terletak di Kecamatan Sedati, Kabupaten Sidoarjo!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "train (kereta api)",
-        "B": "car, bus, bike, motorcycle, pedicab, truck",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "B": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "C": "Air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter.",
+        "D": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense"
       },
-      "kunci": "B",
-      "pembahasan": "Pada baris tabel \"Land (Darat)\", kolom Contoh (Bahasa Inggris) menunjukkan: car, bus, bike, motorcycle, pedicab, truck.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel Pengelompokan Alat Transportasi",
-      "soal": "Perhatikan tabel di atas! Pasangan contoh (bahasa inggris) yang benar untuk \"Rail (Rel Darat)\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh (bahasa inggris) yang tepat untuk \"Land (Darat)\" adalah ....",
       "tabel": {
         "judul": "Pengelompokan Alat Transportasi",
         "kolom": [
@@ -271,19 +256,21 @@
         ]
       },
       "pilihan": {
-        "A": "train (kereta api)",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "car, bus, bike, motorcycle, pedicab, truck",
-        "D": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas"
+        "A": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "B": "car, bus, bike, motorcycle, pedicab, truck",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "train (kereta api)"
       },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"Rail (Rel Darat)\", kolom Contoh (Bahasa Inggris) menunjukkan: train (kereta api).",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Land (Darat)\", kolom Contoh (Bahasa Inggris) menunjukkan: car, bus, bike, motorcycle, pedicab, truck.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Pengelompokan Alat Transportasi",
-      "soal": "Amati tabel di atas! Jalur manakah yang paling sesuai dengan keterangan \"Airport (Bandara)\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Pengelompokan Alat Transportasi",
+      "soal": "Perhatikan tabel di atas! Pasangan contoh (bahasa inggris) yang tepat untuk \"Rail (Rel Darat)\" adalah ....",
       "tabel": {
         "judul": "Pengelompokan Alat Transportasi",
         "kolom": [
@@ -315,17 +302,65 @@
         ]
       },
       "pilihan": {
-        "A": "Land (Darat)",
-        "B": "Water (Air)",
-        "C": "Air (Udara)",
-        "D": "Semua pilihan salah"
+        "A": "car, bus, bike, motorcycle, pedicab, truck",
+        "B": "train (kereta api)",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "plane, helicopter, hot air balloon"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan \"Airport (Bandara)\" pada tabel tersebut merujuk pada Air (Udara).",
-      "level": "sulit"
+      "kunci": "B",
+      "pembahasan": "Pada baris tabel \"Rail (Rel Darat)\", kolom Contoh (Bahasa Inggris) menunjukkan: train (kereta api).",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Pengelompokan Alat Transportasi",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Pengelompokan Alat Transportasi\" di atas! Jalur manakah yang paling sesuai jika diketahui keterangan \"Airport (Bandara)\"?",
+      "tabel": {
+        "judul": "Pengelompokan Alat Transportasi",
+        "kolom": [
+          "Jalur",
+          "Contoh (Bahasa Inggris)",
+          "Tempat Berhenti"
+        ],
+        "baris": [
+          [
+            "Land (Darat)",
+            "car, bus, bike, motorcycle, pedicab, truck",
+            "Road / bus station"
+          ],
+          [
+            "Rail (Rel Darat)",
+            "train (kereta api)",
+            "Railway station (Stasiun)"
+          ],
+          [
+            "Water (Air)",
+            "boat, ship, ferry, canoe",
+            "Harbor / port (Pelabuhan)"
+          ],
+          [
+            "Air (Udara)",
+            "plane, helicopter, hot air balloon",
+            "Airport (Bandara)"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Water (Air)",
+        "B": "Semua pilihan tidak cocok",
+        "C": "Air (Udara)",
+        "D": "Bukan bagian dari tabel"
+      },
+      "kunci": "C",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Airport (Bandara)\" kembali ke kolom pertama, jawabannya adalah Air (Udara).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Land, Water, and Air Transportation",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Land, Water, and Air Transportation\" adalah ....",
       "gambar": {
@@ -334,176 +369,232 @@
         "caption": "Amati ilustrasi tentang Land, Water, and Air Transportation berikut."
       },
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak)."
+        "A": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "B": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "C": "Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Land, Water, and Air Transportation\", misalnya: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak)..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "bahasa-inggris-b11-s1-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Land, Water, and Air Transportation",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Land, Water, and Air Transportation\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "bahasa-inggris-b11-s1-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Land, Water, and Air Transportation",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Land, Water, and Air Transportation\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Land, Water, and Air Transportation untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Land, Water, and Air Transportation berikut."
       },
       "pilihan": {
-        "A": "Berbicara kasar saat berbelanja di pasar tradisional Sidoarjo",
-        "B": "Water transportation: boat (perahu), ship (kapal besar), ferry.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
-      },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Land, Water, and Air Transportation\" mengingatkan poin penting: Water transportation: boat (perahu), ship (kapal besar), ferry.",
-      "level": "sedang"
-    },
-    {
-      "id": "bahasa-inggris-b11-s1-pg-09",
-      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
-      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"bicycle / bike\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Sepeda motor",
-        "B": "Kereta api",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Sepeda"
+        "A": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\"",
+        "D": "Water transportation: boat (perahu), ship (kapal besar), ferry."
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"bicycle / bike\" berarti: Sepeda.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Land, Water, and Air Transportation\" menegaskan prinsip: Water transportation: boat (perahu), ship (kapal besar), ferry.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-10",
-      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
-      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"motorcycle\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Land, Water, and Air Transportation",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Land, Water, and Air Transportation\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Sepeda motor",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Becak"
+        "A": "Pelabuhan = harbor; terminal bus = bus station.",
+        "B": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense",
+        "C": "Bandara = airport (Bandara Juanda di Sidoarjo); stasiun = railway station.",
+        "D": "Water transportation: boat (perahu), ship (kapal besar), ferry."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"motorcycle\" berarti: Sepeda motor.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Land, Water, and Air Transportation. Pernyataan yang keliru adalah: \"Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
-      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"pedicab\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Land, Water, and Air Transportation",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Land, Water, and Air Transportation\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Becak",
-        "D": "Pesawat terbang / kapal laut"
+        "A": "Memakai \"How do you go\" lalu menjawab dengan nama makanan, bukan alat transportasi",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Alat transportasi terbagi tiga: darat (land), air (water), dan udara (air).",
+        "D": "Membaca jarum jam 07.30 dengan sebutan \"half past eight\" padahal seharusnya \"half past seven\""
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"pedicab\" berarti: Becak.",
-      "level": "mudah"
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Alat transportasi terbagi tiga: darat (land), air (water), dan udara (air).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-12",
       "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
-      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"train\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"bicycle / bike\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sepeda motor",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "D": "Kereta api"
+        "A": "Becak",
+        "B": "Sepeda motor",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Sepeda"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"train\" berarti: Kereta api.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"bicycle / bike\" berarti: Sepeda.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-13",
       "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
-      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"plane / ship\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"motorcycle\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Sepeda",
-        "B": "Becak",
-        "C": "Pesawat terbang / kapal laut",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "B": "Pesawat terbang / kapal laut",
+        "C": "Sepeda motor",
+        "D": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari"
       },
       "kunci": "C",
-      "pembahasan": "Istilah \"plane / ship\" berarti: Pesawat terbang / kapal laut.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"motorcycle\" berarti: Sepeda motor.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sepeda\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
+      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"pedicab\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "bicycle / bike",
-        "B": "Ringkasan",
-        "C": "Lampiran",
-        "D": "plane / ship"
+        "A": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "B": "Kereta api",
+        "C": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "D": "Becak"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"bicycle / bike\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"pedicab\" berarti: Becak.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Sepeda motor\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
+      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"train\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "train",
-        "B": "motorcycle",
-        "C": "Ringkasan",
-        "D": "plane / ship"
+        "A": "Kereta api",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "Cara menyebut jam atau aktivitas tanpa menyesuaikan subjek dan keterangan waktu",
+        "D": "Sepeda"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"motorcycle\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"train\" berarti: Kereta api.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Becak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Land, Water, and Air Transportation",
+      "soal": "Dalam materi \"Land, Water, and Air Transportation\", arti dari istilah \"plane / ship\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Catatan",
-        "B": "motorcycle",
-        "C": "bicycle / bike",
-        "D": "pedicab"
+        "A": "Sepeda motor",
+        "B": "Pesawat terbang / kapal laut",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Becak"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"pedicab\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"plane / ship\" berarti: Pesawat terbang / kapal laut.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Kereta api\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sepeda\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "train",
-        "B": "Catatan",
-        "C": "motorcycle",
-        "D": "Lampiran"
+        "A": "Catatan",
+        "B": "Lampiran",
+        "C": "Ringkasan",
+        "D": "bicycle / bike"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"train\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"bicycle / bike\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pesawat terbang / kapal laut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Sepeda motor\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Lampiran",
-        "B": "Ringkasan",
-        "C": "plane / ship",
-        "D": "bicycle / bike"
+        "A": "pedicab",
+        "B": "plane / ship",
+        "C": "train",
+        "D": "motorcycle"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"plane / ship\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"motorcycle\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "bahasa-inggris-b11-s1-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Becak\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "bicycle / bike",
+        "B": "motorcycle",
+        "C": "pedicab",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"pedicab\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Kereta api\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "train",
+        "C": "pedicab",
+        "D": "Ringkasan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"train\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pesawat terbang / kapal laut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "pedicab",
+        "B": "train",
+        "C": "bicycle / bike",
+        "D": "plane / ship"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"plane / ship\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-22",
       "indikator": "Membaca informasi tabel pada Land, Water, and Air Transportation",
       "soal": "Perhatikan tabel \"Pengelompokan Alat Transportasi\" di atas! Data pada kolom contoh (bahasa inggris) untuk \"Water (Air)\" adalah ....",
       "tabel": {
@@ -537,17 +628,19 @@
         ]
       },
       "pilihan": {
-        "A": "plane, helicopter, hot air balloon",
-        "B": "boat, ship, ferry, canoe",
-        "C": "train (kereta api)",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "boat, ship, ferry, canoe",
+        "B": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas",
+        "C": "car, bus, bike, motorcycle, pedicab, truck",
+        "D": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu"
       },
-      "kunci": "B",
+      "kunci": "A",
       "pembahasan": "Pada tabel Pengelompokan Alat Transportasi, Water (Air) memiliki contoh (bahasa inggris): boat, ship, ferry, canoe.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "bahasa-inggris-b11-s1-pg-20",
+      "id": "bahasa-inggris-b11-s1-pg-23",
       "indikator": "Membaca informasi tabel pada Land, Water, and Air Transportation",
       "soal": "Perhatikan tabel \"Pengelompokan Alat Transportasi\" di atas! Data pada kolom contoh (bahasa inggris) untuk \"Air (Udara)\" adalah ....",
       "tabel": {
@@ -583,18 +676,52 @@
       "pilihan": {
         "A": "plane, helicopter, hot air balloon",
         "B": "car, bus, bike, motorcycle, pedicab, truck",
-        "C": "train (kereta api)",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "C": "Pola kalimat Bahasa Inggris yang memakai kata kerja lampau untuk kegiatan rutin setiap hari",
+        "D": "Penggunaan kosakata yang tidak sesuai antara subjek, waktu, dan gambar aktivitas"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel Pengelompokan Alat Transportasi, Air (Udara) memiliki contoh (bahasa inggris): plane, helicopter, hot air balloon.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-24",
+      "indikator": "Menjelaskan pengertian Land, Water, and Air Transportation",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Land, Water, and Air Transportation\"?",
+      "pilihan": {
+        "A": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
+        "B": "Memakai \"How do you go\" lalu menjawab dengan nama makanan, bukan alat transportasi",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Menulis \"He go to school\" tanpa akhiran -s/-es pada Simple Present Tense"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengertian utamanya adalah: Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air).",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-pg-25",
+      "indikator": "Menentukan contoh nyata Land, Water, and Air Transportation",
+      "soal": "Salah satu contoh penerapan materi \"Land, Water, and Air Transportation\" dalam kehidupan sehari-hari (kasus 1) adalah ....",
+      "pilihan": {
+        "A": "Menukar arti \"Always\" (selalu) dengan \"Never\" (tidak pernah) pada kalimat rutinitas",
+        "B": "Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
+        "C": "Kalimat tanya yang langsung meniru susunan kata Bahasa Indonesia tanpa kata bantu",
+        "D": "Menggunakan \"I can\" untuk menyatakan kemampuan tetapi artinya dibalik menjadi tidak mampu"
+      },
+      "kunci": "B",
+      "pembahasan": "\"Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).\" merupakan contoh penerapan nyata dari Land, Water, and Air Transportation.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     }
   ],
   "uraian": [
     {
       "id": "bahasa-inggris-b11-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali pengertian dari \"Land, Water, and Air Transportation\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -604,7 +731,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Land, Water, and Air Transportation\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -614,7 +741,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Land, Water, and Air Transportation\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -624,7 +751,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Land, Water, and Air Transportation\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -634,7 +761,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) bicycle / bike, (b) motorcycle, dan (c) pedicab!",
       "skor": 9,
       "barisJawaban": 4,
@@ -644,7 +771,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Tuliskan kembali rangkuman materi \"Land, Water, and Air Transportation\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -654,7 +781,7 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"train\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -664,8 +791,8 @@
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
-      "soal": "Perhatikan tabel \"Pengelompokan Alat Transportasi\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Pengelompokan Alat Transportasi\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Pengelompokan Alat Transportasi",
         "kolom": [
@@ -696,36 +823,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Land (Darat): car, bus, bike, motorcycle, pedicab, truck; Rail (Rel Darat): train (kereta api)",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Kendaraan apa saja yang sering kamu lihat di jalan raya Porong?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Kendaraan apa saja yang sering kamu lihat di jalan raya Porong?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Land, Water, and Air Transportation, misalnya: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Land, Water, and Air Transportation",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Land, Water, and Air Transportation\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Land, Water, and Air Transportation\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
         "alt": "Ilustrasi materi Land, Water, and Air Transportation untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Land, Water, and Air Transportation berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Land, Water, and Air Transportation, misalnya: Water (air): boat (perahu), ship (kapal laut), ferry (kapal feri). dan Air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -145,62 +145,91 @@
       "statusCek": "ok"
     }
   ],
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 7, tentang Langkah Membuat Komik Strip Bertema Lokal. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Seni Rupa, Bab 7, tentang Langkah Membuat Komik Strip Bertema Lokal. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "seni-rupa-b7-s2-pg-01",
       "indikator": "Mengurutkan tahapan membuat komik: ide, naskah, sketsa pensil, penebalan garis, dan pewarnaan.",
       "soal": "Agar tulisan dialog tidak terlalu sempit atau keluar garis, sebaiknya kita ....",
       "pilihan": {
-        "A": "Menggambar balon kata sekecil mungkin terlebih dahulu",
-        "B": "Menghapus semua teks setelah mewarnai",
-        "C": "Menulis teks dialog lebih dahulu, lalu membuat lingkaran balon kata di sekelilingnya",
-        "D": "Menulis dengan huruf tumpang tindih"
+        "A": "Menulis dengan huruf tumpang tindih",
+        "B": "Menggambar balon kata sekecil mungkin terlebih dahulu",
+        "C": "Menghapus semua teks setelah mewarnai",
+        "D": "Menulis teks dialog lebih dahulu, lalu membuat lingkaran balon kata di sekelilingnya"
       },
-      "kunci": "C",
+      "kunci": "D",
       "pembahasan": "Menulis teks dahulu membantu menyesuaikan ukuran balon kata dengan panjang kalimat.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-02",
-      "indikator": "Menemukan informasi utama dari teks bacaan Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Langkah Membuat Komik Strip Bertema Lokal\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Langkah Membuat Komik Strip Bertema Lokal\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Bacaan Inti: Langkah Membuat Komik Strip Bertema Lokal",
-        "teks": "Tulislah teks dialog dahulu sebelum menggambar lingkaran balon katanya, supaya tulisanmu tidak berdesakan atau keluar dari balon! Baca komik di Indonesia berurutan dari kiri ke kanan, atas ke bawah. Dalam penerapannya sehari-hari, siswa dapat mengamati bahwa Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\"."
+        "judul": "Bacaan Panjang: Langkah Membuat Komik Strip Bertema Lokal",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Langkah Membuat Komik Strip Bertema Lokal\". Secara sederhana, proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Tulislah teks dialog dahulu sebelum menggambar lingkaran balon katanya, supaya tulisanmu tidak berdesakan atau keluar dari balon! Baca komik di Indonesia berurutan dari kiri ke kanan, atas ke bawah.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Selain itu, contoh lainnya adalah membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. Ditambah lagi, gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus. Misalnya ketika menghadapi situasi seperti menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "C": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "B",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Langkah Membuat Komik Strip Bertema Lokal\" adalah: Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Langkah Membuat Komik Strip Bertema Lokal\" adalah: Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-03",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Langkah Membuat Komik Strip Bertema Lokal\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Langkah Membuat Komik Strip Bertema Lokal. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. Mereka juga berlatih melalui contoh nyata, yaitu Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah.."
+        "judul": "Bacaan Panjang: Langkah Membuat Komik Strip Bertema Lokal",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Langkah Membuat Komik Strip Bertema Lokal\". Secara sederhana, proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Tulislah teks dialog dahulu sebelum menggambar lingkaran balon katanya, supaya tulisanmu tidak berdesakan atau keluar dari balon! Baca komik di Indonesia berurutan dari kiri ke kanan, atas ke bawah.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Selain itu, contoh lainnya adalah membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. Ditambah lagi, gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus. Misalnya ketika menghadapi situasi seperti menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan.",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Mencontek jawaban teman ketika guru sedang mengawasi ulangan",
-        "D": "Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan."
+        "A": "Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan.",
+        "B": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa"
       },
-      "kunci": "D",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan.",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-04",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Langkah Membuat Komik Strip Bertema Lokal\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Langkah Membuat Komik Strip Bertema Lokal",
+        "teks": "Pada pelajaran Seni Rupa di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Langkah Membuat Komik Strip Bertema Lokal\". Secara sederhana, proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Tulislah teks dialog dahulu sebelum menggambar lingkaran balon katanya, supaya tulisanmu tidak berdesakan atau keluar dari balon! Baca komik di Indonesia berurutan dari kiri ke kanan, atas ke bawah.\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: Dalam pembelajaran Seni Rupa Bab 7, pemahaman konsep ini sangat membantu siswa menyelesaikan masalah nyata dengan cermat. Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Selain itu, contoh lainnya adalah membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. Ditambah lagi, gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus. Misalnya ketika menghadapi situasi seperti menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan.",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar."
+      },
+      "kunci": "D",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-05",
       "indikator": "Membaca dan menafsirkan data pada tabel 5 Langkah Membuat Komik Strip",
-      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang benar untuk \"1. Ide & Naskah\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang tepat untuk \"1. Ide & Naskah\" adalah ....",
       "tabel": {
         "judul": "5 Langkah Membuat Komik Strip",
         "kolom": [
@@ -238,67 +267,20 @@
       },
       "pilihan": {
         "A": "Menentukan tema, tokoh, dan dialog 4 panel",
-        "B": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Memberi warna cerah & bersih"
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Memberi warna cerah & bersih",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
       "kunci": "A",
       "pembahasan": "Pada baris tabel \"1. Ide & Naskah\", kolom Kegiatan menunjukkan: Menentukan tema, tokoh, dan dialog 4 panel.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b7-s2-pg-05",
-      "indikator": "Membaca dan menafsirkan data pada tabel 5 Langkah Membuat Komik Strip",
-      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang benar untuk \"2. Garis Panel\" adalah ....",
-      "tabel": {
-        "judul": "5 Langkah Membuat Komik Strip",
-        "kolom": [
-          "Tahap",
-          "Kegiatan",
-          "Alat Utama"
-        ],
-        "baris": [
-          [
-            "1. Ide & Naskah",
-            "Menentukan tema, tokoh, dan dialog 4 panel",
-            "Kertas catatan & pensil"
-          ],
-          [
-            "2. Garis Panel",
-            "Membagi kertas jadi 4 kotak rapi",
-            "Penggaris & pensil"
-          ],
-          [
-            "3. Sketsa",
-            "Menggambar tokoh & latar tipis-tipis",
-            "Pensil 2B & penghapus"
-          ],
-          [
-            "4. Inking & Teks",
-            "Menebalkan garis dan menulis balon kata",
-            "Spidol hitam tipis / pulpen"
-          ],
-          [
-            "5. Pewarnaan",
-            "Memberi warna cerah & bersih",
-            "Pensil warna / krayon"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "Membagi kertas jadi 4 kotak rapi",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Memberi warna cerah & bersih"
-      },
-      "kunci": "A",
-      "pembahasan": "Pada baris tabel \"2. Garis Panel\", kolom Kegiatan menunjukkan: Membagi kertas jadi 4 kotak rapi.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-06",
-      "indikator": "Menganalisis pasangan informasi dalam tabel 5 Langkah Membuat Komik Strip",
-      "soal": "Amati tabel di atas! Tahap manakah yang paling sesuai dengan keterangan \"Pensil warna / krayon\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel 5 Langkah Membuat Komik Strip",
+      "soal": "Perhatikan tabel di atas! Pasangan kegiatan yang tepat untuk \"2. Garis Panel\" adalah ....",
       "tabel": {
         "judul": "5 Langkah Membuat Komik Strip",
         "kolom": [
@@ -335,17 +317,70 @@
         ]
       },
       "pilihan": {
-        "A": "4. Inking & Teks",
-        "B": "5. Pewarnaan",
-        "C": "Tidak termasuk materi",
-        "D": "Kategori lain di luar tabel"
+        "A": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara",
+        "B": "Membagi kertas jadi 4 kotak rapi",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Memberi warna cerah & bersih"
       },
       "kunci": "B",
-      "pembahasan": "Keterangan \"Pensil warna / krayon\" pada tabel tersebut merujuk pada 5. Pewarnaan.",
-      "level": "sulit"
+      "pembahasan": "Pada baris tabel \"2. Garis Panel\", kolom Kegiatan menunjukkan: Membagi kertas jadi 4 kotak rapi.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-07",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel 5 Langkah Membuat Komik Strip",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"5 Langkah Membuat Komik Strip\" di atas! Tahap manakah yang paling sesuai jika diketahui keterangan \"Pensil warna / krayon\"?",
+      "tabel": {
+        "judul": "5 Langkah Membuat Komik Strip",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Ide & Naskah",
+            "Menentukan tema, tokoh, dan dialog 4 panel",
+            "Kertas catatan & pensil"
+          ],
+          [
+            "2. Garis Panel",
+            "Membagi kertas jadi 4 kotak rapi",
+            "Penggaris & pensil"
+          ],
+          [
+            "3. Sketsa",
+            "Menggambar tokoh & latar tipis-tipis",
+            "Pensil 2B & penghapus"
+          ],
+          [
+            "4. Inking & Teks",
+            "Menebalkan garis dan menulis balon kata",
+            "Spidol hitam tipis / pulpen"
+          ],
+          [
+            "5. Pewarnaan",
+            "Memberi warna cerah & bersih",
+            "Pensil warna / krayon"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Semua pilihan tidak cocok",
+        "C": "2. Garis Panel",
+        "D": "5. Pewarnaan"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"Pensil warna / krayon\" kembali ke kolom pertama, jawabannya adalah 5. Pewarnaan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-08",
       "indikator": "Mengamati gambar ilustrasi materi Langkah Membuat Komik Strip Bertema Lokal",
       "soal": "Perhatikan gambar ilustrasi kegiatan di atas! Perilaku atau penerapan yang paling sesuai dengan gambar bertema \"Langkah Membuat Komik Strip Bertema Lokal\" adalah ....",
       "gambar": {
@@ -354,176 +389,232 @@
         "caption": "Amati ilustrasi tentang Langkah Membuat Komik Strip Bertema Lokal berikut."
       },
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Menolak belajar bersama teman sekelas yang berbeda pendapat",
-        "D": "Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\"."
+        "A": "Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".",
+        "B": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)"
       },
-      "kunci": "D",
+      "kunci": "A",
       "pembahasan": "Gambar ilustrasi menggambarkan suasana positif tentang \"Langkah Membuat Komik Strip Bertema Lokal\", misalnya: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\"..",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "seni-rupa-b7-s2-pg-08",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Langkah Membuat Komik Strip Bertema Lokal\", pernyataan yang paling tepat diingat adalah ....",
+      "id": "seni-rupa-b7-s2-pg-09",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Langkah Membuat Komik Strip Bertema Lokal\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Langkah Membuat Komik Strip Bertema Lokal untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Langkah Membuat Komik Strip Bertema Lokal berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "C": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
+        "A": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "B": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "C": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
         "D": "Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus."
       },
       "kunci": "D",
-      "pembahasan": "Ilustrasi dan materi \"Langkah Membuat Komik Strip Bertema Lokal\" mengingatkan poin penting: Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus.",
-      "level": "sedang"
-    },
-    {
-      "id": "seni-rupa-b7-s2-pg-09",
-      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Sketsa\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Raut wajah tokoh yang menunjukkan perasaan",
-        "C": "Proses menebalkan garis sketsa memakai tinta/spidol hitam",
-        "D": "Gambar rancangan awal yang dibuat tipis dengan pensil"
-      },
-      "kunci": "D",
-      "pembahasan": "Istilah \"Sketsa\" berarti: Gambar rancangan awal yang dibuat tipis dengan pensil.",
-      "level": "mudah"
+      "pembahasan": "Ilustrasi dan materi \"Langkah Membuat Komik Strip Bertema Lokal\" menegaskan prinsip: Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-10",
-      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Inking\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Langkah Membuat Komik Strip Bertema Lokal\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "B": "Proses menebalkan garis sketsa memakai tinta/spidol hitam",
-        "C": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "D": "Raut wajah tokoh yang menunjukkan perasaan"
+        "A": "Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan.",
+        "B": "Pembuatan komik memerlukan perencanaan naskah, sketsa, inking, dan pewarnaan.",
+        "C": "Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)",
+        "D": "Dialog yang singkat dan ekspresi jelas membuat komik menyenangkan dibaca."
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Inking\" berarti: Proses menebalkan garis sketsa memakai tinta/spidol hitam.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Langkah Membuat Komik Strip Bertema Lokal. Pernyataan yang keliru adalah: \"Bernyanyi dengan tempo terlalu cepat dan keras saat tanda dinamika lagu meminta lembut (piano)\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-11",
-      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Ekspresi\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Langkah Membuat Komik Strip Bertema Lokal\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Urutan kejadian dari awal hingga akhir cerita",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Raut wajah tokoh yang menunjukkan perasaan",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Pembuatan komik memerlukan perencanaan naskah, sketsa, inking, dan pewarnaan.",
+        "B": "Membuang sisa bahan prakarya secara sembarangan di ruang kelas setelah berkarya",
+        "C": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "D": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Ekspresi\" berarti: Raut wajah tokoh yang menunjukkan perasaan.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Pembuatan komik memerlukan perencanaan naskah, sketsa, inking, dan pewarnaan.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-12",
       "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Proporsi\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Sketsa\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Urutan kejadian dari awal hingga akhir cerita",
-        "B": "Perbandingan ukuran bagian tubuh agar tampak serasi",
-        "C": "Gambar rancangan awal yang dibuat tipis dengan pensil",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Gambar rancangan awal yang dibuat tipis dengan pensil",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Perbandingan ukuran bagian tubuh agar tampak serasi",
+        "D": "Raut wajah tokoh yang menunjukkan perasaan"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Proporsi\" berarti: Perbandingan ukuran bagian tubuh agar tampak serasi.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Sketsa\" berarti: Gambar rancangan awal yang dibuat tipis dengan pensil.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-13",
       "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Alur Cerita\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Inking\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Perbandingan ukuran bagian tubuh agar tampak serasi",
-        "C": "Urutan kejadian dari awal hingga akhir cerita",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "A": "Urutan kejadian dari awal hingga akhir cerita",
+        "B": "Proses menebalkan garis sketsa memakai tinta/spidol hitam",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Alur Cerita\" berarti: Urutan kejadian dari awal hingga akhir cerita.",
-      "level": "mudah"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Inking\" berarti: Proses menebalkan garis sketsa memakai tinta/spidol hitam.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-14",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Gambar rancangan awal yang dibuat tipis dengan pensil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Ekspresi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Inking",
-        "B": "Alur Cerita",
-        "C": "Sketsa",
-        "D": "Lampiran"
+        "A": "Raut wajah tokoh yang menunjukkan perasaan",
+        "B": "Proses menebalkan garis sketsa memakai tinta/spidol hitam",
+        "C": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "D": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sketsa\".",
-      "level": "sedang"
+      "kunci": "A",
+      "pembahasan": "Istilah \"Ekspresi\" berarti: Raut wajah tokoh yang menunjukkan perasaan.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-15",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Proses menebalkan garis sketsa memakai tinta/spidol hitam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Proporsi\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Inking",
-        "B": "Ringkasan",
-        "C": "Ekspresi",
-        "D": "Alur Cerita"
+        "A": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi",
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Proses menebalkan garis sketsa memakai tinta/spidol hitam",
+        "D": "Perbandingan ukuran bagian tubuh agar tampak serasi"
       },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Inking\".",
-      "level": "sedang"
+      "kunci": "D",
+      "pembahasan": "Istilah \"Proporsi\" berarti: Perbandingan ukuran bagian tubuh agar tampak serasi.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-16",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Raut wajah tokoh yang menunjukkan perasaan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "indikator": "Memahami kosakata inti pada Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Dalam materi \"Langkah Membuat Komik Strip Bertema Lokal\", arti dari istilah \"Alur Cerita\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Proporsi",
-        "B": "Sketsa",
-        "C": "Ekspresi",
-        "D": "Inking"
+        "A": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "B": "Urutan kejadian dari awal hingga akhir cerita",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Sikap kurang menghargai keunikan budaya tari, lagu daerah, dan karya seni Nusantara"
       },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekspresi\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Istilah \"Alur Cerita\" berarti: Urutan kejadian dari awal hingga akhir cerita.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-17",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Perbandingan ukuran bagian tubuh agar tampak serasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Gambar rancangan awal yang dibuat tipis dengan pensil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Alur Cerita",
-        "B": "Catatan",
-        "C": "Ringkasan",
-        "D": "Proporsi"
+        "A": "Inking",
+        "B": "Sketsa",
+        "C": "Ekspresi",
+        "D": "Catatan"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Proporsi\".",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Sketsa\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-18",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Urutan kejadian dari awal hingga akhir cerita\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "soal": "Perhatikan keterangan berikut: \"Proses menebalkan garis sketsa memakai tinta/spidol hitam\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
-        "A": "Ekspresi",
-        "B": "Alur Cerita",
+        "A": "Ringkasan",
+        "B": "Proporsi",
         "C": "Inking",
-        "D": "Lampiran"
+        "D": "Sketsa"
       },
-      "kunci": "B",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Alur Cerita\".",
-      "level": "sedang"
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Inking\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "seni-rupa-b7-s2-pg-19",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Raut wajah tokoh yang menunjukkan perasaan\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Inking",
+        "B": "Ekspresi",
+        "C": "Sketsa",
+        "D": "Proporsi"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Ekspresi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-20",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Perbandingan ukuran bagian tubuh agar tampak serasi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ekspresi",
+        "B": "Sketsa",
+        "C": "Proporsi",
+        "D": "Ringkasan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Proporsi\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Urutan kejadian dari awal hingga akhir cerita\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Ringkasan",
+        "B": "Proporsi",
+        "C": "Alur Cerita",
+        "D": "Catatan"
+      },
+      "kunci": "C",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Alur Cerita\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-22",
       "indikator": "Membaca informasi tabel pada Langkah Membuat Komik Strip Bertema Lokal",
       "soal": "Perhatikan tabel \"5 Langkah Membuat Komik Strip\" di atas! Data pada kolom kegiatan untuk \"3. Sketsa\" adalah ....",
       "tabel": {
@@ -562,17 +653,19 @@
         ]
       },
       "pilihan": {
-        "A": "Menggambar tokoh & latar tipis-tipis",
-        "B": "Menebalkan garis dan menulis balon kata",
-        "C": "Menentukan tema, tokoh, dan dialog 4 panel",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
+        "A": "Menentukan tema, tokoh, dan dialog 4 panel",
+        "B": "Memberi warna cerah & bersih",
+        "C": "Menggambar tokoh & latar tipis-tipis",
+        "D": "Membagi kertas jadi 4 kotak rapi"
       },
-      "kunci": "A",
+      "kunci": "C",
       "pembahasan": "Pada tabel 5 Langkah Membuat Komik Strip, 3. Sketsa memiliki kegiatan: Menggambar tokoh & latar tipis-tipis.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b7-s2-pg-20",
+      "id": "seni-rupa-b7-s2-pg-23",
       "indikator": "Membaca informasi tabel pada Langkah Membuat Komik Strip Bertema Lokal",
       "soal": "Perhatikan tabel \"5 Langkah Membuat Komik Strip\" di atas! Data pada kolom kegiatan untuk \"4. Inking & Teks\" adalah ....",
       "tabel": {
@@ -612,90 +705,20 @@
       },
       "pilihan": {
         "A": "Menebalkan garis dan menulis balon kata",
-        "B": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "C": "Menggambar tokoh & latar tipis-tipis",
-        "D": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan"
+        "B": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "C": "Karya seni atau pertunjukan yang mengabaikan keselarasan unsur ritme, ruang, warna, dan ekspresi",
+        "D": "Penggunaan bahan, properti, atau warna secara acak tanpa perencanaan komposisi"
       },
       "kunci": "A",
       "pembahasan": "Pada tabel 5 Langkah Membuat Komik Strip, 4. Inking & Teks memiliki kegiatan: Menebalkan garis dan menulis balon kata.",
-      "level": "sedang"
-    }
-  ],
-  "uraian": [
-    {
-      "id": "seni-rupa-b7-s2-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali pengertian dari \"Langkah Membuat Komik Strip Bertema Lokal\" dengan bahasamu sendiri secara jelas!",
-      "skor": 12,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
-      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
-      "id": "seni-rupa-b7-s2-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Langkah Membuat Komik Strip Bertema Lokal\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". 2. Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. 3. Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar.",
-      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Langkah Membuat Komik Strip Bertema Lokal\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "1. Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. 2. Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus. 3. Arah baca komik Indonesia adalah dari kiri ke kanan, lalu atas ke bawah.",
-      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Langkah Membuat Komik Strip Bertema Lokal\"!",
-      "skor": 12,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "4. Tulis dialog terlebih dahulu baru buat garis balon kata agar muat rapi. 5. Pastikan bentuk dan baju tokoh tetap sama (konsisten) dari panel 1 sampai panel terakhir. 6. Sisipkan pesan moral positif pada akhir komik.",
-      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Sketsa, (b) Inking, dan (c) Ekspresi!",
-      "skor": 9,
-      "barisJawaban": 4,
-      "tulisKembali": true,
-      "kunci": "(a) Sketsa: Gambar rancangan awal yang dibuat tipis dengan pensil. (b) Inking: Proses menebalkan garis sketsa memakai tinta/spidol hitam. (c) Ekspresi: Raut wajah tokoh yang menunjukkan perasaan.",
-      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Tuliskan kembali rangkuman materi \"Langkah Membuat Komik Strip Bertema Lokal\" minimal dalam 3 kalimat runtut!",
-      "skor": 10,
-      "barisJawaban": 5,
-      "tulisKembali": true,
-      "kunci": "Pembuatan komik memerlukan perencanaan naskah, sketsa, inking, dan pewarnaan. Dialog yang singkat dan ekspresi jelas membuat komik menyenangkan dibaca.",
-      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Proporsi\" yang berkaitan dengan kehidupan sehari-hari!",
-      "skor": 7,
-      "barisJawaban": 3,
-      "tulisKembali": false,
-      "kunci": "Jaga ukuran tokoh konsisten di tiap panel.",
-      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
-    },
-    {
-      "id": "seni-rupa-b7-s2-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Perhatikan tabel \"5 Langkah Membuat Komik Strip\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "id": "seni-rupa-b7-s2-pg-24",
+      "indikator": "Membaca informasi tabel pada Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Perhatikan tabel \"5 Langkah Membuat Komik Strip\" di atas! Data pada kolom kegiatan untuk \"5. Pewarnaan\" adalah ....",
       "tabel": {
         "judul": "5 Langkah Membuat Komik Strip",
         "kolom": [
@@ -731,36 +754,181 @@
           ]
         ]
       },
+      "pilihan": {
+        "A": "Menentukan tema, tokoh, dan dialog 4 panel",
+        "B": "Memberi warna cerah & bersih",
+        "C": "Cara bernyanyi atau menari tanpa mengikuti tempo, irama, maupun aba-aba dirigen/iringan",
+        "D": "Membagi kertas jadi 4 kotak rapi"
+      },
+      "kunci": "B",
+      "pembahasan": "Pada tabel 5 Langkah Membuat Komik Strip, 5. Pewarnaan memiliki kegiatan: Memberi warna cerah & bersih.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "seni-rupa-b7-s2-pg-25",
+      "indikator": "Menjelaskan pengertian Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Manakah pernyataan yang paling tepat menjelaskan pengertian inti dari \"Langkah Membuat Komik Strip Bertema Lokal\"?",
+      "pilihan": {
+        "A": "Menampilkan tari berkelompok tanpa menjaga jarak pola lantai dan kekompakan irama",
+        "B": "Menirukan gerak tari tradisi hanya dengan kaku tanpa wiraga, wirama, dan wirasa",
+        "C": "Menggunakan plastik sekali pakai dalam jumlah banyak tanpa mengolahnya menjadi karya daur ulang",
+        "D": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai."
+      },
+      "kunci": "D",
+      "pembahasan": "Pengertian utamanya adalah: Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-rupa-b7-s2-ur-01",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali pengertian dari \"Langkah Membuat Komik Strip Bertema Lokal\" dengan bahasamu sendiri secara jelas!",
+      "skor": 12,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai.",
+      "pedoman": "Skor 12 jika definisi lengkap dan tepat; skor 6-9 jika cukup tepat namun kurang lengkap; skor 2-5 jika kurang tepat."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-02",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali minimal 3 contoh nyata \"Langkah Membuat Komik Strip Bertema Lokal\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". 2. Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. 3. Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar.",
+      "pedoman": "Setiap contoh yang benar dan relevan bernilai 4 poin (3 × 4 = 12)."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-03",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Langkah Membuat Komik Strip Bertema Lokal\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "1. Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. 2. Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus. 3. Arah baca komik Indonesia adalah dari kiri ke kanan, lalu atas ke bawah.",
+      "pedoman": "Setiap poin hafalan yang ditulis benar dan lengkap bernilai 4 poin."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-04",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Langkah Membuat Komik Strip Bertema Lokal\"!",
+      "skor": 12,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "4. Tulis dialog terlebih dahulu baru buat garis balon kata agar muat rapi. 5. Pastikan bentuk dan baju tokoh tetap sama (konsisten) dari panel 1 sampai panel terakhir. 6. Sisipkan pesan moral positif pada akhir komik.",
+      "pedoman": "Setiap poin hafalan yang tepat bernilai 4 poin (maksimal 12)."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-05",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Sketsa, (b) Inking, dan (c) Ekspresi!",
+      "skor": 9,
+      "barisJawaban": 4,
+      "tulisKembali": true,
+      "kunci": "(a) Sketsa: Gambar rancangan awal yang dibuat tipis dengan pensil. (b) Inking: Proses menebalkan garis sketsa memakai tinta/spidol hitam. (c) Ekspresi: Raut wajah tokoh yang menunjukkan perasaan.",
+      "pedoman": "Setiap arti istilah yang benar bernilai 3 poin (3 × 3 = 9)."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-06",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Tuliskan kembali rangkuman materi \"Langkah Membuat Komik Strip Bertema Lokal\" minimal dalam 3 kalimat runtut!",
+      "skor": 10,
+      "barisJawaban": 5,
+      "tulisKembali": true,
+      "kunci": "Pembuatan komik memerlukan perencanaan naskah, sketsa, inking, dan pewarnaan. Dialog yang singkat dan ekspresi jelas membuat komik menyenangkan dibaca.",
+      "pedoman": "Skor 10 jika memuat minimal 3 gagasan inti rangkuman secara runtut dan jelas."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-07",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "Buatlah kalimat sederhana menggunakan istilah \"Proporsi\" yang berkaitan dengan kehidupan sehari-hari!",
+      "skor": 7,
+      "barisJawaban": 3,
+      "tulisKembali": false,
+      "kunci": "Jaga ukuran tokoh konsisten di tiap panel.",
+      "pedoman": "Skor 7 jika kalimat menggunakan istilah dengan tepat, sopan, dan ejaan rapi."
+    },
+    {
+      "id": "seni-rupa-b7-s2-ur-08",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"5 Langkah Membuat Komik Strip\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
+      "tabel": {
+        "judul": "5 Langkah Membuat Komik Strip",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Ide & Naskah",
+            "Menentukan tema, tokoh, dan dialog 4 panel",
+            "Kertas catatan & pensil"
+          ],
+          [
+            "2. Garis Panel",
+            "Membagi kertas jadi 4 kotak rapi",
+            "Penggaris & pensil"
+          ],
+          [
+            "3. Sketsa",
+            "Menggambar tokoh & latar tipis-tipis",
+            "Pensil 2B & penghapus"
+          ],
+          [
+            "4. Inking & Teks",
+            "Menebalkan garis dan menulis balon kata",
+            "Spidol hitam tipis / pulpen"
+          ],
+          [
+            "5. Pewarnaan",
+            "Memberi warna cerah & bersih",
+            "Pensil warna / krayon"
+          ]
+        ]
+      },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "1. Ide & Naskah: Menentukan tema, tokoh, dan dialog 4 panel; 2. Garis Panel: Membagi kertas jadi 4 kotak rapi",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "seni-rupa-b7-s2-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Cerita seru apa di rumah atau di Sidoarjo yang ingin kamu jadikan komik?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Cerita seru apa di rumah atau di Sidoarjo yang ingin kamu jadikan komik?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Langkah Membuat Komik Strip Bertema Lokal, misalnya: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "seni-rupa-b7-s2-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Langkah Membuat Komik Strip Bertema Lokal\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Langkah Membuat Komik Strip Bertema Lokal\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
         "alt": "Ilustrasi materi Langkah Membuat Komik Strip Bertema Lokal untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Langkah Membuat Komik Strip Bertema Lokal berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Langkah Membuat Komik Strip Bertema Lokal, misalnya: Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. dan Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }

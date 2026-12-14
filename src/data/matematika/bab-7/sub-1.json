@@ -37,7 +37,7 @@
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
-      "halaman": "Ringkasan Materi, Contoh Kontekstual, Hafalkan, & Uji Kompetensi"
+      "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
     }
   ],
   "pemantik": [
@@ -168,7 +168,7 @@
       ]
     }
   },
-  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama. [jeda] Yuk, baca kotak Pengertian dan contohnya pelan-pelan, lalu hafalkan poin pentingnya ya!",
+  "naskahPengantar": "Halo teman hebat! [ceria] Sekarang kita belajar Matematika, Bab 7, tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama. [jeda] Yuk, baca kotak Pengertian, bacaan panjangnya, dan hafalkan poin pentingnya ya!",
   "pilgan": [
     {
       "id": "matematika-b7-s1-pg-01",
@@ -194,42 +194,48 @@
         }
       },
       "pilihan": {
-        "A": "1/2 lebih kecil daripada 2/4",
-        "B": "2/4 dua kali lebih besar daripada 1/2",
-        "C": "1/2 senilai (sama besar) dengan 2/4",
+        "A": "2/4 dua kali lebih besar daripada 1/2",
+        "B": "1/2 senilai (sama besar) dengan 2/4",
+        "C": "1/2 lebih kecil daripada 2/4",
         "D": "Keduanya tidak dapat dibandingkan"
       },
-      "kunci": "C",
+      "kunci": "B",
       "pembahasan": "Setengah lingkaran (1/2) memiliki luas yang tepat sama dengan dua seperempat lingkaran (2/4).",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s1-pg-02",
       "indikator": "Menentukan pecahan senilai, memberi tanda perbandingan (<, >, =), dan menghitung penjumlahan/pengurangan pecahan berpenyebut sama.",
       "soal": "Tanda perbandingan yang tepat untuk mengisi titik-titik pada pecahan 3/4 ... 2/3 adalah ....",
       "pilihan": {
-        "A": "= (sama dengan)",
+        "A": "÷ (dibagi)",
         "B": "> (lebih besar)",
-        "C": "÷ (dibagi)",
-        "D": "< (lebih kecil)"
+        "C": "< (lebih kecil)",
+        "D": "= (sama dengan)"
       },
       "kunci": "B",
       "pembahasan": "Kali silang: kiri 3 × 3 = 9, kanan 4 × 2 = 8. Karena 9 > 8, maka 3/4 > 2/3.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s1-pg-03",
       "indikator": "Menentukan pecahan senilai, memberi tanda perbandingan (<, >, =), dan menghitung penjumlahan/pengurangan pecahan berpenyebut sama.",
       "soal": "Hasil dari 3/8 + 2/8 adalah ....",
       "pilihan": {
-        "A": "5/8",
-        "B": "5/16",
-        "C": "1/8",
-        "D": "6/8"
+        "A": "1/8",
+        "B": "6/8",
+        "C": "5/16",
+        "D": "5/8"
       },
-      "kunci": "A",
+      "kunci": "D",
       "pembahasan": "Penyebut sudah sama (8), jadi pembilang dijumlahkan: 3 + 2 = 5, penyebut tetap 8 → 5/8.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s1-pg-04",
@@ -237,54 +243,83 @@
       "soal": "Bentuk pecahan paling sederhana dari 6/12 adalah ....",
       "pilihan": {
         "A": "2/6",
-        "B": "1/2",
-        "C": "3/4",
-        "D": "2/3"
+        "B": "2/3",
+        "C": "1/2",
+        "D": "3/4"
       },
-      "kunci": "B",
+      "kunci": "C",
       "pembahasan": "6/12 dibagi 6/6 = 1/2.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s1-pg-05",
-      "indikator": "Menemukan informasi utama dari teks bacaan Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Berdasarkan teks bacaan di atas, gagasan pokok tentang \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" yang paling tepat adalah ....",
+      "indikator": "Menemukan gagasan pokok dari teks bacaan panjang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Bacalah teks bacaan panjang di atas dengan saksama! Gagasan pokok yang menjelaskan inti dari \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" pada paragraf pertama adalah ....",
       "bacaan": {
-        "judul": "Trik Cepat Pecahan (Cara Ruangguru/Zenius)",
-        "teks": "1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP!"
+        "judul": "Bacaan Panjang: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\". Secara sederhana, pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar. Untuk membuat pecahan senilai, JANGAN pernah menambah atau mengurangi pembilang dan penyebut dengan angka yang sama—selalu KALIKAN atau BAGI dengan angka yang sama (misal ×2/2 atau ÷3/3).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4). Selain itu, contoh lainnya adalah menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah). Ditambah lagi, pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA. Misalnya ketika menghadapi situasi seperti membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Garis mendatar di tengah pecahan sebenarnya sudah dipakai matematikawan Arab pada abad ke-12 sebelum populer di seluruh dunia!",
+        "panjang": true
       },
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar.",
-        "D": "Menolak belajar bersama teman sekelas yang berbeda pendapat"
+        "A": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "B": "Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar.",
+        "C": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
       },
-      "kunci": "C",
-      "pembahasan": "Berdasarkan bacaan, inti materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" adalah: Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar.",
-      "level": "sedang"
+      "kunci": "B",
+      "pembahasan": "Pada paragraf pertama bacaan panjang dijelaskan bahwa inti \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" adalah: Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s1-pg-06",
-      "indikator": "Menyimpulkan pesan dari bacaan kontekstual Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Berdasarkan cerita singkat di atas, aturan atau konsep penting yang ditekankan guru kepada siswa adalah ....",
+      "indikator": "Menganalisis prinsip pemecahan masalah dari bacaan panjang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Analisis] Berdasarkan bacaan panjang di atas, jika Raka dan Nadia ingin menyelesaikan tugas \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" tanpa keliru, prinsip utama yang harus dianalisis dan dipegang teguh adalah ....",
       "bacaan": {
-        "judul": "Kisah Belajar Kelas IV Porong",
-        "teks": "Di SDN Kecamatan Porong, Raka dan teman sekelasnya mempelajari materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama. Ibu Guru menegaskan satu aturan penting yang wajib diingat siswa: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah). Mereka juga berlatih melalui contoh nyata, yaitu Menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4.."
+        "judul": "Bacaan Panjang: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\". Secara sederhana, pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar. Untuk membuat pecahan senilai, JANGAN pernah menambah atau mengurangi pembilang dan penyebut dengan angka yang sama—selalu KALIKAN atau BAGI dengan angka yang sama (misal ×2/2 atau ÷3/3).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4). Selain itu, contoh lainnya adalah menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah). Ditambah lagi, pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA. Misalnya ketika menghadapi situasi seperti membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Garis mendatar di tengah pecahan sebenarnya sudah dipakai matematikawan Arab pada abad ke-12 sebelum populer di seluruh dunia!",
+        "panjang": true
       },
       "pilihan": {
         "A": "Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah).",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Memotong antrean saat membeli kerupuk udang di warung sekolah",
-        "D": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli"
+        "B": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "C": "Menuliskan satuan luas tanpa pangkat dua (cm saja, bukan cm persegi)",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
       },
       "kunci": "A",
-      "pembahasan": "Pada bacaan dijelaskan dengan jelas bahwa poin kuncinya adalah: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah).",
-      "level": "sedang"
+      "pembahasan": "Pada paragraf ketiga bacaan panjang ditegaskan aturan utamanya: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b7-s1-pg-07",
+      "indikator": "Mengevaluasi ketepatan penerapan berdasarkan bacaan panjang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Evaluasi] Cermati kembali bagian akhir bacaan panjang tentang \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\"! Tindakan atau penerapan yang PALING TEPAT dievaluasi sebagai contoh benar adalah ....",
+      "bacaan": {
+        "judul": "Bacaan Panjang: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+        "teks": "Pada pelajaran Matematika di kelas IV SD wilayah Kecamatan Porong, Sidoarjo, Bu Guru mengajak Raka, Nadia, dan teman-teman mendalami topik \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\". Secara sederhana, pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar. Untuk membuat pecahan senilai, JANGAN pernah menambah atau mengurangi pembilang dan penyebut dengan angka yang sama—selalu KALIKAN atau BAGI dengan angka yang sama (misal ×2/2 atau ÷3/3).\n\nAgar tidak keliru saat mempraktikkannya, siswa perlu mencermati penjelasan inti berikut: 1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP! Di lingkungan rumah maupun sekolah di Sidoarjo, penerapannya terlihat jelas ketika pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4). Selain itu, contoh lainnya adalah menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4.\n\nSaat berlatih soal pemecahan masalah, Bu Guru mengingatkan agar siswa tidak terburu-buru menebak jawaban. Prinsip utama yang harus dipegang teguh ialah: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah). Ditambah lagi, pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA. Misalnya ketika menghadapi situasi seperti membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)., keputusan yang diambil harus selalu dilandasi alasan yang logis. Menariknya lagi: Garis mendatar di tengah pecahan sebenarnya sudah dipakai matematikawan Arab pada abad ke-12 sebelum populer di seluruh dunia!",
+        "panjang": true
+      },
+      "pilihan": {
+        "A": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "B": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "C": "Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8).",
+        "D": "Menyamakan pecahan 1/4 dengan 0,4 hanya karena sama-sama memiliki angka 4"
+      },
+      "kunci": "C",
+      "pembahasan": "Sesuai paragraf ketiga dan contoh nyata pada bacaan panjang, penerapan yang tepat adalah: Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-08",
       "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
-      "soal": "Perhatikan tabel di atas! Pasangan aturan / rumus yang benar untuk \"Pecahan Senilai\" adalah ....",
+      "soal": "Perhatikan tabel di atas! Pasangan aturan / rumus yang tepat untuk \"Pecahan Senilai\" adalah ....",
       "tabel": {
         "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
         "kolom": [
@@ -317,62 +352,20 @@
       },
       "pilihan": {
         "A": "Pembilang & penyebut dikali/dibagi bilangan sama",
-        "B": "Pembilang dihitung, penyebut TETAP",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Bagi pembilang & penyebut sampai habis"
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
       },
       "kunci": "A",
       "pembahasan": "Pada baris tabel \"Pecahan Senilai\", kolom Aturan / Rumus menunjukkan: Pembilang & penyebut dikali/dibagi bilangan sama.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s1-pg-08",
-      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
-      "soal": "Perhatikan tabel di atas! Pasangan aturan / rumus yang benar untuk \"Menyederhanakan\" adalah ....",
-      "tabel": {
-        "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
-        "kolom": [
-          "Konsep",
-          "Aturan / Rumus",
-          "Contoh"
-        ],
-        "baris": [
-          [
-            "Pecahan Senilai",
-            "Pembilang & penyebut dikali/dibagi bilangan sama",
-            "2/3 × 2/2 = 4/6"
-          ],
-          [
-            "Menyederhanakan",
-            "Bagi pembilang & penyebut sampai habis",
-            "8/12 ÷ 4/4 = 2/3"
-          ],
-          [
-            "Membandingkan (≠)",
-            "Kali silang pembilang dengan penyebut lawan",
-            "2/3 (2×4=8) < 3/4 (3×3=9)"
-          ],
-          [
-            "Tambah/Kurang (=)",
-            "Pembilang dihitung, penyebut TETAP",
-            "5/9 − 2/9 = 3/9 = 1/3"
-          ]
-        ]
-      },
-      "pilihan": {
-        "A": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "B": "Pembilang & penyebut dikali/dibagi bilangan sama",
-        "C": "Bagi pembilang & penyebut sampai habis",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
-      },
-      "kunci": "C",
-      "pembahasan": "Pada baris tabel \"Menyederhanakan\", kolom Aturan / Rumus menunjukkan: Bagi pembilang & penyebut sampai habis.",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s1-pg-09",
-      "indikator": "Menganalisis pasangan informasi dalam tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
-      "soal": "Amati tabel di atas! Konsep manakah yang paling sesuai dengan keterangan \"5/9 − 2/9 = 3/9 = 1/3\"?",
+      "indikator": "Membaca dan menafsirkan data pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+      "soal": "Perhatikan tabel di atas! Pasangan aturan / rumus yang tepat untuk \"Menyederhanakan\" adalah ....",
       "tabel": {
         "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
         "kolom": [
@@ -404,179 +397,373 @@
         ]
       },
       "pilihan": {
-        "A": "Tidak termasuk materi",
-        "B": "Kategori lain di luar tabel",
-        "C": "Menyederhanakan",
-        "D": "Tambah/Kurang (=)"
+        "A": "Bagi pembilang & penyebut sampai habis",
+        "B": "Kali silang pembilang dengan penyebut lawan",
+        "C": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
       },
-      "kunci": "D",
-      "pembahasan": "Keterangan \"5/9 − 2/9 = 3/9 = 1/3\" pada tabel tersebut merujuk pada Tambah/Kurang (=).",
-      "level": "sulit"
+      "kunci": "A",
+      "pembahasan": "Pada baris tabel \"Menyederhanakan\", kolom Aturan / Rumus menunjukkan: Bagi pembilang & penyebut sampai habis.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s1-pg-10",
-      "indikator": "Mengaitkan ilustrasi visual dengan konsep Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Amati gambar ilustrasi di atas dengan saksama! Jika dikaitkan dengan materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", pernyataan yang paling tepat diingat adalah ....",
+      "indikator": "Menganalisis hubungan antarkolom pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Analisis] Amati keterkaitan antarkolom pada tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\" di atas! Konsep manakah yang paling sesuai jika diketahui keterangan \"5/9 − 2/9 = 3/9 = 1/3\"?",
+      "tabel": {
+        "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+        "kolom": [
+          "Konsep",
+          "Aturan / Rumus",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Pecahan Senilai",
+            "Pembilang & penyebut dikali/dibagi bilangan sama",
+            "2/3 × 2/2 = 4/6"
+          ],
+          [
+            "Menyederhanakan",
+            "Bagi pembilang & penyebut sampai habis",
+            "8/12 ÷ 4/4 = 2/3"
+          ],
+          [
+            "Membandingkan (≠)",
+            "Kali silang pembilang dengan penyebut lawan",
+            "2/3 (2×4=8) < 3/4 (3×3=9)"
+          ],
+          [
+            "Tambah/Kurang (=)",
+            "Pembilang dihitung, penyebut TETAP",
+            "5/9 − 2/9 = 3/9 = 1/3"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Kategori lain di luar isi tabel",
+        "B": "Membandingkan (≠)",
+        "C": "Pecahan Senilai",
+        "D": "Tambah/Kurang (=)"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengan mencocokkan kolom ketiga \"5/9 − 2/9 = 3/9 = 1/3\" kembali ke kolom pertama, jawabannya adalah Tambah/Kurang (=).",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-11",
+      "indikator": "Mengevaluasi ilustrasi visual terkait konsep Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Evaluasi] Amati gambar ilustrasi di atas dengan saksama! Apabila dikaitkan dengan praktik terbaik \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", prinsip utama yang harus diutamakan adalah ....",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg",
         "alt": "Ilustrasi materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama berikut."
       },
       "pilihan": {
-        "A": "Membiarkan sampah berserakan di tepi Sungai Porong tanpa peduli",
-        "B": "Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.",
-        "C": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "D": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama"
+        "A": "Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.",
+        "B": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "C": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar",
+        "D": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi"
       },
-      "kunci": "B",
-      "pembahasan": "Ilustrasi dan materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" mengingatkan poin penting: Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s1-pg-11",
-      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pembilang\" yang paling tepat adalah ....",
-      "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar",
-        "C": "Angka bagian atas pada pecahan yang menyatakan bagian diambil",
-        "D": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar"
-      },
-      "kunci": "C",
-      "pembahasan": "Istilah \"Pembilang\" berarti: Angka bagian atas pada pecahan yang menyatakan bagian diambil.",
-      "level": "mudah"
+      "kunci": "A",
+      "pembahasan": "Ilustrasi dan materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" menegaskan prinsip: Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b7-s1-pg-12",
-      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Penyebut\" yang paling tepat adalah ....",
+      "indikator": "Menganalisis kesalahan konsep pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Analisis] Cermati keempat pernyataan mengenai \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" berikut! Manakah pernyataan yang KELIRU (tidak sesuai dengan aturan atau konsep yang benar)?",
       "pilihan": {
-        "A": "Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Aturan yang hanya berlaku di negara lain dan tidak pernah dipraktikkan",
-        "D": "Cara cepat membandingkan dua pecahan berbeda penyebut"
+        "A": "Membandingkan pecahan berbeda penyebut: kalikan silang dari bawah ke atas.",
+        "B": "Pecahan paling sederhana dari 4/8 adalah 1/2.",
+        "C": "Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar",
+        "D": "Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)."
       },
-      "kunci": "A",
-      "pembahasan": "Istilah \"Penyebut\" berarti: Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Tiga pilihan lainnya merupakan fakta atau contoh benar tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama. Pernyataan yang keliru adalah: \"Mengalikan panjang dan lebar padahal soal meminta menghitung keliling bangun datar\".",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C4)"
     },
     {
       "id": "matematika-b7-s1-pg-13",
-      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pecahan Senilai\" yang paling tepat adalah ....",
+      "indikator": "Mengevaluasi pengambilan keputusan berdasarkan konsep Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Evaluasi] Seorang siswa kelas 4 ragu saat mengerjakan proyek bertema \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\". Kesimpulan strategis terbaik yang dapat dijadikan pegangan menurut ringkasan materi adalah ....",
       "pilihan": {
-        "A": "Kebiasaan menunda pekerjaan hingga menimbulkan kerugian bersama",
-        "B": "Pecahan yang angkanya berbeda tetapi besar nilainya sama persis",
-        "C": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi",
-        "D": "Cara cepat membandingkan dua pecahan berbeda penyebut"
+        "A": "Menghitung volume kubus dengan menjumlahkan sisi saja tanpa menghitung kubus satuan per lapis",
+        "B": "Cara membaca data atau bangun datar tanpa memperhatikan skala satuan dan ukuran sisi",
+        "C": "Pecahan senilai memiliki besar daerah yang sama walau potongannya berbeda jumlah.",
+        "D": "Membaca nilai pada diagram atau piktogram tanpa mengecek keterangan skala satu gambar"
       },
-      "kunci": "B",
-      "pembahasan": "Istilah \"Pecahan Senilai\" berarti: Pecahan yang angkanya berbeda tetapi besar nilainya sama persis.",
-      "level": "mudah"
+      "kunci": "C",
+      "pembahasan": "Keputusan tersebut merujuk langsung pada inti rangkuman: Pecahan senilai memiliki besar daerah yang sama walau potongannya berbeda jumlah.",
+      "level": "sulit",
+      "hots": true,
+      "kognitif": "HOTS (C5)"
     },
     {
       "id": "matematika-b7-s1-pg-14",
       "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pecahan Sederhana\" yang paling tepat adalah ....",
+      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pembilang\" yang paling tepat adalah ....",
       "pilihan": {
-        "A": "Kegiatan yang dilakukan tanpa tujuan dan tidak memberi manfaat bagi sekitar",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Pecahan yang angkanya berbeda tetapi besar nilainya sama persis",
-        "D": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi"
+        "A": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "B": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi",
+        "C": "Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar",
+        "D": "Angka bagian atas pada pecahan yang menyatakan bagian diambil"
       },
       "kunci": "D",
-      "pembahasan": "Istilah \"Pecahan Sederhana\" berarti: Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi.",
-      "level": "mudah"
+      "pembahasan": "Istilah \"Pembilang\" berarti: Angka bagian atas pada pecahan yang menyatakan bagian diambil.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
       "id": "matematika-b7-s1-pg-15",
       "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Penyebut\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar",
+        "B": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "C": "Angka bagian atas pada pecahan yang menyatakan bagian diambil",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Penyebut\" berarti: Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-16",
+      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pecahan Senilai\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Angka bagian atas pada pecahan yang menyatakan bagian diambil",
+        "B": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi",
+        "C": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "D": "Pecahan yang angkanya berbeda tetapi besar nilainya sama persis"
+      },
+      "kunci": "D",
+      "pembahasan": "Istilah \"Pecahan Senilai\" berarti: Pecahan yang angkanya berbeda tetapi besar nilainya sama persis.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-17",
+      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Pecahan Sederhana\" yang paling tepat adalah ....",
+      "pilihan": {
+        "A": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi",
+        "B": "Pecahan yang angkanya berbeda tetapi besar nilainya sama persis",
+        "C": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus",
+        "D": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut"
+      },
+      "kunci": "A",
+      "pembahasan": "Istilah \"Pecahan Sederhana\" berarti: Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi.",
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-18",
+      "indikator": "Memahami kosakata inti pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Dalam materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", arti dari istilah \"Perkalian Silang\" yang paling tepat adalah ....",
       "pilihan": {
         "A": "Pecahan yang angkanya berbeda tetapi besar nilainya sama persis",
-        "B": "Cara berpikir tertutup yang menolak kerja sama dengan teman di kelas",
-        "C": "Angka bagian atas pada pecahan yang menyatakan bagian diambil",
+        "B": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "C": "Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi",
         "D": "Cara cepat membandingkan dua pecahan berbeda penyebut"
       },
       "kunci": "D",
       "pembahasan": "Istilah \"Perkalian Silang\" berarti: Cara cepat membandingkan dua pecahan berbeda penyebut.",
-      "level": "mudah"
+      "level": "mudah",
+      "hots": false,
+      "kognitif": "LOTS (C1-C2)"
     },
     {
-      "id": "matematika-b7-s1-pg-16",
+      "id": "matematika-b7-s1-pg-19",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Angka bagian atas pada pecahan yang menyatakan bagian diambil\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Pecahan Sederhana",
         "B": "Pembilang",
-        "C": "Penyebut",
+        "C": "Ringkasan",
         "D": "Perkalian Silang"
       },
       "kunci": "B",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pembilang\".",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s1-pg-17",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Catatan",
-        "B": "Pecahan Sederhana",
-        "C": "Penyebut",
-        "D": "Lampiran"
-      },
-      "kunci": "C",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Penyebut\".",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s1-pg-18",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Pecahan yang angkanya berbeda tetapi besar nilainya sama persis\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Catatan",
-        "B": "Pembilang",
-        "C": "Penyebut",
-        "D": "Pecahan Senilai"
-      },
-      "kunci": "D",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pecahan Senilai\".",
-      "level": "sedang"
-    },
-    {
-      "id": "matematika-b7-s1-pg-19",
-      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
-      "soal": "Perhatikan keterangan berikut: \"Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
-      "pilihan": {
-        "A": "Pecahan Sederhana",
-        "B": "Lampiran",
-        "C": "Pecahan Senilai",
-        "D": "Perkalian Silang"
-      },
-      "kunci": "A",
-      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pecahan Sederhana\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     },
     {
       "id": "matematika-b7-s1-pg-20",
       "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Catatan",
+        "B": "Perkalian Silang",
+        "C": "Pembilang",
+        "D": "Penyebut"
+      },
+      "kunci": "D",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Penyebut\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-21",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Pecahan yang angkanya berbeda tetapi besar nilainya sama persis\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Pembilang",
+        "B": "Pecahan Senilai",
+        "C": "Catatan",
+        "D": "Penyebut"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pecahan Senilai\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-22",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
+      "soal": "Perhatikan keterangan berikut: \"Bentuk pecahan paling kecil ketika pembilang & penyebut tak bisa dibagi lagi\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
+      "pilihan": {
+        "A": "Perkalian Silang",
+        "B": "Pecahan Sederhana",
+        "C": "Pecahan Senilai",
+        "D": "Catatan"
+      },
+      "kunci": "B",
+      "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Pecahan Sederhana\".",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-23",
+      "indikator": "Mengidentifikasi istilah berdasarkan maknanya",
       "soal": "Perhatikan keterangan berikut: \"Cara cepat membandingkan dua pecahan berbeda penyebut\". Istilah yang sesuai dengan keterangan tersebut adalah ....",
       "pilihan": {
         "A": "Catatan",
-        "B": "Lampiran",
-        "C": "Ringkasan",
-        "D": "Perkalian Silang"
+        "B": "Pembilang",
+        "C": "Perkalian Silang",
+        "D": "Pecahan Sederhana"
       },
-      "kunci": "D",
+      "kunci": "C",
       "pembahasan": "Keterangan tersebut merupakan pengertian dari \"Perkalian Silang\".",
-      "level": "sedang"
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-24",
+      "indikator": "Membaca informasi tabel pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Perhatikan tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\" di atas! Data pada kolom aturan / rumus untuk \"Membandingkan (≠)\" adalah ....",
+      "tabel": {
+        "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+        "kolom": [
+          "Konsep",
+          "Aturan / Rumus",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Pecahan Senilai",
+            "Pembilang & penyebut dikali/dibagi bilangan sama",
+            "2/3 × 2/2 = 4/6"
+          ],
+          [
+            "Menyederhanakan",
+            "Bagi pembilang & penyebut sampai habis",
+            "8/12 ÷ 4/4 = 2/3"
+          ],
+          [
+            "Membandingkan (≠)",
+            "Kali silang pembilang dengan penyebut lawan",
+            "2/3 (2×4=8) < 3/4 (3×3=9)"
+          ],
+          [
+            "Tambah/Kurang (=)",
+            "Pembilang dihitung, penyebut TETAP",
+            "5/9 − 2/9 = 3/9 = 1/3"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Aturan berhitung yang menyamakan nilai pecahan dengan bilangan bulat tanpa penyamaan penyebut",
+        "B": "Bagi pembilang & penyebut sampai habis",
+        "C": "Kali silang pembilang dengan penyebut lawan",
+        "D": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati"
+      },
+      "kunci": "C",
+      "pembahasan": "Pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama, Membandingkan (≠) memiliki aturan / rumus: Kali silang pembilang dengan penyebut lawan.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
+    },
+    {
+      "id": "matematika-b7-s1-pg-25",
+      "indikator": "Membaca informasi tabel pada Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "Perhatikan tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\" di atas! Data pada kolom aturan / rumus untuk \"Tambah/Kurang (=)\" adalah ....",
+      "tabel": {
+        "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+        "kolom": [
+          "Konsep",
+          "Aturan / Rumus",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Pecahan Senilai",
+            "Pembilang & penyebut dikali/dibagi bilangan sama",
+            "2/3 × 2/2 = 4/6"
+          ],
+          [
+            "Menyederhanakan",
+            "Bagi pembilang & penyebut sampai habis",
+            "8/12 ÷ 4/4 = 2/3"
+          ],
+          [
+            "Membandingkan (≠)",
+            "Kali silang pembilang dengan penyebut lawan",
+            "2/3 (2×4=8) < 3/4 (3×3=9)"
+          ],
+          [
+            "Tambah/Kurang (=)",
+            "Pembilang dihitung, penyebut TETAP",
+            "5/9 − 2/9 = 3/9 = 1/3"
+          ]
+        ]
+      },
+      "pilihan": {
+        "A": "Pembilang dihitung, penyebut TETAP",
+        "B": "Bagi pembilang & penyebut sampai habis",
+        "C": "Langkah menghitung luas atau keliling dengan menukar satuan baku sesuka hati",
+        "D": "Hasil perhitungan yang didapat dengan menjumlahkan semua angka tanpa memperhatikan satuan atau rumus"
+      },
+      "kunci": "A",
+      "pembahasan": "Pada tabel Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama, Tambah/Kurang (=) memiliki aturan / rumus: Pembilang dihitung, penyebut TETAP.",
+      "level": "sedang",
+      "hots": false,
+      "kognitif": "MOTS (C3)"
     }
   ],
   "uraian": [
     {
       "id": "matematika-b7-s1-ur-01",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali pengertian dari \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" dengan bahasamu sendiri secara jelas!",
       "skor": 12,
       "barisJawaban": 4,
@@ -586,7 +773,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-02",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali minimal 3 contoh nyata \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" di rumah, sekolah, atau lingkungan Sidoarjo/Porong!",
       "skor": 12,
       "barisJawaban": 5,
@@ -596,7 +783,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-03",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali 3 poin penting pertama dari kotak Hafalkan tentang \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -606,7 +793,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-04",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali 3 poin hafalan berikutnya (poin ke-4 sampai ke-6) dari materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\"!",
       "skor": 12,
       "barisJawaban": 5,
@@ -616,7 +803,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-05",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali arti dari 3 istilah penting berikut: (a) Pembilang, (b) Penyebut, dan (c) Pecahan Senilai!",
       "skor": 9,
       "barisJawaban": 4,
@@ -626,7 +813,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-06",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Tuliskan kembali rangkuman materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" minimal dalam 3 kalimat runtut!",
       "skor": 10,
       "barisJawaban": 5,
@@ -636,7 +823,7 @@
     },
     {
       "id": "matematika-b7-s1-ur-07",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
       "soal": "Buatlah kalimat sederhana menggunakan istilah \"Pecahan Sederhana\" yang berkaitan dengan kehidupan sehari-hari!",
       "skor": 7,
       "barisJawaban": 3,
@@ -646,8 +833,8 @@
     },
     {
       "id": "matematika-b7-s1-ur-08",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Perhatikan tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\" di bawah ini! Sebutkan dan jelaskan 2 informasi penting yang kamu pelajari dari tabel tersebut!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Analisis] Perhatikan tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\" di bawah ini! Analisislah 2 informasi penting yang kamu temukan dan jelaskan alasannya!",
       "tabel": {
         "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
         "kolom": [
@@ -678,36 +865,42 @@
           ]
         ]
       },
+      "hots": true,
+      "kognitif": "HOTS (C4)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": true,
       "kunci": "Pecahan Senilai: Pembilang & penyebut dikali/dibagi bilangan sama; Menyederhanakan: Bagi pembilang & penyebut sampai habis",
-      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan dengan baik bernilai 4 poin."
+      "pedoman": "Setiap informasi tabel yang benar dan dijelaskan alasannya dengan baik bernilai 4 poin."
     },
     {
       "id": "matematika-b7-s1-ur-09",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Jawablah pertanyaan pemantik ini dengan pendapatmu: Jika sebuah pizza dipotong jadi 2 bagian lalu kamu makan 1 potong (1/2), apakah sama banyaknya dengan pizza yang dipotong 4 lalu kamu makan 2 potong (2/4)?",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika sebuah pizza dipotong jadi 2 bagian lalu kamu makan 1 potong (1/2), apakah sama banyaknya dengan pizza yang dipotong 4 lalu kamu makan 2 potong (2/4)?",
+      "hots": true,
+      "kognitif": "HOTS (C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
       "kunci": "Jawaban bervariasi namun relevan dengan konsep Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama, misalnya: Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan singkat."
+      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
     },
     {
       "id": "matematika-b7-s1-ur-10",
-      "indikator": "Menuliskan kembali dan menerapkan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "Ceritakan pengalaman atau rencanamu menerapkan \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" bersama teman di sekolah atau keluarga di rumah!",
+      "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "soal": "[HOTS Pemecahan Masalah] Amati gambar ilustrasi dan bacaan materi! Jelaskan langkah nyata menerapkan \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" bersama teman di sekolah atau keluarga di rumah!",
       "gambar": {
         "file": "/src/assets/images/ilustrasi_pecahan_pizza_1797153994353.jpg",
         "alt": "Ilustrasi materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama untuk diamati siswa",
         "caption": "Amati ilustrasi tentang Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama berikut."
       },
+      "hots": true,
+      "kognitif": "HOTS (C6)",
       "skor": 10,
       "barisJawaban": 5,
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama, misalnya: Menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4. dan Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)..",
-      "pedoman": "Skor 10 jika jawaban runtut, memberi contoh perilaku nyata, dan sesuai nilai positif kelas 4."
+      "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
     }
   ]
 }
