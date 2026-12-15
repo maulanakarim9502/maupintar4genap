@@ -26,6 +26,7 @@ import {
   Play,
   BookMarked,
   Music,
+  LogIn,
 } from 'lucide-react';
 import kurikulumRaw from './data/kurikulum.json';
 import suaraRaw from './data/suara.json';
@@ -51,8 +52,16 @@ import type {
 } from './types';
 import { voiceGuide } from './lib/voice';
 import { playSfx } from './lib/sound';
+import {
+  AUTHORIZED_TEACHER_EMAIL,
+  logoutTeacher,
+  restoreGoogleTeacherSession,
+  subscribeTeacherAuth,
+  type TeacherProfileInfo,
+} from './lib/firebase';
 import { VoiceBar } from './components/VoiceBar';
 import { TeacherAuthModal } from './components/TeacherAuthModal';
+import { TeacherLoginView } from './components/TeacherLoginView';
 import { ChapterView } from './components/ChapterView';
 import { ExamMode } from './components/ExamMode';
 import { PrintCenter } from './components/PrintCenter';
@@ -70,6 +79,7 @@ type ViewName =
   | 'progress'
   | 'print'
   | 'teacher'
+  | 'login'
   | 'settings'
   | 'about';
 
@@ -193,12 +203,32 @@ export default function App() {
 
   // Teacher session token held strictly in React memory (NEVER localStorage)
   const [teacherToken, setTeacherToken] = useState<string | null>(null);
+  const [teacherProfile, setTeacherProfile] = useState<TeacherProfileInfo | null>(null);
   const [authModal, setAuthModal] = useState<{
     open: boolean;
     title?: string;
     desc?: string;
     onDone?: (token: string) => void;
   }>({ open: false });
+
+  // Auto-restore verified Google session into a server Bearer token
+  useEffect(() => {
+    const unsub = subscribeTeacherAuth((user) => {
+      if (!user) return;
+      if ((user.email || '').trim().toLowerCase() !== AUTHORIZED_TEACHER_EMAIL.toLowerCase()) {
+        return;
+      }
+      if (!teacherToken) {
+        restoreGoogleTeacherSession(user).then((session) => {
+          if (session) {
+            setTeacherToken((prev) => prev || session.token);
+            setTeacherProfile((prev) => prev || session.teacher);
+          }
+        });
+      }
+    });
+    return () => unsub();
+  }, [teacherToken]);
 
   // Sync dark class on <html>
   useEffect(() => {
@@ -251,7 +281,9 @@ export default function App() {
       setAuthModal({
         open: true,
         title: title || 'Akses Khusus Guru',
-        desc: desc || 'Masukkan kata sandi guru untuk membuka fitur ini.',
+        desc:
+          desc ||
+          'Masuk dengan Akun Google resmi guru (atau kode akses cadangan) untuk membuka fitur ini.',
         onDone,
       });
     },
@@ -423,13 +455,9 @@ export default function App() {
   }
 
   async function handleTeacherLogout() {
-    if (teacherToken) {
-      fetch('/api/teacher/logout', {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${teacherToken}` },
-      }).catch(() => {});
-    }
+    await logoutTeacher(teacherToken);
     setTeacherToken(null);
+    setTeacherProfile(null);
     if (view === 'teacher' || view === 'print') {
       setView('home');
     }
@@ -442,7 +470,7 @@ export default function App() {
         setView('print');
         window.scrollTo({ top: 0 });
       },
-      'Pusat Cetak A4 dilindungi kata sandi guru agar lembar soal dan kunci jawaban tetap aman.',
+      'Pusat Cetak A4 dilindungi akses guru (Akun Google resmi atau kode akses cadangan) agar lembar soal dan kunci jawaban tetap aman.',
       'Buka Pusat Cetak (Khusus Guru)'
     );
   }
@@ -554,7 +582,7 @@ export default function App() {
           </button>
 
           {/* Zone 2: Concise single-line text nav links */}
-          <nav className="hidden md:flex items-center gap-6 text-sm font-bold text-slate-600 dark:text-slate-300">
+          <nav className="hidden md:flex items-center gap-5 text-sm font-bold text-slate-600 dark:text-slate-300">
             {(
               [
                 ['home', 'Beranda'],
@@ -562,6 +590,7 @@ export default function App() {
                 ['progress', 'Progres'],
                 ['settings', 'Pengaturan'],
                 ['about', 'Tentang'],
+                ['login', teacherToken ? 'Akun Guru' : 'Login'],
               ] as Array<[ViewName, string]>
             ).map(([id, label]) => (
               <button
@@ -584,7 +613,7 @@ export default function App() {
               onClick={() =>
                 requestTeacherAuth(
                   () => setView('teacher'),
-                  'Masukkan sandi guru untuk membuka laporan integritas ujian, kunci jawaban, dan pengaturan lockdown.'
+                  'Masuk dengan Akun Google resmi guru (atau kode akses cadangan) untuk membuka laporan integritas ujian, kunci jawaban, dan pengaturan lockdown.'
                 )
               }
               className="btn-block btn-block-primary text-xs min-h-[38px] px-3.5"
@@ -656,6 +685,14 @@ export default function App() {
                     >
                       <Info className="h-4 w-4" />
                       <span>Tentang &amp; Sumber</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => navigate('login')}
+                      className="btn-block btn-block-stone text-sm sm:col-span-2"
+                    >
+                      <LogIn className="h-4 w-4 text-emerald-700 dark:text-emerald-400" />
+                      <span>{teacherToken ? 'Akun Guru (Login Aktif)' : 'Menu Login Guru (Google / Kode Akses)'}</span>
                     </button>
                   </div>
                 </div>
@@ -1046,6 +1083,22 @@ export default function App() {
           />
         )}
 
+        {/* ── TEACHER LOGIN MENU ────────────────────────────────────────── */}
+        {view === 'login' && (
+          <TeacherLoginView
+            teacherToken={teacherToken}
+            teacherProfile={teacherProfile}
+            onLoginSuccess={(session) => {
+              setTeacherToken(session.token);
+              setTeacherProfile(session.teacher);
+              setView('teacher');
+            }}
+            onOpenPanel={() => setView('teacher')}
+            onOpenPrint={() => openProtectedPrint()}
+            onLogout={handleTeacherLogout}
+          />
+        )}
+
         {/* ── SETTINGS ──────────────────────────────────────────────────── */}
         {view === 'settings' && (
           <div className="mx-auto max-w-2xl paper-board p-6 sm:p-8 space-y-6">
@@ -1115,6 +1168,23 @@ export default function App() {
                   className={`btn-block text-xs ${settings.sfxEnabled ? 'btn-block-primary' : 'btn-block-stone'}`}
                 >
                   {settings.sfxEnabled ? 'Aktif' : 'Nonaktif'}
+                </button>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-4 pt-4">
+                <div>
+                  <div className="font-bold text-sm text-slate-900 dark:text-white">Menu Login &amp; Akses Guru</div>
+                  <div className="text-xs text-slate-500">
+                    Masuk lewat Akun Google terdaftar atau kode akses cadangan untuk membuka Panel Guru &amp; Pusat Cetak.
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => navigate('login')}
+                  className="btn-block btn-block-primary text-xs"
+                >
+                  <LogIn className="h-4 w-4" />
+                  <span>{teacherToken ? 'Kelola Akun Guru' : 'Buka Menu Login'}</span>
                 </button>
               </div>
             </div>
@@ -1224,17 +1294,18 @@ export default function App() {
         hidden={view === 'print'}
       />
 
-      {/* Teacher Passcode Modal (Server-Verified, zero hints) */}
+      {/* Teacher Dual-Auth Modal (Google Identity + Backup Server Passcode) */}
       <TeacherAuthModal
         open={authModal.open}
         title={authModal.title}
         description={authModal.desc}
         onClose={() => setAuthModal({ open: false })}
-        onSuccess={(tok) => {
-          setTeacherToken(tok);
+        onSuccess={(session) => {
+          setTeacherToken(session.token);
+          setTeacherProfile(session.teacher);
           const cb = authModal.onDone;
           setAuthModal({ open: false });
-          cb?.(tok);
+          cb?.(session.token);
         }}
       />
     </div>

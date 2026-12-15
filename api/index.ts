@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import express, { type Express, type NextFunction, type Request, type Response } from 'express';
 import { GoogleGenAI, ThinkingLevel, Type } from '@google/genai';
 
-const __filename = fileURLToPath(import.meta.url);
+const __filename = typeof import.meta?.url === 'string' ? fileURLToPath(import.meta.url) : process.cwd();
 const __dirname = path.dirname(__filename);
 
 function resolveDataDir(): { dir: string; found: boolean } {
@@ -75,66 +75,165 @@ function verifyPasscode(candidate: string): boolean {
   return crypto.timingSafeEqual(derived, stored);
 }
 
-export const AUTHORIZED_TEACHER_EMAIL = (process.env.TEACHER_EMAIL || 'maulanakarim9502@gmail.com').toLowerCase().trim();
-const FIREBASE_API_KEY = process.env.VITE_FIREBASE_API_KEY || 'AIzaSyC1TR80uhMTTBuuTIwcJa97EA5PipwRkxg';
+export const AUTHORIZED_TEACHER_EMAIL = (process.env.TEACHER_EMAIL || 'maulanakarim9502@gmail.com')
+  .toLowerCase()
+  .trim();
+
+function readFirebaseClientConfig(): { projectId: string; apiKey?: string } {
+  const candidates = [
+    path.resolve(process.cwd(), 'firebase-applet-config.json'),
+    path.resolve(__dirname, '..', 'firebase-applet-config.json'),
+    '/var/task/firebase-applet-config.json',
+  ];
+  for (const p of candidates) {
+    try {
+      if (fs.existsSync(p)) {
+        const parsed = JSON.parse(fs.readFileSync(p, 'utf8'));
+        if (parsed?.projectId) {
+          return {
+            projectId: String(parsed.projectId),
+            apiKey: typeof parsed.apiKey === 'string' ? parsed.apiKey : undefined,
+          };
+        }
+      }
+    } catch {
+      // try next candidate
+    }
+  }
+  return {
+    projectId: process.env.FIREBASE_PROJECT_ID?.trim() || 'future-campaign-hc62s',
+    apiKey: process.env.FIREBASE_WEB_API_KEY?.trim() || process.env.VITE_FIREBASE_API_KEY?.trim(),
+  };
+}
+
+let cachedCerts: { certs: Record<string, string>; expiresAt: number } | null = null;
+
+async function getFirebasePublicCerts(): Promise<Record<string, string>> {
+  const now = Date.now();
+  if (cachedCerts && cachedCerts.expiresAt > now) {
+    return cachedCerts.certs;
+  }
+  const res = await fetch(
+    'https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com'
+  );
+  if (!res.ok) {
+    throw new Error(`Failed to fetch Google certificates (${res.status})`);
+  }
+  const certs = (await res.json()) as Record<string, string>;
+  const cc = res.headers.get('cache-control') || '';
+  const match = cc.match(/max-age=(\d+)/i);
+  const maxAgeMs = match ? Math.max(60, Number(match[1])) * 1000 : 3600 * 1000;
+  cachedCerts = { certs, expiresAt: now + maxAgeMs };
+  return certs;
+}
 
 const revokedTokens = new Set<string>();
 const TOKEN_TTL_MS = 8 * 60 * 60 * 1000; // 8 hours
 
-async function verifyGoogleIdToken(idToken: string): Promise<{ email: string; name?: string; picture?: string } | null> {
-  if (!idToken || typeof idToken !== 'string') return null;
+async function verifyGoogleIdToken(
+  idToken: string
+): Promise<{ email: string; name?: string; picture?: string } | null> {
+  if (!idToken || typeof idToken !== 'string' || idToken.length > 8192) return null;
+  const { projectId, apiKey } = readFirebaseClientConfig();
 
-  // 1. Verify via Google Identity Toolkit (Firebase Auth token)
+  // 1. Cryptographic RS256 verification against Google's official Firebase public X.509 certificates
   try {
-    const res = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${FIREBASE_API_KEY}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ idToken }),
-    });
-    if (res.ok) {
-      const data = await res.json();
-      const user = data.users?.[0];
-      if (user?.email) {
-        return {
-          email: String(user.email).toLowerCase().trim(),
-          name: user.displayName,
-          picture: user.photoUrl,
-        };
+    const parts = idToken.split('.');
+    if (parts.length === 3) {
+      const [headerB64, payloadB64, sigB64] = parts;
+      const header = JSON.parse(Buffer.from(headerB64, 'base64url').toString('utf8')) as {
+        alg?: string;
+        kid?: string;
+      };
+      const payload = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf8')) as {
+        exp?: number;
+        iat?: number;
+        aud?: string;
+        iss?: string;
+        sub?: string;
+        email?: string;
+        email_verified?: boolean;
+        name?: string;
+        picture?: string;
+      };
+      const nowSec = Math.floor(Date.now() / 1000);
+      const expectedIss = `https://securetoken.google.com/${projectId}`;
+      if (
+        header.alg === 'RS256' &&
+        typeof header.kid === 'string' &&
+        typeof payload.exp === 'number' &&
+        payload.exp > nowSec &&
+        typeof payload.iat === 'number' &&
+        payload.iat <= nowSec + 300 &&
+        payload.aud === projectId &&
+        payload.iss === expectedIss &&
+        typeof payload.sub === 'string' &&
+        payload.sub.length > 0 &&
+        typeof payload.email === 'string' &&
+        payload.email_verified === true
+      ) {
+        const certs = await getFirebasePublicCerts();
+        const certPem = certs[header.kid];
+        if (certPem) {
+          const ok = crypto
+            .createVerify('RSA-SHA256')
+            .update(`${headerB64}.${payloadB64}`)
+            .verify(certPem, sigB64, 'base64url');
+          if (ok) {
+            return {
+              email: payload.email.toLowerCase().trim(),
+              name: typeof payload.name === 'string' ? payload.name : undefined,
+              picture: typeof payload.picture === 'string' ? payload.picture : undefined,
+            };
+          }
+        }
       }
     }
   } catch {
-    // fallback
+    // fallback to Google Identity Toolkit lookup if key is available
   }
 
-  // 2. Fallback to Google OAuth2 tokeninfo
-  try {
-    const res = await fetch(`https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(idToken)}`);
-    if (res.ok) {
-      const data = await res.json();
-      if (data?.email && (data.email_verified === 'true' || data.email_verified === true)) {
-        return {
-          email: String(data.email).toLowerCase().trim(),
-          name: data.name,
-          picture: data.picture,
-        };
+  // 2. Fallback via Identity Toolkit lookup (using key from firebase-applet-config.json / env)
+  if (apiKey) {
+    try {
+      const res = await fetch(`https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=${encodeURIComponent(apiKey)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ idToken }),
+      });
+      if (res.ok) {
+        const data = await res.json();
+        const user = data.users?.[0];
+        if (user?.email && user?.emailVerified === true) {
+          return {
+            email: String(user.email).toLowerCase().trim(),
+            name: user.displayName,
+            picture: user.photoUrl,
+          };
+        }
       }
+    } catch {
+      // ignore
     }
-  } catch {
-    // ignore
   }
 
   return null;
 }
 
-function issueToken(email: string = AUTHORIZED_TEACHER_EMAIL): { token: string; expiresAt: number } {
+function issueToken(
+  email: string = AUTHORIZED_TEACHER_EMAIL,
+  method: 'google' | 'passcode' = 'google'
+): { token: string; expiresAt: number } {
   const jti = crypto.randomBytes(16).toString('hex');
   const expiresAt = Date.now() + TOKEN_TTL_MS;
-  const payload = Buffer.from(JSON.stringify({ role: 'teacher', email, jti, exp: expiresAt })).toString('base64url');
+  const payload = Buffer.from(
+    JSON.stringify({ role: 'teacher', email, method, jti, exp: expiresAt })
+  ).toString('base64url');
   const sig = crypto.createHmac('sha256', getSessionSecret()).update(payload).digest('base64url');
   return { token: `${payload}.${sig}`, expiresAt };
 }
 
-function getTokenPayload(token: string): { role?: string; email?: string; exp?: number } | null {
+function getTokenPayload(token: string): { role?: string; email?: string; method?: string; exp?: number } | null {
   try {
     const [payload] = token.split('.');
     return JSON.parse(Buffer.from(payload, 'base64url').toString('utf8'));
@@ -165,7 +264,7 @@ function requireTeacher(req: Request, res: Response, next: NextFunction): void {
   const token = authHeader.startsWith('Bearer ') ? authHeader.slice(7).trim() : '';
   if (!verifyToken(token)) {
     res.status(401).json({
-      error: `Akses ditolak. Silakan masuk menggunakan Akun Google resmi (${AUTHORIZED_TEACHER_EMAIL}).`,
+      error: `Akses ditolak. Masuk menggunakan Akun Google resmi (${AUTHORIZED_TEACHER_EMAIL}) atau kode akses guru.`,
     });
     return;
   }
@@ -340,11 +439,12 @@ export function createApiApp(): Express {
       return;
     }
 
-    const { token, expiresAt } = issueToken(verified.email);
+    const { token, expiresAt } = issueToken(verified.email, 'google');
     res.json({
       ok: true,
       token,
       expiresAt,
+      method: 'google',
       teacher: {
         email: verified.email,
         name: verified.name || 'Guru Mau Pintar',
@@ -353,10 +453,39 @@ export function createApiApp(): Express {
     });
   });
 
-  // Legacy passcode auth endpoint (informs client to use Google Sign-In)
-  api.post('/teacher/auth', (_req, res) => {
-    res.status(400).json({
-      error: `Kata sandi manual telah dinonaktifkan. Silakan gunakan tombol "Masuk dengan Akun Google" (${AUTHORIZED_TEACHER_EMAIL}).`,
+  // Backup server-verified passcode login (essential fallback on Vercel domains not yet allowlisted in Firebase)
+  api.post('/teacher/auth', (req, res) => {
+    const ip = req.ip || req.socket?.remoteAddress || 'unknown';
+    const limit = checkAuthRateLimit(ip);
+    if (!limit.allowed) {
+      res.status(429).json({
+        error: `Terlalu banyak percobaan kode akses salah. Coba lagi dalam ${limit.retryAfterSec} detik.`,
+      });
+      return;
+    }
+
+    const passcode = typeof req.body?.passcode === 'string' ? req.body.passcode.trim() : '';
+    if (!passcode) {
+      res.status(400).json({ error: 'Masukkan kode akses guru.' });
+      return;
+    }
+
+    if (!verifyPasscode(passcode)) {
+      res.status(401).json({ error: 'Kode akses guru tidak sesuai.' });
+      return;
+    }
+
+    authAttempts.delete(ip);
+    const { token, expiresAt } = issueToken(AUTHORIZED_TEACHER_EMAIL, 'passcode');
+    res.json({
+      ok: true,
+      token,
+      expiresAt,
+      method: 'passcode',
+      teacher: {
+        email: AUTHORIZED_TEACHER_EMAIL,
+        name: 'Guru Mau Pintar',
+      },
     });
   });
 
@@ -367,6 +496,7 @@ export function createApiApp(): Express {
     res.json({
       ok: true,
       email: payload?.email || AUTHORIZED_TEACHER_EMAIL,
+      method: payload?.method || 'google',
     });
   });
 
@@ -377,10 +507,37 @@ export function createApiApp(): Express {
     res.json({ ok: true });
   });
 
-  api.post('/teacher/change-passcode', requireTeacher, (_req, res) => {
-    res.status(400).json({
-      error: `Penggantian kata sandi tidak lagi digunakan. Otentikasi guru kini diamankan langsung oleh Akun Google (${AUTHORIZED_TEACHER_EMAIL}).`,
-    });
+  api.post('/teacher/change-passcode', requireTeacher, (req, res) => {
+    if (process.env.TEACHER_PASSCODE?.trim()) {
+      res.status(400).json({
+        error: 'Kode akses dikunci oleh konfigurasi server (TEACHER_PASSCODE). Ubah melalui Environment Variables.',
+      });
+      return;
+    }
+    if (process.env.VERCEL) {
+      res.status(400).json({
+        error: 'Pada deployment Vercel, ubah kode akses cadangan melalui Environment Variable TEACHER_PASSCODE di dashboard Vercel.',
+      });
+      return;
+    }
+    const currentPasscode = typeof req.body?.currentPasscode === 'string' ? req.body.currentPasscode.trim() : '';
+    const newPasscode = typeof req.body?.newPasscode === 'string' ? req.body.newPasscode.trim() : '';
+    if (!verifyPasscode(currentPasscode)) {
+      res.status(401).json({ error: 'Kode akses lama tidak sesuai.' });
+      return;
+    }
+    if (newPasscode.length < 6 || newPasscode.length > 64) {
+      res.status(400).json({ error: 'Kode akses baru harus terdiri dari 6–64 karakter.' });
+      return;
+    }
+    const nextHash = hashPasscode(newPasscode);
+    activeTeacherHash = nextHash;
+    try {
+      fs.writeFileSync(HASH_STORE_PATH, nextHash, { mode: 0o600 });
+    } catch {
+      // keep in memory if filesystem is read-only
+    }
+    res.json({ ok: true });
   });
 
   // ── Public Student Sub-Bab Content (NO answer keys!) ──────────────────────
@@ -697,6 +854,11 @@ Berikan penilaian integritas sesi ujian, daftar 2–4 temuan singkat, dan 1 reko
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'Endpoint API tidak ditemukan.' });
+  });
+
+  app.use((err: unknown, _req: Request, res: Response, _next: NextFunction) => {
+    const msg = err instanceof Error ? err.message : 'Kesalahan server internal.';
+    res.status(500).json({ error: msg });
   });
 
   return app;

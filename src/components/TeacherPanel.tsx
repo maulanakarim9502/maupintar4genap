@@ -6,6 +6,7 @@ import {
   Trash2,
   LogOut,
   CheckCircle2,
+  Lock,
 } from 'lucide-react';
 import type { AppSettings, ExamReport } from '../types';
 
@@ -215,7 +216,7 @@ export function TeacherPanel({
             </div>
 
             <p className="text-[11px] text-slate-600 dark:text-slate-400 pt-1 leading-relaxed border-t border-emerald-200 dark:border-emerald-800/80">
-              Kata sandi manual telah dinonaktifkan permanen. Akses kunci jawaban, pusat cetak dokumen, dan kontrol lockdown hanya dapat dibuka melalui verifikasi akun Google resmi di atas.
+              Akses kunci jawaban, pusat cetak A4, dan kontrol lockdown dilindungi login Akun Google resmi di atas beserta kode akses cadangan yang diverifikasi di server (aman untuk domain Vercel).
             </p>
           </div>
         </div>
