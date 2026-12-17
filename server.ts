@@ -9,7 +9,7 @@ const DIST_DIR = path.resolve(ROOT, 'dist');
 const PORT = Number(process.env.PORT || 3000);
 
 async function startServer() {
-  const app = createApiApp();
+  const app = createApiApp({ mountRootRouter: false });
 
   // ── Vite Dev Middleware / Static Production Serve ─────────────────────────
   const isProd = process.env.NODE_ENV === 'production' && fs.existsSync(DIST_DIR);

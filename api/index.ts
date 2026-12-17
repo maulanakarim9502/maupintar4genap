@@ -327,7 +327,12 @@ function getGeminiClient(): GoogleGenAI | null {
   });
 }
 
-export function createApiApp(): Express {
+export interface CreateApiAppOptions {
+  mountRootRouter?: boolean;
+}
+
+export function createApiApp(options: CreateApiAppOptions = {}): Express {
+  const { mountRootRouter = false } = options;
   const { dir: DATA_DIR, found: dataDirFound } = resolveDataDir();
   const subBabPathIndex = new Map<string, { id: string; fullPath: string }>();
 
@@ -848,7 +853,9 @@ Berikan penilaian integritas sesi ujian, daftar 2–4 temuan singkat, dan 1 reko
   });
 
   app.use('/api', api);
-  app.use('/', api);
+  if (mountRootRouter) {
+    app.use('/', api);
+  }
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'Endpoint API tidak ditemukan.' });
@@ -862,5 +869,5 @@ Berikan penilaian integritas sesi ujian, daftar 2–4 temuan singkat, dan 1 reko
   return app;
 }
 
-const app = createApiApp();
+const app = createApiApp({ mountRootRouter: true });
 export default app;
