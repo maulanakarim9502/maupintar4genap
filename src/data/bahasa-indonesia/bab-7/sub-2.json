@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Konjungsi Antarkalimat dan Cerita Asal-Usul",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menggunakan konjungsi antarkalimat dengan tepat dalam paragraf narasi."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -85,6 +84,23 @@
         "Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,).",
         "Pilih konjungsi sesuai maknanya: pertentangan (Namun, Akan tetapi), urutan waktu (Setelah itu, Kemudian), penambahan (Selain itu), atau akibat (Oleh karena itu, Jadi)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "paragraf": [
+        "Untuk memahami Konjungsi Antarkalimat dan Cerita Asal-Usul secara luas dan langsung ke intinya, kenali kata kunci utamanya: Konjungsi (kata penghubung antarkata, antarklausa, atau antarkalimat); Akibat (hasil yang timbul karena suatu sebab); Pertentangan (makna yang berlawanan dengan kalimat sebelumnya). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Selain itu, Akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung. Wawasan tambahan: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!"
+      ],
+      "poin": [
+        "Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,).",
+        "Huruf pertama konjungsi antarkalimat ditulis kapital.",
+        "Konjungsi pertentangan: Namun, Akan tetapi, Meskipun demikian.",
+        "Konjungsi sebab-akibat: Oleh karena itu, Jadi, Dengan demikian."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Konjungsi\" dalam materi Konjungsi Antarkalimat dan Cerita Asal-Usul!",
+        "jawaban": "Konjungsi adalah kata penghubung antarkata, antarklausa, atau antarkalimat. Contoh: \"Namun,\" adalah contoh konjungsi antarkalimat."
+      }
     }
   ],
   "tabel": {
@@ -835,14 +851,18 @@
     {
       "id": "bahasa-indonesia-b7-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Konjungsi Antarkalimat dan Cerita Asal-Usul",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Dari daerah mana asal kakek dan nenekmu?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Konjungsi Antarkalimat dan Cerita Asal-Usul, misalnya: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Contoh penerapan: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+        "teks": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,). Contohnya dalam keseharian: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Wawasan tambahan: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Selain itu, akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung. Istilah penting yang perlu diingat adalah \"Konjungsi\", yaitu kata penghubung antarkata, antarklausa, atau antarkalimat."
+      }
     },
     {
       "id": "bahasa-indonesia-b7-s2-ur-10",
@@ -860,6 +880,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Konjungsi Antarkalimat dan Cerita Asal-Usul, misalnya: Akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung. dan Setelah itu, ibu meniriskan kerupuk udang yang sudah matang..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+    "teks": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,). Contohnya dalam keseharian: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.  Wawasan tambahan: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-indonesia-b7-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Konjungsi Antarkalimat dan Cerita Asal-Usul tanpa teks",
+        "caption": "Amati ilustrasi materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Konjungsi Antarkalimat dan Cerita Asal-Usul\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Oleh karena itu, kita wajib menjaga kelestarian Candi Pari. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Konjungsi Antarkalimat dan Cerita Asal-Usul secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Memilih konjungsi antarkalimat yang tepat dan menyertakan tanda koma sesudahnya.), contoh nyatanya antara lain: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari. dan Akan tetapi, perjalanan ke tambak tetap dilanjutkan meski mendung.."
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Jenis Konjungsi Antarkalimat",
+      "tabel": {
+        "judul": "Jenis Konjungsi Antarkalimat",
+        "kolom": [
+          "Makna Hubungan",
+          "Contoh Konjungsi",
+          "Contoh Kalimat"
+        ],
+        "baris": [
+          [
+            "Pertentangan",
+            "Namun, / Akan tetapi,",
+            "Bima lelah. Namun, ia tetap menyelesaikan PR."
+          ],
+          [
+            "Urutan waktu",
+            "Setelah itu, / Selanjutnya,",
+            "Cuci beras dahulu. Setelah itu, masak di penanak nasi."
+          ],
+          [
+            "Sebab-akibat",
+            "Oleh karena itu, / Jadi,",
+            "Hujan deras turun. Oleh karena itu, jalanan licin."
+          ],
+          [
+            "Penambahan",
+            "Selain itu, / Bahkan,",
+            "Rara pandai melukis. Selain itu, ia ramah."
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Jenis Konjungsi Antarkalimat\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Contoh Konjungsi\" antara baris pertama (\"Pertentangan\") dan baris terakhir (\"Penambahan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pertentangan\", keterangannya adalah \"Namun, / Akan tetapi,\", sedangkan pada \"Penambahan\" keterangannya adalah \"Selain itu, / Bahkan,\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Makna Hubungan, Contoh Konjungsi, Contoh Kalimat), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-indonesia-b7-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Konjungsi Antarkalimat dan Cerita Asal-Usul",
+        "teks": "Konjungsi antarkalimat adalah kata penghubung yang terletak di awal kalimat baru untuk menghubungkan makna dengan kalimat sebelumnya, dan selalu diikuti tanda koma (,). Karena berada di awal kalimat, huruf pertama konjungsi antarkalimat wajib ditulis kapital, dan tepat setelah konjungsi diberi tanda koma (,). Contohnya dalam keseharian: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.  Wawasan tambahan: Banyak kata serapan dalam Bahasa Indonesia berasal dari berbagai bahasa dunia karena nenek moyang kita aktif berdagang di jalur maritim!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Konjungsi antarkalimat berada di awal kalimat dan diikuti tanda koma (,). Langkah nyata: Oleh karena itu, kita wajib menjaga kelestarian Candi Pari.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Konjungsi Antarkalimat dan Cerita Asal-Usul\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

@@ -23,7 +23,6 @@ import {
   Feather,
   Sparkles,
   CheckCircle2,
-  Play,
   BookMarked,
   Music,
   LogIn,
@@ -37,7 +36,6 @@ import {
   NAMA_APLIKASI,
   NAMA_LEMBAGA,
   NAMA_PEMANDU,
-  REGULASI_CP,
   STORAGE_KEYS,
 } from './config';
 import type {
@@ -156,7 +154,6 @@ function MapelIcon({ slug, className = 'h-6 w-6' }: { slug: string; className?: 
 
 export default function App() {
   const [activeExam, setActiveExam] = useState<ActiveExamSession | null>(() => loadActiveExam());
-  const [entered, setEntered] = useState<boolean>(() => Boolean(loadActiveExam()));
   const [view, setView] = useState<ViewName>(() => (loadActiveExam() ? 'exam' : 'home'));
 
   const [selectedMapelSlug, setSelectedMapelSlug] = useState<string>('pai');
@@ -210,6 +207,31 @@ export default function App() {
     desc?: string;
     onDone?: (token: string) => void;
   }>({ open: false });
+
+  // Auto-play MauPintar speech guide with pinned voice bar ("fitur tempel") on web entrance
+  useEffect(() => {
+    voiceGuide.setConfig(settings.voiceEnabled, settings.voiceSpeed);
+    if (settings.voiceEnabled && !activeExam) {
+      voiceGuide.speak(
+        suara.sambutan.map((text, i) => ({ text, audioId: `sambutan-${i + 1}` }))
+      );
+    }
+
+    const handleFirstGesture = () => {
+      if (!settings.voiceEnabled || activeExam) return;
+      if (!voiceGuide.hasStartedPlayback()) {
+        voiceGuide.resumePendingAutoplay();
+      }
+      window.removeEventListener('pointerdown', handleFirstGesture);
+      window.removeEventListener('keydown', handleFirstGesture);
+    };
+    window.addEventListener('pointerdown', handleFirstGesture);
+    window.addEventListener('keydown', handleFirstGesture);
+    return () => {
+      window.removeEventListener('pointerdown', handleFirstGesture);
+      window.removeEventListener('keydown', handleFirstGesture);
+    };
+  }, []);
 
   // Auto-restore verified Google session into a server Bearer token
   useEffect(() => {
@@ -300,18 +322,9 @@ export default function App() {
     setView(next);
     window.scrollTo({ top: 0, behavior: 'smooth' });
     const voiceLine = suara.layar[next === 'print' ? 'cetak' : next === 'about' ? 'tentang' : next];
-    if (voiceLine && entered) {
+    if (voiceLine) {
       voiceGuide.speak(voiceLine, `layar-${next === 'print' ? 'cetak' : next === 'about' ? 'tentang' : next}`);
     }
-  }
-
-  function handleEnterApp() {
-    setEntered(true);
-    playSfx('success', settings.sfxEnabled);
-    voiceGuide.setConfig(settings.voiceEnabled, settings.voiceSpeed);
-    voiceGuide.speak(
-      suara.sambutan.map((text, i) => ({ text, audioId: `sambutan-${i + 1}` }))
-    );
   }
 
   function handlePlayCaraBelajar() {
@@ -475,49 +488,7 @@ export default function App() {
     );
   }
 
-  // ── WELCOME SPLASH GATE (Unlocks Web Audio / MauPintar Voice) ────────────
-  if (!entered && !activeExam) {
-    return (
-      <div className="min-h-screen bg-voxel-sky flex flex-col justify-between">
-        <div className="voxel-grass-strip" />
-        <main className="flex-1 flex items-center justify-center p-5">
-          <div className="paper-board max-w-lg w-full p-7 sm:p-10 text-center space-y-5">
-            <img
-              src={LOGO_URL}
-              alt={NAMA_LEMBAGA}
-              referrerPolicy="no-referrer"
-              className="mx-auto h-32 w-32 sm:h-36 sm:w-36 object-contain"
-            />
-            <div className="space-y-2">
-              <p className="text-xs font-bold text-emerald-700 dark:text-emerald-400">
-                SD/MI Kelas IV · Semester Genap · Kurikulum Merdeka
-              </p>
-              <h1 className="font-pixel text-2xl sm:text-3xl text-slate-900 dark:text-white text-balance leading-tight">
-                {NAMA_APLIKASI}
-              </h1>
-              <p className="text-sm text-slate-600 dark:text-slate-300">
-                {totalStats.mapel} Mata Pelajaran · {totalStats.bab} Bab · {totalStats.sub} Sub Bab · {totalStats.pg.toLocaleString('id-ID')} Soal PG · {totalStats.ur} Soal Uraian
-              </p>
-            </div>
 
-            <button
-              type="button"
-              onClick={handleEnterApp}
-              className="btn-block btn-block-primary w-full py-3.5 text-base"
-            >
-              <Play className="h-5 w-5 fill-current" />
-              <span>Ketuk untuk Mulai Petualangan!</span>
-            </button>
-
-            <p className="text-xs text-slate-500 dark:text-slate-400">
-              Mengetuk tombol di atas akan mengaktifkan pemandu suara <strong>{NAMA_PEMANDU}</strong>. Konteks lokal: {KONTEKS_DAERAH}.
-            </p>
-          </div>
-        </main>
-        <div className="voxel-grass-strip" />
-      </div>
-    );
-  }
 
   // ── FULL-SCREEN EXAM OVERRIDE (Cannot exit if activeExam exists!) ─────────
   if (view === 'exam' && examTarget) {
@@ -1202,7 +1173,7 @@ export default function App() {
                     Tentang {NAMA_APLIKASI}
                   </h1>
                   <p className="text-xs text-slate-600 dark:text-slate-400">
-                    {NAMA_LEMBAGA} · {REGULASI_CP}
+                    {NAMA_LEMBAGA} · Kurikulum Merdeka · SD/MI Kelas IV Semester Genap
                   </p>
                 </div>
               </div>
@@ -1237,7 +1208,7 @@ export default function App() {
                   Seluruh ilustrasi kartun flat-vector tanpa teks dibuat menggunakan model gambar AI <strong>Gemini Nano Banana</strong> (<code>gemini-3.1-flash-lite-image</code>) dan disimpan sebagai berkas statis agar siswa tidak memanggil API gambar. Untuk topik presisi seperti petak luas, kubus volume, bangun datar, piktogram, diagram batang, dan jam analog, digunakan <strong>diagram vektor SVG presisi</strong>.
                 </p>
                 <p className="text-xs leading-relaxed">
-                  Pemandu suara <strong>{NAMA_PEMANDU}</strong> siap memuat berkas audio prarekam dari skrip Gemini TTS (<code>gemini-3.8-flash-lite-tts</code>) dengan cadangan suara sintesis Bahasa Indonesia otomatis.
+                  Pemandu suara tempel <strong>{NAMA_PEMANDU}</strong> aktif langsung begitu siswa membuka web menggunakan sintesis suara Bahasa Indonesia instan tanpa perlu menunggu unduhan berkas audio tambahan.
                 </p>
               </div>
 

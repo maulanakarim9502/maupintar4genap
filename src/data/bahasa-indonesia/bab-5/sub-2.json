@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Teks Prosedur dan Bijak Menabung",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami dan menulis teks prosedur sederhana dengan bahasa yang runtut."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Teks Prosedur dan Bijak Menabung",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Struktur teks prosedur meliputi: (1) Judul, (2) Tujuan, (3) Alat dan bahan (jika membuat sesuatu), serta (4) Langkah-langkah yang diberi nomor.",
         "Cirinya memakai kalimat perintah (akhiran -lah atau -kan, seperti \"siapkan\", \"masukkan\"), kata keterangan cara, dan bahasa singkat yang jelas."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Teks Prosedur dan Bijak Menabung",
+      "paragraf": [
+        "Untuk memahami Teks Prosedur dan Bijak Menabung secara luas dan langsung ke intinya, kenali kata kunci utamanya: Teks Prosedur (teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan); Kalimat Perintah (kalimat yang meminta atau menyuruh melakukan suatu tindakan); Menabung (menyisihkan sebagian uang untuk disimpan demi kebutuhan masa depan). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Selain itu, Petunjuk membuat celengan dari botol bekas di kelas 4. Wawasan tambahan: Kebiasaan menyisihkan Rp2.000,00 setiap hari akan terkumpul Rp60.000,00 dalam sebulan dan lebih dari Rp700.000,00 dalam setahun!"
+      ],
+      "poin": [
+        "Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu.",
+        "Struktur teks prosedur: Judul, Tujuan, Alat/Bahan, dan Langkah-langkah.",
+        "Ciri kebahasaan: menggunakan kalimat perintah (misalnya: siapkan, potong, masukkan).",
+        "Langkah-langkah ditulis runtut memakai angka (1, 2, 3) atau kata urutan (lalu, kemudian)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Teks Prosedur\" dalam materi Teks Prosedur dan Bijak Menabung!",
+        "jawaban": "Teks Prosedur adalah teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan. Contoh: Bacalah teks prosedur sebelum merakit layang-layang."
+      }
     }
   ],
   "tabel": {
@@ -839,14 +855,18 @@
     {
       "id": "bahasa-indonesia-b5-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Teks Prosedur dan Bijak Menabung",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apakah kamu memiliki celengan atau tabungan sekolah?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Teks Prosedur dan Bijak Menabung\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Teks Prosedur dan Bijak Menabung, misalnya: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Teks prosedur adalah teks yang berisi petunjuk atau langkah-langkah berurutan untuk melakukan atau membuat sesuatu agar hasilnya tepat dan berhasil. Contoh penerapan: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Teks Prosedur dan Bijak Menabung",
+        "teks": "1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Selain itu, petunjuk membuat celengan dari botol bekas di kelas 4. Istilah penting yang perlu diingat adalah \"Teks Prosedur\", yaitu teks berisi tujuan, bahan/alat, dan langkah-langkah berurutan."
+      }
     },
     {
       "id": "bahasa-indonesia-b5-s2-ur-10",
@@ -864,6 +884,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Teks Prosedur dan Bijak Menabung, misalnya: Petunjuk membuat celengan dari botol bekas di kelas 4. dan Resep membuat teh hangat atau menggoreng kerupuk udang Sidoarjo..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "bahasa-indonesia-b5-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Teks Prosedur dan Bijak Menabung",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Teks Prosedur dan Bijak Menabung tanpa teks",
+        "caption": "Amati ilustrasi materi \"Teks Prosedur dan Bijak Menabung\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Teks Prosedur dan Bijak Menabung\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Teks Prosedur dan Bijak Menabung secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengidentifikasi ciri, struktur, dan kata kerja perintah pada teks prosedur menabung.), contoh nyatanya antara lain: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah. dan Petunjuk membuat celengan dari botol bekas di kelas 4.."
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Bagian Penting Teks Prosedur",
+      "tabel": {
+        "judul": "Bagian Penting Teks Prosedur",
+        "kolom": [
+          "Struktur",
+          "Isi",
+          "Contoh (Cara Menabung di Celengan)"
+        ],
+        "baris": [
+          [
+            "Judul",
+            "Nama kegiatan yang dilakukan",
+            "Cara Cerdas Menabung di Rumah"
+          ],
+          [
+            "Tujuan",
+            "Hasil yang ingin dicapai",
+            "Agar terkumpul uang untuk membeli tas sekolah"
+          ],
+          [
+            "Alat & Bahan",
+            "Perlengkapan yang dibutuhkan",
+            "Celengan, buku catatan, pensil"
+          ],
+          [
+            "Langkah-langkah",
+            "Urutan tindakan bernomor",
+            "1. Sisihkan uang jajan. 2. Masukkan ke celengan. 3. Catat tanggalnya."
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Bagian Penting Teks Prosedur\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Isi\" antara baris pertama (\"Judul\") dan baris terakhir (\"Langkah-langkah\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Judul\", keterangannya adalah \"Nama kegiatan yang dilakukan\", sedangkan pada \"Langkah-langkah\" keterangannya adalah \"Urutan tindakan bernomor\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Struktur, Isi, Contoh (Cara Menabung di Celengan)), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-indonesia-b5-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Teks Prosedur dan Bijak Menabung",
+      "bacaan": {
+        "judul": "Prosedur Membuka Tabungan Pelajar di Koperasi Sekolah",
+        "teks": "1. Siapkan kartu pelajar dan uang setoran awal tabungan secukupnya. 2. Datangi meja petugas koperasi sekolah saat jam istirahat dengan tertib mengantre. 3. Serahkan uang kepada petugas dan sebutkan nama serta kelasmu. 4. Simpan buku tabungan dengan rapi dan periksa catatan saldonya sebelum pulang!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Teks prosedur berisi langkah-langkah berurutan untuk melakukan atau membuat sesuatu. Langkah nyata: Langkah-langkah membuka rekening tabungan pelajar di bank atau koperasi sekolah.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Teks Prosedur dan Bijak Menabung\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

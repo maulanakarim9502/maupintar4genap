@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami kisah Nabi Muhammad saw. membangun Kota Madinah dengan semangat persaudaraan."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -90,7 +89,11 @@
       "subjudul": "Persaudaraan Muhajirin dan Ansar",
       "paragraf": [
         "Nabi mempersaudarakan setiap sahabat Muhajirin dengan sahabat Ansar, misalnya Abdurrahman bin Auf dengan Sa’ad bin Rabi’. Kaum Ansar tulus berbagi tempat tinggal, sementara Muhajirin tetap giat bekerja mandiri."
-      ]
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan secara singkat arti istilah \"Hijrah\" dalam materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar!",
+        "jawaban": "Hijrah: Perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah."
+      }
     }
   ],
   "tabel": {
@@ -841,14 +844,18 @@
     {
       "id": "pai-b10-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa yang biasanya dilakukan warga jika ada tetangga baru yang pindah ke desa kita di Porong?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, misalnya: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar. Contoh penerapan: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+        "teks": "Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar. Masjid Nabawi dibangun secara gotong royong oleh Nabi dan para sahabat di atas tanah milik dua anak yatim (Sahl dan Suhail) yang dibeli secara sah oleh Nabi. Contohnya dalam keseharian: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama. Selain itu, memakmurkan masjid atau musala sekitar rumah untuk salat berjamaah dan mengaji. Istilah penting yang perlu diingat adalah \"Hijrah\", yaitu perpindahan Nabi Muhammad saw. dan sahabat dari Makkah ke Madinah."
+      }
     },
     {
       "id": "pai-b10-s1-ur-10",
@@ -866,6 +873,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar, misalnya: Memakmurkan masjid atau musala sekitar rumah untuk salat berjamaah dan mengaji. dan Berbagi bekal makanan kepada teman yang membutuhkan seperti keteladanan kaum Ansar..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+    "teks": "Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar. Masjid Nabawi dibangun secara gotong royong oleh Nabi dan para sahabat di atas tanah milik dua anak yatim (Sahl dan Suhail) yang dibeli secara sah oleh Nabi. Contohnya dalam keseharian: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama."
+  },
+  "latihanMateri": [
+    {
+      "id": "pai-b10-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar tanpa teks",
+        "caption": "Amati ilustrasi materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan peran Masjid Nabawi dan makna persaudaraan kaum Muhajirin serta Ansar.), contoh nyatanya antara lain: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama. dan Memakmurkan masjid atau musala sekitar rumah untuk salat berjamaah dan mengaji.."
+    },
+    {
+      "id": "pai-b10-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Langkah Awal Nabi Membangun Madinah",
+      "tabel": {
+        "judul": "Langkah Awal Nabi Membangun Madinah",
+        "kolom": [
+          "Langkah Nabi",
+          "Pihak Terlibat",
+          "Nilai Teladan"
+        ],
+        "baris": [
+          [
+            "Membangun Masjid Quba",
+            "Nabi dan sahabat saat singgah",
+            "Mendahulukan ibadah"
+          ],
+          [
+            "Membangun Masjid Nabawi",
+            "Muhajirin dan Ansar bergotong royong",
+            "Kerja sama dan persatuan"
+          ],
+          [
+            "Mempersaudarakan umat",
+            "Kaum Muhajirin & kaum Ansar",
+            "Kasih sayang dan suka berbagi"
+          ],
+          [
+            "Membangun pasar yang jujur",
+            "Pedagang Madinah",
+            "Kejujuran dan kemandirian ekonomi"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Langkah Awal Nabi Membangun Madinah\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Pihak Terlibat\" antara baris pertama (\"Membangun Masjid Quba\") dan baris terakhir (\"Membangun pasar yang jujur\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Membangun Masjid Quba\", keterangannya adalah \"Nabi dan sahabat saat singgah\", sedangkan pada \"Membangun pasar yang jujur\" keterangannya adalah \"Pedagang Madinah\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Langkah Nabi, Pihak Terlibat, Nilai Teladan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pai-b10-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar",
+        "teks": "Setelah hijrah dari Makkah ke Yatsrib (Madinah), langkah awal Nabi Muhammad saw. adalah membangun Masjid Nabawi sebagai pusat ibadah dan pendidikan, serta mempersaudarakan kaum Muhajirin dan kaum Ansar. Masjid Nabawi dibangun secara gotong royong oleh Nabi dan para sahabat di atas tanah milik dua anak yatim (Sahl dan Suhail) yang dibeli secara sah oleh Nabi. Contohnya dalam keseharian: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Nama lama Kota Madinah sebelum hijrah adalah Yatsrib. Langkah nyata: Menyambut siswa pindahan di kelas dengan ramah dan mengajaknya bermain bersama.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Membangun Masjid dan Mempersaudarakan Muhajirin–Ansar\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

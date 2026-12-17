@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal arti tanda-tanda waqaf utama dan mampu berhenti atau melanjutkan bacaan dengan tepat."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Gunakan jembatan ingatan ini: (1) مـ = Musti berhenti (Lazim); (2) لا = Larangan berhenti; (3) ج = Jadi boleh berhenti, boleh lanjut (Jaiz); (4) ط = Tepat/mutlak berhenti; (5) قلى = al-waQfu aula (utama berhenti); (6) صلى = al-waShlu aula (utama lanjut/washal).",
         "Jangan lupa selalu memulai bacaan Al-Qur’an dengan Ta’awuz (\"A’uudzu billaahi minasy-syaithaanir-rajiim\") dan Basmalah dengan tartil!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+      "paragraf": [
+        "Untuk memahami Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek secara luas dan langsung ke intinya, kenali kata kunci utamanya: Waqaf (berhenti sejenak saat membaca ayat Al-Qur’an untuk mengambil napas); Washal (menyambung bacaan dari satu kata ke kata berikutnya tanpa berhenti); Waqaf Lazim (مـ) (tanda harus/wajib berhenti di tempat tersebut). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah. Selain itu, Waqaf Mamnu’ / Laa Waqfa (لا): tidak boleh berhenti, lanjutkan bacaan. Wawasan tambahan: Istilah Waqaf Mu’anaqah (تَعَانُق) artinya \"berpelukan\" karena dua tanda titik tiga (∴) selalu datang berpasangan, dan kita cukup berhenti di salah satunya!"
+      ],
+      "poin": [
+        "Waqaf artinya berhenti; Washal artinya menyambung/terus membaca.",
+        "Tanda مـ (Waqaf Lazim) artinya harus berhenti.",
+        "Tanda لا (Laa Waqfa) artinya tidak boleh berhenti.",
+        "Tanda ج (Waqaf Jaiz) artinya boleh berhenti dan boleh terus."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Waqaf\" dalam materi Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek!",
+        "jawaban": "Waqaf adalah berhenti sejenak saat membaca ayat Al-Qur’an untuk mengambil napas. Contoh: Memperhatikan tanda waqaf menjaga makna Al-Qur’an."
+      }
     }
   ],
   "tabel": {
@@ -829,14 +845,18 @@
     {
       "id": "btq-b3-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Saat membaca ayat panjang, bolehkah kita berhenti mengambil napas di sembarang tempat atau melihat tanda kecil di atas huruf?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek, misalnya: Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Waqaf berarti berhenti sejenak saat membaca Al-Qur’an untuk mengambil napas sekaligus menjaga keutuhan makna ayat. Kebalikannya adalah Washal yang berarti menyambung bacaan ke kata berikutnya. Contoh penerapan: Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+        "teks": "Sama seperti rambu jalan raya di Porong (lampu merah berhenti, hijau jalan terus), mushaf Al-Qur’an memiliki tanda Waqaf agar makna ayat tidak terpotong keliru! Tanda Mim kecil (مـ) artinya lampu merah: WAJIB berhenti. Tanda Lam Alif (لا) artinya dilarang berhenti—lanjutkan bacaan. Tanda Qof-Lam-Ya (قلى) lebih baik berhenti, sedangkan Shad-Lam-Ya (صلى) lebih baik terus (washal). Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah. Selain itu, waqaf Mamnu’ / Laa Waqfa (لا): tidak boleh berhenti, lanjutkan bacaan. Istilah penting yang perlu diingat adalah \"Waqaf\", yaitu berhenti sejenak saat membaca ayat Al-Qur’an untuk mengambil napas."
+      }
     },
     {
       "id": "btq-b3-s2-ur-10",
@@ -854,6 +874,81 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek, misalnya: Waqaf Mamnu’ / Laa Waqfa (لا): tidak boleh berhenti, lanjutkan bacaan. dan Waqaf Jaiz (ج): boleh berhenti, boleh juga disambung..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "btq-b3-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek tanpa teks",
+        "caption": "Amati ilustrasi materi \"Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan tanda waqaf wajib berhenti (م), dilarang berhenti (لا), boleh berhenti/lanjut (ج), lebih utama berhenti (قلى), dan lebih utama lanjut (صلى).), contoh nyatanya antara lain: Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah. dan Waqaf Mamnu’ / Laa Waqfa (لا): tidak boleh berhenti, lanjutkan bacaan.."
+    },
+    {
+      "id": "btq-b3-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Daftar Tanda Waqaf Utama dalam Mushaf Al-Qur’an",
+      "tabel": {
+        "judul": "Daftar Tanda Waqaf Utama dalam Mushaf Al-Qur’an",
+        "kolom": [
+          "Simbol",
+          "Nama Waqaf",
+          "Aturan Membaca"
+        ],
+        "baris": [
+          [
+            "مـ",
+            "Waqaf Lazim",
+            "HARUS berhenti"
+          ],
+          [
+            "لا",
+            "Waqaf Mamnu’ / Laa",
+            "DILARANG berhenti (lanjut terus)"
+          ],
+          [
+            "ج",
+            "Waqaf Jaiz",
+            "BOLEH berhenti atau lanjut"
+          ],
+          [
+            "قلى",
+            "Al-Waqfu Aula",
+            "Lebih UTAMA berhenti"
+          ],
+          [
+            "صلى",
+            "Al-Washlu Aula",
+            "Lebih UTAMA lanjut (terus)"
+          ],
+          [
+            "∴ ... ∴",
+            "Waqaf Mu’anaqah",
+            "Berhenti di SALAH SATU titik tiga saja"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Daftar Tanda Waqaf Utama dalam Mushaf Al-Qur’an\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Nama Waqaf\" antara baris pertama (\"مـ\") dan baris terakhir (\"∴ ... ∴\")!",
+      "jawaban": "(a) Terdapat 6 baris data pada tabel. (b) Pada \"مـ\", keterangannya adalah \"Waqaf Lazim\", sedangkan pada \"∴ ... ∴\" keterangannya adalah \"Waqaf Mu’anaqah\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Simbol, Nama Waqaf, Aturan Membaca), menghitung jumlah baris (6 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "btq-b3-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek",
+      "bacaan": {
+        "judul": "Rambu-Rambu Lalu Lintas Al-Qur’an (Waqaf)",
+        "teks": "Sama seperti rambu jalan raya di Porong (lampu merah berhenti, hijau jalan terus), mushaf Al-Qur’an memiliki tanda Waqaf agar makna ayat tidak terpotong keliru! Tanda Mim kecil (مـ) artinya lampu merah: WAJIB berhenti. Tanda Lam Alif (لا) artinya dilarang berhenti—lanjutkan bacaan. Tanda Qof-Lam-Ya (قلى) lebih baik berhenti, sedangkan Shad-Lam-Ya (صلى) lebih baik terus (washal)."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Waqaf artinya berhenti; Washal artinya menyambung/terus membaca. Langkah nyata: Waqaf Lazim (مـ): harus berhenti agar makna kalimat tidak berubah.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Tanda-Tanda Waqaf dan Membaca Tartil Surah Pendek\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

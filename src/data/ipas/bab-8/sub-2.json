@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik merancang aksi pelestarian lingkungan (3R, hemat energi) serta membedakan kebutuhan–keinginan dan mengenal kegiatan ekonomi secara bijak."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -92,6 +91,23 @@
       "latihanSingkat": {
         "pertanyaan": "Urutkan mana yang harus didahulukan oleh siswa kelas 4: (a) membeli mainan mahal, (b) membeli makanan sehat & buku tulis habis, (c) menabung?",
         "jawaban": "Dahulukan (b) makanan sehat (primer) & buku tulis (kebutuhan belajar), lalu sisihkan uang untuk (c) menabung, baru pikirkan keinginan seperti mainan."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "paragraf": [
+        "Untuk memahami Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan secara luas dan langsung ke intinya, kenali kata kunci utamanya: 3R (Reduce, Reuse, Recycle) (mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas); Primer, Sekunder, Tersier (tingkatan kebutuhan manusia: pokok (sandang-pangan-papan), pelengkap, dan mewah); Skala Prioritas (urutan pemenuhan kebutuhan dari yang paling penting dan mendesak). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle). Selain itu, Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong. Wawasan tambahan: Sisa makanan yang dibuang terbuang di tempat sampah menghasilkan gas metana yang jauh lebih kuat memerangkap panas bumi daripada karbon dioksida—jadi habiskan selalu makananmu!"
+      ],
+      "poin": [
+        "Aksi Pahlawan Lingkungan menerapkan 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang).",
+        "Kebutuhan PRIMER (pokok): pangan (makan), sandang (pakaian), papan (rumah).",
+        "Kebutuhan SEKUNDER (pelengkap): tas, buku, sepeda; Kebutuhan TERSIER: barang mewah.",
+        "Skala prioritas mendahulukan kebutuhan paling penting di atas keinginan sesaat."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"3R (Reduce, Reuse, Recycle)\" dalam materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan!",
+        "jawaban": "3R (Reduce, Reuse, Recycle) adalah mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas. Contoh: Membawa tas kain saat belanja termasuk aksi Reduce."
       }
     }
   ],
@@ -843,14 +859,18 @@
     {
       "id": "ipas-b8-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika uang sakumu cukup membeli satu barang, lebih baik beli botol minum isi ulang (tumbler) tahan lama atau jajanan berbungkus plastik sekali pakai?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, misalnya: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Menjadi pahlawan lingkungan berarti bertindak nyata menjaga bumi lewat 3R dan hemat energi sekaligus bijak dalam kegiatan ekonomi: mendahulukan kebutuhan (primer–sekunder–tersier) di atas keinginan dan memahami peran produksi, distribusi, serta konsumsi yang bertanggung jawab. Contoh penerapan: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+        "teks": "Dalam pelajaran ekonomi IPAS SIBER, setiap orang memiliki tiga tingkat kebutuhan: PRIMER (pokok: pangan, sandang, papan), SEKUNDER (pelengkap: buku, sepatu, sepeda), dan TERSIER (mewah). Agar tidak boros dan tidak menambah sampah plastik, buatlah skala prioritas sebelum berbelanja dan pilih produk lokal Sidoarjo dengan tas kain sendiri! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle). Selain itu, menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong. Istilah penting yang perlu diingat adalah \"3R (Reduce, Reuse, Recycle)\", yaitu mengurangi sampah, memakai ulang, dan mendaur ulang barang bekas."
+      }
     },
     {
       "id": "ipas-b8-s2-ur-10",
@@ -868,6 +888,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan, misalnya: Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong. dan Skala prioritas kebutuhan: mendahulukan Kebutuhan Primer (makanan bergizi, pakaian, rumah), lalu Sekunder (sepatu sekolah, buku, sepeda), sebelum Tersier (barang mewah)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "ipas-b8-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_literasi_uang_koperasi_1797153993553.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan tanpa teks",
+        "caption": "Amati ilustrasi materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menerapkan aksi 3R, skala prioritas kebutuhan (primer, sekunder, tersier), dan kegiatan ekonomi (produksi, distribusi, konsumsi) yang ramah lingkungan.), contoh nyatanya antara lain: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle). dan Menanam bibit pohon dan bakau (mangrove) bersama guru di pesisir Sedati/Jabon atau taman sekolah Porong.."
+    },
+    {
+      "id": "ipas-b8-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+      "tabel": {
+        "judul": "Kebutuhan Manusia dan Rantai Kegiatan Ekonomi",
+        "kolom": [
+          "Konsep",
+          "Jenis / Pelaku",
+          "Contoh Nyata Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Kebutuhan Primer",
+            "Pangan, Sandang, Papan",
+            "Makanan bergizi lokal, seragam sekolah, rumah sehat"
+          ],
+          [
+            "Kebutuhan Sekunder & Tersier",
+            "Pelengkap & barang mewah",
+            "Sepeda, tas sekolah; perhiasan/mobil mewah"
+          ],
+          [
+            "Produksi",
+            "Produsen (pembuat)",
+            "Perajin tas Tanggulangin, petambak bandeng"
+          ],
+          [
+            "Distribusi & Konsumsi",
+            "Distributor & Konsumen",
+            "Pedagang Pasar Porong; pembeli bawa tas kain sendiri"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Kebutuhan Manusia dan Rantai Kegiatan Ekonomi\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Jenis / Pelaku\" antara baris pertama (\"Kebutuhan Primer\") dan baris terakhir (\"Distribusi & Konsumsi\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Kebutuhan Primer\", keterangannya adalah \"Pangan, Sandang, Papan\", sedangkan pada \"Distribusi & Konsumsi\" keterangannya adalah \"Distributor & Konsumen\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Konsep, Jenis / Pelaku, Contoh Nyata Ramah Lingkungan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b8-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan",
+      "bacaan": {
+        "judul": "Bijak Berekonomi di Koperasi Sekolah & Pasar Porong",
+        "teks": "Dalam pelajaran ekonomi IPAS SIBER, setiap orang memiliki tiga tingkat kebutuhan: PRIMER (pokok: pangan, sandang, papan), SEKUNDER (pelengkap: buku, sepatu, sepeda), dan TERSIER (mewah). Agar tidak boros dan tidak menambah sampah plastik, buatlah skala prioritas sebelum berbelanja dan pilih produk lokal Sidoarjo dengan tas kain sendiri!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Aksi Pahlawan Lingkungan menerapkan 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang). Langkah nyata: Aksi 3R: membawa botol minum sendiri (Reduce), memakai toples bekas sebagai tempat pensil (Reuse), dan mendaur ulang botol plastik jadi pot/celengan (Recycle).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Aksi Pahlawan Lingkungan dan Bijak Memenuhi Kebutuhan\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

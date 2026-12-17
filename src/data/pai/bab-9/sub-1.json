@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Ketentuan dan Tata Cara Salat Jumat",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami ketentuan salat Jumat dan mempraktikkan adabnya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Ketentuan dan Tata Cara Salat Jumat",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Jika seorang ayah sedang sakit berat atau melakukan perjalanan jauh (musafir), apakah wajib Salat Jumat? Apa gantinya?",
         "jawaban": "Tidak wajib Salat Jumat, namun tetap wajib melaksanakan Salat Zuhur 4 rakaat."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Ketentuan dan Tata Cara Salat Jumat",
+      "paragraf": [
+        "Untuk memahami Ketentuan dan Tata Cara Salat Jumat secara luas dan langsung ke intinya, kenali kata kunci utamanya: Khatib (orang yang menyampaikan khotbah Jumat di mimbar); Khotbah (ceramah agama berisi nasihat takwa sebelum Salat Jumat); Fardu Ain (kewajiban bagi setiap muslim yang memenuhi syarat). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong. Selain itu, Datang lebih awal ke masjid lalu melaksanakan salat sunah tahiyatul masjid. Wawasan tambahan: Hari Jumat disebut \"Sayyidul Ayyam\" yang berarti penghulu atau hari paling mulia di antara seluruh hari dalam sepekan."
+      ],
+      "poin": [
+        "Salat Jumat berjumlah 2 rakaat dan menggantikan Salat Zuhur di hari Jumat.",
+        "Hukum Salat Jumat adalah fardu ain bagi laki-laki muslim yang memenuhi syarat.",
+        "Syarat wajib Salat Jumat: Islam, balig, berakal, laki-laki, sehat, dan mukim.",
+        "Salat Jumat wajib dilaksanakan berjamaah dan didahului dua khotbah."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Khatib\" dalam materi Ketentuan dan Tata Cara Salat Jumat!",
+        "jawaban": "Khatib adalah orang yang menyampaikan khotbah Jumat di mimbar. Contoh: Jamaah mendengarkan nasihat khatib dengan tenang."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "pai-b9-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Ketentuan dan Tata Cara Salat Jumat",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa yang biasanya dilakukan ayah atau kakak laki-lakimu pada Jumat siang di masjid?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Ketentuan dan Tata Cara Salat Jumat\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Ketentuan dan Tata Cara Salat Jumat, misalnya: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah. Contoh penerapan: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Ketentuan dan Tata Cara Salat Jumat",
+        "teks": "Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah. Contohnya dalam keseharian: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong. Wawasan tambahan: Hari Jumat disebut \"Sayyidul Ayyam\" yang berarti penghulu atau hari paling mulia di antara seluruh hari dalam sepekan. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong. Selain itu, datang lebih awal ke masjid lalu melaksanakan salat sunah tahiyatul masjid. Istilah penting yang perlu diingat adalah \"Khatib\", yaitu orang yang menyampaikan khotbah Jumat di mimbar."
+      }
     },
     {
       "id": "pai-b9-s1-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Ketentuan dan Tata Cara Salat Jumat, misalnya: Datang lebih awal ke masjid lalu melaksanakan salat sunah tahiyatul masjid. dan Duduk tenang mendengarkan dua khotbah Jumat tanpa berbicara atau bermain..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Ketentuan dan Tata Cara Salat Jumat",
+    "teks": "Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah. Contohnya dalam keseharian: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.  Wawasan tambahan: Hari Jumat disebut \"Sayyidul Ayyam\" yang berarti penghulu atau hari paling mulia di antara seluruh hari dalam sepekan."
+  },
+  "latihanMateri": [
+    {
+      "id": "pai-b9-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Ketentuan dan Tata Cara Salat Jumat",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Ketentuan dan Tata Cara Salat Jumat tanpa teks",
+        "caption": "Amati ilustrasi materi \"Ketentuan dan Tata Cara Salat Jumat\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Ketentuan dan Tata Cara Salat Jumat\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Ketentuan dan Tata Cara Salat Jumat secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan hukum, syarat wajib, rukun khotbah, dan adab Salat Jumat.), contoh nyatanya antara lain: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong. dan Datang lebih awal ke masjid lalu melaksanakan salat sunah tahiyatul masjid.."
+    },
+    {
+      "id": "pai-b9-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbedaan Salat Jumat dan Salat Zuhur",
+      "tabel": {
+        "judul": "Perbedaan Salat Jumat dan Salat Zuhur",
+        "kolom": [
+          "Aspek",
+          "Salat Jumat",
+          "Salat Zuhur"
+        ],
+        "baris": [
+          [
+            "Jumlah rakaat",
+            "2 rakaat",
+            "4 rakaat"
+          ],
+          [
+            "Pelaksanaan",
+            "Wajib berjamaah",
+            "Boleh berjamaah atau sendiri"
+          ],
+          [
+            "Khotbah",
+            "Didahului 2 khotbah",
+            "Tanpa khotbah"
+          ],
+          [
+            "Kewajiban",
+            "Laki-laki muslim memenuhi syarat",
+            "Semua muslim (saat tidak Salat Jumat)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbedaan Salat Jumat dan Salat Zuhur\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Salat Jumat\" antara baris pertama (\"Jumlah rakaat\") dan baris terakhir (\"Kewajiban\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Jumlah rakaat\", keterangannya adalah \"2 rakaat\", sedangkan pada \"Kewajiban\" keterangannya adalah \"Laki-laki muslim memenuhi syarat\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Aspek, Salat Jumat, Salat Zuhur), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pai-b9-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Ketentuan dan Tata Cara Salat Jumat",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Ketentuan dan Tata Cara Salat Jumat",
+        "teks": "Salat Jumat adalah salat wajib dua rakaat yang dilaksanakan secara berjamaah pada hari Jumat di waktu Zuhur, didahului oleh dua khotbah. Contohnya dalam keseharian: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.  Wawasan tambahan: Hari Jumat disebut \"Sayyidul Ayyam\" yang berarti penghulu atau hari paling mulia di antara seluruh hari dalam sepekan."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Salat Jumat berjumlah 2 rakaat dan menggantikan Salat Zuhur di hari Jumat. Langkah nyata: Mandi bersih, memotong kuku, dan memakai baju koko rapi sebelum berangkat ke masjid di Porong.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Ketentuan dan Tata Cara Salat Jumat\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

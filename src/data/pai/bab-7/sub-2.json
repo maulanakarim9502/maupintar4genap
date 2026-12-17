@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal sifat wajib dan mustahil rasul serta meneladaninya dalam kehidupan sehari-hari."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Setiap sifat wajib rasul memiliki pasangan sifat mustahil sebagai lawannya: Siddiq ↔ Kizib, Amanah ↔ Khianat, Tablig ↔ Kitman, dan Fatanah ↔ Baladah.",
         "Selain itu, rasul memiliki satu sifat jaiz, yaitu a’radul basyariyah (bersifat manusiawi seperti makan, minum, tidur, dan merasa lelah) yang tidak mengurangi kemuliaan tugas kenabiannya."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+      "paragraf": [
+        "Untuk memahami Sifat Wajib, Mustahil, dan Jaiz bagi Rasul secara luas dan langsung ke intinya, kenali kata kunci utamanya: Siddiq (selalu berkata dan berbuat benar atau jujur); Amanah (dapat dipercaya dalam menjaga titipan atau tanggung jawab); Tablig (menyampaikan wahyu dan pesan kebaikan). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek. Selain itu, Amanah: Menyampaikan surat edaran dari sekolah di Porong kepada orang tua dengan utuh. Wawasan tambahan: Dengan menerapkan sifat siddiq dan amanah sejak SD, kita akan mudah dipercaya oleh orang tua, guru, dan teman di mana pun berada."
+      ],
+      "poin": [
+        "Sifat wajib rasul ada 4: Siddiq, Amanah, Tablig, dan Fatanah.",
+        "Siddiq artinya jujur/benar, lawannya Kizib (dusta).",
+        "Amanah artinya dapat dipercaya, lawannya Khianat (berkhianat).",
+        "Tablig artinya menyampaikan, lawannya Kitman (menyembunyikan)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Siddiq\" dalam materi Sifat Wajib, Mustahil, dan Jaiz bagi Rasul!",
+        "jawaban": "Siddiq adalah selalu berkata dan berbuat benar atau jujur. Contoh: Siswa yang siddiq tidak pernah berbohong kepada guru."
+      }
     }
   ],
   "tabel": {
@@ -839,14 +855,18 @@
     {
       "id": "pai-b7-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika kamu dititipi uang kas kelas oleh bendahara, sikap apa yang harus kamu lakukan?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Sifat Wajib, Mustahil, dan Jaiz bagi Rasul\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Sifat Wajib, Mustahil, dan Jaiz bagi Rasul, misalnya: Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Sifat wajib rasul adalah 4 sifat mulia yang pasti dimiliki setiap rasul (siddiq, amanah, tablig, fatanah), sedangkan sifat mustahil adalah 4 sifat tercela yang tidak mungkin ada pada diri rasul (kizib, khianat, kitman, baladah). Contoh penerapan: Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+        "teks": "Agar langsung hafal di luar kepala: ingat singkatan S-A-T-F untuk Sifat Wajib (Siddiq = jujur, Amanah = dapat dipercaya, Tablig = menyampaikan, Fatanah = cerdas). Pasangan lawannya adalah K-K-K-B (Kizib = bohong, Khianat = curang, Kitman = menyembunyikan, Baladah = bodoh). Semua rasul juga punya 1 sifat jaiz: makan, minum, dan tidur seperti manusia biasa. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek. Selain itu, amanah: Menyampaikan surat edaran dari sekolah di Porong kepada orang tua dengan utuh. Istilah penting yang perlu diingat adalah \"Siddiq\", yaitu selalu berkata dan berbuat benar atau jujur."
+      }
     },
     {
       "id": "pai-b7-s2-ur-10",
@@ -864,6 +884,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Sifat Wajib, Mustahil, dan Jaiz bagi Rasul, misalnya: Amanah: Menyampaikan surat edaran dari sekolah di Porong kepada orang tua dengan utuh. dan Tablig: Mengingatkan teman dengan sopan agar tidak membuang sampah sembarangan..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "pai-b7-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Sifat Wajib, Mustahil, dan Jaiz bagi Rasul tanpa teks",
+        "caption": "Amati ilustrasi materi \"Sifat Wajib, Mustahil, dan Jaiz bagi Rasul\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Sifat Wajib, Mustahil, dan Jaiz bagi Rasul\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Sifat Wajib, Mustahil, dan Jaiz bagi Rasul secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan 4 sifat wajib dan 4 sifat mustahil rasul serta memberikan contoh penerapannya.), contoh nyatanya antara lain: Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek. dan Amanah: Menyampaikan surat edaran dari sekolah di Porong kepada orang tua dengan utuh.."
+    },
+    {
+      "id": "pai-b7-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Pasangan Sifat Wajib dan Sifat Mustahil Rasul",
+      "tabel": {
+        "judul": "Pasangan Sifat Wajib dan Sifat Mustahil Rasul",
+        "kolom": [
+          "Sifat Wajib (Arti)",
+          "Sifat Mustahil (Arti)",
+          "Contoh Meneladani"
+        ],
+        "baris": [
+          [
+            "Siddiq (Jujur)",
+            "Kizib (Dusta)",
+            "Berkata apa adanya saat memecahkan gelas"
+          ],
+          [
+            "Amanah (Dapat dipercaya)",
+            "Khianat (Tidak dapat dipercaya)",
+            "Menjaga barang pinjaman dari perpustakaan"
+          ],
+          [
+            "Tablig (Menyampaikan)",
+            "Kitman (Menyembunyikan)",
+            "Menyampaikan pesan guru kepada orang tua"
+          ],
+          [
+            "Fatanah (Cerdas)",
+            "Baladah (Bodoh)",
+            "Belajar sungguh-sungguh dan bijak memilih teman"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Pasangan Sifat Wajib dan Sifat Mustahil Rasul\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Sifat Mustahil (Arti)\" antara baris pertama (\"Siddiq (Jujur)\") dan baris terakhir (\"Fatanah (Cerdas)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Siddiq (Jujur)\", keterangannya adalah \"Kizib (Dusta)\", sedangkan pada \"Fatanah (Cerdas)\" keterangannya adalah \"Baladah (Bodoh)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Sifat Wajib (Arti), Sifat Mustahil (Arti), Contoh Meneladani), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pai-b7-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Sifat Wajib, Mustahil, dan Jaiz bagi Rasul",
+      "bacaan": {
+        "judul": "Cara Cepat Hafal: S-A-T-F Lawan K-K-K-B",
+        "teks": "Agar langsung hafal di luar kepala: ingat singkatan S-A-T-F untuk Sifat Wajib (Siddiq = jujur, Amanah = dapat dipercaya, Tablig = menyampaikan, Fatanah = cerdas). Pasangan lawannya adalah K-K-K-B (Kizib = bohong, Khianat = curang, Kitman = menyembunyikan, Baladah = bodoh). Semua rasul juga punya 1 sifat jaiz: makan, minum, dan tidur seperti manusia biasa."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Sifat wajib rasul ada 4: Siddiq, Amanah, Tablig, dan Fatanah. Langkah nyata: Siddiq: Mengerjakan soal ulangan sendiri dengan jujur tanpa mencontek.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Sifat Wajib, Mustahil, dan Jaiz bagi Rasul\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

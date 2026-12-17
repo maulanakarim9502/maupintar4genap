@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Pola Lantai dan Level Gerak dalam Tari Kelompok",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami berbagai bentuk pola lantai garis lurus dan garis lengkung serta tingkatan level gerak tari."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Pola Lantai dan Level Gerak dalam Tari Kelompok",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "paragraf": [
         "Bayangkan sebuah regu tari berisi 6 siswa di Porong: di hitungan 1–8 awal mereka membentuk dua baris horizontal (level sedang), kemudian bergeser serempak ke formasi lingkaran di mana 3 anak duduk (level rendah) dan 3 anak berdiri mengitari mereka (level tinggi). Perbedaan pola lantai dan level inilah yang membuat penonton bertepuk tangan!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Pola Lantai dan Level Gerak dalam Tari Kelompok",
+      "paragraf": [
+        "Untuk memahami Pola Lantai dan Level Gerak dalam Tari Kelompok secara luas dan langsung ke intinya, kenali kata kunci utamanya: Pola Lantai (garis lintasan langkah atau formasi posisi penari di atas lantai pentas); Pola Lurus (formasi vertikal, horizontal, diagonal, atau zig-zag yang berkesan tegas); Pola Lengkung (formasi lingkaran, melengkung ke depan/belakang yang berkesan luwes/akrab). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan. Selain itu, Pola garis lengkung / melingkar dipakai pada Tari Kecak Bali dan tari permainan anak ceria. Wawasan tambahan: Dalam tarian daerah Jawa Timur seperti Tari Banjar Kemuning dari Sidoarjo, perpindahan penari membentuk barisan diagonal dan melingkar melambangkan gelombang ombak laut pesisir!"
+      ],
+      "poin": [
+        "Pola lantai adalah garis lintasan atau formasi posisi penari di lantai panggung.",
+        "Dua kelompok induk pola lantai: pola garis lurus dan pola garis lengkung.",
+        "Contoh pola garis lurus: vertikal (depan-belakang), horizontal (kiri-kanan), diagonal, zig-zag.",
+        "Contoh pola garis lengkung: lingkaran, setengah lingkaran (huruf U), dan spiral."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Pola Lantai\" dalam materi Pola Lantai dan Level Gerak dalam Tari Kelompok!",
+        "jawaban": "Pola Lantai adalah garis lintasan langkah atau formasi posisi penari di atas lantai pentas. Contoh: Pergantian pola lantai membuat pertunjukan tidak menoton."
+      }
     }
   ],
   "tabel": {
@@ -838,14 +854,18 @@
     {
       "id": "seni-tari-b2-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pola Lantai dan Level Gerak dalam Tari Kelompok",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa penari kelompok di panggung sering berpindah dari barisan lurus menjadi bentuk lingkaran atau huruf V?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Pola Lantai dan Level Gerak dalam Tari Kelompok\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Pola Lantai dan Level Gerak dalam Tari Kelompok, misalnya: Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pola lantai adalah garis imajiner di lantai yang dilalui penari atau formasi barisan penari saat menari di panggung. Level gerak tari adalah tingkatan tinggi rendahnya posisi tubuh penari (level tinggi, level sedang, dan level rendah). Contoh penerapan: Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Pola Lantai dan Level Gerak dalam Tari Kelompok",
+        "teks": "Agar tarian berkelompok terlihat memukau dari depan, penari mengatur perpindahan tempat mengikuti dua pola lantai induk: (1) GARIS LURUS — meliputi Horizontal (berderet ke samping), Vertikal (memanjang ke belakang), Diagonal (menyerong), dan Zig-zag — berkesan kuat dan kokoh; (2) GARIS LENGKUNG — meliputi Lingkaran, Huruf U, Angka 8 — berkesan lembut, akrab, dan ceria seperti formasi permainan Cublak-Cublak Suweng. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan. Selain itu, pola garis lengkung / melingkar dipakai pada Tari Kecak Bali dan tari permainan anak ceria. Istilah penting yang perlu diingat adalah \"Pola Lantai\", yaitu garis lintasan langkah atau formasi posisi penari di atas lantai pentas."
+      }
     },
     {
       "id": "seni-tari-b2-s2-ur-10",
@@ -863,6 +883,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pola Lantai dan Level Gerak dalam Tari Kelompok, misalnya: Pola garis lengkung / melingkar dipakai pada Tari Kecak Bali dan tari permainan anak ceria. dan Level rendah: penari duduk bersimpuh atau berjongkok di atas panggung..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "seni-tari-b2-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Pola Lantai dan Level Gerak dalam Tari Kelompok",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Pola Lantai dan Level Gerak dalam Tari Kelompok tanpa teks",
+        "caption": "Amati ilustrasi materi \"Pola Lantai dan Level Gerak dalam Tari Kelompok\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Pola Lantai dan Level Gerak dalam Tari Kelompok\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Pola Lantai dan Level Gerak dalam Tari Kelompok secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan pola lantai vertikal, horizontal, diagonal, melingkar, serta level tinggi, sedang, dan rendah.), contoh nyatanya antara lain: Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan. dan Pola garis lengkung / melingkar dipakai pada Tari Kecak Bali dan tari permainan anak ceria.."
+    },
+    {
+      "id": "seni-tari-b2-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Jenis Pola Lantai dan Level Gerak Tari",
+      "tabel": {
+        "judul": "Jenis Pola Lantai dan Level Gerak Tari",
+        "kolom": [
+          "Kategori",
+          "Bentuk Spesifik",
+          "Kesan / Contoh"
+        ],
+        "baris": [
+          [
+            "Pola Lurus",
+            "Vertikal, Horizontal, Diagonal, Zig-Zag",
+            "Tegas, kuat, kompak — contoh Tari Saman"
+          ],
+          [
+            "Pola Lengkung",
+            "Lingkaran, Setengah Lingkaran, Angka 8",
+            "Lembut, hangat, gembira — contoh Tari Kecak"
+          ],
+          [
+            "Level Rendah",
+            "Duduk, bersimpuh, jongkok, berguling",
+            "Tenang, membumi, mengendap"
+          ],
+          [
+            "Level Sedang & Tinggi",
+            "Berdiri tegak/mendak & Melompat/berjinjit",
+            "Siap siaga (sedang) & riang gagah (tinggi)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Jenis Pola Lantai dan Level Gerak Tari\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Bentuk Spesifik\" antara baris pertama (\"Pola Lurus\") dan baris terakhir (\"Level Sedang & Tinggi\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pola Lurus\", keterangannya adalah \"Vertikal, Horizontal, Diagonal, Zig-Zag\", sedangkan pada \"Level Sedang & Tinggi\" keterangannya adalah \"Berdiri tegak/mendak & Melompat/berjinjit\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Kategori, Bentuk Spesifik, Kesan / Contoh), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-tari-b2-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Pola Lantai dan Level Gerak dalam Tari Kelompok",
+      "bacaan": {
+        "judul": "Peta Formasi Penari: Garis Lurus vs Garis Lengkung",
+        "teks": "Agar tarian berkelompok terlihat memukau dari depan, penari mengatur perpindahan tempat mengikuti dua pola lantai induk: (1) GARIS LURUS — meliputi Horizontal (berderet ke samping), Vertikal (memanjang ke belakang), Diagonal (menyerong), dan Zig-zag — berkesan kuat dan kokoh; (2) GARIS LENGKUNG — meliputi Lingkaran, Huruf U, Angka 8 — berkesan lembut, akrab, dan ceria seperti formasi permainan Cublak-Cublak Suweng."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Pola lantai adalah garis lintasan atau formasi posisi penari di lantai panggung. Langkah nyata: Pola horizontal (sejajar ke samping) digunakan pada Tari Saman Aceh yang penuh kekompakan.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Pola Lantai dan Level Gerak dalam Tari Kelompok\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

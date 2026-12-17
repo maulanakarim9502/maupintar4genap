@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Hukum Bacaan Izhar Halqi dan Iqlab",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mampu membaca ayat Al-Qur’an yang mengandung hukum bacaan Izhar Halqi dan Iqlab secara tepat dan tartil."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Hukum Bacaan Izhar Halqi dan Iqlab",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -96,6 +95,23 @@
       "latihanSingkat": {
         "pertanyaan": "Pada lafal Q.S. Al-Bayyinah ayat 4 terdapat kata مِنْ بَعْدِ (min ba’di). Bagaimana cara membacanya yang benar?",
         "jawaban": "Dibaca \"mim ba’di\" dengan merapatkan bibir dan mendengung 2 harakat karena nun sukun bertemu Ba (Iqlab)."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Hukum Bacaan Izhar Halqi dan Iqlab",
+      "paragraf": [
+        "Untuk memahami Hukum Bacaan Izhar Halqi dan Iqlab secara luas dan langsung ke intinya, kenali kata kunci utamanya: Nun Sukun (نْ) (huruf nun yang berharakat mati/sukun); Tanwin (ـً ـٍ ـٌ) (baris dua (fathatain, kasratain, dammatain) yang berbunyi akhiran \"n\"); Izhar Halqi (membaca bunyi nun sukun/tanwin dengan jelas dan terang (halqi = tenggorokan)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung). Selain itu, Izhar Halqi (tanwin + ع): سَمِيْعٌ عَلِيْمٌ (samii’un ‘aliim — tanwin dibaca jelas). Wawasan tambahan: Istilah \"Halqi\" berasal dari kata bahasa Arab \"Al-Halq\" yang artinya tenggorokan, karena keenam huruf Izhar memang keluar dari tenggorokan!"
+      ],
+      "poin": [
+        "Izhar artinya jelas; Halqi artinya tenggorokan.",
+        "Huruf Izhar Halqi berjumlah 6: Alif (ا), Ha kecil (ح), Kha (خ), Ain (ع), Ghain (غ), Ha besar (هـ).",
+        "Cara membaca Izhar Halqi adalah terang dan jelas tanpa dengung.",
+        "Iqlab artinya membalik/mengubah bunyi nun sukun atau tanwin menjadi bunyi \"mim\" (m)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Nun Sukun (نْ)\" dalam materi Hukum Bacaan Izhar Halqi dan Iqlab!",
+        "jawaban": "Nun Sukun (نْ) adalah huruf nun yang berharakat mati/sukun. Contoh: Hukum tajwid ini berlaku saat nun sukun bertemu huruf hijaiyah."
       }
     }
   ],
@@ -786,14 +802,18 @@
     {
       "id": "btq-b1-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hukum Bacaan Izhar Halqi dan Iqlab",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Saat mengaji di TPQ Porong, mengapa bunyi \"n\" pada kata \"min khaufin\" terdengar sangat jelas, sedangkan pada \"min ba’di\" terdengar seperti huruf \"m\"?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Hukum Bacaan Izhar Halqi dan Iqlab\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Hukum Bacaan Izhar Halqi dan Iqlab, misalnya: Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Izhar Halqi adalah hukum bacaan apabila nun sukun (نْ) atau tanwin (ـً ـٍ ـٌ) bertemu salah satu dari 6 huruf tenggorokan (ا ح خ ع غ هـ), dibaca jelas tanpa dengung. Iqlab adalah apabila nun sukun atau tanwin bertemu huruf Ba (ب), dibaca dengan mengubah bunyi \"n\" menjadi bunyi \"m\" disertai dengung 2 harakat. Contoh penerapan: Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Hukum Bacaan Izhar Halqi dan Iqlab",
+        "teks": "Di TPQ Baitul Muttaqin Porong, Ustazah Nadia mengajarkan cara cepat menghafal tajwid. Jika nun sukun atau tanwin bertemu huruf tenggorokan (Alif, Ha, Kha, Ain, Ghain, Ha besar), suara \"n\" wajib dibaca JELAS dan terang—itulah Izhar Halqi. Namun jika nun sukun atau tanwin bertemu satu-satunya huruf Ba (ب), kedua bibir dirapatkan lembut sehingga bunyi \"n\" berubah menjadi \"m\" mendengung 2 ketukan—itulah Iqlab. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung). Selain itu, izhar Halqi (tanwin + ع): سَمِيْعٌ عَلِيْمٌ (samii’un ‘aliim — tanwin dibaca jelas). Istilah penting yang perlu diingat adalah \"Nun Sukun (نْ)\", yaitu huruf nun yang berharakat mati/sukun."
+      }
     },
     {
       "id": "btq-b1-s1-ur-10",
@@ -811,6 +831,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Hukum Bacaan Izhar Halqi dan Iqlab, misalnya: Izhar Halqi (tanwin + ع): سَمِيْعٌ عَلِيْمٌ (samii’un ‘aliim — tanwin dibaca jelas). dan Iqlab (نْ + ب): مِنْ بَعْدِ (mim ba’di — bunyi \"n\" berubah jadi \"m\" mendengung)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "btq-b1-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Hukum Bacaan Izhar Halqi dan Iqlab",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Hukum Bacaan Izhar Halqi dan Iqlab tanpa teks",
+        "caption": "Amati ilustrasi materi \"Hukum Bacaan Izhar Halqi dan Iqlab\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Hukum Bacaan Izhar Halqi dan Iqlab\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Hukum Bacaan Izhar Halqi dan Iqlab secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan pengertian, jumlah huruf, cara membaca, dan contoh Izhar Halqi serta Iqlab.), contoh nyatanya antara lain: Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung). dan Izhar Halqi (tanwin + ع): سَمِيْعٌ عَلِيْمٌ (samii’un ‘aliim — tanwin dibaca jelas).."
+    },
+    {
+      "id": "btq-b1-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Ringkasan Hukum Izhar Halqi dan Iqlab",
+      "tabel": {
+        "judul": "Ringkasan Hukum Izhar Halqi dan Iqlab",
+        "kolom": [
+          "Hukum Bacaan",
+          "Huruf Pertemuan",
+          "Cara Membaca & Contoh"
+        ],
+        "baris": [
+          [
+            "Izhar Halqi (6 huruf)",
+            "ا ح خ ع غ هـ",
+            "Dibaca JELAS tanpa dengung — مَنْ أَعْطَى / مِنْ خَوْفٍ"
+          ],
+          [
+            "Iqlab (1 huruf)",
+            "ب (Ba)",
+            "Bunyi \"n\" diubah jadi \"m\" + dengung 2 ketukan — مِنْ بَعْدِ"
+          ],
+          [
+            "Ciri di Mushaf",
+            "Iqlab bertanda mim kecil (م)",
+            "Tanda م kecil membantu siswa mengenali Iqlab"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Ringkasan Hukum Izhar Halqi dan Iqlab\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Huruf Pertemuan\" antara baris pertama (\"Izhar Halqi (6 huruf)\") dan baris terakhir (\"Ciri di Mushaf\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Izhar Halqi (6 huruf)\", keterangannya adalah \"ا ح خ ع غ هـ\", sedangkan pada \"Ciri di Mushaf\" keterangannya adalah \"Iqlab bertanda mim kecil (م)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Hukum Bacaan, Huruf Pertemuan, Cara Membaca & Contoh), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "btq-b1-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Hukum Bacaan Izhar Halqi dan Iqlab",
+      "bacaan": {
+        "judul": "Catatan Kilat BTQ: Rumus Tenggorokan & Bibir",
+        "teks": "Di TPQ Baitul Muttaqin Porong, Ustazah Nadia mengajarkan cara cepat menghafal tajwid. Jika nun sukun atau tanwin bertemu huruf tenggorokan (Alif, Ha, Kha, Ain, Ghain, Ha besar), suara \"n\" wajib dibaca JELAS dan terang—itulah Izhar Halqi. Namun jika nun sukun atau tanwin bertemu satu-satunya huruf Ba (ب), kedua bibir dirapatkan lembut sehingga bunyi \"n\" berubah menjadi \"m\" mendengung 2 ketukan—itulah Iqlab."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Izhar artinya jelas; Halqi artinya tenggorokan. Langkah nyata: Izhar Halqi (نْ + خ): مَنْ خَافَ (man khaafa — huruf \"n\" dibaca jelas tanpa dengung).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Hukum Bacaan Izhar Halqi dan Iqlab\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

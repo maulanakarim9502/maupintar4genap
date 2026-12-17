@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi masalah lingkungan akibat ulah manusia serta dampak pemanasan global bagi makhluk hidup."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Bagaimana peran tanaman hijau dan hutan mangrove dalam melawan pemanasan global?",
         "jawaban": "Melalui fotosintesis, tumbuhan hijau dan mangrove menyerap gas karbon dioksida (CO₂) dan menghasilkan oksigen segar."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "paragraf": [
+        "Untuk memahami Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global secara luas dan langsung ke intinya, kenali kata kunci utamanya: Pemanasan Global (naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer); Efek Rumah Kaca (terperangkapnya panas matahari di atmosfer oleh gas seperti karbon dioksida); Jejak Karbon (total jumlah gas karbon yang dihasilkan oleh aktivitas manusia sehari-hari). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon. Selain itu, Membuang sampah rumah tangga ke Kali Porong menyumbat aliran air dan mencemari ekosistem ikan serta tambak pesisir. Wawasan tambahan: Satu pohon dewasa bisa menyerap puluhan kilogram karbon dioksida per tahun, sedangkan hutan mangrove di pesisir Sidoarjo mampu menyimpan karbon lebih besar lagi sambil menahan abrasi laut!"
+      ],
+      "poin": [
+        "Pemanasan global adalah peningkatan suhu rata-rata permukaan bumi akibat gas rumah kaca.",
+        "Gas rumah kaca utama dari kendaraan dan pembakaran adalah karbon dioksida (CO₂).",
+        "Jejak karbon adalah jumlah emisi gas rumah kaca yang dihasilkan oleh aktivitas kita.",
+        "Tumbuhan dan hutan mangrove membantu menurunkan pemanasan global dengan menyerap CO₂."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Pemanasan Global\" dalam materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global!",
+        "jawaban": "Pemanasan Global adalah naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer. Contoh: Pemanasan global memicu cuaca ekstrem dan banjir."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "ipas-b8-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu merasakan udara siang hari di Sidoarjo terasa makin panas menyengat?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, misalnya: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global. Contoh penerapan: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+        "teks": "Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global. Contohnya dalam keseharian: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon. Wawasan tambahan: Satu pohon dewasa bisa menyerap puluhan kilogram karbon dioksida per tahun, sedangkan hutan mangrove di pesisir Sidoarjo mampu menyimpan karbon lebih besar lagi sambil menahan abrasi laut! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon. Selain itu, membuang sampah rumah tangga ke Kali Porong menyumbat aliran air dan mencemari ekosistem ikan serta tambak pesisir. Istilah penting yang perlu diingat adalah \"Pemanasan Global\", yaitu naiknya suhu rata-rata bumi akibat menumpuknya gas rumah kaca di atmosfer."
+      }
     },
     {
       "id": "ipas-b8-s1-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global, misalnya: Membuang sampah rumah tangga ke Kali Porong menyumbat aliran air dan mencemari ekosistem ikan serta tambak pesisir. dan Menebang hutan dan mengurangi ruang hijau membuat kadar karbon dioksida di udara meningkat..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+    "teks": "Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global. Contohnya dalam keseharian: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.  Wawasan tambahan: Satu pohon dewasa bisa menyerap puluhan kilogram karbon dioksida per tahun, sedangkan hutan mangrove di pesisir Sidoarjo mampu menyimpan karbon lebih besar lagi sambil menahan abrasi laut!"
+  },
+  "latihanMateri": [
+    {
+      "id": "ipas-b8-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pahlawan_lingkungan_1796989399779.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global tanpa teks",
+        "caption": "Amati ilustrasi materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan penyebab pemanasan global, arti jejak karbon, peran tumbuhan menyerap CO₂, dan bahaya pencemaran sungai.), contoh nyatanya antara lain: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon. dan Membuang sampah rumah tangga ke Kali Porong menyumbat aliran air dan mencemari ekosistem ikan serta tambak pesisir.."
+    },
+    {
+      "id": "ipas-b8-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Penyebab Masalah Lingkungan dan Dampaknya",
+      "tabel": {
+        "judul": "Penyebab Masalah Lingkungan dan Dampaknya",
+        "kolom": [
+          "Aktivitas Manusia",
+          "Dampak Lingkungan",
+          "Alternatif Ramah Lingkungan"
+        ],
+        "baris": [
+          [
+            "Membakar sampah plastik",
+            "Asap beracun & polusi udara",
+            "Pilah dan daur ulang sampah (3R)"
+          ],
+          [
+            "Membuang sampah ke Kali Porong",
+            "Air tercemar, ikan mati, saluran mampet",
+            "Buang sampah terpilah di tempat sampah"
+          ],
+          [
+            "Menyalakan listrik/AC berlebihan",
+            "Jejak karbon dari pembangkit listrik meningkat",
+            "Matikan lampu & alat listrik jika tidak dipakai"
+          ],
+          [
+            "Selalu naik motor untuk jarak dekat",
+            "Emisi gas buang CO₂ bertambah",
+            "Jalan kaki atau bersepeda untuk jarak dekat"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Penyebab Masalah Lingkungan dan Dampaknya\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Dampak Lingkungan\" antara baris pertama (\"Membakar sampah plastik\") dan baris terakhir (\"Selalu naik motor untuk jarak dekat\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Membakar sampah plastik\", keterangannya adalah \"Asap beracun & polusi udara\", sedangkan pada \"Selalu naik motor untuk jarak dekat\" keterangannya adalah \"Emisi gas buang CO₂ bertambah\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Aktivitas Manusia, Dampak Lingkungan, Alternatif Ramah Lingkungan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b8-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global",
+        "teks": "Lingkungan terancam terjadi ketika aktivitas manusia menyebabkan pencemaran air, tanah, dan udara serta meningkatkan gas rumah kaca (karbon dioksida/CO₂). Penumpukan gas rumah kaca memerangkap panas matahari sehingga suhu bumi naik dan memicu pemanasan global. Contohnya dalam keseharian: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.  Wawasan tambahan: Satu pohon dewasa bisa menyerap puluhan kilogram karbon dioksida per tahun, sedangkan hutan mangrove di pesisir Sidoarjo mampu menyimpan karbon lebih besar lagi sambil menahan abrasi laut!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Pemanasan global adalah peningkatan suhu rata-rata permukaan bumi akibat gas rumah kaca. Langkah nyata: Asap knalpot kendaraan bermotor dan pembakaran sampah plastik menghasilkan gas rumah kaca dan memperbesar jejak karbon.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Lingkungan Terancam, Jejak Karbon, dan Pemanasan Global\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Izhar Syafawi dan Penerapan pada Ayat Pendek",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami hukum Izhar Syafawi serta mengidentifikasi seluruh hukum mim sukun dalam surah pendek."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Ingat angka sakti 28 huruf: Mim Sukun bertemu (1) Ba ب → Ikhfa Syafawi (samar + dengung), bertemu (1) Mim م → Idgham Mimi (lebur + dengung), dan bertemu (26) huruf lainnya → Izhar Syafawi (jelas TANPA dengung).",
         "Tips Zenius/Ruangguru untuk ujian BTQ: kalau ditanya mana yang BUKAN berdengung pada hukum mim sukun, jawabannya pasti IZHAR SYAFAWI!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "paragraf": [
+        "Untuk memahami Izhar Syafawi dan Penerapan pada Ayat Pendek secara luas dan langsung ke intinya, kenali kata kunci utamanya: Izhar Syafawi (mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung); 26 Huruf Sisa (seluruh huruf hijaiyah selain huruf Mim (م) dan Ba (ب)); Tanpa Dengung (suara dimatikan tegas di bibir tanpa ditahan 2 harakat). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung). Selain itu, Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas). Wawasan tambahan: Dalam kitab tajwid Tuhfatul Athfal, Imam Sulaiman Al-Jamzuri memberi pesan khusus agar sangat berhati-hati membaca Izhar Syafawi ketika mim sukun bertemu huruf Wau dan Fa!"
+      ],
+      "poin": [
+        "Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب.",
+        "Cara membaca Izhar Syafawi: jelas dan terang di bibir tanpa dengung.",
+        "Contoh Izhar Syafawi: أَنْعَمْتَ (an’amta), اَلْحَمْدُ (alhamdu), لَكُمْ دِيْنُكُمْ (lakum diinukum).",
+        "Saat mim sukun bertemu Wau (و) atau Fa (ف), suara harus tetap sangat jelas tanpa dengung."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Izhar Syafawi\" dalam materi Izhar Syafawi dan Penerapan pada Ayat Pendek!",
+        "jawaban": "Izhar Syafawi adalah mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung. Contoh: Lafal \"an’amta\" adalah contoh Izhar Syafawi."
+      }
     }
   ],
   "tabel": {
@@ -778,14 +794,18 @@
     {
       "id": "btq-b2-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Izhar Syafawi dan Penerapan pada Ayat Pendek",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika bertemu ب jadi Ikhfa Syafawi dan bertemu م jadi Idgham Mimi, bagaimana jika mim sukun bertemu 26 huruf hijaiyah lainnya?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Izhar Syafawi dan Penerapan pada Ayat Pendek, misalnya: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Izhar Syafawi adalah hukum bacaan apabila mim sukun (مْ) bertemu salah satu dari 26 huruf hijaiyah selain Mim (م) dan Ba (ب), dan cara membacanya harus JELAS di bibir tanpa dengung. Contoh penerapan: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Izhar Syafawi dan Penerapan pada Ayat Pendek",
+        "teks": "Pada Q.S. Al-Fatihah ayat 7 terdapat lafal \"ghairil maghdhuubi ‘alaihim wa ladh-dhaalliin\" dan pada Q.S. Al-Kafirun terdapat \"lakum diinukum waliya diin\". Hati-hati! Saat mim sukun bertemu huruf Wau (و) atau Fa (ف), bunyi \"m\" sering tidak sengaja ikut mendengung. Pastikan bibir cepat terkatup lalu langsung jelas tanpa mendengung. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung). Selain itu, izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas). Istilah penting yang perlu diingat adalah \"Izhar Syafawi\", yaitu mim sukun (مْ) bertemu 26 huruf selain م dan ب, dibaca jelas tanpa dengung."
+      }
     },
     {
       "id": "btq-b2-s2-ur-10",
@@ -803,6 +823,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Izhar Syafawi dan Penerapan pada Ayat Pendek, misalnya: Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas). dan Izhar Syafawi (مْ + و): عَلَيْهِمْ وَلَا الضَّالِّيْنَ (‘alaihim wa ladh-dhaalliin — sangat jelas tanpa dengung)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "btq-b2-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Izhar Syafawi dan Penerapan pada Ayat Pendek tanpa teks",
+        "caption": "Amati ilustrasi materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Izhar Syafawi dan Penerapan pada Ayat Pendek\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Izhar Syafawi dan Penerapan pada Ayat Pendek secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan 26 huruf Izhar Syafawi, cara membacanya dengan jelas, dan membedakan 3 hukum mim sukun.), contoh nyatanya antara lain: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung). dan Izhar Syafawi (مْ + د): لَكُمْ دِيْنُكُمْ (lakum diinukum — jelas).."
+    },
+    {
+      "id": "btq-b2-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+      "tabel": {
+        "judul": "Peta Lengkap 3 Hukum Mim Sukun (مْ)",
+        "kolom": [
+          "Nama Hukum",
+          "Huruf Pertemuan (Total 28)",
+          "Sifat Bacaan"
+        ],
+        "baris": [
+          [
+            "Ikhfa Syafawi",
+            "1 huruf: ب (Ba)",
+            "Samar + berdengung 2 harakat"
+          ],
+          [
+            "Idgham Mimi (Mitslain)",
+            "1 huruf: م (Mim)",
+            "Lebur tasydid + berdengung 2 harakat"
+          ],
+          [
+            "Izhar Syafawi",
+            "26 huruf selain م dan ب",
+            "JELAS di bibir TANPA dengung"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Peta Lengkap 3 Hukum Mim Sukun (مْ)\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Huruf Pertemuan (Total 28)\" antara baris pertama (\"Ikhfa Syafawi\") dan baris terakhir (\"Izhar Syafawi\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Ikhfa Syafawi\", keterangannya adalah \"1 huruf: ب (Ba)\", sedangkan pada \"Izhar Syafawi\" keterangannya adalah \"26 huruf selain م dan ب\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Hukum, Huruf Pertemuan (Total 28), Sifat Bacaan), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "btq-b2-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Izhar Syafawi dan Penerapan pada Ayat Pendek",
+      "bacaan": {
+        "judul": "Waspada Huruf Waw (و) dan Fa (ف) pada Izhar Syafawi!",
+        "teks": "Pada Q.S. Al-Fatihah ayat 7 terdapat lafal \"ghairil maghdhuubi ‘alaihim wa ladh-dhaalliin\" dan pada Q.S. Al-Kafirun terdapat \"lakum diinukum waliya diin\". Hati-hati! Saat mim sukun bertemu huruf Wau (و) atau Fa (ف), bunyi \"m\" sering tidak sengaja ikut mendengung. Pastikan bibir cepat terkatup lalu langsung jelas tanpa mendengung."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Izhar Syafawi terjadi apabila mim sukun (مْ) bertemu salah satu dari 26 huruf selain م dan ب. Langkah nyata: Izhar Syafawi (مْ + ت): أَنْعَمْتَ (an’amta — jelas, tanpa dengung).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Izhar Syafawi dan Penerapan pada Ayat Pendek\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

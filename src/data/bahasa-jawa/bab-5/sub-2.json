@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Pitutur Luhur lan Nggancarake Tembang Gambuh",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menangkap isi pesan moral tembang Gambuh dan menerapkannya dalam perilaku."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "penerbit": "Portal Basa Jawa Timur & Ringkasan Materi Siswa (Ruangguru/Zenius)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Sebutna rong tuladha Tembang Dolanan utawa lagu dhaerah Jawa Timur sing kokkenal!",
         "jawaban": "Tuladhane: Gundhul-Gundhul Pacul, Cublak-Cublak Suweng, lan Rek Ayo Rek."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "paragraf": [
+        "Untuk memahami Pitutur Luhur lan Nggancarake Tembang Gambuh secara luas dan langsung ke intinya, kenali kata kunci utamanya: Sekar (tembang utawa kembang (bunga)); Catur (papat (4) / cinatur = dicritakake); Polah (tumindak utawa tingkah laku). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat sekar = tembang/kembang; catur = papat (4) utawa omongan. Selain itu, Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. Wawasan tambahan: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!"
+      ],
+      "poin": [
+        "Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa).",
+        "Tembang Gambuh ing Serat Wulangreh kaanggit dening Sri Susuhunan Pakubuwana IV.",
+        "Sekar = tembang; polah = tingkah laku; tutur = nasihat; awon = ala/buruk.",
+        "Pitutur luhur: rungokna nasihat becik saka wong tuwa lan guru."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Sekar\" dalam materi Pitutur Luhur lan Nggancarake Tembang Gambuh!",
+        "jawaban": "Sekar adalah tembang utawa kembang (bunga). Contoh: Sekar Gambuh tegese tembang Gambuh."
       }
     }
   ],
@@ -909,14 +925,18 @@
     {
       "id": "bahasa-jawa-b5-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pitutur Luhur lan Nggancarake Tembang Gambuh",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa tegese tembung \"sekar\" lan \"awon\" ing basa Jawa?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh, misalnya: Sekar = tembang/kembang; catur = papat (4) utawa omongan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Contoh penerapan: Sekar = tembang/kembang; catur = papat (4) utawa omongan.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Contohnya dalam keseharian: Sekar = tembang/kembang; catur = papat (4) utawa omongan. Wawasan tambahan: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Sekar = tembang/kembang; catur = papat (4) utawa omongan. Selain itu, polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. Istilah penting yang perlu diingat adalah \"Sekar\", yaitu tembang utawa kembang (bunga)."
+      }
     },
     {
       "id": "bahasa-jawa-b5-s2-ur-10",
@@ -934,6 +954,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pitutur Luhur lan Nggancarake Tembang Gambuh, misalnya: Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik. dan Tanpa tutur = ora gelem ngrungokake nasihat..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+    "teks": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Contohnya dalam keseharian: Sekar = tembang/kembang; catur = papat (4) utawa omongan.  Wawasan tambahan: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-jawa-b5-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Pitutur Luhur lan Nggancarake Tembang Gambuh tanpa teks",
+        "caption": "Amati ilustrasi materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Pitutur Luhur lan Nggancarake Tembang Gambuh\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Sekar = tembang/kembang; catur = papat (4) utawa omongan. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Pitutur Luhur lan Nggancarake Tembang Gambuh secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan makna kata sulit dalam Gambuh serta menyebutkan pitutur luhurnya.), contoh nyatanya antara lain: Sekar = tembang/kembang; catur = papat (4) utawa omongan. dan Polah kang kalantur = tumindak/kelakuan sing kebacut ora becik.."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tegese Tembung ing Tembang Gambuh",
+      "tabel": {
+        "judul": "Tegese Tembung ing Tembang Gambuh",
+        "kolom": [
+          "Tembung Kawi/Jawa",
+          "Teges (Basa Jawa)",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "Sekar",
+            "Tembang / kembang",
+            "Lagu / bunga"
+          ],
+          [
+            "Kalantur",
+            "Kebacut / keladuk",
+            "Terlanjur / berlebihan"
+          ],
+          [
+            "Katula-tula",
+            "Rekasa / cilaka",
+            "Menderita / celaka"
+          ],
+          [
+            "Kapatuh",
+            "Dadi pakulinan",
+            "Menjadi kebiasaan"
+          ],
+          [
+            "Awon",
+            "Ala / elek",
+            "Buruk / tidak baik"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tegese Tembung ing Tembang Gambuh\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Teges (Basa Jawa)\" antara baris pertama (\"Sekar\") dan baris terakhir (\"Awon\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"Sekar\", keterangannya adalah \"Tembang / kembang\", sedangkan pada \"Awon\" keterangannya adalah \"Ala / elek\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Tembung Kawi/Jawa, Teges (Basa Jawa), Arti Indonesia), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-jawa-b5-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Pitutur Luhur lan Nggancarake Tembang Gambuh",
+        "teks": "Nggancarake tembang (parafrase) yaiku ngowahi tembang Macapat dadi wujud crita utawa ukara biasa (gancaran/prosa) supaya isi lan pitutur luhure luwih gampang dimangerteni. Contohnya dalam keseharian: Sekar = tembang/kembang; catur = papat (4) utawa omongan.  Wawasan tambahan: Serat Wulangreh tegese \"ajaran kanggo nggayuh kautaman\", ditulis ing abad kaping-19 nanging pituturé isih cocog banget kanggo bocah saiki!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Nggancarake tembang tegese ngowahi tembang dadi crita biasa (prosa). Langkah nyata: Sekar = tembang/kembang; catur = papat (4) utawa omongan.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Pitutur Luhur lan Nggancarake Tembang Gambuh\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

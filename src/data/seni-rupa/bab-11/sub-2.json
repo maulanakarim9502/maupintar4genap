@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik merancang dan membuat karya jadwal pelajaran terhias dengan teknik gambar dan kolase."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -87,6 +86,23 @@
       "latihanSingkat": {
         "pertanyaan": "Mengapa kita perlu membuat garis kolom jadwal dengan pensil tipis sebelum memakai spidol?",
         "jawaban": "Agar jika ukuran kolom masih miring atau kurang lebar, garis mudah dihapus dan diperbaiki."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "paragraf": [
+        "Untuk memahami Merancang dan Menghias Jadwal Pelajaran Tema Daerah secara luas dan langsung ke intinya, kenali kata kunci utamanya: Sketsa Kolom (garis tipis pembagi baris dan kolom jadwal memakai pensil); Komposisi Seimbang (penempatan hiasan kanan–kiri dan atas–bawah yang proporsional); Ikon / Simbol (gambar mungil penanda arti atau mata pelajaran). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang. Selain itu, Mengukur 6 kolom hari (Senin–Sabtu) secara rata memakai penggaris 30 cm. Wawasan tambahan: Banyak siswa menempelkan jadwal pelajarannya di dalam map bening agar bisa dicoret atau diperbarui dengan spidol papan tulis jika ada perubahan jam pelajaran!"
+      ],
+      "poin": [
+        "Urutan membuat jadwal pelajaran: ukur margin → sketsa tabel pensil → tebalkan & tulis mapel → hias bingkai → finishing.",
+        "Penggaris wajib dipakai saat membuat garis tabel dan batas tepi.",
+        "Hiasan kolase memanfaatkan potongan kertas origami atau bahan ringan yang ditempel rapi.",
+        "Penggunaan ikon kecil atau kode warna membantu membedakan jenis mata pelajaran dengan cepat."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Sketsa Kolom\" dalam materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah!",
+        "jawaban": "Sketsa Kolom adalah garis tipis pembagi baris dan kolom jadwal memakai pensil. Contoh: Buat sketsa kolom terlebih dahulu sebelum ditebalkan."
       }
     }
   ],
@@ -838,14 +854,18 @@
     {
       "id": "seni-rupa-b11-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Alat apa yang dipakai supaya garis kolom Senin–Sabtu lurus sempurna?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Merancang dan Menghias Jadwal Pelajaran Tema Daerah, misalnya: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing). Contoh penerapan: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+        "teks": "Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing). Biasakan membuat pola garis dengan pensil tipis lebih dulu. Contohnya dalam keseharian: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang. Wawasan tambahan: Banyak siswa menempelkan jadwal pelajarannya di dalam map bening agar bisa dicoret atau diperbarui dengan spidol papan tulis jika ada perubahan jam pelajaran! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang. Selain itu, mengukur 6 kolom hari (Senin–Sabtu) secara rata memakai penggaris 30 cm. Istilah penting yang perlu diingat adalah \"Sketsa Kolom\", yaitu garis tipis pembagi baris dan kolom jadwal memakai pensil."
+      }
     },
     {
       "id": "seni-rupa-b11-s2-ur-10",
@@ -863,6 +883,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Merancang dan Menghias Jadwal Pelajaran Tema Daerah, misalnya: Mengukur 6 kolom hari (Senin–Sabtu) secara rata memakai penggaris 30 cm. dan Memberi hiasan sudut motif Batik Jetis, kupang/bandeng kartun, atau daun hijau..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+    "teks": "Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing). Biasakan membuat pola garis dengan pensil tipis lebih dulu. Contohnya dalam keseharian: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.  Wawasan tambahan: Banyak siswa menempelkan jadwal pelajarannya di dalam map bening agar bisa dicoret atau diperbarui dengan spidol papan tulis jika ada perubahan jam pelajaran!"
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b11-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Merancang dan Menghias Jadwal Pelajaran Tema Daerah tanpa teks",
+        "caption": "Amati ilustrasi materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Merancang dan Menghias Jadwal Pelajaran Tema Daerah secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengurutkan langkah pembuatan jadwal pelajaran serta memadukan teknik menggambar dan menempel (kolase).), contoh nyatanya antara lain: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang. dan Mengukur 6 kolom hari (Senin–Sabtu) secara rata memakai penggaris 30 cm.."
+    },
+    {
+      "id": "seni-rupa-b11-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tahapan Membuat Jadwal Pelajaran Hias",
+      "tabel": {
+        "judul": "Tahapan Membuat Jadwal Pelajaran Hias",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Pengukuran",
+            "Menentukan margin bingkai dan ukuran 6 kolom hari",
+            "Penggaris, pensil"
+          ],
+          [
+            "2. Judul & Kolom",
+            "Menulis judul tebal dan membuat grid rapi",
+            "Spidol hitam halus, penggaris"
+          ],
+          [
+            "3. Isi & Ikon",
+            "Menulis jadwal mapel + kode warna/ikon kecil",
+            "Pulpen, pensil warna"
+          ],
+          [
+            "4. Hias & Finishing",
+            "Menghias bingkai motif lokal & melaminasi/menempel",
+            "Krayon, kertas origami, lem"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tahapan Membuat Jadwal Pelajaran Hias\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Kegiatan\" antara baris pertama (\"1. Pengukuran\") dan baris terakhir (\"4. Hias & Finishing\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"1. Pengukuran\", keterangannya adalah \"Menentukan margin bingkai dan ukuran 6 kolom hari\", sedangkan pada \"4. Hias & Finishing\" keterangannya adalah \"Menghias bingkai motif lokal & melaminasi/menempel\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Tahap, Kegiatan, Alat Utama), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b11-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Merancang dan Menghias Jadwal Pelajaran Tema Daerah",
+        "teks": "Merancang jadwal pelajaran dilakukan bertahap: mengukur kertas dengan penggaris, membuat sketsa tabel dan judul, mengisi jadwal mapel dengan rapi, menghias bingkai memakai motif daerah atau sekolah, serta merapikan hasil akhir (finishing). Biasakan membuat pola garis dengan pensil tipis lebih dulu. Contohnya dalam keseharian: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.  Wawasan tambahan: Banyak siswa menempelkan jadwal pelajarannya di dalam map bening agar bisa dicoret atau diperbarui dengan spidol papan tulis jika ada perubahan jam pelajaran!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Urutan membuat jadwal pelajaran: ukur margin → sketsa tabel pensil → tebalkan & tulis mapel → hias bingkai → finishing. Langkah nyata: Memakai kertas gambar A4/HVS tebal atau karton manila ukuran sedang.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Merancang dan Menghias Jadwal Pelajaran Tema Daerah\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

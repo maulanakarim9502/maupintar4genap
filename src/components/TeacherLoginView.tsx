@@ -109,8 +109,8 @@ export function TeacherLoginView({
         </div>
         <p className="leading-relaxed">
           Login Google hanya diizinkan untuk akun <strong>{AUTHORIZED_TEACHER_EMAIL}</strong>. Apabila tombol{' '}
-          <em>Masuk dengan Akun Google</em> menolak domain publikasi baru (<code>{currentHost || 'domain.vercel.app'}</code>), gunakan{' '}
-          <strong>Login Cadangan (Kode Akses Guru)</strong> di atas atau tambahkan domain <code>{currentHost || '*.vercel.app'}</code> pada{' '}
+          <em>Masuk dengan Akun Google</em> menolak domain publikasi baru (<code>{currentHost || 'domain.vercel.app'}</code>), gunakan tab{' '}
+          <strong>Sandi Guru</strong> di atas atau tambahkan domain <code>{currentHost || '*.vercel.app'}</code> pada{' '}
           <em>Firebase Console → Authentication → Settings → Authorized domains</em> (Proyek: <code>{FIREBASE_PROJECT_ID}</code>).
         </p>
       </div>

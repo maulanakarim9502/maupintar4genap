@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Printer, FileText, CheckSquare, Square, ArrowLeft, Loader2, BookOpen } from 'lucide-react';
 import type { ChoiceKey, ExamReport, KurikulumData, PrintDocType, SubBabData } from '../types';
-import { KONTEKS_DAERAH, LOGO_URL, NAMA_APLIKASI, NAMA_LEMBAGA, REGULASI_CP } from '../config';
+import { KONTEKS_DAERAH, LOGO_URL, NAMA_APLIKASI, NAMA_LEMBAGA } from '../config';
 import { SvgVisual } from './SvgVisual';
 import { voiceGuide } from '../lib/voice';
 
@@ -439,7 +439,20 @@ export function PrintCenter({
           <div>
             {/* Cover / Peta Bab for Paket Belajar Hafalan */}
             {jenis === 'paket-hafalan' && (
-              <div style={{ marginBottom: '18pt' }}>
+              <div className="print-page-section relative" style={{ marginBottom: '18pt' }}>
+                {sertakanWatermark && (
+                  <div className="print-page-watermark" aria-hidden="true">
+                    <img
+                      src={LOGO_URL}
+                      alt=""
+                      referrerPolicy="no-referrer"
+                      className="print-watermark-logo"
+                    />
+                    <div className="print-watermark-text">
+                      MODUL ASLI · {NAMA_LEMBAGA.toUpperCase()} · DILARANG MEMPLAGIASI
+                    </div>
+                  </div>
+                )}
                 <div style={{ border: '2px solid #000', padding: '16pt', marginBottom: '14pt' }}>
                   <div className="print-kop" style={{ justifyContent: 'center', textAlign: 'left', marginBottom: '10pt' }}>
                     <img
@@ -456,7 +469,7 @@ export function PrintCenter({
                         Modul Pendamping Siswa (Gaya Sigap Belajar / SIBER) · {KONTEKS_DAERAH}
                       </div>
                       <div style={{ fontSize: '8.5pt' }}>
-                        Selaras SIBI Kemendikbudristek &amp; {REGULASI_CP}
+                        Modul Pembelajaran &amp; Latihan Soal Terstruktur
                       </div>
                     </div>
                   </div>
@@ -494,9 +507,8 @@ export function PrintCenter({
                 <table>
                   <thead>
                     <tr>
-                      <th>Bab / Sub Bab</th>
-                      <th>Capaian Pembelajaran (CP)</th>
-                      <th>Tujuan Pembelajaran (ATP)</th>
+                      <th style={{ width: '40%' }}>Bab / Sub Bab</th>
+                      <th>Tujuan Pembelajaran (TP)</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -505,7 +517,6 @@ export function PrintCenter({
                         <td>
                           <strong>Bab {item.babNo}.{item.subBabNo}</strong>: {item.subBabJudul}
                         </td>
-                        <td>{item.cp[0]}</td>
                         <td>{item.atp[0]}</td>
                       </tr>
                     ))}
@@ -519,7 +530,23 @@ export function PrintCenter({
 
             {/* Main Sub-Bab loop */}
             {loadedItems.map((item, idx) => (
-              <div key={item.id} className={idx > 0 || jenis === 'paket-hafalan' ? 'print-page-break' : ''}>
+              <div
+                key={item.id}
+                className={`print-page-section relative ${idx > 0 || jenis === 'paket-hafalan' ? 'print-page-break' : ''}`}
+              >
+                {sertakanWatermark && (
+                  <div className="print-page-watermark" aria-hidden="true">
+                    <img
+                      src={LOGO_URL}
+                      alt=""
+                      referrerPolicy="no-referrer"
+                      className="print-watermark-logo"
+                    />
+                    <div className="print-watermark-text">
+                      MODUL ASLI · {NAMA_LEMBAGA.toUpperCase()} · DILARANG MEMPLAGIASI
+                    </div>
+                  </div>
+                )}
                 {/* Running Header with Official Anti-Plagiarism Logo */}
                 <div className="print-kop" style={{ justifyContent: 'space-between', paddingBottom: '4pt', marginBottom: '8pt' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6pt' }}>
@@ -575,9 +602,8 @@ export function PrintCenter({
                 {/* MATERI SECTION */}
                 {(jenis === 'materi' || jenis === 'paket-hafalan') && (
                   <div>
-                    <div className="print-avoid-break" style={{ border: '1px solid #000', padding: '5pt 8pt', margin: '4pt 0 6pt 0', fontSize: '9.5pt', backgroundColor: '#f7f7f7' }}>
+                    <div className="print-avoid-break" style={{ border: '1px solid #000', padding: '5pt 8pt', margin: '4pt 0 6pt 0', fontSize: '9.5pt', backgroundColor: 'rgba(247,247,247,0.72)' }}>
                       <div><strong>Tujuan Pembelajaran (TP):</strong> {item.atp[0]}</div>
-                      <div><strong>Capaian Pembelajaran (CP):</strong> {item.cp[0]}</div>
                     </div>
 
                     <div className="print-avoid-break" style={{ border: '1px solid #000', padding: '7pt 9pt', margin: '6pt 0' }}>
@@ -592,7 +618,7 @@ export function PrintCenter({
                     </ol>
 
                     {item.bacaanInti && (
-                      <div className="print-avoid-break" style={{ border: '1px solid #444', padding: '5pt 8pt', margin: '5pt 0', backgroundColor: '#fafafa' }}>
+                      <div className="print-avoid-break" style={{ border: '1px solid #444', padding: '5pt 8pt', margin: '5pt 0', backgroundColor: 'rgba(250,250,250,0.72)' }}>
                         <strong>{item.bacaanInti.judul || 'BACAAN INTI'}:</strong> {item.bacaanInti.teks}
                       </div>
                     )}
@@ -689,9 +715,74 @@ export function PrintCenter({
                       ))}
                     </ul>
 
-                    <p style={{ fontSize: '9pt', marginTop: '6pt' }}>
-                      <strong>Sumber &amp; Rujukan:</strong> {item.sumber[0]?.judul} ({item.sumber[0]?.tahun}), hlm. {item.sumber[0]?.halaman}. {item.modulPorong}.
-                    </p>
+                    {Array.isArray(item.latihanMateri) && item.latihanMateri.length > 0 && (
+                      <div style={{ marginTop: '8pt' }}>
+                        <h3>Latihan Literasi &amp; Numerasi Materi (Gambar, Tabel &amp; Bacaan)</h3>
+                        {item.latihanMateri.map((lm, lmi) => (
+                          <div key={lm.id} className="print-avoid-break" style={{ border: '1px solid #666', padding: '5pt 8pt', marginBottom: '6pt', backgroundColor: 'rgba(250,250,250,0.72)' }}>
+                            <div style={{ fontWeight: 700, marginBottom: '2pt' }}>
+                              {lmi + 1}. {lm.judul} ({lm.tipe === 'gambar' ? 'Gambar' : lm.tipe === 'tabel' ? 'Tabel' : 'Bacaan'})
+                            </div>
+                            {lm.bacaan && (
+                              <div style={{ fontSize: '9.5pt', marginBottom: '3pt', whiteSpace: 'pre-line' }}>
+                                {lm.bacaan.teks}
+                              </div>
+                            )}
+                            {lm.gambar && (
+                              <div style={{ textAlign: 'center', margin: '3pt 0' }}>
+                                <img
+                                  src={lm.gambar.file}
+                                  alt={lm.gambar.alt}
+                                  referrerPolicy="no-referrer"
+                                  style={{ maxWidth: '38%', maxHeight: '28mm', objectFit: 'contain', margin: '0 auto', border: '1px solid #888' }}
+                                />
+                              </div>
+                            )}
+                            {lm.svgVisual && <SvgVisual config={lm.svgVisual} compact />}
+                            {lm.tabel && (
+                              <table style={{ margin: '3pt 0', fontSize: '9pt' }}>
+                                <thead>
+                                  <tr>
+                                    {lm.tabel.kolom.map((col, ci) => (
+                                      <th key={ci}>{col}</th>
+                                    ))}
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  {lm.tabel.baris.map((row, ri) => (
+                                    <tr key={ri}>
+                                      {row.map((cell, ci) => (
+                                        <td key={ci}>{cell}</td>
+                                      ))}
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            )}
+                            <div style={{ marginTop: '2pt' }}>{lm.pertanyaan}</div>
+                            {sertakanKunci ? (
+                              <div style={{ fontSize: '9.5pt', marginTop: '2pt' }}>
+                                <strong>Kunci:</strong> {lm.jawaban}
+                              </div>
+                            ) : (
+                              <>
+                                <div className="print-answer-line" />
+                                <div className="print-answer-line" />
+                              </>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+
+                    <div style={{ fontSize: '8.5pt', marginTop: '6pt' }}>
+                      <strong>Sumber &amp; Rujukan:</strong>{' '}
+                      {item.sumber
+                        .filter((s) => s.jenis !== 'regulasi')
+                        .map((s) => `${s.judul} (${s.penerbit}, ${s.tahun})`)
+                        .join(' · ')}{' '}
+                      — {item.modulPorong}.
+                    </div>
                   </div>
                 )}
 
@@ -702,7 +793,7 @@ export function PrintCenter({
                     {item.pilgan.map((q, qi) => (
                       <div key={q.id} className="print-avoid-break" style={{ marginBottom: '7pt' }}>
                         {q.bacaan && (
-                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: 'rgba(250,250,250,0.72)' }}>
                             {(q.bacaan.judul || q.bacaan.panjang) && (
                               <div style={{ marginBottom: '2pt' }}>
                                 <strong>{q.bacaan.judul || 'Teks Bacaan'}</strong>
@@ -766,7 +857,7 @@ export function PrintCenter({
                     {item.uraian.map((u, ui) => (
                       <div key={u.id} className="print-avoid-break" style={{ marginBottom: '8pt' }}>
                         {u.bacaan && (
-                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: '#fafafa' }}>
+                          <div style={{ border: '1px solid #555', padding: '5pt 8pt', marginBottom: '4pt', fontSize: '9.5pt', backgroundColor: 'rgba(250,250,250,0.72)' }}>
                             {u.bacaan.judul && <div><strong>{u.bacaan.judul}</strong></div>}
                             <div style={{ whiteSpace: 'pre-line', lineHeight: 1.4 }}>{u.bacaan.teks}</div>
                           </div>

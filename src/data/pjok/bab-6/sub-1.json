@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Keselamatan di Air dan Pengenalan Dasar Renang",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami dan mempraktikkan aturan keselamatan di kolam renang serta pengenalan air."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Keselamatan di Air dan Pengenalan Dasar Renang",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Utamakan keselamatan! Lakukan pemanasan, bilas tubuh sebelum masuk kolam, pakai pakaian renang yang sesuai, dilarang saling mendorong teman ke air, dan jangan langsung makan berat sebelum berenang."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Keselamatan di Air dan Pengenalan Dasar Renang",
+      "paragraf": [
+        "Untuk memahami Keselamatan di Air dan Pengenalan Dasar Renang secara luas dan langsung ke intinya, kenali kata kunci utamanya: Meluncur (gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki); Mengapung (mempertahankan posisi tubuh tetap di permukaan air tanpa tenggelam); Pelampung (alat bantu apung (papan luncur/rompi) bagi perenang pemula). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Selain itu, Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset. Wawasan tambahan: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!"
+      ],
+      "poin": [
+        "Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua.",
+        "Dilarang berlari di pinggir kolam karena lantai licin dapat menyebabkan jatuh.",
+        "Dilarang bercanda saling mendorong atau menenggelamkan teman di air.",
+        "Jangan berenang di sungai berarus deras (seperti Sungai Porong) atau tambak dalam."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Meluncur\" dalam materi Keselamatan di Air dan Pengenalan Dasar Renang!",
+        "jawaban": "Meluncur adalah gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki. Contoh: Meluncur adalah dasar penting sebelum berenang."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "pjok-b6-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Keselamatan di Air dan Pengenalan Dasar Renang",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa saja aturan yang harus ditaati saat berenang di kolam renang bersama keluarga?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Keselamatan di Air dan Pengenalan Dasar Renang\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Keselamatan di Air dan Pengenalan Dasar Renang, misalnya: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Contoh penerapan: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Contohnya dalam keseharian: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Wawasan tambahan: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Selain itu, tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset. Istilah penting yang perlu diingat adalah \"Meluncur\", yaitu gerakan tubuh melaju lurus di permukaan air setelah tolakan kaki."
+      }
     },
     {
       "id": "pjok-b6-s1-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Keselamatan di Air dan Pengenalan Dasar Renang, misalnya: Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset. dan Melakukan latihan meniup napas melalui mulut/hidung di dalam air dan mengambil napas di atas air..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Keselamatan di Air dan Pengenalan Dasar Renang",
+    "teks": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Contohnya dalam keseharian: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.  Wawasan tambahan: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!"
+  },
+  "latihanMateri": [
+    {
+      "id": "pjok-b6-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Keselamatan di Air dan Pengenalan Dasar Renang",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Keselamatan di Air dan Pengenalan Dasar Renang tanpa teks",
+        "caption": "Amati ilustrasi materi \"Keselamatan di Air dan Pengenalan Dasar Renang\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Keselamatan di Air dan Pengenalan Dasar Renang\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Keselamatan di Air dan Pengenalan Dasar Renang secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan aturan keselamatan di air, cara mengambil napas, dan teknik mengapung/meluncur.), contoh nyatanya antara lain: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua. dan Tidak berlari di tepi kolam karena lantai licin dan berbahaya jika terpeleset.."
+    },
+    {
+      "id": "pjok-b6-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Boleh dan Dilarang Saat di Kolam Renang",
+      "tabel": {
+        "judul": "Boleh dan Dilarang Saat di Kolam Renang",
+        "kolom": [
+          "Boleh / Wajib Dilakukan",
+          "Dilarang Dilakukan",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Pemanasan sebelum masuk kolam",
+            "Langsung terjun tanpa pemanasan",
+            "Mencegah kram otot"
+          ],
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari & kejar-kejaran di tepi kolam",
+            "Lantai basah dan licin"
+          ],
+          [
+            "Didampingi guru/orang tua",
+            "Berenang sendirian di kolam dalam",
+            "Risiko tenggelam"
+          ],
+          [
+            "Saling menjaga teman",
+            "Mendorong atau menenggelamkan teman",
+            "Berbahaya bagi pernapasan"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Boleh dan Dilarang Saat di Kolam Renang\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Dilarang Dilakukan\" antara baris pertama (\"Pemanasan sebelum masuk kolam\") dan baris terakhir (\"Saling menjaga teman\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pemanasan sebelum masuk kolam\", keterangannya adalah \"Langsung terjun tanpa pemanasan\", sedangkan pada \"Saling menjaga teman\" keterangannya adalah \"Mendorong atau menenggelamkan teman\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Boleh / Wajib Dilakukan, Dilarang Dilakukan, Alasan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pjok-b6-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Keselamatan di Air dan Pengenalan Dasar Renang",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Keselamatan di Air dan Pengenalan Dasar Renang",
+        "teks": "Pengenalan air adalah latihan awal berenang (berjalan di kolam dangkal, meniup gelembung, mengapung, dan meluncur) agar tubuh terbiasa, berani, dan aman berada di dalam air. Contohnya dalam keseharian: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.  Wawasan tambahan: Berenang melatih hampir seluruh otot tubuh sekaligus, baik untuk jantung dan paru-paru, serta ramah bagi persendian!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Anak kelas 4 wajib berenang dengan pengawasan guru atau orang tua. Langkah nyata: Berenang hanya di kolam dangkal sesuai tinggi badan dan selalu didampingi guru atau orang tua.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Keselamatan di Air dan Pengenalan Dasar Renang\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

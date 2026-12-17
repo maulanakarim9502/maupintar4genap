@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Quarter Past & Quarter To (Seperempat Jam)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menyebutkan waktu seperempat lewat dan seperempat kurang dalam Bahasa Inggris."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Quarter Past & Quarter To (Seperempat Jam)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Untuk menit .45 (quarter to), TAMBAHKAN 1 pada angka jamnya! Contoh: 06.45 → 6 + 1 = 7 → \"a quarter to seven\" (kurang 15 menit menuju pukul 7)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Quarter Past & Quarter To (Seperempat Jam)",
+      "paragraf": [
+        "Untuk memahami Quarter Past & Quarter To (Seperempat Jam) secara luas dan langsung ke intinya, kenali kata kunci utamanya: a quarter (seperempat (15 menit)); a quarter past (lewat 15 menit (jarum panjang di 3)); a quarter to (kurang 15 menit (jarum panjang di 9)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.) Selain itu, 07.45 → It is a quarter to eight. (Pukul 8 kurang 15 menit.) Wawasan tambahan: Banyak negara berbahasa Inggris seperti Amerika Serikat dan Inggris menggunakan sistem 12 jam dengan tanda a.m. dan p.m."
+      ],
+      "poin": [
+        "A quarter = 15 menit (seperempat jam).",
+        "Menit .15 = a quarter past (jarum panjang di angka 3).",
+        "Menit .45 = a quarter to + jam berikutnya (jarum panjang di angka 9).",
+        "08.15 = It is a quarter past eight."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"a quarter\" dalam materi Quarter Past & Quarter To (Seperempat Jam)!",
+        "jawaban": "a quarter adalah seperempat (15 menit). Contoh: One quarter of an hour is 15 minutes."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "bahasa-inggris-b8-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Quarter Past & Quarter To (Seperempat Jam)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Satu jam ada 60 menit. Berapa menit seperempat jam itu?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Quarter Past & Quarter To (Seperempat Jam)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Quarter Past & Quarter To (Seperempat Jam), misalnya: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: \"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45). Contoh penerapan: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Quarter Past & Quarter To (Seperempat Jam)",
+        "teks": "\"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45). Untuk menit .45 (quarter to), TAMBAHKAN 1 pada angka jamnya! Contoh: 06.45 → 6 + 1 = 7 → \"a quarter to seven\" (kurang 15 menit menuju pukul 7). Contohnya dalam keseharian: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.) Wawasan tambahan: Banyak negara berbahasa Inggris seperti Amerika Serikat dan Inggris menggunakan sistem 12 jam dengan tanda a.m. dan p.m. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.) Selain itu, 07.45 → It is a quarter to eight. (Pukul 8 kurang 15 menit.) Istilah penting yang perlu diingat adalah \"a quarter\", yaitu seperempat (15 menit)."
+      }
     },
     {
       "id": "bahasa-inggris-b8-s2-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Quarter Past & Quarter To (Seperempat Jam), misalnya: 07.45 → It is a quarter to eight. (Pukul 8 kurang 15 menit.) dan 03.15 → It is a quarter past three..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Quarter Past & Quarter To (Seperempat Jam)",
+    "teks": "\"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45). Untuk menit .45 (quarter to), TAMBAHKAN 1 pada angka jamnya! Contoh: 06.45 → 6 + 1 = 7 → \"a quarter to seven\" (kurang 15 menit menuju pukul 7). Contohnya dalam keseharian: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)  Wawasan tambahan: Banyak negara berbahasa Inggris seperti Amerika Serikat dan Inggris menggunakan sistem 12 jam dengan tanda a.m. dan p.m."
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b8-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Quarter Past & Quarter To (Seperempat Jam)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Quarter Past & Quarter To (Seperempat Jam) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Quarter Past & Quarter To (Seperempat Jam)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Quarter Past & Quarter To (Seperempat Jam)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.) Penerapan tersebut penting agar kita terbiasa menjalankan konsep Quarter Past & Quarter To (Seperempat Jam) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan penggunaan \"a quarter past\" (.15) dan \"a quarter to\" (.45).), contoh nyatanya antara lain: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.) dan 07.45 → It is a quarter to eight. (Pukul 8 kurang 15 menit.)."
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbandingan Quarter Past dan Quarter To",
+      "tabel": {
+        "judul": "Perbandingan Quarter Past dan Quarter To",
+        "kolom": [
+          "Waktu",
+          "Jarum Panjang",
+          "Bahasa Inggris"
+        ],
+        "baris": [
+          [
+            "04.15",
+            "Angka 3",
+            "A quarter past four"
+          ],
+          [
+            "04.45",
+            "Angka 9",
+            "A quarter to five"
+          ],
+          [
+            "10.15",
+            "Angka 3",
+            "A quarter past ten"
+          ],
+          [
+            "10.45",
+            "Angka 9",
+            "A quarter to eleven"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbandingan Quarter Past dan Quarter To\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Jarum Panjang\" antara baris pertama (\"04.15\") dan baris terakhir (\"10.45\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"04.15\", keterangannya adalah \"Angka 3\", sedangkan pada \"10.45\" keterangannya adalah \"Angka 9\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Waktu, Jarum Panjang, Bahasa Inggris), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b8-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Quarter Past & Quarter To (Seperempat Jam)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Quarter Past & Quarter To (Seperempat Jam)",
+        "teks": "\"A quarter\" berarti seperempat (15 menit). \"A quarter past\" berarti lewat 15 menit (menit .15), sedangkan \"a quarter to\" berarti kurang 15 menit menuju jam berikutnya (menit .45). Untuk menit .45 (quarter to), TAMBAHKAN 1 pada angka jamnya! Contoh: 06.45 → 6 + 1 = 7 → \"a quarter to seven\" (kurang 15 menit menuju pukul 7). Contohnya dalam keseharian: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)  Wawasan tambahan: Banyak negara berbahasa Inggris seperti Amerika Serikat dan Inggris menggunakan sistem 12 jam dengan tanda a.m. dan p.m."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: A quarter = 15 menit (seperempat jam). Langkah nyata: 07.15 → It is a quarter past seven. (Pukul 7 lewat 15 menit.)",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Quarter Past & Quarter To (Seperempat Jam)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

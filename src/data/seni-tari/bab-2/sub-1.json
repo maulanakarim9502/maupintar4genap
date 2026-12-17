@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi dan merangkai gerak permainan tradisional menjadi gerak tari sederhana yang indah."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "paragraf": [
         "Untuk menyusun tari permainan tradisional kelompok: (1) Pilih 1 permainan daerah yang dikenal baik; (2) Pecah menjadi 3 bagian gerak—gerak persiapan mengajak teman, gerak inti permainan, dan gerak penutup merayakan kemenangan/kerukunan; (3) Ulangi sesuai hitungan 1 × 8 dengan diiringi tembang dolanan."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+      "paragraf": [
+        "Untuk memahami Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari secara luas dan langsung ke intinya, kenali kata kunci utamanya: Tenaga (Tari) (intensitas kuat atau lemahnya otot saat menggerakkan tubuh); Ruang (Tari) (ukuran jangkauan gerak tubuh (luas/besar atau sempit/kecil)); Waktu (Tari) (cepat atau lambatnya durasi suatu gerakan (tempo)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri. Selain itu, Permainan Cublak-Cublak Suweng → gerak duduk melingkar, menepuk punggung ringan berirama, dan jari menunjuk ceria. Wawasan tambahan: Permainan tradisional seperti Gobak Sodor dan Bakiak sebenarnya bukan sekadar hiburan, tetapi latihan kebugaran, kecermatan, dan gotong royong tanpa layar HP!"
+      ],
+      "poin": [
+        "Tiga elemen dasar gerak tari adalah Tenaga, Ruang, dan Waktu (TRW).",
+        "Gerak tari berasal dari gerak sehari-hari atau permainan yang diperindah (distilisasi).",
+        "Contoh permainan tradisional penggerak tari: Gobak Sodor, Cublak-Cublak Suweng, Engklek, Bakiak.",
+        "Tenaga kuat cocok untuk gerak tegas/menghadang; tenaga lemah untuk gerak lembut."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Tenaga (Tari)\" dalam materi Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari!",
+        "jawaban": "Tenaga (Tari) adalah intensitas kuat atau lemahnya otot saat menggerakkan tubuh. Contoh: Gerak menepis angin membutuhkan tenaga yang kuat."
+      }
     }
   ],
   "tabel": {
@@ -838,14 +854,18 @@
     {
       "id": "seni-tari-b2-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Gerak berlari menghindar di permainan Gobak Sodor kalau diperindah mengikuti musik bisa jadi tarian apa?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari, misalnya: Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Tari bertema permainan tradisional adalah rangkaian gerak tari kreatif yang bersumber dari aktivitas bermain anak-anak Nusantara (seperti Gobak Sodor, Cublak-Cublak Suweng, Engklek, dan Lompat Tali) yang diperhalus keindahannya (distilisasi) dengan unsur tenaga, ruang, dan waktu. Contoh penerapan: Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+        "teks": "Mengapa gerak berjalan biasa belum tentu disebut menari? Karena gerak tari telah melewati proses penghalusan keindahan dan diatur oleh tiga elemen dasar: TENAGA (kuat saat melompat, lembut saat melenggang), RUANG (lebar saat merentangkan tangan, sempit saat berkerumun), dan WAKTU/TEMPO (cepat saat kejar-kejaran, lambat saat mengendap)! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri. Selain itu, permainan Cublak-Cublak Suweng → gerak duduk melingkar, menepuk punggung ringan berirama, dan jari menunjuk ceria. Istilah penting yang perlu diingat adalah \"Tenaga (Tari)\", yaitu intensitas kuat atau lemahnya otot saat menggerakkan tubuh."
+      }
     },
     {
       "id": "seni-tari-b2-s1-ur-10",
@@ -863,6 +883,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari, misalnya: Permainan Cublak-Cublak Suweng → gerak duduk melingkar, menepuk punggung ringan berirama, dan jari menunjuk ceria. dan Permainan Engklek → gerak meloncat satu kaki dengan keseimbangan rapi sesuai ketukan..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "seni-tari-b2-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari tanpa teks",
+        "caption": "Amati ilustrasi materi \"Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan contoh permainan tradisional Jawa Timur serta konsep tenaga, ruang, dan waktu (TRW) dalam gerak tari.), contoh nyatanya antara lain: Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri. dan Permainan Cublak-Cublak Suweng → gerak duduk melingkar, menepuk punggung ringan berirama, dan jari menunjuk ceria.."
+    },
+    {
+      "id": "seni-tari-b2-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Mengubah Gerak Permainan Tradisional ke Gerak Tari",
+      "tabel": {
+        "judul": "Mengubah Gerak Permainan Tradisional ke Gerak Tari",
+        "kolom": [
+          "Nama Permainan",
+          "Gerak Asli",
+          "Pengolahan Unsur Tari"
+        ],
+        "baris": [
+          [
+            "Gobak Sodor",
+            "Berlari, berkelit, merentang menghadang",
+            "Tenaga kuat, ruang lebar, tempo cepat"
+          ],
+          [
+            "Cublak-Cublak Suweng",
+            "Duduk melingkar, menebak tangan",
+            "Tenaga ringan, ruang sempit, irama ceria"
+          ],
+          [
+            "Engklek / Sunda Manda",
+            "Melompat satu kaki di petak",
+            "Keseimbangan tubuh & tempo teratur"
+          ],
+          [
+            "Lompat Tali Karet",
+            "Memutar lengan & melompat berirama",
+            "Koordinasi tangan-kaki mengikuti hitungan 1–8"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Mengubah Gerak Permainan Tradisional ke Gerak Tari\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Gerak Asli\" antara baris pertama (\"Gobak Sodor\") dan baris terakhir (\"Lompat Tali Karet\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Gobak Sodor\", keterangannya adalah \"Berlari, berkelit, merentang menghadang\", sedangkan pada \"Lompat Tali Karet\" keterangannya adalah \"Memutar lengan & melompat berirama\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Permainan, Gerak Asli, Pengolahan Unsur Tari), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-tari-b2-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari",
+      "bacaan": {
+        "judul": "Tiga Elemen Rahasia Gerak Tari: Tenaga – Ruang – Waktu",
+        "teks": "Mengapa gerak berjalan biasa belum tentu disebut menari? Karena gerak tari telah melewati proses penghalusan keindahan dan diatur oleh tiga elemen dasar: TENAGA (kuat saat melompat, lembut saat melenggang), RUANG (lebar saat merentangkan tangan, sempit saat berkerumun), dan WAKTU/TEMPO (cepat saat kejar-kejaran, lambat saat mengendap)!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Tiga elemen dasar gerak tari adalah Tenaga, Ruang, dan Waktu (TRW). Langkah nyata: Permainan Gobak Sodor → gerak menghadang dengan rentangan tangan kuat dan kaki melangkah ke samping kanan–kiri.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Mengolah Gerak Permainan Tradisional Menjadi Gerak Tari\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

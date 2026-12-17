@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Menghias Motif dan Bermain Layang-Layang dengan Aman",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menghias layang-layang secara kreatif dan memahami keselamatan bermain."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Dilarang keras bermain di dekat kabel listrik, di pinggir jalan raya (seperti jalan raya Porong yang ramai), atau saat hujan disertai petir. Jika layang-layang putus, jangan mengejarnya menyeberang jalan raya!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+      "paragraf": [
+        "Untuk memahami Menghias Motif dan Bermain Layang-Layang dengan Aman secara luas dan langsung ke intinya, kenali kata kunci utamanya: Warna Kontras (warna yang sangat jelas perbedaannya dengan latar (langit biru)); Motif Geometris (pola hias berupa garis, segitiga, persegi, atau lingkaran); Benang Katun (benang biasa yang aman dan tidak melukai kulit). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru. Selain itu, Menempel potongan kertas warna ringan berbentuk ikan bandeng atau bunga secara simetris. Wawasan tambahan: Memasang hiasan dari kertas tebal atau banyak lem hanya di satu sisi sayap akan membuat layang-layang berat sebelah dan sulit naik!"
+      ],
+      "poin": [
+        "Gunakan warna cerah dan kontras (merah, kuning, oranye) agar terlihat jelas di langit.",
+        "Hiasan harus tipis dan ringan serta dipasang seimbang di kiri dan kanan.",
+        "Terbangkan layang-layang hanya di lapangan terbuka yang luas.",
+        "Dilarang bermain dekat kabel listrik, jalan raya, rel kereta api, atau bandara."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Warna Kontras\" dalam materi Menghias Motif dan Bermain Layang-Layang dengan Aman!",
+        "jawaban": "Warna Kontras adalah warna yang sangat jelas perbedaannya dengan latar (langit biru). Contoh: Warna merah dan kuning kontras di langit biru."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "seni-rupa-b9-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Menghias Motif dan Bermain Layang-Layang dengan Aman",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Warna apa yang paling mudah terlihat di langit biru yang cerah?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Menghias Motif dan Bermain Layang-Layang dengan Aman\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Menghias Motif dan Bermain Layang-Layang dengan Aman, misalnya: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Menghias layang-layang adalah memberi pola warna cerah dan kontras (motif geometris, flora, atau fauna) agar tampak indah dari kejauhan, disertai kesadaran bermain hanya di lapangan terbuka yang aman. Contoh penerapan: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+        "teks": "Menghias layang-layang adalah memberi pola warna cerah dan kontras (motif geometris, flora, atau fauna) agar tampak indah dari kejauhan, disertai kesadaran bermain hanya di lapangan terbuka yang aman. Dilarang keras bermain di dekat kabel listrik, di pinggir jalan raya (seperti jalan raya Porong yang ramai), atau saat hujan disertai petir. Contohnya dalam keseharian: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru. Selain itu, menempel potongan kertas warna ringan berbentuk ikan bandeng atau bunga secara simetris. Istilah penting yang perlu diingat adalah \"Warna Kontras\", yaitu warna yang sangat jelas perbedaannya dengan latar (langit biru)."
+      }
     },
     {
       "id": "seni-rupa-b9-s2-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Menghias Motif dan Bermain Layang-Layang dengan Aman, misalnya: Menempel potongan kertas warna ringan berbentuk ikan bandeng atau bunga secara simetris. dan Bermain di tanah lapang luas, sawah kering, atau pantai yang jauh dari tiang listrik..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+    "teks": "Menghias layang-layang adalah memberi pola warna cerah dan kontras (motif geometris, flora, atau fauna) agar tampak indah dari kejauhan, disertai kesadaran bermain hanya di lapangan terbuka yang aman. Dilarang keras bermain di dekat kabel listrik, di pinggir jalan raya (seperti jalan raya Porong yang ramai), atau saat hujan disertai petir. Contohnya dalam keseharian: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru."
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b9-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Menghias Motif dan Bermain Layang-Layang dengan Aman tanpa teks",
+        "caption": "Amati ilustrasi materi \"Menghias Motif dan Bermain Layang-Layang dengan Aman\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Menghias Motif dan Bermain Layang-Layang dengan Aman\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Menghias Motif dan Bermain Layang-Layang dengan Aman secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Merancang motif hias kontras dan menyebutkan aturan aman saat menerbangkan layang-layang.), contoh nyatanya antara lain: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru. dan Menempel potongan kertas warna ringan berbentuk ikan bandeng atau bunga secara simetris.."
+    },
+    {
+      "id": "seni-rupa-b9-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tempat Aman dan Berbahaya Bermain Layang-Layang",
+      "tabel": {
+        "judul": "Tempat Aman dan Berbahaya Bermain Layang-Layang",
+        "kolom": [
+          "Lokasi / Kondisi",
+          "Status",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Lapangan desa luas jauh dari kabel",
+            "Aman",
+            "Bebas kendaraan & tiang listrik"
+          ],
+          [
+            "Dekat jaringan kabel listrik PLN",
+            "Berbahaya",
+            "Risiko tersengat listrik & pemadaman"
+          ],
+          [
+            "Jalan raya yang ramai",
+            "Berbahaya",
+            "Risiko kecelakaan lalu lintas"
+          ],
+          [
+            "Saat hujan mendung & petir",
+            "Berbahaya",
+            "Benang basah menghantarkan listrik petir"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tempat Aman dan Berbahaya Bermain Layang-Layang\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Status\" antara baris pertama (\"Lapangan desa luas jauh dari kabel\") dan baris terakhir (\"Saat hujan mendung & petir\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Lapangan desa luas jauh dari kabel\", keterangannya adalah \"Aman\", sedangkan pada \"Saat hujan mendung & petir\" keterangannya adalah \"Berbahaya\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Lokasi / Kondisi, Status, Alasan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b9-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Menghias Motif dan Bermain Layang-Layang dengan Aman",
+        "teks": "Menghias layang-layang adalah memberi pola warna cerah dan kontras (motif geometris, flora, atau fauna) agar tampak indah dari kejauhan, disertai kesadaran bermain hanya di lapangan terbuka yang aman. Dilarang keras bermain di dekat kabel listrik, di pinggir jalan raya (seperti jalan raya Porong yang ramai), atau saat hujan disertai petir. Contohnya dalam keseharian: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Gunakan warna cerah dan kontras (merah, kuning, oranye) agar terlihat jelas di langit. Langkah nyata: Motif warna kontras (merah, kuning, jingga, hitam) agar jelas terlihat di langit biru.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Menghias Motif dan Bermain Layang-Layang dengan Aman\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

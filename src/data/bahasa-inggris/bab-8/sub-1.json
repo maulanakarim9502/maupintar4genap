@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Telling Exact Time & Half Past (o’clock & half past)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami dan mengungkapkan informasi waktu secara sederhana dalam Bahasa Inggris."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Telling Exact Time & Half Past (o’clock & half past)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -87,6 +86,23 @@
       "latihanSingkat": {
         "pertanyaan": "Bagaimana Bahasa Inggris dari pukul 04.30?",
         "jawaban": "It is half past four."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Telling Exact Time & Half Past (o’clock & half past)",
+      "paragraf": [
+        "Untuk memahami Telling Exact Time & Half Past (o’clock & half past) secara luas dan langsung ke intinya, kenali kata kunci utamanya: What time is it? (jam berapa sekarang?); o’clock (tepat (menit ke-00)); half past (lewat 30 menit (setengah)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.) Selain itu, 05.30 → It is half past five. (Pukul lima lewat tiga puluh / setengah enam.) Wawasan tambahan: Kata \"o’clock\" sebenarnya singkatan kuno dari kalimat Bahasa Inggris \"of the clock\"!"
+      ],
+      "poin": [
+        "\"What time is it?\" artinya \"Jam berapa sekarang?\".",
+        "o’clock dipakai untuk jam tepat (menit .00), contoh: 08.00 = eight o’clock.",
+        "half past artinya lewat 30 menit (menit .30).",
+        "07.30 = half past seven (BUKAN half past eight!)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"What time is it?\" dalam materi Telling Exact Time & Half Past (o’clock & half past)!",
+        "jawaban": "What time is it? adalah jam berapa sekarang?. Contoh: A: What time is it? B: It is six o’clock."
       }
     }
   ],
@@ -871,14 +887,18 @@
     {
       "id": "bahasa-inggris-b8-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Telling Exact Time & Half Past (o’clock & half past)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: What time do you wake up every morning?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Telling Exact Time & Half Past (o’clock & half past)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Telling Exact Time & Half Past (o’clock & half past), misalnya: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\". Contoh penerapan: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Telling Exact Time & Half Past (o’clock & half past)",
+        "teks": "Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\". Dalam Bahasa Indonesia, 06.30 disebut \"setengah tujuh\". Namun dalam Bahasa Inggris, 06.30 adalah \"half past six\" (lewat setengah jam dari pukul enam), BUKAN half past seven! Contohnya dalam keseharian: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.) Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.) Selain itu, 05.30 → It is half past five. (Pukul lima lewat tiga puluh / setengah enam.) Istilah penting yang perlu diingat adalah \"What time is it?\", yaitu jam berapa sekarang?."
+      }
     },
     {
       "id": "bahasa-inggris-b8-s1-ur-10",
@@ -896,6 +916,89 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Telling Exact Time & Half Past (o’clock & half past), misalnya: 05.30 → It is half past five. (Pukul lima lewat tiga puluh / setengah enam.) dan 12.00 → It is twelve o’clock. (Pukul dua belas tepat.).",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Telling Exact Time & Half Past (o’clock & half past)",
+    "teks": "Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\". Dalam Bahasa Indonesia, 06.30 disebut \"setengah tujuh\". Namun dalam Bahasa Inggris, 06.30 adalah \"half past six\" (lewat setengah jam dari pukul enam), BUKAN half past seven! Contohnya dalam keseharian: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b8-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Diagram: Visual Jam Analog: 07.00 & 08.30",
+      "svgVisual": {
+        "jenis": "jam-analog",
+        "judul": "Visual Jam Analog: 07.00 & 08.30",
+        "keterangan": "Kiri: seven o’clock (07.00). Kanan: half past eight (08.30).",
+        "data": {
+          "clocks": [
+            {
+              "h": 7,
+              "m": 0,
+              "label": "Seven o’clock"
+            },
+            {
+              "h": 8,
+              "m": 30,
+              "label": "Half past eight"
+            }
+          ]
+        }
+      },
+      "pertanyaan": "Perhatikan diagram visual \"Visual Jam Analog: 07.00 & 08.30\" di atas! Jelaskan informasi utama yang ditunjukkan oleh diagram tersebut dan kaitannya dengan materi Telling Exact Time & Half Past (o’clock & half past)!",
+      "jawaban": "Kiri: seven o’clock (07.00). Kanan: half past eight (08.30).",
+      "pembahasan": "Diagram menunjukkan: Kiri: seven o’clock (07.00). Kanan: half past eight (08.30).. Hal ini membantu kita memahami tujuan pembelajaran: Menyebutkan jam tepat (o’clock) dan lewat 30 menit (half past) serta menanyakan waktu (\"What time is it?\")."
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Contoh Penyebutan Jam (o’clock & half past)",
+      "tabel": {
+        "judul": "Contoh Penyebutan Jam (o’clock & half past)",
+        "kolom": [
+          "Waktu",
+          "Bahasa Inggris",
+          "Arti Indonesia"
+        ],
+        "baris": [
+          [
+            "06.00",
+            "It is six o’clock",
+            "Pukul 6 tepat"
+          ],
+          [
+            "06.30",
+            "It is half past six",
+            "Pukul 6 lewat 30 (setengah 7)"
+          ],
+          [
+            "10.00",
+            "It is ten o’clock",
+            "Pukul 10 tepat"
+          ],
+          [
+            "02.30",
+            "It is half past two",
+            "Pukul 2 lewat 30 (setengah 3)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Contoh Penyebutan Jam (o’clock & half past)\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Bahasa Inggris\" antara baris pertama (\"06.00\") dan baris terakhir (\"02.30\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"06.00\", keterangannya adalah \"It is six o’clock\", sedangkan pada \"02.30\" keterangannya adalah \"It is half past two\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Waktu, Bahasa Inggris, Arti Indonesia), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b8-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Telling Exact Time & Half Past (o’clock & half past)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Telling Exact Time & Half Past (o’clock & half past)",
+        "teks": "Dalam Bahasa Inggris, untuk menanyakan waktu kita mengucapkan \"What time is it?\". Jam tepat menggunakan \"o’clock\", sedangkan jam lewat 30 menit (setengah) menggunakan \"half past ...\". Dalam Bahasa Indonesia, 06.30 disebut \"setengah tujuh\". Namun dalam Bahasa Inggris, 06.30 adalah \"half past six\" (lewat setengah jam dari pukul enam), BUKAN half past seven! Contohnya dalam keseharian: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: \"What time is it?\" artinya \"Jam berapa sekarang?\". Langkah nyata: 07.00 → It is seven o’clock. (Sekarang pukul tujuh tepat — waktu masuk sekolah di Porong.)",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Telling Exact Time & Half Past (o’clock & half past)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

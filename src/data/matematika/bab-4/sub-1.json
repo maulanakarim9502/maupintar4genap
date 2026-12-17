@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik dapat mengukur dan mengestimasi luas menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Sebuah meja belajar panjangnya 90 cm dan lebarnya 50 cm. Berapa luas permukaannya?",
         "jawaban": "Luas = 90 × 50 = 4.500 cm²."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "paragraf": [
+        "Untuk memahami Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²) secara luas dan langsung ke intinya, kenali kata kunci utamanya: Luas (besarnya daerah permukaan yang ditempati suatu bangun datar); Persegi Satuan (kotak persegi berukuran sama yang dipakai mengukur luas); cm² (Sentimeter Persegi) (satuan baku luas untuk benda berukuran kecil (buku, kartu, kertas)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan. Selain itu, Luas persegi panjang dengan panjang 8 cm dan lebar 5 cm adalah 8 × 5 = 40 cm². Wawasan tambahan: Petani tambak bandeng di Kabupaten Sidoarjo selalu menghitung luas petak tambaknya (dalam m² atau hektare) agar tahu berapa banyak bibit ikan (nener) yang ideal ditebar!"
+      ],
+      "poin": [
+        "Luas adalah besarnya daerah permukaan di dalam suatu bangun datar.",
+        "Satuan tidak baku luas contohnya ubin, kertas origami, dan kartu persegi.",
+        "Satuan baku luas di kelas 4 adalah sentimeter persegi (cm²) dan meter persegi (m²).",
+        "Rumus luas persegi = sisi × sisi."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Luas\" dalam materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)!",
+        "jawaban": "Luas adalah besarnya daerah permukaan yang ditempati suatu bangun datar. Contoh: Luas lapangan upacara diukur dalam satuan meter persegi (m²)."
       }
     }
   ],
@@ -794,14 +810,18 @@
     {
       "id": "matematika-b4-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Bagaimana cara mengetahui mana yang lebih luas: halaman kelasmu atau lapangan sekolah?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²), misalnya: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²). Contoh penerapan: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+        "teks": "Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²). Untuk menghitung luas pada petak persegi satuan, hitung jumlah kotak penuh di dalamnya. Contohnya dalam keseharian: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan. Wawasan tambahan: Petani tambak bandeng di Kabupaten Sidoarjo selalu menghitung luas petak tambaknya (dalam m² atau hektare) agar tahu berapa banyak bibit ikan (nener) yang ideal ditebar! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan. Selain itu, luas persegi panjang dengan panjang 8 cm dan lebar 5 cm adalah 8 × 5 = 40 cm². Istilah penting yang perlu diingat adalah \"Luas\", yaitu besarnya daerah permukaan yang ditempati suatu bangun datar."
+      }
     },
     {
       "id": "matematika-b4-s1-ur-10",
@@ -819,6 +839,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²), misalnya: Luas persegi panjang dengan panjang 8 cm dan lebar 5 cm adalah 8 × 5 = 40 cm². dan Luas persegi dengan sisi 6 cm adalah 6 × 6 = 36 cm²..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+    "teks": "Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²). Untuk menghitung luas pada petak persegi satuan, hitung jumlah kotak penuh di dalamnya. Contohnya dalam keseharian: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan.  Wawasan tambahan: Petani tambak bandeng di Kabupaten Sidoarjo selalu menghitung luas petak tambaknya (dalam m² atau hektare) agar tahu berapa banyak bibit ikan (nener) yang ideal ditebar!"
+  },
+  "latihanMateri": [
+    {
+      "id": "matematika-b4-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Diagram: Visual Petak Persegi Satuan (6 × 4 = 24 cm²)",
+      "svgVisual": {
+        "jenis": "grid-luas",
+        "judul": "Visual Petak Persegi Satuan (6 × 4 = 24 cm²)",
+        "keterangan": "Setiap 1 petak bernilai 1 cm². 6 kolom × 4 baris = 24 persegi satuan (24 cm²).",
+        "data": {
+          "cols": 6,
+          "rows": 4,
+          "unit": "cm²"
+        }
+      },
+      "pertanyaan": "Perhatikan diagram visual \"Visual Petak Persegi Satuan (6 × 4 = 24 cm²)\" di atas! Jelaskan informasi utama yang ditunjukkan oleh diagram tersebut dan kaitannya dengan materi Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)!",
+      "jawaban": "Setiap 1 petak bernilai 1 cm². 6 kolom × 4 baris = 24 persegi satuan (24 cm²).",
+      "pembahasan": "Diagram menunjukkan: Setiap 1 petak bernilai 1 cm². 6 kolom × 4 baris = 24 persegi satuan (24 cm²).. Hal ini membantu kita memahami tujuan pembelajaran: Menghitung luas bidang dengan persegi satuan serta satuan baku cm² dan m² (persegi dan persegi panjang)."
+    },
+    {
+      "id": "matematika-b4-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Ringkasan Rumus dan Satuan Luas Kelas 4",
+      "tabel": {
+        "judul": "Ringkasan Rumus dan Satuan Luas Kelas 4",
+        "kolom": [
+          "Bangun / Satuan",
+          "Rumus / Nilai",
+          "Contoh Hitungan"
+        ],
+        "baris": [
+          [
+            "Persegi",
+            "L = sisi × sisi",
+            "s = 7 cm → L = 7 × 7 = 49 cm²"
+          ],
+          [
+            "Persegi Panjang",
+            "L = panjang × lebar",
+            "p = 9 cm, l = 4 cm → L = 36 cm²"
+          ],
+          [
+            "Dua setengah petak",
+            "½ + ½ = 1 persegi satuan",
+            "6 petak utuh + 2 setengah = 7 satuan"
+          ],
+          [
+            "Hubungan m² dan cm²",
+            "1 m² = 10.000 cm²",
+            "2 m² = 20.000 cm²"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Ringkasan Rumus dan Satuan Luas Kelas 4\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Rumus / Nilai\" antara baris pertama (\"Persegi\") dan baris terakhir (\"Hubungan m² dan cm²\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Persegi\", keterangannya adalah \"L = sisi × sisi\", sedangkan pada \"Hubungan m² dan cm²\" keterangannya adalah \"1 m² = 10.000 cm²\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bangun / Satuan, Rumus / Nilai, Contoh Hitungan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "matematika-b4-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)",
+        "teks": "Luas adalah besarnya daerah atau permukaan yang dibatasi oleh sisi-sisi suatu bangun datar. Luas dapat diukur dengan satuan tidak baku (kertas origami, ubin, persegi satuan) dan satuan baku (cm² dan m²). Untuk menghitung luas pada petak persegi satuan, hitung jumlah kotak penuh di dalamnya. Contohnya dalam keseharian: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan.  Wawasan tambahan: Petani tambak bandeng di Kabupaten Sidoarjo selalu menghitung luas petak tambaknya (dalam m² atau hektare) agar tahu berapa banyak bibit ikan (nener) yang ideal ditebar!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Luas adalah besarnya daerah permukaan di dalam suatu bangun datar. Langkah nyata: Menghitung luas papan tulis kelas dengan menutupinya memakai kartu persegi satuan.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Pengukuran Luas (Satuan Tidak Baku dan Baku cm² / m²)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

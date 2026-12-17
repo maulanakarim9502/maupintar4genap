@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengomunikasikan tanggapan atau apresiasi terhadap karya seni milik sendiri, teman, dan seniman secara santun."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -87,6 +86,23 @@
       "latihanSingkat": {
         "pertanyaan": "Bagaimana kalimat saran yang santun jika tulisan balon kata pada komik teman masih agak kecil?",
         "jawaban": "\"Gambar tokohmu sudah ekspresif sekali! Supaya makin mudah dibaca, nanti tulisan di balon katanya bisa diperbesar sedikit, ya.\""
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+      "paragraf": [
+        "Untuk memahami Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif secara luas dan langsung ke intinya, kenali kata kunci utamanya: Apresiasi Seni (sikap menghargai, memahami, dan menikmati nilai keindahan karya seni); Objektif (menilai berdasarkan apa yang tampak pada karya secara jujur dan adil); Saran Membangun (masukan sopan agar karya berikutnya menjadi lebih bagus). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar. Selain itu, Memberi pujian spesifik: \"Perpaduan warna biru dan kuning di layang-layangmu cerah sekali!\" Wawasan tambahan: Banyak seniman besar dunia dulunya mulai bersemangat melukis hanya karena satu kalimat pujian tulus dari guru atau temannya saat SD!"
+      ],
+      "poin": [
+        "Apresiasi seni adalah kegiatan memahami, menilai, dan menghargai karya seni dengan santun.",
+        "Jangan pernah mengejek atau menertawakan hasil karya teman yang berbeda kemampuan.",
+        "Pujian yang baik bersifat spesifik (sebutkan bagian mana yang bagus: warna, ide, atau kerapian).",
+        "Saran yang baik bersifat membangun dan diucapkan dengan bahasa sopan."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Apresiasi Seni\" dalam materi Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif!",
+        "jawaban": "Apresiasi Seni adalah sikap menghargai, memahami, dan menikmati nilai keindahan karya seni. Contoh: Kita berlatih memberi apresiasi saat pameran kelas."
       }
     }
   ],
@@ -778,14 +794,18 @@
     {
       "id": "seni-rupa-b12-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Bagaimana perasaanmu jika gambar yang sudah kamu buat susah payah dipuji dengan tulus oleh teman?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif, misalnya: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Apresiasi seni rupa adalah kegiatan melihat, merasakan, menilai, dan menghargai suatu karya seni dengan jujur serta santun—baik karya seniman besar maupun karya teman sekelas sendiri. Contoh penerapan: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+        "teks": "Apresiasi seni rupa adalah kegiatan melihat, merasakan, menilai, dan menghargai suatu karya seni dengan jujur serta santun—baik karya seniman besar maupun karya teman sekelas sendiri. Contohnya dalam keseharian: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar. Wawasan tambahan: Banyak seniman besar dunia dulunya mulai bersemangat melukis hanya karena satu kalimat pujian tulus dari guru atau temannya saat SD! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar. Selain itu, memberi pujian spesifik: \"Perpaduan warna biru dan kuning di layang-layangmu cerah sekali!\" Istilah penting yang perlu diingat adalah \"Apresiasi Seni\", yaitu sikap menghargai, memahami, dan menikmati nilai keindahan karya seni."
+      }
     },
     {
       "id": "seni-rupa-b12-s2-ur-10",
@@ -803,6 +823,70 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif, misalnya: Memberi pujian spesifik: \"Perpaduan warna biru dan kuning di layang-layangmu cerah sekali!\" dan Memberi saran membangun: \"Garis panel komikmu sudah rapi; akan makin jelas kalau dialognya ditulis lebih besar.\".",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+    "teks": "Apresiasi seni rupa adalah kegiatan melihat, merasakan, menilai, dan menghargai suatu karya seni dengan jujur serta santun—baik karya seniman besar maupun karya teman sekelas sendiri. Contohnya dalam keseharian: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar.  Wawasan tambahan: Banyak seniman besar dunia dulunya mulai bersemangat melukis hanya karena satu kalimat pujian tulus dari guru atau temannya saat SD!"
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b12-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif tanpa teks",
+        "caption": "Amati ilustrasi materi \"Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menerapkan 4 langkah apresiasi karya (mengamati, mendeskripsikan, menghargai proses, memberi pujian & saran membangun).), contoh nyatanya antara lain: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar. dan Memberi pujian spesifik: \"Perpaduan warna biru dan kuning di layang-layangmu cerah sekali!\"."
+    },
+    {
+      "id": "seni-rupa-b12-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Cara Memberi Tanggapan Apresiasi yang Santun vs Tidak Tepat",
+      "tabel": {
+        "judul": "Cara Memberi Tanggapan Apresiasi yang Santun vs Tidak Tepat",
+        "kolom": [
+          "Sikap",
+          "Contoh Kalimat",
+          "Dampak"
+        ],
+        "baris": [
+          [
+            "Apresiasi Santun",
+            "\"Warna celenganmu rapi dan perpaduan warnanya cerah!\"",
+            "Teman makin percaya diri & semangat berkarya"
+          ],
+          [
+            "Saran Membangun",
+            "\"Bentuk layang-layangnya bagus; coba ekornya ditambah agar lebih seimbang.\"",
+            "Teman tahu cara memperbaiki karya"
+          ],
+          [
+            "Ejekan (Hindari!)",
+            "\"Ah, gambarmu jelek banget, kayak coretan!\"",
+            "Menyakiti hati teman & merusak suasana belajar"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Cara Memberi Tanggapan Apresiasi yang Santun vs Tidak Tepat\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Contoh Kalimat\" antara baris pertama (\"Apresiasi Santun\") dan baris terakhir (\"Ejekan (Hindari!)\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Apresiasi Santun\", keterangannya adalah \"\"Warna celenganmu rapi dan perpaduan warnanya cerah!\"\", sedangkan pada \"Ejekan (Hindari!)\" keterangannya adalah \"\"Ah, gambarmu jelek banget, kayak coretan!\"\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Sikap, Contoh Kalimat, Dampak), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b12-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif",
+        "teks": "Apresiasi seni rupa adalah kegiatan melihat, merasakan, menilai, dan menghargai suatu karya seni dengan jujur serta santun—baik karya seniman besar maupun karya teman sekelas sendiri. Contohnya dalam keseharian: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar.  Wawasan tambahan: Banyak seniman besar dunia dulunya mulai bersemangat melukis hanya karena satu kalimat pujian tulus dari guru atau temannya saat SD!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Apresiasi seni adalah kegiatan memahami, menilai, dan menghargai karya seni dengan santun. Langkah nyata: Mengamati unsur warna, bentuk, dan kerapian garis pada karya teman sebelum berkomentar.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Mengapresiasi Karya Seni Rupa Secara Santun dan Objektif\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

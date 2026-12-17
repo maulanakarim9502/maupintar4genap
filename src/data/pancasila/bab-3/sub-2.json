@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi makna keutuhan NKRI serta peran Bahasa Indonesia dan sikap kompak sebagai pemersatu bangsa."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -92,6 +91,23 @@
       "latihanSingkat": {
         "pertanyaan": "Bagaimana hubungan antara melestarikan bahasa daerah dengan menggunakan Bahasa Indonesia?",
         "jawaban": "Keduanya saling melengkapi: bahasa daerah menjaga budaya lokal kita, sedangkan Bahasa Indonesia menyatukan seluruh rakyat Indonesia."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "paragraf": [
+        "Untuk memahami Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu secara luas dan langsung ke intinya, kenali kata kunci utamanya: Bahasa Persatuan (bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia); NKRI (negara Kesatuan Republik Indonesia yang merdeka pada 17 Agustus 1945); Sumpah Pemuda (ikrar persatuan pemuda Indonesia pada 28 Oktober 1928). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Selain itu, Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. Wawasan tambahan: Hari Sumpah Pemuda diperingati setiap tanggal 28 Oktober, dan bulan Oktober juga diperingati sebagai Bulan Bahasa dan Sastra Indonesia!"
+      ],
+      "poin": [
+        "Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah.",
+        "Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan bangsa.",
+        "Indonesia memproklamasikan kemerdekaan pada 17 Agustus 1945 oleh Soekarno–Hatta.",
+        "Pasal 1 Ayat (1) UUD 1945: Indonesia adalah negara kesatuan yang berbentuk republik (NKRI)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Bahasa Persatuan\" dalam materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu!",
+        "jawaban": "Bahasa Persatuan adalah bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia. Contoh: Sumpah Pemuda menetapkan Bahasa Indonesia sebagai bahasa persatuan."
       }
     }
   ],
@@ -913,14 +929,18 @@
     {
       "id": "pancasila-b3-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika dua anak dari suku Jawa dan suku Bugis bertemu di kelas, bahasa apa yang memudahkan mereka berkomunikasi?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu, misalnya: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Contoh penerapan: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+        "teks": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Contohnya dalam keseharian: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Selain itu, mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. Istilah penting yang perlu diingat adalah \"Bahasa Persatuan\", yaitu bahasa Indonesia yang menghubungkan komunikasi seluruh suku di Indonesia."
+      }
     },
     {
       "id": "pancasila-b3-s2-ur-10",
@@ -938,6 +958,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu, misalnya: Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat. dan Membeli dan bangga menggunakan produk lokal Indonesia, seperti tas kulit buatan Tanggulangin, Sidoarjo..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+    "teks": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Contohnya dalam keseharian: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal."
+  },
+  "latihanMateri": [
+    {
+      "id": "pancasila-b3-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu tanpa teks",
+        "caption": "Amati ilustrasi materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan peran Sumpah Pemuda, Bahasa Indonesia sebagai bahasa persatuan, dan identitas pemersatu NKRI.), contoh nyatanya antara lain: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal. dan Mengikuti upacara bendera hari Senin dan menyanyikan lagu \"Indonesia Raya\" dengan khidmat.."
+    },
+    {
+      "id": "pancasila-b3-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Alat Pemersatu Negara Kesatuan Republik Indonesia",
+      "tabel": {
+        "judul": "Alat Pemersatu Negara Kesatuan Republik Indonesia",
+        "kolom": [
+          "Alat Pemersatu",
+          "Nama / Simbol Resmi",
+          "Dasar / Keterangan"
+        ],
+        "baris": [
+          [
+            "Dasar Negara",
+            "Pancasila",
+            "Disahkan 18 Agustus 1945"
+          ],
+          [
+            "Bahasa Persatuan",
+            "Bahasa Indonesia",
+            "Ikrar Sumpah Pemuda 28 Okt 1928 & Pasal 36 UUD 1945"
+          ],
+          [
+            "Bendera Negara",
+            "Sang Merah Putih",
+            "Merah (berani) dan Putih (suci)"
+          ],
+          [
+            "Lambang Negara",
+            "Garuda Pancasila",
+            "Semboyan Bhinneka Tunggal Ika"
+          ],
+          [
+            "Lagu Kebangsaan",
+            "Indonesia Raya",
+            "Ciptaan Wage Rudolf Supratman"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Alat Pemersatu Negara Kesatuan Republik Indonesia\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Nama / Simbol Resmi\" antara baris pertama (\"Dasar Negara\") dan baris terakhir (\"Lagu Kebangsaan\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"Dasar Negara\", keterangannya adalah \"Pancasila\", sedangkan pada \"Lagu Kebangsaan\" keterangannya adalah \"Indonesia Raya\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Alat Pemersatu, Nama / Simbol Resmi, Dasar / Keterangan), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pancasila-b3-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu",
+        "teks": "Kompak dan bersatu berarti menjaga kerukunan dan keutuhan Negara Kesatuan Republik Indonesia (NKRI) dari Sabang sampai Merauke dengan menjunjung identitas pemersatu bangsa—terutama Bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara. Indonesia memiliki lebih dari 700 bahasa daerah. Contohnya dalam keseharian: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Sumpah Pemuda diucapkan pada tanggal 28 Oktober 1928 oleh pemuda dari berbagai daerah. Langkah nyata: Menggunakan Bahasa Indonesia yang baik dan santun saat berdiskusi kelompok bersama teman yang berbeda daerah asal.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Kompak, Bersatu, dan Bahasa Indonesia sebagai Pemersatu\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

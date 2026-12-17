@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal norma, adat istiadat, serta peraturan tertulis dan tidak tertulis yang berlaku di lingkungan tempat tinggalnya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Jika seseorang tidak jujur lalu merasa gelisah dan bersalah dalam hatinya, norma apakah yang ia langgar?",
         "jawaban": "Norma kesusilaan, karena bersumber dari suara hati nurani manusia."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "paragraf": [
+        "Untuk memahami Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis secara luas dan langsung ke intinya, kenali kata kunci utamanya: Norma (aturan atau kaidah perilaku yang disepakati masyarakat); Adat Istiadat (kebiasaan turun-temurun yang diakui dan ditaati masyarakat daerah); Peraturan Tertulis (aturan resmi yang dicetak/ditulis dan disahkan lembaga berwenang). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Selain itu, Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. Wawasan tambahan: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah."
+      ],
+      "poin": [
+        "Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai.",
+        "Norma Agama bersumber dari Tuhan (sanksi dosa); Norma Kesusilaan dari hati nurani (sanksi menyesal).",
+        "Norma Kesopanan bersumber dari pergaulan (sanksi teguran); Norma Hukum dari negara (denda/penjara).",
+        "Norma hukum memiliki sifat paling tegas dan memaksa karena dibuat resmi oleh negara."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Norma\" dalam materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis!",
+        "jawaban": "Norma adalah aturan atau kaidah perilaku yang disepakati masyarakat. Contoh: Norma menjaga ketertiban hidup bersama."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "ipas-b6-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa yang terjadi jika di jalan raya tidak ada aturan lampu lalu lintas?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis, misalnya: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Contoh penerapan: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+        "teks": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Contohnya dalam keseharian: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Wawasan tambahan: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Selain itu, norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. Istilah penting yang perlu diingat adalah \"Norma\", yaitu aturan atau kaidah perilaku yang disepakati masyarakat."
+      }
     },
     {
       "id": "ipas-b6-s2-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis, misalnya: Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian. dan Norma Kesopanan (pergaulan masyarakat, sanksi teguran): mengucap permisi saat lewat depan orang tua..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+    "teks": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Contohnya dalam keseharian: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.  Wawasan tambahan: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah."
+  },
+  "latihanMateri": [
+    {
+      "id": "ipas-b6-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis tanpa teks",
+        "caption": "Amati ilustrasi materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan 4 macam norma beserta sanksinya serta memberikan contoh peraturan tertulis dan tidak tertulis.), contoh nyatanya antara lain: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan. dan Norma Kesusilaan (hati nurani, sanksi menyesal/malu): berkata jujur, tidak mencontek saat ujian.."
+    },
+    {
+      "id": "ipas-b6-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Empat Norma Masyarakat, Sumber, dan Sanksinya",
+      "tabel": {
+        "judul": "Empat Norma Masyarakat, Sumber, dan Sanksinya",
+        "kolom": [
+          "Jenis Norma",
+          "Sumber",
+          "Sanksi Jika Melanggar"
+        ],
+        "baris": [
+          [
+            "Norma Agama",
+            "Tuhan Yang Maha Esa (kitab suci)",
+            "Dosa / balasan dari Tuhan"
+          ],
+          [
+            "Norma Kesusilaan",
+            "Hati nurani manusia",
+            "Rasa bersalah, malu, dan menyesal"
+          ],
+          [
+            "Norma Kesopanan",
+            "Pergaulan / adat masyarakat",
+            "Teguran, cemoohan, atau dikucilkan"
+          ],
+          [
+            "Norma Hukum",
+            "Pemerintah / undang-undang resmi",
+            "Tegas & memaksa (denda / penjara)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Empat Norma Masyarakat, Sumber, dan Sanksinya\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Sumber\" antara baris pertama (\"Norma Agama\") dan baris terakhir (\"Norma Hukum\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Norma Agama\", keterangannya adalah \"Tuhan Yang Maha Esa (kitab suci)\", sedangkan pada \"Norma Hukum\" keterangannya adalah \"Pemerintah / undang-undang resmi\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Jenis Norma, Sumber, Sanksi Jika Melanggar), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b6-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis",
+        "teks": "Norma adalah aturan atau pedoman perilaku dalam masyarakat agar hidup berjalan tertib dan beradab. Peraturan dibedakan menjadi peraturan tertulis (resmi tercatat dan disahkan pihak berwenang) serta peraturan tidak tertulis (kebiasaan dan sopan santun yang hidup di masyarakat). Contohnya dalam keseharian: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.  Wawasan tambahan: Banyak negara maju memuji budaya antre dan salam warga Indonesia sebagai peraturan tidak tertulis yang membuat ruang publik terasa ramah."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Norma adalah aturan perilaku agar masyarakat hidup tertib, adil, dan damai. Langkah nyata: Norma Agama (dari Tuhan, sanksi dosa): rajin beribadah, berdoa sebelum makan.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Norma, Adat Istiadat, Peraturan Tertulis, dan Tidak Tertulis\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

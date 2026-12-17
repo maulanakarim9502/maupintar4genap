@@ -848,9 +848,7 @@ Berikan penilaian integritas sesi ujian, daftar 2–4 temuan singkat, dan 1 reko
   });
 
   app.use('/api', api);
-  if (process.env.VERCEL) {
-    app.use('/', api);
-  }
+  app.use('/', api);
 
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'Endpoint API tidak ditemukan.' });

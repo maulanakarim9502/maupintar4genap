@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal unsur pendukung tari (properti, tata busana, tata rias) serta tarian tradisional kebanggaan Jawa Timur dan Sidoarjo."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Properti tari bukan sekadar pajangan—ia harus dimainkan selaras gerak! Contohnya: kipas dibuka-tutup pada Tari Pakarena, piring diayun lincah pada Tari Piring, dan gongseng dibunyikan dengan hentakan kaki pada Tari Remo.",
         "Sementara tata busana & rias harus tetap nyaman agar anak-anak SD leluasa bergerak tanpa terpeleset."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+      "paragraf": [
+        "Untuk memahami Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo secara luas dan langsung ke intinya, kenali kata kunci utamanya: Properti Tari (alat atau benda pelengkap yang dipegang dan dimainkan penari); Sampur (selendang panjang yang disampirkan di pinggang atau bahu penari); Gongseng (gelang berisi lonceng-lonceng kecil di pergelangan kaki penari Remo). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih. Selain itu, Tari Remo (Jawa Timur): memakai ikat kepala merah (udheng), sampur (selendang), dan gongseng (gelang lonceng di kaki kanan). Wawasan tambahan: Nama Desa Banjar Kemuning di Kecamatan Sedati terletak di pesisir timur Sidoarjo dekat kawasan tambak—tidak jauh dari tempat kita tinggal di Sidoarjo!"
+      ],
+      "poin": [
+        "Properti tari adalah benda/perlengkapan yang digunakan dan dimainkan saat menari.",
+        "Contoh properti tari: selendang (sampur), kipas, piring, payung, keris mainan, dan topeng.",
+        "Tari Banjar Kemuning berasal dari Desa Banjar Kemuning, Sedati, Kabupaten Sidoarjo.",
+        "Tari Remo adalah tarian khas Jawa Timur penyambutan tamu dengan ciri khas gongseng (lonceng kaki) dan sampur."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Properti Tari\" dalam materi Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo!",
+        "jawaban": "Properti Tari adalah alat atau benda pelengkap yang dipegang dan dimainkan penari. Contoh: Sampur (selendang) dan piring adalah contoh properti tari."
+      }
     }
   ],
   "tabel": {
@@ -839,14 +855,18 @@
     {
       "id": "seni-tari-b3-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa penari Tari Remo memakai gelang lonceng (gongseng) di pergelangan kakinya?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo, misalnya: Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Unsur pendukung tari meliputi properti (benda yang dibawa penari seperti selendang, kipas, piring, atau topeng), tata busana (kostum), tata rias, dan iringan musik. Di Jawa Timur dan Sidoarjo, kita berbangga memiliki Tari Remo dan Tari Banjar Kemuning. Contoh penerapan: Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+        "teks": "Kabupaten Sidoarjo punya tarian kreasi daerah yang sangat terkenal bernama Tari Banjar Kemuning! Tarian ini terinspirasi dari ketangguhan istri-istri nelayan di Desa Banjar Kemuning, Kecamatan Sedati, Sidoarjo yang tekun bekerja menjaga keluarga saat suami melaut. Sementara di tingkat Provinsi Jawa Timur, Tari Remo populer sebagai tarian penyambutan tamu dengan hentakan kaki berkait gongseng (lonceng kecil) dan sampur (selendang) yang gagah. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih. Selain itu, tari Remo (Jawa Timur): memakai ikat kepala merah (udheng), sampur (selendang), dan gongseng (gelang lonceng di kaki kanan). Istilah penting yang perlu diingat adalah \"Properti Tari\", yaitu alat atau benda pelengkap yang dipegang dan dimainkan penari."
+      }
     },
     {
       "id": "seni-tari-b3-s2-ur-10",
@@ -864,6 +884,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo, misalnya: Tari Remo (Jawa Timur): memakai ikat kepala merah (udheng), sampur (selendang), dan gongseng (gelang lonceng di kaki kanan). dan Properti Tari Nusantara lainnya: piring pada Tari Piring (Sumbar), topeng pada Tari Topeng Malangan, payung pada Tari Payung..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "seni-tari-b3-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo tanpa teks",
+        "caption": "Amati ilustrasi materi \"Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan fungsi properti tari serta ciri khas Tari Remo (Jawa Timur) dan Tari Banjar Kemuning (Sidoarjo).), contoh nyatanya antara lain: Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih. dan Tari Remo (Jawa Timur): memakai ikat kepala merah (udheng), sampur (selendang), dan gongseng (gelang lonceng di kaki kanan).."
+    },
+    {
+      "id": "seni-tari-b3-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tari Daerah Jawa Timur / Nusantara beserta Propertinya",
+      "tabel": {
+        "judul": "Tari Daerah Jawa Timur / Nusantara beserta Propertinya",
+        "kolom": [
+          "Nama Tari",
+          "Daerah Asal",
+          "Properti / Ciri Khas"
+        ],
+        "baris": [
+          [
+            "Tari Banjar Kemuning",
+            "Sidoarjo, Jawa Timur",
+            "Sampur & gerak lincah menggambarkan warga pesisir Sedati"
+          ],
+          [
+            "Tari Remo",
+            "Jawa Timur",
+            "Sampur (selendang), udheng, gongseng kaki (lonceng)"
+          ],
+          [
+            "Tari Piring",
+            "Sumatra Barat",
+            "Dua piring yang dipegang di telapak tangan"
+          ],
+          [
+            "Tari Topeng Malangan",
+            "Malang, Jawa Timur",
+            "Topeng kayu berkarakter tokoh Panji"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tari Daerah Jawa Timur / Nusantara beserta Propertinya\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Daerah Asal\" antara baris pertama (\"Tari Banjar Kemuning\") dan baris terakhir (\"Tari Topeng Malangan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Tari Banjar Kemuning\", keterangannya adalah \"Sidoarjo, Jawa Timur\", sedangkan pada \"Tari Topeng Malangan\" keterangannya adalah \"Malang, Jawa Timur\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Tari, Daerah Asal, Properti / Ciri Khas), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-tari-b3-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo",
+      "bacaan": {
+        "judul": "Mengenal Tari Banjar Kemuning dari Sidoarjo & Tari Remo",
+        "teks": "Kabupaten Sidoarjo punya tarian kreasi daerah yang sangat terkenal bernama Tari Banjar Kemuning! Tarian ini terinspirasi dari ketangguhan istri-istri nelayan di Desa Banjar Kemuning, Kecamatan Sedati, Sidoarjo yang tekun bekerja menjaga keluarga saat suami melaut. Sementara di tingkat Provinsi Jawa Timur, Tari Remo populer sebagai tarian penyambutan tamu dengan hentakan kaki berkait gongseng (lonceng kecil) dan sampur (selendang) yang gagah."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Properti tari adalah benda/perlengkapan yang digunakan dan dimainkan saat menari. Langkah nyata: Tari Banjar Kemuning (Sidoarjo): memakai selendang cerah, sanggul khas pesisir, mengisahkan perempuan pesisir Sidoarjo yang gigih.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Properti, Tata Busana, serta Tari Remo dan Banjar Kemuning Sidoarjo\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami faktor penyebab keberagaman budaya serta cara melestarikannya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Bagaimana sikapmu jika budaya asing yang sangat berbeda dengan sopan santun Indonesia masuk lewat internet?",
         "jawaban": "Menyaringnya: mengambil hal positif yang baik untuk ilmu, dan menolak perilaku yang bertentangan dengan nilai Pancasila."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+      "paragraf": [
+        "Untuk memahami Bentuk Keragaman Budaya Indonesia dan Pelestariannya secara luas dan langsung ke intinya, kenali kata kunci utamanya: Pelestarian (usaha menjaga agar sesuatu tetap ada, utuh, dan tidak punah); Batik Jetis (kerajinan batik tulis tradisional khas Kampung Jetis, Sidoarjo); Geografis (letak dan bentuk permukaan bumi suatu wilayah). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah. Selain itu, Mengikuti ekstrakurikuler tari daerah, gamelan, atau menyanyikan lagu daerah. Wawasan tambahan: Kampung Batik Jetis di Sidoarjo sudah eksis sejak ratusan tahun lalu dan terkenal dengan warna cerah serta motif udang-bandeng!"
+      ],
+      "poin": [
+        "Faktor penyebab keragaman budaya: letak strategis, negara kepulauan, dan perbedaan kondisi alam.",
+        "Indonesia terletak di antara Benua Asia–Australia dan Samudra Hindia–Pasifik.",
+        "Batik tulis tradisional khas Kabupaten Sidoarjo adalah Batik Jetis (motif bandeng, udang, kembang).",
+        "Warisan budaya Indonesia diakui UNESCO: Wayang, Batik, Keris, Angklung, Tari Saman, Pencak Silat, Pantun."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Pelestarian\" dalam materi Bentuk Keragaman Budaya Indonesia dan Pelestariannya!",
+        "jawaban": "Pelestarian adalah usaha menjaga agar sesuatu tetap ada, utuh, dan tidak punah. Contoh: Pelestarian batik dimulai dengan bangga memakainya."
       }
     }
   ],
@@ -909,14 +925,18 @@
     {
       "id": "ipas-b7-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa budaya masyarakat pegunungan berbeda dengan masyarakat pesisir?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Bentuk Keragaman Budaya Indonesia dan Pelestariannya\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Bentuk Keragaman Budaya Indonesia dan Pelestariannya, misalnya: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pelestarian budaya adalah upaya sadar menjaga, mempelajari, menggunakan, dan memperkenalkan budaya tradisional Indonesia agar tetap hidup di tengah perkembangan zaman dan globalisasi. Contoh penerapan: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+        "teks": "Pelestarian budaya adalah upaya sadar menjaga, mempelajari, menggunakan, dan memperkenalkan budaya tradisional Indonesia agar tetap hidup di tengah perkembangan zaman dan globalisasi. Contohnya dalam keseharian: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah. Wawasan tambahan: Kampung Batik Jetis di Sidoarjo sudah eksis sejak ratusan tahun lalu dan terkenal dengan warna cerah serta motif udang-bandeng! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah. Selain itu, mengikuti ekstrakurikuler tari daerah, gamelan, atau menyanyikan lagu daerah. Istilah penting yang perlu diingat adalah \"Pelestarian\", yaitu usaha menjaga agar sesuatu tetap ada, utuh, dan tidak punah."
+      }
     },
     {
       "id": "ipas-b7-s2-ur-10",
@@ -934,6 +954,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Bentuk Keragaman Budaya Indonesia dan Pelestariannya, misalnya: Mengikuti ekstrakurikuler tari daerah, gamelan, atau menyanyikan lagu daerah. dan Berbicara menggunakan Bahasa Jawa yang santun kepada orang tua di rumah..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+    "teks": "Pelestarian budaya adalah upaya sadar menjaga, mempelajari, menggunakan, dan memperkenalkan budaya tradisional Indonesia agar tetap hidup di tengah perkembangan zaman dan globalisasi. Contohnya dalam keseharian: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah.  Wawasan tambahan: Kampung Batik Jetis di Sidoarjo sudah eksis sejak ratusan tahun lalu dan terkenal dengan warna cerah serta motif udang-bandeng!"
+  },
+  "latihanMateri": [
+    {
+      "id": "ipas-b7-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Bentuk Keragaman Budaya Indonesia dan Pelestariannya tanpa teks",
+        "caption": "Amati ilustrasi materi \"Bentuk Keragaman Budaya Indonesia dan Pelestariannya\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Bentuk Keragaman Budaya Indonesia dan Pelestariannya\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Bentuk Keragaman Budaya Indonesia dan Pelestariannya secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan faktor penyebab keragaman budaya, warisan budaya UNESCO, dan langkah nyata pelestarian seperti Batik Jetis Sidoarjo.), contoh nyatanya antara lain: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah. dan Mengikuti ekstrakurikuler tari daerah, gamelan, atau menyanyikan lagu daerah.."
+    },
+    {
+      "id": "ipas-b7-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Warisan Budaya Indonesia yang Diakui Dunia (UNESCO)",
+      "tabel": {
+        "judul": "Warisan Budaya Indonesia yang Diakui Dunia (UNESCO)",
+        "kolom": [
+          "Warisan Budaya",
+          "Jenis",
+          "Contoh Daerah"
+        ],
+        "baris": [
+          [
+            "Wayang",
+            "Seni pertunjukan",
+            "Jawa, Bali, Sunda"
+          ],
+          [
+            "Batik",
+            "Seni tekstil tradisional",
+            "Sidoarjo (Jetis), Pekalongan, Solo, Yogya"
+          ],
+          [
+            "Angklung",
+            "Alat musik bambu",
+            "Jawa Barat"
+          ],
+          [
+            "Tari Saman",
+            "Seni tari seribu tangan",
+            "Aceh"
+          ],
+          [
+            "Pencak Silat",
+            "Seni bela diri",
+            "Seluruh Indonesia"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Warisan Budaya Indonesia yang Diakui Dunia (UNESCO)\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Jenis\" antara baris pertama (\"Wayang\") dan baris terakhir (\"Pencak Silat\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"Wayang\", keterangannya adalah \"Seni pertunjukan\", sedangkan pada \"Pencak Silat\" keterangannya adalah \"Seni bela diri\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Warisan Budaya, Jenis, Contoh Daerah), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b7-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Bentuk Keragaman Budaya Indonesia dan Pelestariannya",
+        "teks": "Pelestarian budaya adalah upaya sadar menjaga, mempelajari, menggunakan, dan memperkenalkan budaya tradisional Indonesia agar tetap hidup di tengah perkembangan zaman dan globalisasi. Contohnya dalam keseharian: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah.  Wawasan tambahan: Kampung Batik Jetis di Sidoarjo sudah eksis sejak ratusan tahun lalu dan terkenal dengan warna cerah serta motif udang-bandeng!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Faktor penyebab keragaman budaya: letak strategis, negara kepulauan, dan perbedaan kondisi alam. Langkah nyata: Memakai pakaian batik (seperti Batik Jetis khas Sidoarjo bermotif udang-bandeng) pada hari batik di sekolah.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Bentuk Keragaman Budaya Indonesia dan Pelestariannya\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

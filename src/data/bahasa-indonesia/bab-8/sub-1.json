@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Membedakan Fakta dan Opini dalam Teks Kesehatan",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik membedakan informasi yang bersifat fakta dan opini pada teks informasi."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -92,6 +91,23 @@
       "latihanSingkat": {
         "pertanyaan": "Kalimat \"Sebanyak 6–8 gelas air putih membantu mencegah dehidrasi\" termasuk fakta atau opini?",
         "jawaban": "Fakta, karena berdasarkan anjuran kesehatan yang jelas dan dapat dibuktikan."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "paragraf": [
+        "Untuk memahami Membedakan Fakta dan Opini dalam Teks Kesehatan secara luas dan langsung ke intinya, kenali kata kunci utamanya: Fakta (kenyataan yang benar terjadi dan bisa dibuktikan dengan data); Opini (pendapat atau anggapan pribadi seseorang); Dehidrasi (kondisi tubuh kekurangan cairan). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi. Selain itu, Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak. Wawasan tambahan: Sekitar 60–70% bagian tubuh manusia terdiri atas air, sehingga kekurangan air sedikit saja bisa membuat kita sulit berkonsentrasi belajar!"
+      ],
+      "poin": [
+        "Fakta adalah hal yang benar-benar terjadi dan dapat dibuktikan kebenarannya.",
+        "Opini adalah pendapat, saran, atau penilaian pribadi seseorang.",
+        "Fakta bersifat objektif dan sering memuat angka, waktu, atau tempat yang pasti.",
+        "Opini bersifat subjektif dan memakai kata: menurutku, sebaiknya, mungkin, paling, kira-kira."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Fakta\" dalam materi Membedakan Fakta dan Opini dalam Teks Kesehatan!",
+        "jawaban": "Fakta adalah kenyataan yang benar terjadi dan bisa dibuktikan dengan data. Contoh: Indonesia merdeka 17 Agustus 1945 adalah fakta."
       }
     }
   ],
@@ -843,14 +859,18 @@
     {
       "id": "bahasa-indonesia-b8-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membedakan Fakta dan Opini dalam Teks Kesehatan",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Berapa gelas air putih yang kamu minum setiap hari?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Membedakan Fakta dan Opini dalam Teks Kesehatan, misalnya: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Fakta adalah pernyataan yang benar-benar terjadi, pasti, dan dapat dibuktikan kebenarannya. Opini adalah pendapat, pikiran, atau penilaian seseorang yang kebenarannya belum tentu sama bagi orang lain. Contoh penerapan: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Membedakan Fakta dan Opini dalam Teks Kesehatan",
+        "teks": "Tubuh manusia memerlukan sedikitnya 6–8 gelas air putih per hari agar tidak terkena dehidrasi, terutama saat cuaca terik di Sidoarjo. Selain minum cukup, ikan bandeng tambak mengandung protein tinggi yang membantu pertumbuhan tulang. Menurut Nanda, olahan otak-otak bandeng jauh lebih nikmat disantap selagi hangat bersama keluarga. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi. Selain itu, fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak. Istilah penting yang perlu diingat adalah \"Fakta\", yaitu kenyataan yang benar terjadi dan bisa dibuktikan dengan data."
+      }
     },
     {
       "id": "bahasa-indonesia-b8-s1-ur-10",
@@ -868,6 +888,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Membedakan Fakta dan Opini dalam Teks Kesehatan, misalnya: Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak. dan Opini: Menurutku, jus mangga adalah minuman yang paling segar di siang hari..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "bahasa-indonesia-b8-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Membedakan Fakta dan Opini dalam Teks Kesehatan tanpa teks",
+        "caption": "Amati ilustrasi materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Membedakan Fakta dan Opini dalam Teks Kesehatan\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Membedakan Fakta dan Opini dalam Teks Kesehatan secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengidentifikasi ciri-ciri kalimat fakta dan kalimat opini tentang hidup sehat.), contoh nyatanya antara lain: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi. dan Fakta: Ikan bandeng mengandung protein yang baik untuk pertumbuhan anak.."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbedaan Fakta dan Opini",
+      "tabel": {
+        "judul": "Perbedaan Fakta dan Opini",
+        "kolom": [
+          "Ciri",
+          "Fakta",
+          "Opini"
+        ],
+        "baris": [
+          [
+            "Sifat",
+            "Objektif (sama bagi semua orang)",
+            "Subjektif (tergantung orangnya)"
+          ],
+          [
+            "Pembuktian",
+            "Dapat dibuktikan kebenarannya",
+            "Belum tentu dapat dibuktikan"
+          ],
+          [
+            "Kata penanda",
+            "Angka pasti, tanggal, hasil ukur",
+            "Menurut saya, sebaiknya, mungkin, paling"
+          ],
+          [
+            "Contoh",
+            "Air mendidih pada suhu 100°C.",
+            "Mandi air hangat terasa paling nyaman."
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbedaan Fakta dan Opini\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Fakta\" antara baris pertama (\"Sifat\") dan baris terakhir (\"Contoh\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Sifat\", keterangannya adalah \"Objektif (sama bagi semua orang)\", sedangkan pada \"Contoh\" keterangannya adalah \"Air mendidih pada suhu 100°C.\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Ciri, Fakta, Opini), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Membedakan Fakta dan Opini dalam Teks Kesehatan",
+      "bacaan": {
+        "judul": "Air Putih dan Ikan Bandeng untuk Anak Hebat",
+        "teks": "Tubuh manusia memerlukan sedikitnya 6–8 gelas air putih per hari agar tidak terkena dehidrasi, terutama saat cuaca terik di Sidoarjo. Selain minum cukup, ikan bandeng tambak mengandung protein tinggi yang membantu pertumbuhan tulang. Menurut Nanda, olahan otak-otak bandeng jauh lebih nikmat disantap selagi hangat bersama keluarga."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Fakta adalah hal yang benar-benar terjadi dan dapat dibuktikan kebenarannya. Langkah nyata: Fakta: Tubuh manusia memerlukan air putih agar tidak mengalami dehidrasi.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Membedakan Fakta dan Opini dalam Teks Kesehatan\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

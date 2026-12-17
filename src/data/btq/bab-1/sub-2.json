@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami perbedaan Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi dalam Al-Qur’an."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -92,6 +91,23 @@
       "latihanSingkat": {
         "pertanyaan": "Di dalam Q.S. Al-Falaq ayat 2 ada lafal مِنْ شَرِّ مَا خَلَقَ. Hukum bacaan apa yang terjadi pada نْ bertemu ش?",
         "jawaban": "Ikhfa Haqiqi, karena huruf Syin (ش) termasuk 15 huruf Ikhfa sehingga dibaca samar mendengung (\"ming syarri\")."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+      "paragraf": [
+        "Untuk memahami Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi secara luas dan langsung ke intinya, kenali kata kunci utamanya: Idgham Bighunnah (meleburkan nun/tanwin ke huruf ي ن م و disertai dengung 2 harakat); Idgham Bilaghunnah (meleburkan nun/tanwin ke huruf ل atau ر tanpa dengung); Ikhfa Haqiqi (menyamarkan bunyi nun sukun/tanwin menuju makhraj 15 huruf Ikhfa). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat). Selain itu, Idgham Bilaghunnah (نْ + ر): مِنْ رَبِّهِمْ (mir-robbihim — lebur tanpa dengung). Wawasan tambahan: Penjumlahan huruf hukum nun sukun dan tanwin sangat pas: 6 (Izhar) + 4 (Idgham Bighunnah) + 2 (Idgham Bilaghunnah) + 1 (Iqlab) + 15 (Ikhfa) = 28 huruf!"
+      ],
+      "poin": [
+        "Idgham artinya memasukkan/meleburkan; Bighunnah artinya dengan dengung.",
+        "Huruf Idgham Bighunnah ada 4: Ya (ي), Nun (ن), Mim (م), Wau (و) — singkat: YANMU.",
+        "Huruf Idgham Bilaghunnah ada 2: Lam (ل) dan Ra (ر), dibaca lebur TANPA dengung.",
+        "Ikhfa Haqiqi artinya samar-samar, berlaku bila bertemu 15 huruf Ikhfa."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Idgham Bighunnah\" dalam materi Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi!",
+        "jawaban": "Idgham Bighunnah adalah meleburkan nun/tanwin ke huruf ي ن م و disertai dengung 2 harakat. Contoh: Rumus cepat huruf Idgham Bighunnah adalah YANMU."
       }
     }
   ],
@@ -782,14 +798,18 @@
     {
       "id": "btq-b1-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa maksud kalimat \"Yanmu\" dan \"Laa Ra\" saat ustaz menjelaskan hukum Idgham?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi, misalnya: Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Idgham adalah memasukkan bunyi nun sukun atau tanwin ke huruf sesudahnya: Idgham Bighunnah (dengan dengung, huruf ي ن م و) dan Idgham Bilaghunnah (tanpa dengung, huruf ل ر). Ikhfa Haqiqi adalah menyamarkan bunyi nun sukun/tanwin disertai dengung 2 harakat saat bertemu 15 huruf sisa selain Izhar, Idgham, dan Iqlab. Contoh penerapan: Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+        "teks": "Hafalkan dengan singkatan super cepat: Idgham Bighunnah ada 4 huruf disingkat \"YANMU\" (ي ن م و = Ya, Nun, Mim, Wau) yang dibaca lebur mendengung. Idgham Bilaghunnah ada 2 huruf yaitu Lam dan Ra (ل ر) dibaca lebur TANPA dengung. Sisanya sebanyak 15 huruf (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك) masuk ke Ikhfa Haqiqi yang dibaca SAMAR antara \"n\" dan \"ng\" sambil mendengung! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat). Selain itu, idgham Bilaghunnah (نْ + ر): مِنْ رَبِّهِمْ (mir-robbihim — lebur tanpa dengung). Istilah penting yang perlu diingat adalah \"Idgham Bighunnah\", yaitu meleburkan nun/tanwin ke huruf ي ن م و disertai dengung 2 harakat."
+      }
     },
     {
       "id": "btq-b1-s2-ur-10",
@@ -807,6 +827,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi, misalnya: Idgham Bilaghunnah (نْ + ر): مِنْ رَبِّهِمْ (mir-robbihim — lebur tanpa dengung). dan Ikhfa Haqiqi (نْ + ش): مِنْ شَرِّ (ming-syarri — samar + dengung)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "btq-b1-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_btq_mengaji_1797153992759.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi tanpa teks",
+        "caption": "Amati ilustrasi materi \"Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengelompokkan huruf Idgham (ي ن م و dan ل ر) serta 15 huruf Ikhfa Haqiqi dengan contoh lafal.), contoh nyatanya antara lain: Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat). dan Idgham Bilaghunnah (نْ + ر): مِنْ رَبِّهِمْ (mir-robbihim — lebur tanpa dengung).."
+    },
+    {
+      "id": "btq-b1-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbandingan Idgham Bighunnah, Bilaghunnah, dan Ikhfa Haqiqi",
+      "tabel": {
+        "judul": "Perbandingan Idgham Bighunnah, Bilaghunnah, dan Ikhfa Haqiqi",
+        "kolom": [
+          "Hukum Bacaan",
+          "Huruf Pertemuan",
+          "Cara Membaca"
+        ],
+        "baris": [
+          [
+            "Idgham Bighunnah (4)",
+            "ي ن م و (YANMU)",
+            "Lebur ke huruf depan + DENGUNG 2 harakat"
+          ],
+          [
+            "Idgham Bilaghunnah (2)",
+            "ل dan ر (Lam, Ra)",
+            "Lebur ke huruf depan TANPA dengung"
+          ],
+          [
+            "Ikhfa Haqiqi (15)",
+            "ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك",
+            "SAMAR + dengung 2 harakat"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbandingan Idgham Bighunnah, Bilaghunnah, dan Ikhfa Haqiqi\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Huruf Pertemuan\" antara baris pertama (\"Idgham Bighunnah (4)\") dan baris terakhir (\"Ikhfa Haqiqi (15)\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Idgham Bighunnah (4)\", keterangannya adalah \"ي ن م و (YANMU)\", sedangkan pada \"Ikhfa Haqiqi (15)\" keterangannya adalah \"ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Hukum Bacaan, Huruf Pertemuan, Cara Membaca), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "btq-b1-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi",
+      "bacaan": {
+        "judul": "Trik Menghafal 4+2+15 Huruf Tajwid",
+        "teks": "Hafalkan dengan singkatan super cepat: Idgham Bighunnah ada 4 huruf disingkat \"YANMU\" (ي ن م و = Ya, Nun, Mim, Wau) yang dibaca lebur mendengung. Idgham Bilaghunnah ada 2 huruf yaitu Lam dan Ra (ل ر) dibaca lebur TANPA dengung. Sisanya sebanyak 15 huruf (ت ث ج د ذ ز س ش ص ض ط ظ ف ق ك) masuk ke Ikhfa Haqiqi yang dibaca SAMAR antara \"n\" dan \"ng\" sambil mendengung!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Idgham artinya memasukkan/meleburkan; Bighunnah artinya dengan dengung. Langkah nyata: Idgham Bighunnah (نْ + ي): مَنْ يَعْمَلْ (may-ya’mal — lebur + dengung 2 harakat).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Idgham Bighunnah, Idgham Bilaghunnah, dan Ikhfa Haqiqi\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

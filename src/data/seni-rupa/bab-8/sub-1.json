@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal karya seni rupa tiga dimensi fungsional dari bahan bekas."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Membuat celengan sendiri menggabungkan dua manfaat sekaligus: mengurangi sampah plastik di lingkungan Sidoarjo dan menumbuhkan semangat menabung setiap hari."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "paragraf": [
+        "Untuk memahami Karya 3 Dimensi dan Bahan Daur Ulang (3R) secara luas dan langsung ke intinya, kenali kata kunci utamanya: 3 Dimensi (3D) (karya yang punya panjang, lebar, tinggi, dan volume); Kriya / Seni Terapan (karya seni yang indah sekaligus berguna dipakai sehari-hari); Reduce (mengurangi penggunaan barang yang cepat menjadi sampah). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Selain itu, Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel. Wawasan tambahan: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!"
+      ],
+      "poin": [
+        "Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume.",
+        "Celengan adalah karya seni rupa 3 dimensi terapan (indah dan berguna).",
+        "Prinsip 3R: Reduce (kurangi), Reuse (pakai ulang), Recycle (daur ulang).",
+        "Bahan bekas aman untuk celengan: botol plastik, kardus, tabung karton, kaleng tidak tajam."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"3 Dimensi (3D)\" dalam materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)!",
+        "jawaban": "3 Dimensi (3D) adalah karya yang punya panjang, lebar, tinggi, dan volume. Contoh: Celengan dan patung adalah karya 3 dimensi."
+      }
     }
   ],
   "tabel": {
@@ -774,14 +790,18 @@
     {
       "id": "seni-rupa-b8-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Barang bekas apa di rumahmu yang bisa diubah menjadi tempat menabung yang lucu?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R), misalnya: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Contoh penerapan: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+        "teks": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Contohnya dalam keseharian: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Wawasan tambahan: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Selain itu, kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel. Istilah penting yang perlu diingat adalah \"3 Dimensi (3D)\", yaitu karya yang punya panjang, lebar, tinggi, dan volume."
+      }
     },
     {
       "id": "seni-rupa-b8-s1-ur-10",
@@ -799,6 +819,70 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Karya 3 Dimensi dan Bahan Daur Ulang (3R), misalnya: Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel. dan Kardus bekas sepatu dibentuk menjadi celengan rumah kotak..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+    "teks": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Contohnya dalam keseharian: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.  Wawasan tambahan: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!"
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b8-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Karya 3 Dimensi dan Bahan Daur Ulang (3R) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Karya 3 Dimensi dan Bahan Daur Ulang (3R) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan ciri karya 3 dimensi, prinsip 3R, dan contoh bahan bekas aman untuk celengan.), contoh nyatanya antara lain: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing. dan Kaleng bekas susu/biskuit dibungkus kertas warna dan kain flanel.."
+    },
+    {
+      "id": "seni-rupa-b8-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Prinsip 3R dalam Seni Daur Ulang",
+      "tabel": {
+        "judul": "Prinsip 3R dalam Seni Daur Ulang",
+        "kolom": [
+          "Prinsip",
+          "Arti",
+          "Contoh oleh Siswa"
+        ],
+        "baris": [
+          [
+            "Reduce",
+            "Mengurangi sampah",
+            "Bawa kotak makan & botol minum sendiri"
+          ],
+          [
+            "Reuse",
+            "Memakai ulang",
+            "Pakai sisi kosong kertas bekas untuk coretan"
+          ],
+          [
+            "Recycle",
+            "Mendaur ulang",
+            "Ubah botol plastik/kaleng menjadi celengan hias"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Prinsip 3R dalam Seni Daur Ulang\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Arti\" antara baris pertama (\"Reduce\") dan baris terakhir (\"Recycle\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Reduce\", keterangannya adalah \"Mengurangi sampah\", sedangkan pada \"Recycle\" keterangannya adalah \"Mendaur ulang\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Prinsip, Arti, Contoh oleh Siswa), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b8-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Karya 3 Dimensi dan Bahan Daur Ulang (3R)",
+        "teks": "Karya seni rupa 3 dimensi (3D) adalah karya yang memiliki panjang, lebar, dan tinggi (volume), sehingga dapat dilihat dari berbagai arah. Celengan daur ulang adalah kriya 3D fungsional yang memanfaatkan barang bekas pakai. Contohnya dalam keseharian: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.  Wawasan tambahan: Sampah botol plastik membutuhkan waktu ratusan tahun untuk terurai di tanah, jadi mendaur ulangnya sangat membantu menjaga bumi!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Karya 2D hanya punya panjang & lebar (komik, lukisan); karya 3D punya panjang, lebar, tinggi/volume. Langkah nyata: Botol plastik bekas air mineral dihias menjadi celengan ikan bandeng atau kucing.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Karya 3 Dimensi dan Bahan Daur Ulang (3R)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

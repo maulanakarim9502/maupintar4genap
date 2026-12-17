@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Kearifan Lokal di Jawa Timur dan Nusantara",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi kearifan lokal yang berkembang di masyarakat sekitar dan manfaatnya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Kearifan Lokal di Jawa Timur dan Nusantara",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -87,6 +86,23 @@
       "latihanSingkat": {
         "pertanyaan": "Apa tujuan utama aturan adat Sasi di Maluku dan Papua bagi kelestarian laut?",
         "jawaban": "Memberi waktu istirahat agar ikan dan hasil laut dapat berkembang biak dan tidak habis."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Kearifan Lokal di Jawa Timur dan Nusantara",
+      "paragraf": [
+        "Untuk memahami Kearifan Lokal di Jawa Timur dan Nusantara secara luas dan langsung ke intinya, kenali kata kunci utamanya: Kearifan Lokal (kebiasaan bijak turun-temurun milik masyarakat suatu daerah); Tradisi (adat atau kebiasaan yang diwariskan dari generasi ke generasi); Subak (sistem pengairan sawah tradisional yang adil dari Bali). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial. Selain itu, Tradisi Nyadran / sedekah bumi-laut sebagai wujud syukur petani dan nelayan Sidoarjo atas hasil panen. Wawasan tambahan: Dalam Lelang Bandeng Sidoarjo, berat satu ekor ikan bandeng kawak (raksasa) peliharaan petambak bisa mencapai lebih dari 5 hingga 10 kilogram!"
+      ],
+      "poin": [
+        "Kearifan lokal adalah nilai luhur dan kebiasaan bijak turun-temurun di suatu daerah.",
+        "Contoh kearifan lokal Sidoarjo: tradisi Lelang Bandeng dan Nyadran (sedekah bumi/laut).",
+        "Subak (Bali) mengatur pembagian air sawah secara adil dan gotong royong.",
+        "Sasi (Maluku/Papua) menjaga kelestarian laut dan hutan dengan jeda waktu panen."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Kearifan Lokal\" dalam materi Kearifan Lokal di Jawa Timur dan Nusantara!",
+        "jawaban": "Kearifan Lokal adalah kebiasaan bijak turun-temurun milik masyarakat suatu daerah. Contoh: Kearifan lokal membantu menjaga kelestarian alam."
       }
     }
   ],
@@ -838,14 +854,18 @@
     {
       "id": "ipas-b7-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Kearifan Lokal di Jawa Timur dan Nusantara",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu mendengar tradisi Lelang Bandeng atau Nyadran di Kabupaten Sidoarjo?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Kearifan Lokal di Jawa Timur dan Nusantara\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Kearifan Lokal di Jawa Timur dan Nusantara, misalnya: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam. Contoh penerapan: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Kearifan Lokal di Jawa Timur dan Nusantara",
+        "teks": "Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam. Kearifan lokal lahir dari pengalaman panjang masyarakat hidup berdampingan dengan alamnya. Contohnya dalam keseharian: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial. Selain itu, tradisi Nyadran / sedekah bumi-laut sebagai wujud syukur petani dan nelayan Sidoarjo atas hasil panen. Istilah penting yang perlu diingat adalah \"Kearifan Lokal\", yaitu kebiasaan bijak turun-temurun milik masyarakat suatu daerah."
+      }
     },
     {
       "id": "ipas-b7-s1-ur-10",
@@ -863,6 +883,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Kearifan Lokal di Jawa Timur dan Nusantara, misalnya: Tradisi Nyadran / sedekah bumi-laut sebagai wujud syukur petani dan nelayan Sidoarjo atas hasil panen. dan Sistem pengairan Subak di Bali yang membagi air sawah secara adil dan gotong royong..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Kearifan Lokal di Jawa Timur dan Nusantara",
+    "teks": "Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam. Kearifan lokal lahir dari pengalaman panjang masyarakat hidup berdampingan dengan alamnya. Contohnya dalam keseharian: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial."
+  },
+  "latihanMateri": [
+    {
+      "id": "ipas-b7-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Kearifan Lokal di Jawa Timur dan Nusantara",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Kearifan Lokal di Jawa Timur dan Nusantara tanpa teks",
+        "caption": "Amati ilustrasi materi \"Kearifan Lokal di Jawa Timur dan Nusantara\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Kearifan Lokal di Jawa Timur dan Nusantara\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Kearifan Lokal di Jawa Timur dan Nusantara secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan pengertian, fungsi, dan contoh kearifan lokal di Sidoarjo/Jawa Timur serta Nusantara.), contoh nyatanya antara lain: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial. dan Tradisi Nyadran / sedekah bumi-laut sebagai wujud syukur petani dan nelayan Sidoarjo atas hasil panen.."
+    },
+    {
+      "id": "ipas-b7-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Contoh Kearifan Lokal Nusantara",
+      "tabel": {
+        "judul": "Contoh Kearifan Lokal Nusantara",
+        "kolom": [
+          "Nama Kearifan Lokal",
+          "Asal Daerah",
+          "Tujuan / Nilai Baik"
+        ],
+        "baris": [
+          [
+            "Lelang Bandeng & Nyadran",
+            "Sidoarjo, Jawa Timur",
+            "Syukur hasil tambak & berbagi sosial"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Pengairan sawah adil & bergotong royong"
+          ],
+          [
+            "Sasi",
+            "Maluku & Papua",
+            "Melindungi populasi ikan & hasil hutan"
+          ],
+          [
+            "Hutan Larangan Adat",
+            "Riau / Kalimantan / Baduy",
+            "Menjaga sumber air & paru-paru hutan"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Contoh Kearifan Lokal Nusantara\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Asal Daerah\" antara baris pertama (\"Lelang Bandeng & Nyadran\") dan baris terakhir (\"Hutan Larangan Adat\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Lelang Bandeng & Nyadran\", keterangannya adalah \"Sidoarjo, Jawa Timur\", sedangkan pada \"Hutan Larangan Adat\" keterangannya adalah \"Riau / Kalimantan / Baduy\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Kearifan Lokal, Asal Daerah, Tujuan / Nilai Baik), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b7-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Kearifan Lokal di Jawa Timur dan Nusantara",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Kearifan Lokal di Jawa Timur dan Nusantara",
+        "teks": "Kearifan lokal adalah nilai-nilai luhur, pengetahuan, adat istiadat, dan kebiasaan bijak yang tumbuh turun-temurun di masyarakat suatu daerah untuk menjaga keharmonisan manusia, sesama, dan alam. Kearifan lokal lahir dari pengalaman panjang masyarakat hidup berdampingan dengan alamnya. Contohnya dalam keseharian: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Kearifan lokal adalah nilai luhur dan kebiasaan bijak turun-temurun di suatu daerah. Langkah nyata: Lelang Bandeng tradisional di Sidoarjo saat peringatan Maulid Nabi yang hasilnya disalurkan untuk kegiatan sosial.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Kearifan Lokal di Jawa Timur dan Nusantara\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

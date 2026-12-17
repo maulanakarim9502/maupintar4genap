@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Asking About Transportation (\"How do you go...?\")",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menanyakan dan menjawab cara menuju suatu tempat dengan tepat."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Asking About Transportation (\"How do you go...?\")",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Semua kendaraan memakai kata depan \"by\" tanpa kata \"a/the\" (by car, by bus, by bike, by train). Hanya berjalan kaki yang memakai \"on foot\"!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Asking About Transportation (\"How do you go...?\")",
+      "paragraf": [
+        "Untuk memahami Asking About Transportation (\"How do you go...?\") secara luas dan langsung ke intinya, kenali kata kunci utamanya: How do you go...? (bagaimana / naik apa kamu pergi...?); by (naik / dengan (di depan nama kendaraan)); on foot (berjalan kaki). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat a: How do you go to school? B: I go to school by bike. Selain itu, A: How do you go to the market? B: I go to the market on foot. Wawasan tambahan: Berjalan kaki (on foot) dan bersepeda (by bike) ke sekolah yang dekat sangat menyehatkan dan tidak menimbulkan polusi udara!"
+      ],
+      "poin": [
+        "Pertanyaan: \"How do you go to school?\" = Naik apa kamu berangkat sekolah?",
+        "Jawaban memakai kendaraan: \"I go to ... by [kendaraan]\".",
+        "Jawaban berjalan kaki: \"I go to ... on foot\".",
+        "Contoh: by bike, by car, by bus, by motorcycle, by pedicab, by train."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"How do you go...?\" dalam materi Asking About Transportation (\"How do you go...?\")!",
+        "jawaban": "How do you go...? adalah bagaimana / naik apa kamu pergi...?. Contoh: How do you go to the library?"
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "bahasa-inggris-b11-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Asking About Transportation (\"How do you go...?\")",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: How do you go to school every morning?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Asking About Transportation (\"How do you go...?\")\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Asking About Transportation (\"How do you go...?\"), misalnya: A: How do you go to school? B: I go to school by bike.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki. Contoh penerapan: A: How do you go to school? B: I go to school by bike.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Asking About Transportation (\"How do you go...?\")",
+        "teks": "Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki. Semua kendaraan memakai kata depan \"by\" tanpa kata \"a/the\" (by car, by bus, by bike, by train). Hanya berjalan kaki yang memakai \"on foot\"! Contohnya dalam keseharian: A: How do you go to school? B: I go to school by bike. Wawasan tambahan: Berjalan kaki (on foot) dan bersepeda (by bike) ke sekolah yang dekat sangat menyehatkan dan tidak menimbulkan polusi udara! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: A: How do you go to school? B: I go to school by bike. Selain itu, a: How do you go to the market? B: I go to the market on foot. Istilah penting yang perlu diingat adalah \"How do you go...?\", yaitu bagaimana / naik apa kamu pergi...?."
+      }
     },
     {
       "id": "bahasa-inggris-b11-s2-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Asking About Transportation (\"How do you go...?\"), misalnya: A: How do you go to the market? B: I go to the market on foot. dan We go to Malang by train from Porong Station..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Asking About Transportation (\"How do you go...?\")",
+    "teks": "Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki. Semua kendaraan memakai kata depan \"by\" tanpa kata \"a/the\" (by car, by bus, by bike, by train). Hanya berjalan kaki yang memakai \"on foot\"! Contohnya dalam keseharian: A: How do you go to school? B: I go to school by bike.  Wawasan tambahan: Berjalan kaki (on foot) dan bersepeda (by bike) ke sekolah yang dekat sangat menyehatkan dan tidak menimbulkan polusi udara!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b11-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Asking About Transportation (\"How do you go...?\")",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Asking About Transportation (\"How do you go...?\") tanpa teks",
+        "caption": "Amati ilustrasi materi \"Asking About Transportation (\"How do you go...?\")\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Asking About Transportation (\"How do you go...?\")\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "A: How do you go to school? B: I go to school by bike. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Asking About Transportation (\"How do you go...?\") secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menggunakan dialog \"How do you go to ...?\" dan jawaban \"by + kendaraan\" atau \"on foot\".), contoh nyatanya antara lain: A: How do you go to school? B: I go to school by bike. dan A: How do you go to the market? B: I go to the market on foot.."
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Dialog Pendek Transportasi",
+      "tabel": {
+        "judul": "Dialog Pendek Transportasi",
+        "kolom": [
+          "Pertanyaan",
+          "Jawaban Benar",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "How do you go to school?",
+            "I go to school by bike.",
+            "Saya ke sekolah naik sepeda."
+          ],
+          [
+            "How do you go to the mosque?",
+            "I go to the mosque on foot.",
+            "Saya ke masjid berjalan kaki."
+          ],
+          [
+            "How do they go to Surabaya?",
+            "They go to Surabaya by train.",
+            "Mereka ke Surabaya naik kereta."
+          ],
+          [
+            "How do we go to Madura?",
+            "We go to Madura by car.",
+            "Kami ke Madura naik mobil."
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Dialog Pendek Transportasi\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Jawaban Benar\" antara baris pertama (\"How do you go to school?\") dan baris terakhir (\"How do we go to Madura?\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"How do you go to school?\", keterangannya adalah \"I go to school by bike.\", sedangkan pada \"How do we go to Madura?\" keterangannya adalah \"We go to Madura by car.\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Pertanyaan, Jawaban Benar, Arti), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b11-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Asking About Transportation (\"How do you go...?\")",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Asking About Transportation (\"How do you go...?\")",
+        "teks": "Untuk menanyakan kendaraan yang dipakai menuju suatu tempat, kita bertanya \"How do you go to [tempat]?\" dan menjawab \"I go to [tempat] by [kendaraan]\" atau \"on foot\" jika berjalan kaki. Semua kendaraan memakai kata depan \"by\" tanpa kata \"a/the\" (by car, by bus, by bike, by train). Hanya berjalan kaki yang memakai \"on foot\"! Contohnya dalam keseharian: A: How do you go to school? B: I go to school by bike.  Wawasan tambahan: Berjalan kaki (on foot) dan bersepeda (by bike) ke sekolah yang dekat sangat menyehatkan dan tidak menimbulkan polusi udara!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Pertanyaan: \"How do you go to school?\" = Naik apa kamu berangkat sekolah? Langkah nyata: A: How do you go to school? B: I go to school by bike.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Asking About Transportation (\"How do you go...?\")\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

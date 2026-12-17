@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Latihan Kelenturan dan Kelincahan",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mempraktikkan latihan kelenturan sendi dan kelincahan mengubah arah gerak."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Latihan Kelenturan dan Kelincahan",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Selain olahraga teratur, kebugaran jasmani juga ditentukan oleh makanan bergizi seimbang (4 sehat / Isi Piringku), minum air putih cukup, serta istirahat tidur 9–11 jam per malam untuk anak SD."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Latihan Kelenturan dan Kelincahan",
+      "paragraf": [
+        "Untuk memahami Latihan Kelenturan dan Kelincahan secara luas dan langsung ke intinya, kenali kata kunci utamanya: Kelenturan (kemampuan sendi bergerak secara luas dan tidak kaku); Kelincahan (kemampuan mengubah arah gerak secara cepat dan tepat); Shuttle Run (lari bolak-balik cepat antara dua titik berjarak dekat). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Selain itu, Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil. Wawasan tambahan: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!"
+      ],
+      "poin": [
+        "Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh.",
+        "Contoh latihan kelenturan: duduk mencium lutut dan peregangan otot.",
+        "Kelincahan (agilitas) adalah kemampuan mengubah arah dengan cepat tanpa jatuh.",
+        "Contoh latihan kelincahan: lari zig-zag dan lari bolak-balik (shuttle run)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Kelenturan\" dalam materi Latihan Kelenturan dan Kelincahan!",
+        "jawaban": "Kelenturan adalah kemampuan sendi bergerak secara luas dan tidak kaku. Contoh: Peregangan rutin meningkatkan kelenturan."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "pjok-b7-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Latihan Kelenturan dan Kelincahan",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Saat bermain kejar-kejaran, kemampuan apa yang membantumu cepat berbelok menghindari teman?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Latihan Kelenturan dan Kelincahan\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Latihan Kelenturan dan Kelincahan, misalnya: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Contoh penerapan: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Latihan Kelenturan dan Kelincahan",
+        "teks": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Contohnya dalam keseharian: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Wawasan tambahan: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Selain itu, kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil. Istilah penting yang perlu diingat adalah \"Kelenturan\", yaitu kemampuan sendi bergerak secara luas dan tidak kaku."
+      }
     },
     {
       "id": "pjok-b7-s2-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Latihan Kelenturan dan Kelincahan, misalnya: Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil. dan Kelincahan: lari zig-zag melewati deretan kerucut (cone) di lapangan sekolah..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Latihan Kelenturan dan Kelincahan",
+    "teks": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Contohnya dalam keseharian: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.  Wawasan tambahan: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!"
+  },
+  "latihanMateri": [
+    {
+      "id": "pjok-b7-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Latihan Kelenturan dan Kelincahan",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Latihan Kelenturan dan Kelincahan tanpa teks",
+        "caption": "Amati ilustrasi materi \"Latihan Kelenturan dan Kelincahan\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Latihan Kelenturan dan Kelincahan\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Latihan Kelenturan dan Kelincahan secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan contoh latihan kelenturan (mencium lutut) dan kelincahan (lari zig-zag, shuttle run).), contoh nyatanya antara lain: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu. dan Kelincahan: lari bolak-balik (shuttle run) memindahkan bola kecil.."
+    },
+    {
+      "id": "pjok-b7-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbandingan Latihan Kelenturan dan Kelincahan",
+      "tabel": {
+        "judul": "Perbandingan Latihan Kelenturan dan Kelincahan",
+        "kolom": [
+          "Unsur",
+          "Contoh Latihan",
+          "Manfaat"
+        ],
+        "baris": [
+          [
+            "Kelenturan",
+            "Duduk mencium lutut, sikap lilin/kayang ringan",
+            "Sendi lentur, mengurangi risiko cedera"
+          ],
+          [
+            "Kelincahan",
+            "Lari zig-zag, shuttle run (bolak-balik)",
+            "Cepat berbelok tanpa mudah jatuh"
+          ],
+          [
+            "Keseimbangan",
+            "Sikap kapal terbang, jalan di garis lurus",
+            "Tubuh stabil saat berdiri & bergerak"
+          ],
+          [
+            "Kecepatan",
+            "Lari cepat jarak pendek (sprint 30 m)",
+            "Menempuh jarak dalam waktu singkat"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbandingan Latihan Kelenturan dan Kelincahan\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Contoh Latihan\" antara baris pertama (\"Kelenturan\") dan baris terakhir (\"Kecepatan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Kelenturan\", keterangannya adalah \"Duduk mencium lutut, sikap lilin/kayang ringan\", sedangkan pada \"Kecepatan\" keterangannya adalah \"Lari cepat jarak pendek (sprint 30 m)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Unsur, Contoh Latihan, Manfaat), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pjok-b7-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Latihan Kelenturan dan Kelincahan",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Latihan Kelenturan dan Kelincahan",
+        "teks": "Kelenturan (fleksibilitas) adalah keleluasaan gerak sendi dan elastisitas otot. Kelincahan (agilitas) adalah kemampuan tubuh mengubah arah gerak dengan cepat tanpa kehilangan keseimbangan. Contohnya dalam keseharian: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.  Wawasan tambahan: Tidur cukup sangat penting bagi anak SD karena hormon pertumbuhan bekerja paling aktif saat kita tidur pulas di malam hari!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Kelenturan (fleksibilitas) adalah keleluasaan gerak persendian tubuh. Langkah nyata: Kelenturan: duduk selunjur mencium lutut, memutar pinggang, dan peregangan bahu.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Latihan Kelenturan dan Kelincahan\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

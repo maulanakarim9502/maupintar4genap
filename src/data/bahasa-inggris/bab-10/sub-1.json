@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Adverbs of Frequency (Always, Usually, Sometimes, Never)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menggunakan kata keterangan frekuensi untuk menyatakan kebiasaan sehari-hari."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Letakkan always, usually, sometimes, atau never tepat SEBELUM kata kerja utama! Contoh: \"I always study\" (bukan \"I study always\")."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "paragraf": [
+        "Untuk memahami Adverbs of Frequency (Always, Usually, Sometimes, Never) secara luas dan langsung ke intinya, kenali kata kunci utamanya: always (selalu (100% — setiap saat)); usually (biasanya (sering dilakukan)); sometimes (kadang-kadang (tidak selalu)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat i always pray five times a day. (Selalu — setiap hari.) Selain itu, We usually ride bicycles on Sunday morning. (Biasanya.) Wawasan tambahan: Kata \"never\" sudah bermakna negatif (\"tidak pernah\"), jadi jangan menulis \"don’t never\"!"
+      ],
+      "poin": [
+        "always = selalu (100%).",
+        "usually = biasanya (±80%).",
+        "sometimes = kadang-kadang (±50%).",
+        "never = tidak pernah (0%)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"always\" dalam materi Adverbs of Frequency (Always, Usually, Sometimes, Never)!",
+        "jawaban": "always adalah selalu (100% — setiap saat). Contoh: Dina always brings a water bottle."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "bahasa-inggris-b10-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Adverbs of Frequency (Always, Usually, Sometimes, Never)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apakah kamu selalu datang tepat waktu ke sekolah?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Adverbs of Frequency (Always, Usually, Sometimes, Never), misalnya: I always pray five times a day. (Selalu — setiap hari.)",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%). Contoh penerapan: I always pray five times a day. (Selalu — setiap hari.)",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+        "teks": "Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%). Letakkan always, usually, sometimes, atau never tepat SEBELUM kata kerja utama! Contoh: \"I always study\" (bukan \"I study always\"). Contohnya dalam keseharian: I always pray five times a day. (Selalu — setiap hari.) Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: I always pray five times a day. (Selalu — setiap hari.) Selain itu, we usually ride bicycles on Sunday morning. (Biasanya.) Istilah penting yang perlu diingat adalah \"always\", yaitu selalu (100% — setiap saat)."
+      }
     },
     {
       "id": "bahasa-inggris-b10-s1-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Adverbs of Frequency (Always, Usually, Sometimes, Never), misalnya: We usually ride bicycles on Sunday morning. (Biasanya.) dan Cici sometimes helps her mother make shrimp crackers. (Kadang-kadang.).",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+    "teks": "Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%). Letakkan always, usually, sometimes, atau never tepat SEBELUM kata kerja utama! Contoh: \"I always study\" (bukan \"I study always\"). Contohnya dalam keseharian: I always pray five times a day. (Selalu — setiap hari.)"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b10-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Adverbs of Frequency (Always, Usually, Sometimes, Never) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "I always pray five times a day. (Selalu — setiap hari.) Penerapan tersebut penting agar kita terbiasa menjalankan konsep Adverbs of Frequency (Always, Usually, Sometimes, Never) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan makna always, usually, sometimes, dan never serta posisinya dalam kalimat.), contoh nyatanya antara lain: I always pray five times a day. (Selalu — setiap hari.) dan We usually ride bicycles on Sunday morning. (Biasanya.)."
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tingkatan Adverbs of Frequency",
+      "tabel": {
+        "judul": "Tingkatan Adverbs of Frequency",
+        "kolom": [
+          "Kata",
+          "Arti Indonesia",
+          "Perkiraan Seringnya"
+        ],
+        "baris": [
+          [
+            "Always",
+            "Selalu",
+            "100% (7 hari/minggu)"
+          ],
+          [
+            "Usually",
+            "Biasanya",
+            "±80% (5–6 hari/minggu)"
+          ],
+          [
+            "Sometimes",
+            "Kadang-kadang",
+            "±50% (2–3 hari/minggu)"
+          ],
+          [
+            "Never",
+            "Tidak pernah",
+            "0% (0 hari/minggu)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tingkatan Adverbs of Frequency\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Arti Indonesia\" antara baris pertama (\"Always\") dan baris terakhir (\"Never\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Always\", keterangannya adalah \"Selalu\", sedangkan pada \"Never\" keterangannya adalah \"Tidak pernah\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Kata, Arti Indonesia, Perkiraan Seringnya), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b10-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Adverbs of Frequency (Always, Usually, Sometimes, Never)",
+        "teks": "Adverbs of frequency adalah kata keterangan yang menunjukkan seberapa sering suatu kebiasaan dilakukan: always (selalu 100%), usually (biasanya ~80%), sometimes (kadang-kadang ~50%), dan never (tidak pernah 0%). Letakkan always, usually, sometimes, atau never tepat SEBELUM kata kerja utama! Contoh: \"I always study\" (bukan \"I study always\"). Contohnya dalam keseharian: I always pray five times a day. (Selalu — setiap hari.)"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: always = selalu (100%). Langkah nyata: I always pray five times a day. (Selalu — setiap hari.)",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Adverbs of Frequency (Always, Usually, Sometimes, Never)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

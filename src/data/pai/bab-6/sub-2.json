@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami hadis tentang kewajiban menyambung silaturahmi dan menerapkannya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -852,14 +851,18 @@
     {
       "id": "pai-b6-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Bagaimana perasaanmu ketika berkunjung ke rumah kakek-nenek saat hari raya di Sidoarjo?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Hadis tentang Silaturahmi dan Menjaga Persaudaraan\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Hadis tentang Silaturahmi dan Menjaga Persaudaraan, misalnya: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Silaturahmi adalah kegiatan menyambung dan menjaga tali persaudaraan, kasih sayang, serta hubungan baik dengan keluarga, kerabat, guru, dan tetangga. Contoh penerapan: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+        "teks": "Silaturahmi adalah kegiatan menyambung dan menjaga tali persaudaraan, kasih sayang, serta hubungan baik dengan keluarga, kerabat, guru, dan tetangga. Silaturahmi merupakan salah satu akhlak paling terpuji dalam Islam. Rasulullah saw. Contohnya dalam keseharian: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan. Wawasan tambahan: Tradisi halalbihalal di Indonesia yang dilakukan setelah Idulfitri merupakan bentuk indah dari anjuran silaturahmi dan saling memaafkan. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan. Selain itu, menjenguk teman sekelas yang sedang sakit sambil mendoakan kesembuhannya. Istilah penting yang perlu diingat adalah \"Silaturahmi\", yaitu menyambung tali kasih sayang dan persaudaraan antarsesama."
+      }
     },
     {
       "id": "pai-b6-s2-ur-10",
@@ -877,6 +880,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Hadis tentang Silaturahmi dan Menjaga Persaudaraan, misalnya: Menjenguk teman sekelas yang sedang sakit sambil mendoakan kesembuhannya. dan Berbagi makanan khas seperti kue atau bandeng presto kepada tetangga dekat..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+    "teks": "Silaturahmi adalah kegiatan menyambung dan menjaga tali persaudaraan, kasih sayang, serta hubungan baik dengan keluarga, kerabat, guru, dan tetangga. Silaturahmi merupakan salah satu akhlak paling terpuji dalam Islam. Rasulullah saw. Contohnya dalam keseharian: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan.  Wawasan tambahan: Tradisi halalbihalal di Indonesia yang dilakukan setelah Idulfitri merupakan bentuk indah dari anjuran silaturahmi dan saling memaafkan."
+  },
+  "latihanMateri": [
+    {
+      "id": "pai-b6-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Hadis tentang Silaturahmi dan Menjaga Persaudaraan tanpa teks",
+        "caption": "Amati ilustrasi materi \"Hadis tentang Silaturahmi dan Menjaga Persaudaraan\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Hadis tentang Silaturahmi dan Menjaga Persaudaraan\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Hadis tentang Silaturahmi dan Menjaga Persaudaraan secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan arti, hikmah, dan cara nyata menyambung silaturahmi dalam kehidupan sehari-hari.), contoh nyatanya antara lain: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan. dan Menjenguk teman sekelas yang sedang sakit sambil mendoakan kesembuhannya.."
+    },
+    {
+      "id": "pai-b6-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Hikmah Silaturahmi dan Akibat Memutusnya",
+      "tabel": {
+        "judul": "Hikmah Silaturahmi dan Akibat Memutusnya",
+        "kolom": [
+          "Sikap",
+          "Dampak di Keluarga & Sekolah",
+          "Contoh Nyata"
+        ],
+        "baris": [
+          [
+            "Menyambung silaturahmi",
+            "Rezeki dilapangkan dan hidup berkah",
+            "Mengunjungi kakek-nenek"
+          ],
+          [
+            "Menjenguk yang sakit",
+            "Menumbuhkan empati dan kasih sayang",
+            "Membawa buah & mendoakan teman"
+          ],
+          [
+            "Saling memaafkan",
+            "Hati tenang dan persahabatan awet",
+            "Meminta maaf setelah berselisih"
+          ],
+          [
+            "Memutus silaturahmi",
+            "Timbul permusuhan dan dijauhi teman",
+            "Mendiamkan saudara karena marah"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Hikmah Silaturahmi dan Akibat Memutusnya\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Dampak di Keluarga & Sekolah\" antara baris pertama (\"Menyambung silaturahmi\") dan baris terakhir (\"Memutus silaturahmi\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Menyambung silaturahmi\", keterangannya adalah \"Rezeki dilapangkan dan hidup berkah\", sedangkan pada \"Memutus silaturahmi\" keterangannya adalah \"Timbul permusuhan dan dijauhi teman\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Sikap, Dampak di Keluarga & Sekolah, Contoh Nyata), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pai-b6-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Hadis tentang Silaturahmi dan Menjaga Persaudaraan",
+        "teks": "Silaturahmi adalah kegiatan menyambung dan menjaga tali persaudaraan, kasih sayang, serta hubungan baik dengan keluarga, kerabat, guru, dan tetangga. Silaturahmi merupakan salah satu akhlak paling terpuji dalam Islam. Rasulullah saw. Contohnya dalam keseharian: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan.  Wawasan tambahan: Tradisi halalbihalal di Indonesia yang dilakukan setelah Idulfitri merupakan bentuk indah dari anjuran silaturahmi dan saling memaafkan."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Silaturahmi artinya menyambung tali persaudaraan dan kasih sayang. Langkah nyata: Berkunjung ke rumah paman dan bibi di desa sebelah di Kecamatan Porong saat akhir pekan.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Hadis tentang Silaturahmi dan Menjaga Persaudaraan\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

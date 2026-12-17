@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Mengenal Wayang dan Prinsip Bayangan Cahaya",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal seni wayang Nusantara dan konsep bayangan dari sumber cahaya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Cahaya merambat lurus dan tidak dapat menembus benda gelap (karton). Jika wayang didekatkan ke sumber cahaya (senter), bayangan di layar tampak LEBIH BESAR. Jika didekatkan ke layar, bayangan tampak lebih kecil dan lebih tajam!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "paragraf": [
+        "Untuk memahami Mengenal Wayang dan Prinsip Bayangan Cahaya secara luas dan langsung ke intinya, kenali kata kunci utamanya: Dalang (seniman yang menggerakkan wayang dan menceritakan alur kisah); Kelir (layar kain putih tempat bayangan wayang dipantulkan); Blencong (lampu tradisional penerang pada pertunjukan wayang kulit). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus. Selain itu, Dalang memainkan tokoh wayang dengan iringan musik gamelan. Wawasan tambahan: Jawa Timur punya gaya wayang kulit khas bernama Wayang Kulit Gagrak Jawatimuran dengan iringan tari Remo di awal pertunjukan!"
+      ],
+      "poin": [
+        "Shadow puppet (wayang bayangan) memanfaatkan cahaya yang terhalang benda gelap.",
+        "Dalang adalah orang yang memainkan wayang dan membawakan cerita.",
+        "Kelir adalah layar putih tempat munculnya bayangan wayang.",
+        "Blencong adalah lampu penerang tradisional wayang kulit."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Dalang\" dalam materi Mengenal Wayang dan Prinsip Bayangan Cahaya!",
+        "jawaban": "Dalang adalah seniman yang menggerakkan wayang dan menceritakan alur kisah. Contoh: Dalang pandai menirukan berbagai suara tokoh."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "seni-rupa-b10-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Wayang dan Prinsip Bayangan Cahaya",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu membuat bayangan burung dengan kedua tanganmu di depan cahaya senter?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal Wayang dan Prinsip Bayangan Cahaya, misalnya: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup. Contoh penerapan: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+        "teks": "Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup. Cahaya merambat lurus dan tidak dapat menembus benda gelap (karton). Jika wayang didekatkan ke sumber cahaya (senter), bayangan di layar tampak LEBIH BESAR. Contohnya dalam keseharian: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus. Selain itu, dalang memainkan tokoh wayang dengan iringan musik gamelan. Istilah penting yang perlu diingat adalah \"Dalang\", yaitu seniman yang menggerakkan wayang dan menceritakan alur kisah."
+      }
     },
     {
       "id": "seni-rupa-b10-s1-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal Wayang dan Prinsip Bayangan Cahaya, misalnya: Dalang memainkan tokoh wayang dengan iringan musik gamelan. dan Wayang kardus/karton sederhana buatan siswa kelas 4 disinari senter HP atau lampu belajar..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+    "teks": "Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup. Cahaya merambat lurus dan tidak dapat menembus benda gelap (karton). Jika wayang didekatkan ke sumber cahaya (senter), bayangan di layar tampak LEBIH BESAR. Contohnya dalam keseharian: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus."
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b10-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Mengenal Wayang dan Prinsip Bayangan Cahaya tanpa teks",
+        "caption": "Amati ilustrasi materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Mengenal Wayang dan Prinsip Bayangan Cahaya\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Mengenal Wayang dan Prinsip Bayangan Cahaya secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan unsur pementasan wayang (dalang, kelir, blencong, wayang) dan sifat bayangan.), contoh nyatanya antara lain: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus. dan Dalang memainkan tokoh wayang dengan iringan musik gamelan.."
+    },
+    {
+      "id": "seni-rupa-b10-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+      "tabel": {
+        "judul": "Perlengkapan Pertunjukan Wayang Tradisional vs Kelas",
+        "kolom": [
+          "Unsur",
+          "Wayang Kulit Asli",
+          "Shadow Puppet Kelas 4"
+        ],
+        "baris": [
+          [
+            "Tokoh wayang",
+            "Kulit kerbau/sapi pahat",
+            "Karton hitam / kardus tipis"
+          ],
+          [
+            "Tangkai (gapit)",
+            "Tanduk kerbau / bambu",
+            "Sumpit bambu / tusuk sate tumpul"
+          ],
+          [
+            "Layar (kelir)",
+            "Kain putih lebar berbingkai",
+            "Kertas putih / kain tipis + kardus"
+          ],
+          [
+            "Lampu (blencong)",
+            "Lampu minyak / listrik sorot",
+            "Senter atau lampu belajar"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perlengkapan Pertunjukan Wayang Tradisional vs Kelas\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Wayang Kulit Asli\" antara baris pertama (\"Tokoh wayang\") dan baris terakhir (\"Lampu (blencong)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Tokoh wayang\", keterangannya adalah \"Kulit kerbau/sapi pahat\", sedangkan pada \"Lampu (blencong)\" keterangannya adalah \"Lampu minyak / listrik sorot\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Unsur, Wayang Kulit Asli, Shadow Puppet Kelas 4), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b10-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Mengenal Wayang dan Prinsip Bayangan Cahaya",
+        "teks": "Shadow puppet (wayang bayangan) adalah seni pertunjukan boneka datar yang dimainkan di antara sumber cahaya dan layar putih tipis sehingga menghasilkan siluet bayangan yang hidup. Cahaya merambat lurus dan tidak dapat menembus benda gelap (karton). Jika wayang didekatkan ke sumber cahaya (senter), bayangan di layar tampak LEBIH BESAR. Contohnya dalam keseharian: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Shadow puppet (wayang bayangan) memanfaatkan cahaya yang terhalang benda gelap. Langkah nyata: Wayang kulit tradisional Jawa Timur yang terbuat dari kulit kerbau/sapi yang dipahat halus.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Mengenal Wayang dan Prinsip Bayangan Cahaya\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Membaca dan Membuat Piktogram (Diagram Gambar)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik dapat mengurutkan, membandingkan, menyajikan, dan menganalisis data dalam bentuk piktogram."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -85,6 +84,23 @@
         "SELALU periksa keterangan skala di bawah piktogram terlebih dahulu! Jangan langsung menghitung banyaknya gambar saja jika 1 gambar mewakili 2, 5, atau 10 satuan.",
         "Kalikan jumlah gambar dengan nilai skalanya. Contoh: 6 gambar × 5 siswa = 30 siswa."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "paragraf": [
+        "Untuk memahami Membaca dan Membuat Piktogram (Diagram Gambar) secara luas dan langsung ke intinya, kenali kata kunci utamanya: Data (keterangan atau fakta nyata hasil pengamatan/pengukuran); Piktogram (diagram yang menyajikan data menggunakan gambar/simbol); Skala / Keterangan (nilai jumlah yang diwakili oleh satu gambar simbol). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo. Selain itu, Jika hari Senin ada 3 gambar ikan, artinya panen 3 × 10 = 30 kg. Wawasan tambahan: Piktogram banyak dipakai di koran anak, poster kesehatan, dan infografik karena otak manusia memproses gambar lebih cepat daripada angka polos."
+      ],
+      "poin": [
+        "Piktogram disebut juga diagram gambar karena menyajikan data dengan simbol gambar.",
+        "Langkah pertama membaca piktogram adalah melihat keterangan skala (nilai 1 gambar).",
+        "Rumus nilai data = banyak gambar × nilai 1 gambar.",
+        "Setengah gambar mewakili setengah dari nilai skalanya."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Data\" dalam materi Membaca dan Membuat Piktogram (Diagram Gambar)!",
+        "jawaban": "Data adalah keterangan atau fakta nyata hasil pengamatan/pengukuran. Contoh: Guru mencatat data tinggi badan siswa kelas 4."
+      }
     }
   ],
   "tabel": {
@@ -882,14 +898,18 @@
     {
       "id": "matematika-b6-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Membaca dan Membuat Piktogram (Diagram Gambar)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa data penjualan ikan bandeng lebih cepat dibaca lewat gambar dibanding kalimat panjang?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Membaca dan Membuat Piktogram (Diagram Gambar)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Membaca dan Membuat Piktogram (Diagram Gambar), misalnya: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala. Contoh penerapan: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Membaca dan Membuat Piktogram (Diagram Gambar)",
+        "teks": "Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala. SELALU periksa keterangan skala di bawah piktogram terlebih dahulu! Jangan langsung menghitung banyaknya gambar saja jika 1 gambar mewakili 2, 5, atau 10 satuan. Kalikan jumlah gambar dengan nilai skalanya. Contohnya dalam keseharian: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo. Selain itu, jika hari Senin ada 3 gambar ikan, artinya panen 3 × 10 = 30 kg. Istilah penting yang perlu diingat adalah \"Data\", yaitu keterangan atau fakta nyata hasil pengamatan/pengukuran."
+      }
     },
     {
       "id": "matematika-b6-s1-ur-10",
@@ -907,6 +927,96 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Membaca dan Membuat Piktogram (Diagram Gambar), misalnya: Jika hari Senin ada 3 gambar ikan, artinya panen 3 × 10 = 30 kg. dan Setengah gambar ikan (jika 1 gambar = 10 kg) mewakili 5 kg..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Membaca dan Membuat Piktogram (Diagram Gambar)",
+    "teks": "Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala. SELALU periksa keterangan skala di bawah piktogram terlebih dahulu! Jangan langsung menghitung banyaknya gambar saja jika 1 gambar mewakili 2, 5, atau 10 satuan. Kalikan jumlah gambar dengan nilai skalanya. Contohnya dalam keseharian: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo."
+  },
+  "latihanMateri": [
+    {
+      "id": "matematika-b6-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Diagram: Piktogram Panen Ikan Bandeng (1 simbol = 5 kg)",
+      "svgVisual": {
+        "jenis": "piktogram",
+        "judul": "Piktogram Panen Ikan Bandeng (1 simbol = 5 kg)",
+        "keterangan": "Senin 20 kg, Selasa 30 kg, Rabu 15 kg, Kamis 25 kg. Total = 90 kg.",
+        "data": {
+          "scale": 5,
+          "rows": [
+            [
+              "Senin",
+              4
+            ],
+            [
+              "Selasa",
+              6
+            ],
+            [
+              "Rabu",
+              3
+            ],
+            [
+              "Kamis",
+              5
+            ]
+          ]
+        }
+      },
+      "pertanyaan": "Perhatikan diagram visual \"Piktogram Panen Ikan Bandeng (1 simbol = 5 kg)\" di atas! Jelaskan informasi utama yang ditunjukkan oleh diagram tersebut dan kaitannya dengan materi Membaca dan Membuat Piktogram (Diagram Gambar)!",
+      "jawaban": "Senin 20 kg, Selasa 30 kg, Rabu 15 kg, Kamis 25 kg. Total = 90 kg.",
+      "pembahasan": "Diagram menunjukkan: Senin 20 kg, Selasa 30 kg, Rabu 15 kg, Kamis 25 kg. Total = 90 kg.. Hal ini membantu kita memahami tujuan pembelajaran: Menghitung nilai data pada piktogram ketika 1 simbol mewakili lebih dari 1 satuan (skala)."
+    },
+    {
+      "id": "matematika-b6-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+      "tabel": {
+        "judul": "Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)",
+        "kolom": [
+          "Hari",
+          "Banyak Gambar Ikan",
+          "Hasil Panen (kg)"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "4 gambar",
+            "4 × 5 = 20 kg"
+          ],
+          [
+            "Selasa",
+            "6 gambar",
+            "6 × 5 = 30 kg"
+          ],
+          [
+            "Rabu",
+            "3 gambar",
+            "3 × 5 = 15 kg"
+          ],
+          [
+            "Kamis",
+            "5 gambar",
+            "5 × 5 = 25 kg"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Contoh Data Panen Bandeng Pak Budi (1 Ikan = 5 kg)\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Banyak Gambar Ikan\" antara baris pertama (\"Senin\") dan baris terakhir (\"Kamis\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Senin\", keterangannya adalah \"4 gambar\", sedangkan pada \"Kamis\" keterangannya adalah \"5 gambar\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Hari, Banyak Gambar Ikan, Hasil Panen (kg)), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "matematika-b6-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Membaca dan Membuat Piktogram (Diagram Gambar)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Membaca dan Membuat Piktogram (Diagram Gambar)",
+        "teks": "Piktogram (diagram gambar) adalah cara menyajikan data menggunakan simbol atau gambar yang mewakili jumlah tertentu sesuai keterangan skala. SELALU periksa keterangan skala di bawah piktogram terlebih dahulu! Jangan langsung menghitung banyaknya gambar saja jika 1 gambar mewakili 2, 5, atau 10 satuan. Kalikan jumlah gambar dengan nilai skalanya. Contohnya dalam keseharian: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Piktogram disebut juga diagram gambar karena menyajikan data dengan simbol gambar. Langkah nyata: 1 gambar ikan bandeng mewakili 10 kg hasil panen tambak Sidoarjo.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Membaca dan Membuat Piktogram (Diagram Gambar)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

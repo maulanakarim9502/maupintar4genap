@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengaitkan kondisi geografis dengan kekayaan sumber daya alam serta mata pencaharian masyarakat daerahnya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Mengapa minyak bumi dan batu bara termasuk SDA yang tidak dapat diperbarui?",
         "jawaban": "Karena jumlahnya terbatas di alam dan membutuhkan waktu jutaan tahun untuk terbentuk kembali."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "paragraf": [
+        "Untuk memahami Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku secara luas dan langsung ke intinya, kenali kata kunci utamanya: Mata Pencaharian (pekerjaan utama penduduk untuk memenuhi kebutuhan hidup); Tambak Air Payau (kolam budidaya pesisir berisi campuran air tawar sungai dan air laut); SDA Dapat Diperbarui (kekayaan alam yang bisa pulih/terbentuk kembali relatif cepat). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis. Selain itu, Sentra ekonomi kreatif lokal: perajin tas, koper, dan sepatu kulit di Kecamatan Tanggulangin. Wawasan tambahan: Pada lambang resmi Kabupaten Sidoarjo tergambar ikan bandeng dan udang sebagai simbol kebanggaan potensi perikanan daerah!"
+      ],
+      "poin": [
+        "Bentang alam suatu daerah memengaruhi jenis mata pencaharian penduduknya.",
+        "SDA dapat diperbarui: ikan, tumbuhan, air, angin; SDA tidak dapat diperbarui: minyak bumi, batu bara, logam.",
+        "Ikon hasil tambak unggulan Kabupaten Sidoarjo adalah ikan bandeng dan udang.",
+        "Produk olahan khas Sidoarjo: kerupuk udang, petis, bandeng asap, dan otak-otak bandeng."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Mata Pencaharian\" dalam materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku!",
+        "jawaban": "Mata Pencaharian adalah pekerjaan utama penduduk untuk memenuhi kebutuhan hidup. Contoh: Tambak bandeng menjadi mata pencaharian penting di Sidoarjo."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "ipas-b5-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa banyak warga pesisir timur Sidoarjo bekerja sebagai petambak ikan bandeng dan udang?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, misalnya: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya. Contoh penerapan: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+        "teks": "Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya. Alam memberi petunjuk pekerjaan bagi manusia. Contohnya dalam keseharian: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis. Selain itu, sentra ekonomi kreatif lokal: perajin tas, koper, dan sepatu kulit di Kecamatan Tanggulangin. Istilah penting yang perlu diingat adalah \"Mata Pencaharian\", yaitu pekerjaan utama penduduk untuk memenuhi kebutuhan hidup."
+      }
     },
     {
       "id": "ipas-b5-s2-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku, misalnya: Sentra ekonomi kreatif lokal: perajin tas, koper, dan sepatu kulit di Kecamatan Tanggulangin. dan Dataran tinggi (Batu/Malang): petani sayur, teh, buah apel, serta peternak sapi perah..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+    "teks": "Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya. Alam memberi petunjuk pekerjaan bagi manusia. Contohnya dalam keseharian: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis."
+  },
+  "latihanMateri": [
+    {
+      "id": "ipas-b5-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_sidoarjo_ipas_1796682025840.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku tanpa teks",
+        "caption": "Amati ilustrasi materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan SDA dapat diperbarui/tidak dapat diperbarui dan menjelaskan mata pencaharian khas Sidoarjo serta bentang alam.), contoh nyatanya antara lain: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis. dan Sentra ekonomi kreatif lokal: perajin tas, koper, dan sepatu kulit di Kecamatan Tanggulangin.."
+    },
+    {
+      "id": "ipas-b5-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Hubungan Bentang Alam dan Mata Pencaharian",
+      "tabel": {
+        "judul": "Hubungan Bentang Alam dan Mata Pencaharian",
+        "kolom": [
+          "Bentang Alam",
+          "Ciri Utama",
+          "Contoh Mata Pencaharian"
+        ],
+        "baris": [
+          [
+            "Pesisir & Tambak",
+            "Air payau, dekat muara/laut",
+            "Petambak bandeng/udang, nelayan, pembuat garam"
+          ],
+          [
+            "Dataran Rendah",
+            "Landai & tanah subur (0–200 mdpl)",
+            "Petani padi, pedagang, pekerja industri, perajin kulit"
+          ],
+          [
+            "Dataran Tinggi",
+            "Udara sejuk (>500 mdpl)",
+            "Petani teh/sayur/buah, peternak sapi perah"
+          ],
+          [
+            "Perkotaan",
+            "Pusat jasa & perkantoran",
+            "Guru, dokter, pegawai, sopir, pedagang"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Hubungan Bentang Alam dan Mata Pencaharian\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Ciri Utama\" antara baris pertama (\"Pesisir & Tambak\") dan baris terakhir (\"Perkotaan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pesisir & Tambak\", keterangannya adalah \"Air payau, dekat muara/laut\", sedangkan pada \"Perkotaan\" keterangannya adalah \"Pusat jasa & perkantoran\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bentang Alam, Ciri Utama, Contoh Mata Pencaharian), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "ipas-b5-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku",
+        "teks": "Potensi sumber daya alam (SDA) adalah kekayaan alam yang tersedia di suatu wilayah—baik yang dapat diperbarui (ikan, padi, air, hutan) maupun tidak dapat diperbarui (minyak bumi, batu bara, logam)—yang memengaruhi mata pencaharian penduduknya. Alam memberi petunjuk pekerjaan bagi manusia. Contohnya dalam keseharian: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Bentang alam suatu daerah memengaruhi jenis mata pencaharian penduduknya. Langkah nyata: Pesisir & dataran rendah Sidoarjo: tambak ikan bandeng dan udang berair payau, petani padi, pengolah kerupuk udang & petis.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Potensi Sumber Daya Alam dan Mata Pencaharian Daerahku\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

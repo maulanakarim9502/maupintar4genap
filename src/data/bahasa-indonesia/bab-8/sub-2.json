@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Paragraf Deduktif, Induktif, dan Campuran",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menentukan ide pokok dan jenis paragraf berdasarkan letak kalimat utamanya."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Paragraf Deduktif, Induktif, dan Campuran",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "paragraf": [
         "Bacalah kalimat pertama dan kalimat terakhir terlebih dahulu! Jika kalimat terakhir berisi kesimpulan dengan kata \"Jadi,\", \"Oleh karena itu,\", atau \"Dengan demikian,\", periksa apakah kalimat pertama bersifat khusus (induktif) atau juga umum (campuran)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Paragraf Deduktif, Induktif, dan Campuran",
+      "paragraf": [
+        "Untuk memahami Paragraf Deduktif, Induktif, dan Campuran secara luas dan langsung ke intinya, kenali kata kunci utamanya: Kalimat Utama (kalimat yang memuat gagasan pokok dalam sebuah paragraf); Kalimat Penjelas (kalimat yang mendukung atau merinci kalimat utama); Paragraf Deduktif (paragraf dengan kalimat utama terletak di awal paragraf). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Selain itu, Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\" Wawasan tambahan: Dalam surat kabar dan buku pelajaran, paragraf deduktif paling sering dipakai karena pembaca bisa langsung menangkap inti bacaan sejak kalimat pertama."
+      ],
+      "poin": [
+        "Ide pokok (gagasan utama) berada di dalam kalimat utama.",
+        "Kalimat penjelas berfungsi menjelaskan dan merinci kalimat utama.",
+        "Paragraf DEDUKTIF: kalimat utama di AWAL paragraf (pola umum–khusus).",
+        "Paragraf INDUKTIF: kalimat utama di AKHIR paragraf (pola khusus–umum)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Kalimat Utama\" dalam materi Paragraf Deduktif, Induktif, dan Campuran!",
+        "jawaban": "Kalimat Utama adalah kalimat yang memuat gagasan pokok dalam sebuah paragraf. Contoh: Satu paragraf memiliki satu gagasan pokok."
+      }
     }
   ],
   "tabel": {
@@ -778,14 +794,18 @@
     {
       "id": "bahasa-indonesia-b8-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Paragraf Deduktif, Induktif, dan Campuran",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Di bagian mana biasanya letak kalimat terpenting dalam sebuah paragraf?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Paragraf Deduktif, Induktif, dan Campuran\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Paragraf Deduktif, Induktif, dan Campuran, misalnya: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Berdasarkan letak kalimat utamanya, paragraf dibedakan menjadi tiga: paragraf deduktif (kalimat utama di awal), paragraf induktif (kalimat utama di akhir), dan paragraf campuran (kalimat utama di awal dan ditegaskan kembali di akhir). Contoh penerapan: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Paragraf Deduktif, Induktif, dan Campuran",
+        "teks": "Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Selain itu, induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\" Istilah penting yang perlu diingat adalah \"Kalimat Utama\", yaitu kalimat yang memuat gagasan pokok dalam sebuah paragraf."
+      }
     },
     {
       "id": "bahasa-indonesia-b8-s2-ur-10",
@@ -803,6 +823,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Paragraf Deduktif, Induktif, dan Campuran, misalnya: Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\" dan Campuran: \"Membaca buku banyak manfaatnya. Wawasan bertambah luas. Jadi, rajin membaca sangat berguna.\".",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "bahasa-indonesia-b8-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Paragraf Deduktif, Induktif, dan Campuran",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Paragraf Deduktif, Induktif, dan Campuran tanpa teks",
+        "caption": "Amati ilustrasi materi \"Paragraf Deduktif, Induktif, dan Campuran\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Paragraf Deduktif, Induktif, dan Campuran\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" Penerapan tersebut penting agar kita terbiasa menjalankan konsep Paragraf Deduktif, Induktif, dan Campuran secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan paragraf deduktif, induktif, dan campuran dalam teks bacaan.), contoh nyatanya antara lain: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\" dan Induktif: \"Sayur mengandung vitamin. Ikan kaya protein. Oleh karena itu, makanlah gizi seimbang.\"."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+      "tabel": {
+        "judul": "Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama",
+        "kolom": [
+          "Jenis Paragraf",
+          "Letak Kalimat Utama",
+          "Pola Pengembangan"
+        ],
+        "baris": [
+          [
+            "Deduktif",
+            "Awal paragraf (Depan)",
+            "Umum → Khusus"
+          ],
+          [
+            "Induktif",
+            "Akhir paragraf (Belakang)",
+            "Khusus → Umum (kesimpulan)"
+          ],
+          [
+            "Campuran",
+            "Awal dan Akhir paragraf",
+            "Umum → Khusus → Umum"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tiga Jenis Paragraf Berdasarkan Letak Kalimat Utama\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Letak Kalimat Utama\" antara baris pertama (\"Deduktif\") dan baris terakhir (\"Campuran\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Deduktif\", keterangannya adalah \"Awal paragraf (Depan)\", sedangkan pada \"Campuran\" keterangannya adalah \"Awal dan Akhir paragraf\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Jenis Paragraf, Letak Kalimat Utama, Pola Pengembangan), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-indonesia-b8-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Paragraf Deduktif, Induktif, dan Campuran",
+      "bacaan": {
+        "judul": "Trik Cepat Deduktif vs Induktif: DE-pan vs IN-duk Akhir",
+        "teks": "Cukup ingat dua kode singkat ini! DEDUKTIF = DEpan (kalimat utama di awal paragraf, pola Umum → Khusus). INDUKTIF = INduk di akhir (kalimat utama berada di akhir sebagai kesimpulan dengan kata \"Jadi,\" atau \"Oleh karena itu,\", pola Khusus → Umum). Jika awal dan akhir sama-sama menegaskan ide pokok, disebut paragraf CAMPURAN."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Ide pokok (gagasan utama) berada di dalam kalimat utama. Langkah nyata: Deduktif: \"Olahraga pagi sangat menyehatkan. Tubuh menjadi bugar. Pikiran pun terasa segar.\"",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Paragraf Deduktif, Induktif, dan Campuran\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

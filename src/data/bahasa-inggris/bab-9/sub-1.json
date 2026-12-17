@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Daily Activities (Kegiatan Sehari-Hari)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menyebutkan kosakata aktivitas harian dari pagi hingga malam dalam Bahasa Inggris."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Daily Activities (Kegiatan Sehari-Hari)",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Gunakan \"in the morning\" (pagi), \"in the afternoon\" (siang/sore), \"in the evening\" (petang/malam awal), dan \"at night\" (malam hari). Untuk menyebut jam spesifik, selalu gunakan kata depan \"at\" (contoh: at six o’clock)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Daily Activities (Kegiatan Sehari-Hari)",
+      "paragraf": [
+        "Untuk memahami Daily Activities (Kegiatan Sehari-Hari) secara luas dan langsung ke intinya, kenali kata kunci utamanya: get up / wake up (bangun tidur); take a bath (mandi); have breakfast (sarapan pagi). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat i get up at five o’clock in the morning. Selain itu, I take a bath and brush my teeth. Wawasan tambahan: Sarapan pagi (\"breakfast\") berasal dari kata \"break\" (memutus) dan \"fast\" (puasa) karena kita tidak makan semalaman saat tidur!"
+      ],
+      "poin": [
+        "get up = bangun tidur; go to bed = tidur.",
+        "take a bath = mandi; brush my teeth = menggosok gigi.",
+        "have breakfast = sarapan; have lunch = makan siang; have dinner = makan malam.",
+        "go to school = berangkat sekolah; go home = pulang sekolah."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"get up / wake up\" dalam materi Daily Activities (Kegiatan Sehari-Hari)!",
+        "jawaban": "get up / wake up adalah bangun tidur. Contoh: Made gets up at 5 o’clock."
+      }
     }
   ],
   "tabel": {
@@ -904,14 +920,18 @@
     {
       "id": "bahasa-inggris-b9-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Daily Activities (Kegiatan Sehari-Hari)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apa kegiatan pertamamu setelah bangun tidur di pagi hari?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Daily Activities (Kegiatan Sehari-Hari)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Daily Activities (Kegiatan Sehari-Hari), misalnya: I get up at five o’clock in the morning.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night). Contoh penerapan: I get up at five o’clock in the morning.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Daily Activities (Kegiatan Sehari-Hari)",
+        "teks": "Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night). Gunakan \"in the morning\" (pagi), \"in the afternoon\" (siang/sore), \"in the evening\" (petang/malam awal), dan \"at night\" (malam hari). Contohnya dalam keseharian: I get up at five o’clock in the morning. Wawasan tambahan: Sarapan pagi (\"breakfast\") berasal dari kata \"break\" (memutus) dan \"fast\" (puasa) karena kita tidak makan semalaman saat tidur! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: I get up at five o’clock in the morning. Selain itu, i take a bath and brush my teeth. Istilah penting yang perlu diingat adalah \"get up / wake up\", yaitu bangun tidur."
+      }
     },
     {
       "id": "bahasa-inggris-b9-s1-ur-10",
@@ -929,6 +949,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Daily Activities (Kegiatan Sehari-Hari), misalnya: I take a bath and brush my teeth. dan I have breakfast with fried milkfish (bandeng goreng) at 06.00..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Daily Activities (Kegiatan Sehari-Hari)",
+    "teks": "Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night). Gunakan \"in the morning\" (pagi), \"in the afternoon\" (siang/sore), \"in the evening\" (petang/malam awal), dan \"at night\" (malam hari). Contohnya dalam keseharian: I get up at five o’clock in the morning.  Wawasan tambahan: Sarapan pagi (\"breakfast\") berasal dari kata \"break\" (memutus) dan \"fast\" (puasa) karena kita tidak makan semalaman saat tidur!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b9-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Daily Activities (Kegiatan Sehari-Hari)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Daily Activities (Kegiatan Sehari-Hari) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Daily Activities (Kegiatan Sehari-Hari)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Daily Activities (Kegiatan Sehari-Hari)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "I get up at five o’clock in the morning. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Daily Activities (Kegiatan Sehari-Hari) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menggunakan frasa kerja harian (get up, take a bath, have breakfast, study, go to bed) dalam kalimat sederhana.), contoh nyatanya antara lain: I get up at five o’clock in the morning. dan I take a bath and brush my teeth.."
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Kosakata Daily Activities",
+      "tabel": {
+        "judul": "Kosakata Daily Activities",
+        "kolom": [
+          "Bahasa Inggris",
+          "Arti Indonesia",
+          "Waktu Umum"
+        ],
+        "baris": [
+          [
+            "Get up & pray",
+            "Bangun tidur & berdoa/salat",
+            "In the morning"
+          ],
+          [
+            "Take a bath",
+            "Mandi",
+            "Morning & afternoon"
+          ],
+          [
+            "Go to school",
+            "Berangkat ke sekolah",
+            "In the morning"
+          ],
+          [
+            "Do homework",
+            "Mengerjakan PR",
+            "In the evening"
+          ],
+          [
+            "Water the flowers",
+            "Menyiram bunga",
+            "In the afternoon"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Kosakata Daily Activities\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Arti Indonesia\" antara baris pertama (\"Get up & pray\") dan baris terakhir (\"Water the flowers\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"Get up & pray\", keterangannya adalah \"Bangun tidur & berdoa/salat\", sedangkan pada \"Water the flowers\" keterangannya adalah \"Menyiram bunga\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bahasa Inggris, Arti Indonesia, Waktu Umum), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b9-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Daily Activities (Kegiatan Sehari-Hari)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Daily Activities (Kegiatan Sehari-Hari)",
+        "teks": "Daily activities adalah kegiatan rutin yang kita lakukan setiap hari mulai dari bangun tidur di pagi hari (morning), siang (afternoon), sore (evening), sampai tidur di malam hari (night). Gunakan \"in the morning\" (pagi), \"in the afternoon\" (siang/sore), \"in the evening\" (petang/malam awal), dan \"at night\" (malam hari). Contohnya dalam keseharian: I get up at five o’clock in the morning.  Wawasan tambahan: Sarapan pagi (\"breakfast\") berasal dari kata \"break\" (memutus) dan \"fast\" (puasa) karena kita tidak makan semalaman saat tidur!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: get up = bangun tidur; go to bed = tidur. Langkah nyata: I get up at five o’clock in the morning.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Daily Activities (Kegiatan Sehari-Hari)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

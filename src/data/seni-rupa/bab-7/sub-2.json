@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Langkah Membuat Komik Strip Bertema Lokal",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menciptakan karya komik sederhana tentang kehidupan sahabat dan keluarga."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Langkah Membuat Komik Strip Bertema Lokal",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Tulislah teks dialog dahulu sebelum menggambar lingkaran balon katanya, supaya tulisanmu tidak berdesakan atau keluar dari balon! Baca komik di Indonesia berurutan dari kiri ke kanan, atas ke bawah."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Langkah Membuat Komik Strip Bertema Lokal",
+      "paragraf": [
+        "Untuk memahami Langkah Membuat Komik Strip Bertema Lokal secara luas dan langsung ke intinya, kenali kata kunci utamanya: Sketsa (gambar rancangan awal yang dibuat tipis dengan pensil); Inking (proses menebalkan garis sketsa memakai tinta/spidol hitam); Ekspresi (raut wajah tokoh yang menunjukkan perasaan). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Selain itu, Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. Wawasan tambahan: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan."
+      ],
+      "poin": [
+        "Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan.",
+        "Gunakan pensil tipis saat sketsa agar mudah diperbaiki dengan penghapus.",
+        "Arah baca komik Indonesia adalah dari kiri ke kanan, lalu atas ke bawah.",
+        "Tulis dialog terlebih dahulu baru buat garis balon kata agar muat rapi."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Sketsa\" dalam materi Langkah Membuat Komik Strip Bertema Lokal!",
+        "jawaban": "Sketsa adalah gambar rancangan awal yang dibuat tipis dengan pensil. Contoh: Buat sketsa tokoh sebelum menebalkan garis."
+      }
     }
   ],
   "tabel": {
@@ -904,14 +920,18 @@
     {
       "id": "seni-rupa-b7-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Langkah Membuat Komik Strip Bertema Lokal",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Cerita seru apa di rumah atau di Sidoarjo yang ingin kamu jadikan komik?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Langkah Membuat Komik Strip Bertema Lokal\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Langkah Membuat Komik Strip Bertema Lokal, misalnya: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Contoh penerapan: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Langkah Membuat Komik Strip Bertema Lokal",
+        "teks": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Contohnya dalam keseharian: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Wawasan tambahan: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Selain itu, membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. Istilah penting yang perlu diingat adalah \"Sketsa\", yaitu gambar rancangan awal yang dibuat tipis dengan pensil."
+      }
     },
     {
       "id": "seni-rupa-b7-s2-ur-10",
@@ -929,6 +949,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Langkah Membuat Komik Strip Bertema Lokal, misalnya: Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah. dan Menebalkan garis utama (inking) dengan spidol hitam halus atau pena gambar..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Langkah Membuat Komik Strip Bertema Lokal",
+    "teks": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Contohnya dalam keseharian: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".  Wawasan tambahan: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan."
+  },
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b7-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Langkah Membuat Komik Strip Bertema Lokal",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Langkah Membuat Komik Strip Bertema Lokal tanpa teks",
+        "caption": "Amati ilustrasi materi \"Langkah Membuat Komik Strip Bertema Lokal\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Langkah Membuat Komik Strip Bertema Lokal\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". Penerapan tersebut penting agar kita terbiasa menjalankan konsep Langkah Membuat Komik Strip Bertema Lokal secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengurutkan tahapan membuat komik: ide, naskah, sketsa pensil, penebalan garis, dan pewarnaan.), contoh nyatanya antara lain: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\". dan Membuat sketsa tipis memakai pensil 2B agar mudah dihapus jika salah.."
+    },
+    {
+      "id": "seni-rupa-b7-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: 5 Langkah Membuat Komik Strip",
+      "tabel": {
+        "judul": "5 Langkah Membuat Komik Strip",
+        "kolom": [
+          "Tahap",
+          "Kegiatan",
+          "Alat Utama"
+        ],
+        "baris": [
+          [
+            "1. Ide & Naskah",
+            "Menentukan tema, tokoh, dan dialog 4 panel",
+            "Kertas catatan & pensil"
+          ],
+          [
+            "2. Garis Panel",
+            "Membagi kertas jadi 4 kotak rapi",
+            "Penggaris & pensil"
+          ],
+          [
+            "3. Sketsa",
+            "Menggambar tokoh & latar tipis-tipis",
+            "Pensil 2B & penghapus"
+          ],
+          [
+            "4. Inking & Teks",
+            "Menebalkan garis dan menulis balon kata",
+            "Spidol hitam tipis / pulpen"
+          ],
+          [
+            "5. Pewarnaan",
+            "Memberi warna cerah & bersih",
+            "Pensil warna / krayon"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"5 Langkah Membuat Komik Strip\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Kegiatan\" antara baris pertama (\"1. Ide & Naskah\") dan baris terakhir (\"5. Pewarnaan\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"1. Ide & Naskah\", keterangannya adalah \"Menentukan tema, tokoh, dan dialog 4 panel\", sedangkan pada \"5. Pewarnaan\" keterangannya adalah \"Memberi warna cerah & bersih\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Tahap, Kegiatan, Alat Utama), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b7-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Langkah Membuat Komik Strip Bertema Lokal",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Langkah Membuat Komik Strip Bertema Lokal",
+        "teks": "Proses pembuatan komik strip dilakukan secara bertahap mulai dari menentukan tema dan tokoh, membuat sketsa ringan dengan pensil, menebalkan garis (inking), mengisi balon kata, hingga mewarnai. Contohnya dalam keseharian: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".  Wawasan tambahan: Banyak komikus profesional menggunakan kertas berukuran lebih besar saat menggambar agar detail kecil lebih mudah dikerjakan."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Urutan membuat komik: ide/naskah → garis panel → sketsa → penebalan (inking) → pewarnaan. Langkah nyata: Tema komik: \"Berbagi Kerupuk Udang di Kelas\" atau \"Piknik ke Candi Pari\".",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Langkah Membuat Komik Strip Bertema Lokal\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

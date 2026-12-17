@@ -212,7 +212,8 @@
   z-index: 1;
 }
 
-.print-watermark {
+.print-watermark,
+.print-page-watermark {
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -222,7 +223,7 @@
   align-items: center;
   justify-content: center;
   gap: 8pt;
-  opacity: 0.07;
+  opacity: 0.08;
   user-select: none;
 }
 
@@ -366,27 +367,45 @@
     border: none !important;
     box-shadow: none !important;
     overflow: visible !important;
+    background: transparent !important;
+  }
+
+  .print-page-section {
+    position: relative !important;
   }
 
   .print-watermark {
     position: fixed !important;
     inset: 0 !important;
     z-index: 0 !important;
-    opacity: 0.065 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    opacity: 0.11 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-page-watermark {
+    display: none !important;
   }
 
   .print-watermark-logo {
-    max-width: 95mm !important;
-    max-height: 95mm !important;
-    width: 95mm !important;
-    height: 95mm !important;
+    max-width: 98mm !important;
+    max-height: 98mm !important;
+    width: 98mm !important;
+    height: 98mm !important;
   }
 
   .bg-voxel-sky,
   .paper-board {
-    background: #ffffff !important;
+    background: transparent !important;
     border: none !important;
     box-shadow: none !important;
+  }
+
+  .print-document th {
+    background-color: rgba(238, 238, 238, 0.72) !important;
   }
 
   img {

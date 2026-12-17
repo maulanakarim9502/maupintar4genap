@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Mengenal Unsur-Unsur Komik Sederhana",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami unsur rupa dan narasi visual pada karya komik sederhana."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Mengenal Unsur-Unsur Komik Sederhana",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "paragraf": [
         "Komik anak yang baik memiliki alur sederhana (awal–masalah–penyelesaian), ekspresi wajah tokoh yang jelas (senang, kaget, sedih), dan pesan moral positif tentang persahabatan, keluarga, atau kebersihan lingkungan."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Mengenal Unsur-Unsur Komik Sederhana",
+      "paragraf": [
+        "Untuk memahami Mengenal Unsur-Unsur Komik Sederhana secara luas dan langsung ke intinya, kenali kata kunci utamanya: Panel (kotak bingkai yang memuat satu adegan gambar komik); Parit (Gutter) (ruang kosong tipis di antara dua panel komik); Balon Kata (wadah berbentuk gelembung berisi ucapan atau pikiran tokoh). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat komik strip 4 panel tentang tolong-menolong di sekolah. Selain itu, Balon kata berbentuk bulat/lonjong untuk dialog biasa. Wawasan tambahan: Di Indonesia, komik tradisional sudah dikenal sejak dahulu lewat relief candi yang menceritakan kisah secara berurutan dari panel ke panel!"
+      ],
+      "poin": [
+        "Komik adalah cerita bergambar berurutan yang dilengkapi teks dialog singkat.",
+        "Panel adalah kotak bingkai yang berisi satu adegan gambar.",
+        "Balon kata bulat = dialog biasa; balon awan = pikiran; balon gerigi = teriakan.",
+        "Kotak narasi (caption) menjelaskan latar waktu atau tempat cerita."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Panel\" dalam materi Mengenal Unsur-Unsur Komik Sederhana!",
+        "jawaban": "Panel adalah kotak bingkai yang memuat satu adegan gambar komik. Contoh: Komik strip ini terdiri atas empat panel."
+      }
     }
   ],
   "tabel": {
@@ -838,14 +854,18 @@
     {
       "id": "seni-rupa-b7-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Unsur-Unsur Komik Sederhana",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Cerita komik anak apa yang paling kamu suka baca?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Mengenal Unsur-Unsur Komik Sederhana\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal Unsur-Unsur Komik Sederhana, misalnya: Komik strip 4 panel tentang tolong-menolong di sekolah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Komik adalah karya seni rupa yang memadukan rangkaian gambar berurutan dan teks percakapan singkat di dalam kotak-kotak (panel) untuk menyampaikan cerita atau pesan secara menarik. Contoh penerapan: Komik strip 4 panel tentang tolong-menolong di sekolah.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Mengenal Unsur-Unsur Komik Sederhana",
+        "teks": "Dalam membuat komik strip 4–6 panel, bentuk balon kata membantu pembaca langsung tahu suara tokohnya! Balon oval berekor lurus berarti dialog biasa; balon berbentuk awan berekor gelembung kecil berarti suara dalam hati (pikiran); sedangkan balon bergerigi tajam dipakai saat tokoh berteriak kaget atau penuh semangat! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Komik strip 4 panel tentang tolong-menolong di sekolah. Selain itu, balon kata berbentuk bulat/lonjong untuk dialog biasa. Istilah penting yang perlu diingat adalah \"Panel\", yaitu kotak bingkai yang memuat satu adegan gambar komik."
+      }
     },
     {
       "id": "seni-rupa-b7-s1-ur-10",
@@ -863,6 +883,71 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal Unsur-Unsur Komik Sederhana, misalnya: Balon kata berbentuk bulat/lonjong untuk dialog biasa. dan Balon kata berbentuk awan untuk pikiran dalam hati tokoh..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "seni-rupa-b7-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Mengenal Unsur-Unsur Komik Sederhana",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_budaya_1796682030358.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Mengenal Unsur-Unsur Komik Sederhana tanpa teks",
+        "caption": "Amati ilustrasi materi \"Mengenal Unsur-Unsur Komik Sederhana\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Mengenal Unsur-Unsur Komik Sederhana\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Komik strip 4 panel tentang tolong-menolong di sekolah. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Mengenal Unsur-Unsur Komik Sederhana secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan pengertian dan bagian utama komik (panel, parit, balon kata, efek suara, tokoh).), contoh nyatanya antara lain: Komik strip 4 panel tentang tolong-menolong di sekolah. dan Balon kata berbentuk bulat/lonjong untuk dialog biasa.."
+    },
+    {
+      "id": "seni-rupa-b7-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Jenis Balon Kata dalam Komik",
+      "tabel": {
+        "judul": "Jenis Balon Kata dalam Komik",
+        "kolom": [
+          "Bentuk Balon Kata",
+          "Fungsi",
+          "Contoh Isi"
+        ],
+        "baris": [
+          [
+            "Oval/bulat ekor lurus",
+            "Percakapan biasa",
+            "\"Ayo kita belajar bersama!\""
+          ],
+          [
+            "Awan ekor bulatan kecil",
+            "Pikiran / membatin",
+            "\"Wah, nanti sore mau hujan, ya?\""
+          ],
+          [
+            "Gerigi / runcing",
+            "Teriakan / kaget",
+            "\"AWAS, BOLA DATANG!\""
+          ],
+          [
+            "Kotak (narasi)",
+            "Keterangan waktu/tempat",
+            "\"Pagi hari di SDN Porong...\""
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Jenis Balon Kata dalam Komik\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Fungsi\" antara baris pertama (\"Oval/bulat ekor lurus\") dan baris terakhir (\"Kotak (narasi)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Oval/bulat ekor lurus\", keterangannya adalah \"Percakapan biasa\", sedangkan pada \"Kotak (narasi)\" keterangannya adalah \"Keterangan waktu/tempat\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bentuk Balon Kata, Fungsi, Contoh Isi), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-rupa-b7-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Mengenal Unsur-Unsur Komik Sederhana",
+      "bacaan": {
+        "judul": "Tiga Bentuk Balon Kata Komik",
+        "teks": "Dalam membuat komik strip 4–6 panel, bentuk balon kata membantu pembaca langsung tahu suara tokohnya! Balon oval berekor lurus berarti dialog biasa; balon berbentuk awan berekor gelembung kecil berarti suara dalam hati (pikiran); sedangkan balon bergerigi tajam dipakai saat tokoh berteriak kaget atau penuh semangat!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Komik adalah cerita bergambar berurutan yang dilengkapi teks dialog singkat. Langkah nyata: Komik strip 4 panel tentang tolong-menolong di sekolah.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Mengenal Unsur-Unsur Komik Sederhana\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

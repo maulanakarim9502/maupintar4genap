@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Land, Water, and Air Transportation",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi nama-nama alat transportasi dalam Bahasa Inggris."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Land, Water, and Air Transportation",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Land, Water, and Air Transportation",
+      "paragraf": [
+        "Untuk memahami Land, Water, and Air Transportation secara luas dan langsung ke intinya, kenali kata kunci utamanya: bicycle / bike (sepeda); motorcycle (sepeda motor); pedicab (becak). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Selain itu, Water (air): boat (perahu), ship (kapal laut), ferry (kapal feri). Wawasan tambahan: Bandara Internasional Juanda yang melayani Surabaya dan Jawa Timur sebenarnya terletak di Kecamatan Sedati, Kabupaten Sidoarjo!"
+      ],
+      "poin": [
+        "Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train.",
+        "Water transportation: boat (perahu), ship (kapal besar), ferry.",
+        "Air transportation: plane (pesawat), helicopter.",
+        "Bandara = airport (Bandara Juanda di Sidoarjo); stasiun = railway station."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"bicycle / bike\" dalam materi Land, Water, and Air Transportation!",
+        "jawaban": "bicycle / bike adalah sepeda. Contoh: I ride my bike to the park."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "bahasa-inggris-b11-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Land, Water, and Air Transportation",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Kendaraan apa saja yang sering kamu lihat di jalan raya Porong?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Land, Water, and Air Transportation\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Land, Water, and Air Transportation, misalnya: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Contoh penerapan: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Land, Water, and Air Transportation",
+        "teks": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan). Contohnya dalam keseharian: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Selain itu, water (air): boat (perahu), ship (kapal laut), ferry (kapal feri). Istilah penting yang perlu diingat adalah \"bicycle / bike\", yaitu sepeda."
+      }
     },
     {
       "id": "bahasa-inggris-b11-s1-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Land, Water, and Air Transportation, misalnya: Water (air): boat (perahu), ship (kapal laut), ferry (kapal feri). dan Air (udara): plane/airplane (pesawat terbang — seperti di Bandara Juanda, Sidoarjo!), helicopter..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Land, Water, and Air Transportation",
+    "teks": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan). Contohnya dalam keseharian: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak)."
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b11-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Land, Water, and Air Transportation",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Land, Water, and Air Transportation tanpa teks",
+        "caption": "Amati ilustrasi materi \"Land, Water, and Air Transportation\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Land, Water, and Air Transportation\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Land, Water, and Air Transportation secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengelompokkan kendaraan darat (land), air (water), dan udara (air).), contoh nyatanya antara lain: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak). dan Water (air): boat (perahu), ship (kapal laut), ferry (kapal feri).."
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Pengelompokan Alat Transportasi",
+      "tabel": {
+        "judul": "Pengelompokan Alat Transportasi",
+        "kolom": [
+          "Jalur",
+          "Contoh (Bahasa Inggris)",
+          "Tempat Berhenti"
+        ],
+        "baris": [
+          [
+            "Land (Darat)",
+            "car, bus, bike, motorcycle, pedicab, truck",
+            "Road / bus station"
+          ],
+          [
+            "Rail (Rel Darat)",
+            "train (kereta api)",
+            "Railway station (Stasiun)"
+          ],
+          [
+            "Water (Air)",
+            "boat, ship, ferry, canoe",
+            "Harbor / port (Pelabuhan)"
+          ],
+          [
+            "Air (Udara)",
+            "plane, helicopter, hot air balloon",
+            "Airport (Bandara)"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Pengelompokan Alat Transportasi\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Contoh (Bahasa Inggris)\" antara baris pertama (\"Land (Darat)\") dan baris terakhir (\"Air (Udara)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Land (Darat)\", keterangannya adalah \"car, bus, bike, motorcycle, pedicab, truck\", sedangkan pada \"Air (Udara)\" keterangannya adalah \"plane, helicopter, hot air balloon\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Jalur, Contoh (Bahasa Inggris), Tempat Berhenti), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b11-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Land, Water, and Air Transportation",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Land, Water, and Air Transportation",
+        "teks": "Transportation (vehicles) adalah alat angkutan yang mengantarkan manusia atau barang dari satu tempat ke tempat lain melalui darat (land), air (water), maupun udara (air). Plane → airport (bandara). Train → railway station (stasiun). Bus → bus station/terminal. Ship → harbor/port (pelabuhan). Contohnya dalam keseharian: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak)."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Land transportation: bike, motorcycle, car, bus, truck, pedicab (becak), train. Langkah nyata: Land (darat): bike/bicycle (sepeda), motorcycle (sepeda motor), car (mobil), bus, train (kereta api), pedicab (becak).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Land, Water, and Air Transportation\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

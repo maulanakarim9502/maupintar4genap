@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Makna dan Pengamalan Sila-Sila Pancasila",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami dan menjelaskan makna sila-sila Pancasila serta menceritakan contoh penerapannya dalam kehidupan sehari-hari."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Makna dan Pengamalan Sila-Sila Pancasila",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -93,6 +92,23 @@
       "latihanSingkat": {
         "pertanyaan": "Apa makna lambang Padi dan Kapas pada sila kelima Pancasila?",
         "jawaban": "Padi melambangkan pangan (kebutuhan makanan) dan kapas melambangkan sandang (pakaian) sebagai wujud keadilan sosial dan kesejahteraan rakyat."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Makna dan Pengamalan Sila-Sila Pancasila",
+      "paragraf": [
+        "Untuk memahami Makna dan Pengamalan Sila-Sila Pancasila secara luas dan langsung ke intinya, kenali kata kunci utamanya: Pancasila (lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia); Garuda Pancasila (lambang resmi negara Indonesia dengan 17-8-19-45 helai bulu); Musyawarah (berdiskusi bersama untuk mencapai kesepakatan (mufakat)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Selain itu, Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. Wawasan tambahan: Pada sila kedua, mata rantai berbentuk persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan yang saling terkait tanpa putus!"
+      ],
+      "poin": [
+        "Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas.",
+        "Bulu Garuda Pancasila melambangkan 17-8-1945 (17 sayap, 8 ekor, 19 pangkal ekor, 45 leher).",
+        "Sila 1 (Bintang): ketuhanan, ibadah, doa, dan toleransi beragama.",
+        "Sila 2 (Rantai): kemanusiaan, sopan santun, empati, dan saling menolong."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Pancasila\" dalam materi Makna dan Pengamalan Sila-Sila Pancasila!",
+        "jawaban": "Pancasila adalah lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia. Contoh: Pancasila tercantum dalam Pembukaan UUD NRI 1945 alinea keempat."
       }
     }
   ],
@@ -915,14 +931,18 @@
     {
       "id": "pancasila-b4-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Makna dan Pengamalan Sila-Sila Pancasila",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Gambar apa saja yang terdapat pada perisai di dada burung Garuda Pancasila?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Makna dan Pengamalan Sila-Sila Pancasila\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Makna dan Pengamalan Sila-Sila Pancasila, misalnya: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pancasila adalah dasar negara dan pandangan hidup bangsa Indonesia yang terdiri atas lima sila saling berkaitan. Setiap sila dilambangkan pada perisai Garuda Pancasila serta menjadi pedoman sikap kita di rumah, sekolah, dan masyarakat. Contoh penerapan: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Makna dan Pengamalan Sila-Sila Pancasila",
+        "teks": "Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Selain itu, sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. Istilah penting yang perlu diingat adalah \"Pancasila\", yaitu lima dasar pedoman hidup bangsa dan dasar negara Republik Indonesia."
+      }
     },
     {
       "id": "pancasila-b4-s1-ur-10",
@@ -940,6 +960,76 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Makna dan Pengamalan Sila-Sila Pancasila, misalnya: Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus. dan Sila 3 (Pohon Beringin): Mengikuti upacara bendera tertib dan mencintai produk lokal Sidoarjo..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "pancasila-b4-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Makna dan Pengamalan Sila-Sila Pancasila",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_gotong_royong_1796682027101.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Makna dan Pengamalan Sila-Sila Pancasila tanpa teks",
+        "caption": "Amati ilustrasi materi \"Makna dan Pengamalan Sila-Sila Pancasila\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Makna dan Pengamalan Sila-Sila Pancasila\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Makna dan Pengamalan Sila-Sila Pancasila secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menghubungkan 5 simbol perisai Garuda Pancasila dengan bunyi, makna, dan pengamalan sila ke-1 hingga ke-5.), contoh nyatanya antara lain: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah. dan Sila 2 (Rantai Emas): Menjenguk teman yang sakit di kelas dan membantu korban bencana secara tulus.."
+    },
+    {
+      "id": "pancasila-b4-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+      "tabel": {
+        "judul": "Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila",
+        "kolom": [
+          "Sila & Simbol",
+          "Bunyi Sila",
+          "Contoh Pengamalan Siswa"
+        ],
+        "baris": [
+          [
+            "Sila 1 — Bintang Emas",
+            "Ketuhanan Yang Maha Esa",
+            "Rajin beribadah, jujur, tidak mengganggu ibadah teman"
+          ],
+          [
+            "Sila 2 — Rantai Emas",
+            "Kemanusiaan yang Adil dan Beradab",
+            "Menolong teman jatuh, tidak merundung (anti-bullying)"
+          ],
+          [
+            "Sila 3 — Pohon Beringin",
+            "Persatuan Indonesia",
+            "Rukun dengan semua suku, cinta tanah air & produk lokal"
+          ],
+          [
+            "Sila 4 — Kepala Banteng",
+            "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+            "Musyawarah mufakat, menghargai pendapat teman"
+          ],
+          [
+            "Sila 5 — Padi dan Kapas",
+            "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+            "Berbagi adil, rajin menabung, menghargai hasil karya teman"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Simbol, Bunyi, dan Pengamalan Lima Sila Pancasila\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Bunyi Sila\" antara baris pertama (\"Sila 1 — Bintang Emas\") dan baris terakhir (\"Sila 5 — Padi dan Kapas\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"Sila 1 — Bintang Emas\", keterangannya adalah \"Ketuhanan Yang Maha Esa\", sedangkan pada \"Sila 5 — Padi dan Kapas\" keterangannya adalah \"Keadilan Sosial bagi Seluruh Rakyat Indonesia\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Sila & Simbol, Bunyi Sila, Contoh Pengamalan Siswa), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pancasila-b4-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Makna dan Pengamalan Sila-Sila Pancasila",
+      "bacaan": {
+        "judul": "Cara Cepat Mengingat 5 Simbol & Inti Sila Pancasila",
+        "teks": "Agar hafal urutan sila sekaligus maknanya: (1) Bintang = Ketuhanan & toleransi beribadah; (2) Rantai Emas = Kemanusiaan & saling menolong; (3) Pohon Beringin = Persatuan & cinta tanah air; (4) Kepala Banteng = Musyawarah mufakat; (5) Padi dan Kapas = Keadilan pangan-sandang serta hidup hemat. Kelima sila itu satu kesatuan utuh dalam perisai Garuda Pancasila."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Lima simbol perisai Pancasila: (1) Bintang, (2) Rantai Emas, (3) Pohon Beringin, (4) Kepala Banteng, (5) Padi & Kapas. Langkah nyata: Sila 1 (Bintang): Berdoa sebelum dan sesudah belajar serta menghormati teman yang sedang beribadah.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Makna dan Pengamalan Sila-Sila Pancasila\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

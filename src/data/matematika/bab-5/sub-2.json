@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Komposisi dan Dekomposisi Bangun Datar",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik dapat menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Komposisi dan Dekomposisi Bangun Datar",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -87,6 +86,23 @@
       "latihanSingkat": {
         "pertanyaan": "Sebuah bangun gabungan tersusun dari persegi (sisi 4 cm) dan persegi panjang (6 cm × 3 cm). Berapa luas totalnya?",
         "jawaban": "Luas persegi = 16 cm², luas persegi panjang = 18 cm². Total = 16 + 18 = 34 cm²."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Komposisi dan Dekomposisi Bangun Datar",
+      "paragraf": [
+        "Untuk memahami Komposisi dan Dekomposisi Bangun Datar secara luas dan langsung ke intinya, kenali kata kunci utamanya: Komposisi (menggabungkan beberapa bangun datar menjadi bangun baru); Dekomposisi (memecah atau menguraikan satu bangun menjadi beberapa bagian); Tangram (permainan puzzle tradisional terdiri atas 7 keping bangun datar). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Selain itu, Komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah. Wawasan tambahan: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!"
+      ],
+      "poin": [
+        "Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru.",
+        "Dekomposisi = menguraikan/memecah satu bangun menjadi beberapa bangun sederhana.",
+        "Satu bangun datar dapat diuraikan dengan lebih dari satu cara.",
+        "2 persegi sama besar yang disejajarkan membentuk 1 persegi panjang."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Komposisi\" dalam materi Komposisi dan Dekomposisi Bangun Datar!",
+        "jawaban": "Komposisi adalah menggabungkan beberapa bangun datar menjadi bangun baru. Contoh: Komposisi dua persegi membentuk persegi panjang."
       }
     }
   ],
@@ -838,14 +854,18 @@
     {
       "id": "matematika-b5-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Komposisi dan Dekomposisi Bangun Datar",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika kamu memotong kertas persegi menurut garis diagonalnya, bangun apa yang terbentuk?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Komposisi dan Dekomposisi Bangun Datar\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Komposisi dan Dekomposisi Bangun Datar, misalnya: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Contoh penerapan: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Komposisi dan Dekomposisi Bangun Datar",
+        "teks": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Contohnya dalam keseharian: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Wawasan tambahan: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Selain itu, komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah. Istilah penting yang perlu diingat adalah \"Komposisi\", yaitu menggabungkan beberapa bangun datar menjadi bangun baru."
+      }
     },
     {
       "id": "matematika-b5-s2-ur-10",
@@ -863,6 +883,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Komposisi dan Dekomposisi Bangun Datar, misalnya: Komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah. dan Dekomposisi: 1 trapesium sama kaki dapat diurai menjadi 1 persegi panjang dan 2 segitiga siku-siku..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Komposisi dan Dekomposisi Bangun Datar",
+    "teks": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Contohnya dalam keseharian: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.  Wawasan tambahan: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!"
+  },
+  "latihanMateri": [
+    {
+      "id": "matematika-b5-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Komposisi dan Dekomposisi Bangun Datar",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_matematika_geometri_1796989399192.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Komposisi dan Dekomposisi Bangun Datar tanpa teks",
+        "caption": "Amati ilustrasi materi \"Komposisi dan Dekomposisi Bangun Datar\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Komposisi dan Dekomposisi Bangun Datar\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Komposisi dan Dekomposisi Bangun Datar secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menggabungkan bangun datar sederhana menjadi bangun baru dan menguraikan bangun gabungan (tangram).), contoh nyatanya antara lain: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang. dan Komposisi: 1 persegi dan 1 segitiga di atasnya membentuk gambar rumah.."
+    },
+    {
+      "id": "matematika-b5-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Contoh Komposisi dan Dekomposisi Bangun",
+      "tabel": {
+        "judul": "Contoh Komposisi dan Dekomposisi Bangun",
+        "kolom": [
+          "Bangun Awal",
+          "Proses",
+          "Hasil Bangun"
+        ],
+        "baris": [
+          [
+            "2 segitiga siku-siku sama kaki",
+            "Komposisi (digabung)",
+            "1 persegi"
+          ],
+          [
+            "1 persegi panjang + 1 segitiga",
+            "Komposisi (digabung)",
+            "Bentuk rumah / panah"
+          ],
+          [
+            "1 belah ketupat (potong 2 diagonal)",
+            "Dekomposisi (diurai)",
+            "4 segitiga siku-siku"
+          ],
+          [
+            "1 trapesium sama kaki",
+            "Dekomposisi (diurai)",
+            "1 persegi panjang + 2 segitiga siku-siku"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Contoh Komposisi dan Dekomposisi Bangun\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Proses\" antara baris pertama (\"2 segitiga siku-siku sama kaki\") dan baris terakhir (\"1 trapesium sama kaki\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"2 segitiga siku-siku sama kaki\", keterangannya adalah \"Komposisi (digabung)\", sedangkan pada \"1 trapesium sama kaki\" keterangannya adalah \"Dekomposisi (diurai)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bangun Awal, Proses, Hasil Bangun), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "matematika-b5-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Komposisi dan Dekomposisi Bangun Datar",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Komposisi dan Dekomposisi Bangun Datar",
+        "teks": "Komposisi bangun datar adalah kegiatan menggabungkan (menyusun) dua atau lebih bangun datar sederhana menjadi satu bangun baru. Dekomposisi adalah kebalikannya, yaitu menguraikan satu bangun datar menjadi beberapa bangun datar sederhana. Contohnya dalam keseharian: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.  Wawasan tambahan: Pola lantai ubin (pengubinan/teselasi) di rumah dan masjid menggunakan prinsip komposisi bangun datar tanpa celah dan tanpa tumpang tindih!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Komposisi = menggabungkan/menyusun bangun datar menjadi bangun baru. Langkah nyata: Komposisi: 2 segitiga siku-siku identik digabung membentuk 1 persegi panjang.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Komposisi dan Dekomposisi Bangun Datar\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

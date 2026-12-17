@@ -136,10 +136,61 @@ for (const mapel of kurikulum.mapel) {
         }
       }
 
-      // 3. Check Pengertian, >= 3 Contoh, Hafalkan, Rangkuman, Sumber, CP, ATP, Modul Porong
+      // 3. Check Pengertian, Bacaan Inti (Literasi), >= 3 Contoh, Hafalkan, Rangkuman, Sumber, CP, ATP, Modul Porong
       if (!d.pengertian || d.pengertian.length < 20) {
         errors.push(`[PENGERTIAN] ${sub.id}: pengertian kosong/terlalu pendek`);
         mErr++;
+      }
+      if (!d.bacaanInti || !d.bacaanInti.teks || d.bacaanInti.teks.length < 50) {
+        errors.push(`[BACAAN_INTI] ${sub.id}: teks bacaan inti literasi wajib ada dan bermakna`);
+        mErr++;
+      }
+      const urBacaan = d.uraian.filter((u) => Boolean(u.bacaan)).length;
+      const urTabel = d.uraian.filter((u) => Boolean(u.tabel)).length;
+      const urVisual = d.uraian.filter((u) => Boolean(u.gambar || u.svgVisual)).length;
+      if (urBacaan < 1) {
+        errors.push(`[UR_BACAAN] ${sub.id}: minimal 1 soal uraian berbasis teks cerita/bacaan literasi`);
+        mErr++;
+      }
+      if (urTabel < 1) {
+        errors.push(`[UR_TABEL] ${sub.id}: minimal 1 soal uraian berbasis tabel numerasi`);
+        mErr++;
+      }
+      if (urVisual < 1) {
+        errors.push(`[UR_VISUAL] ${sub.id}: minimal 1 soal uraian berbasis gambar ilustrasi/SVG`);
+        mErr++;
+      }
+      if (!Array.isArray(d.penjelasan) || d.penjelasan.length < 2) {
+        errors.push(`[PENJELASAN] ${sub.id}: minimal 2 bagian penjelasan yang lengkap dan ringkas`);
+        mErr++;
+      } else if (!d.penjelasan.some((p) => Boolean(p.latihanSingkat?.pertanyaan && p.latihanSingkat?.jawaban))) {
+        errors.push(`[LATIHAN_SINGKAT] ${sub.id}: minimal 1 latihanSingkat di dalam penjelasan`);
+        mErr++;
+      }
+      if (!Array.isArray(d.latihanMateri) || d.latihanMateri.length < 3) {
+        errors.push(`[LATIHAN_MATERI] ${sub.id}: minimal 3 soal literasi & numerasi di dalam materi`);
+        mErr++;
+      } else {
+        const lmTypes = new Set(d.latihanMateri.map((x) => x.tipe));
+        for (const reqType of ['gambar', 'tabel', 'bacaan']) {
+          if (!lmTypes.has(reqType)) {
+            errors.push(`[LATIHAN_MATERI_TYPE] ${sub.id}: missing tipe ${reqType} di latihanMateri`);
+            mErr++;
+          }
+        }
+        for (const lm of d.latihanMateri) {
+          if (!lm.pertanyaan || !lm.jawaban) {
+            errors.push(`[LATIHAN_MATERI_QA] ${sub.id}: empty pertanyaan/jawaban in ${lm.id}`);
+            mErr++;
+          }
+          if (lm.gambar?.file) {
+            const lmImgPath = path.join(ROOT, lm.gambar.file.replace(/^\//, ''));
+            if (!fs.existsSync(lmImgPath)) {
+              errors.push(`[LM_GAMBAR_FILE] ${lm.id}: missing file ${lm.gambar.file}`);
+              mErr++;
+            }
+          }
+        }
       }
       if (!Array.isArray(d.contoh) || d.contoh.length < 3) {
         errors.push(`[CONTOH] ${sub.id}: minimal 3 contoh`);
@@ -153,12 +204,21 @@ for (const mapel of kurikulum.mapel) {
         errors.push(`[RANGKUMAN] ${sub.id}: rangkuman minimal 2 poin`);
         mErr++;
       }
-      if (!Array.isArray(d.sumber) || d.sumber.length < 1) {
-        errors.push(`[SUMBER] ${sub.id}: sumber kosong`);
+      if (!Array.isArray(d.sumber) || d.sumber.length < 2) {
+        errors.push(`[SUMBER] ${sub.id}: sumber minimal mencakup buku dan artikel/modul`);
         mErr++;
+      } else {
+        if (d.sumber.some((s) => s.jenis === 'regulasi')) {
+          errors.push(`[SUMBER_REGULASI] ${sub.id}: sumber regulasi/CP tidak boleh tampil di materi`);
+          mErr++;
+        }
+        if (!d.sumber.some((s) => s.jenis === 'artikel')) {
+          errors.push(`[SUMBER_ARTIKEL] ${sub.id}: wajib mencantumkan sumber artikel pendukung materi`);
+          mErr++;
+        }
       }
-      if (!d.modulPorong) {
-        errors.push(`[MODUL_LOKAL] ${sub.id}: catatan modul Porong wajib ada`);
+      if (!d.modulPorong || /\b(CP|BSKAP)\b/i.test(d.modulPorong)) {
+        errors.push(`[MODUL_LOKAL] ${sub.id}: catatan modul Porong wajib ada tanpa menampilkan CP/BSKAP`);
         mErr++;
       }
 

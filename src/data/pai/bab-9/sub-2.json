@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Mengenal Salat Sunah Duha dan Tahajud",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami ketentuan dan keutamaan salat sunah Duha serta Tahajud."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Mengenal Salat Sunah Duha dan Tahajud",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -85,6 +84,23 @@
         "Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07.00 hingga sebelum masuk waktu Zuhur.",
         "Salat Tahajud dikerjakan setelah tidur di malam hari (usai salat Isya hingga sebelum terbit fajar Subuh), minimal 2 rakaat dan jumlah maksimalnya tidak terbatas (dikerjakan 2 rakaat salam, ditutup Witir)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Mengenal Salat Sunah Duha dan Tahajud",
+      "paragraf": [
+        "Untuk memahami Mengenal Salat Sunah Duha dan Tahajud secara luas dan langsung ke intinya, kenali kata kunci utamanya: Salat Duha (salat sunah di waktu pagi setelah matahari naik sepenggalah); Salat Tahajud (salat sunah malam hari yang dikerjakan setelah tidur terlebih dahulu); Sunah Muakad (amalan sunah yang sangat dianjurkan oleh Rasulullah saw.). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Selain itu, Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha. Wawasan tambahan: Dalam hadis Nabi disebutkan tubuh manusia memiliki 360 persendian, dan dua rakaat Salat Duha mencukupi sedekah syukur bagi semuanya."
+      ],
+      "poin": [
+        "Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur.",
+        "Jumlah rakaat Salat Duha minimal 2 rakaat dan umumnya maksimal 12 rakaat.",
+        "Keutamaan Salat Duha: dicukupkan rezeki dan setara sedekah bagi persendian tubuh.",
+        "Salat Tahajud adalah salat sunah pada malam hari setelah bangun tidur."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Salat Duha\" dalam materi Mengenal Salat Sunah Duha dan Tahajud!",
+        "jawaban": "Salat Duha adalah salat sunah di waktu pagi setelah matahari naik sepenggalah. Contoh: Siswa kelas 4 melaksanakan Salat Duha setiap pagi Jumat."
+      }
     }
   ],
   "tabel": {
@@ -836,14 +852,18 @@
     {
       "id": "pai-b9-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Mengenal Salat Sunah Duha dan Tahajud",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Apakah sekolahmu rutin mengadakan Salat Duha berjamaah saat jam istirahat pagi?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Mengenal Salat Sunah Duha dan Tahajud\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Mengenal Salat Sunah Duha dan Tahajud, misalnya: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Contoh penerapan: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Mengenal Salat Sunah Duha dan Tahajud",
+        "teks": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07. Contohnya dalam keseharian: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Selain itu, berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha. Istilah penting yang perlu diingat adalah \"Salat Duha\", yaitu salat sunah di waktu pagi setelah matahari naik sepenggalah."
+      }
     },
     {
       "id": "pai-b9-s2-ur-10",
@@ -861,6 +881,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Mengenal Salat Sunah Duha dan Tahajud, misalnya: Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha. dan Mencoba bangun lebih awal sebelum Subuh di akhir pekan untuk Salat Tahajud bersama ayah dan ibu..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Mengenal Salat Sunah Duha dan Tahajud",
+    "teks": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07. Contohnya dalam keseharian: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi."
+  },
+  "latihanMateri": [
+    {
+      "id": "pai-b9-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Mengenal Salat Sunah Duha dan Tahajud",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_ibadah_santun_1796682029518.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Mengenal Salat Sunah Duha dan Tahajud tanpa teks",
+        "caption": "Amati ilustrasi materi \"Mengenal Salat Sunah Duha dan Tahajud\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Mengenal Salat Sunah Duha dan Tahajud\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Mengenal Salat Sunah Duha dan Tahajud secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Membedakan waktu, jumlah rakaat, dan keutamaan Salat Duha dan Salat Tahajud.), contoh nyatanya antara lain: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi. dan Berdoa memohon kemudahan belajar dan kelancaran rezeki orang tua setelah Salat Duha.."
+    },
+    {
+      "id": "pai-b9-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perbandingan Salat Duha dan Salat Tahajud",
+      "tabel": {
+        "judul": "Perbandingan Salat Duha dan Salat Tahajud",
+        "kolom": [
+          "Aspek",
+          "Salat Duha",
+          "Salat Tahajud"
+        ],
+        "baris": [
+          [
+            "Hukum",
+            "Sunah",
+            "Sunah muakad"
+          ],
+          [
+            "Waktu",
+            "Pagi (matahari naik sepenggalah) s.d. menjelang Zuhur",
+            "Malam setelah tidur (utama sepertiga malam terakhir)"
+          ],
+          [
+            "Syarat tidur",
+            "Tidak harus tidur dahulu",
+            "Harus didahului tidur walau sebentar"
+          ],
+          [
+            "Jumlah rakaat",
+            "Minimal 2, maksimal 12 rakaat",
+            "Minimal 2 rakaat, tidak dibatasi"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perbandingan Salat Duha dan Salat Tahajud\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Salat Duha\" antara baris pertama (\"Hukum\") dan baris terakhir (\"Jumlah rakaat\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Hukum\", keterangannya adalah \"Sunah\", sedangkan pada \"Jumlah rakaat\" keterangannya adalah \"Minimal 2, maksimal 12 rakaat\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Aspek, Salat Duha, Salat Tahajud), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pai-b9-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Mengenal Salat Sunah Duha dan Tahajud",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Mengenal Salat Sunah Duha dan Tahajud",
+        "teks": "Salat Duha adalah salat sunah yang dikerjakan pada waktu pagi setelah matahari naik sepenggalah hingga menjelang Zuhur, sedangkan Salat Tahajud adalah salat sunah malam yang dikerjakan setelah bangun tidur. Salat Duha dikerjakan minimal 2 rakaat dan maksimal 12 rakaat (dua rakaat satu salam). Waktunya kira-kira mulai pukul 07. Contohnya dalam keseharian: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Salat Duha adalah salat sunah pada waktu pagi hingga menjelang Zuhur. Langkah nyata: Melaksanakan Salat Duha 2 atau 4 rakaat di musala sekolah sekitar pukul 07.30–09.30 pagi.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Mengenal Salat Sunah Duha dan Tahajud\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

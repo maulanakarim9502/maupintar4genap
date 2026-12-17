@@ -140,6 +140,19 @@ export interface PublicUraianItem {
   kognitif?: CognitiveTag;
 }
 
+export interface LatihanMateriItem {
+  id: string;
+  tipe: 'gambar' | 'tabel' | 'bacaan';
+  judul: string;
+  pertanyaan: string;
+  jawaban: string;
+  pembahasan?: string;
+  bacaan?: QuestionBacaan;
+  tabel?: TabelMateri;
+  gambar?: QuestionGambar;
+  svgVisual?: SvgVisualConfig;
+}
+
 export interface SubBabData {
   id: string;
   mapelSlug: string;
@@ -163,6 +176,7 @@ export interface SubBabData {
   hafalkan: string[];
   tahukahKamu: string;
   rangkuman: string[];
+  latihanMateri?: LatihanMateriItem[];
   gambar: GambarMeta[];
   svgVisual?: SvgVisualConfig;
   naskahPengantar: string;

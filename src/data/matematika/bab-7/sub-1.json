@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami pecahan senilai, membandingkan pecahan, serta melakukan penjumlahan dan pengurangan pecahan berpenyebut sama."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -92,6 +91,23 @@
       "latihanSingkat": {
         "pertanyaan": "Ibu memotong kue bandeng presto menjadi 8 bagian sama besar. Adik makan 2 potong dan Kakak makan 3 potong. Berapa bagian kue yang dimakan keduanya?",
         "jawaban": "2/8 + 3/8 = 5/8 bagian kue."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "paragraf": [
+        "Untuk memahami Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama secara luas dan langsung ke intinya, kenali kata kunci utamanya: Pembilang (angka bagian atas pada pecahan yang menyatakan bagian diambil); Penyebut (angka bagian bawah yang menyatakan jumlah seluruh potongan sama besar); Pecahan Senilai (pecahan yang angkanya berbeda tetapi besar nilainya sama persis). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4). Selain itu, Menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4. Wawasan tambahan: Garis mendatar di tengah pecahan sebenarnya sudah dipakai matematikawan Arab pada abad ke-12 sebelum populer di seluruh dunia!"
+      ],
+      "poin": [
+        "Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah).",
+        "Pecahan senilai dicari dengan mengali atau membagi pembilang & penyebut dengan angka yang SAMA.",
+        "1/2 = 2/4 = 3/6 = 4/8 = 5/10.",
+        "Membandingkan pecahan berbeda penyebut: kalikan silang dari bawah ke atas."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Pembilang\" dalam materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama!",
+        "jawaban": "Pembilang adalah angka bagian atas pada pecahan yang menyatakan bagian diambil. Contoh: Pada pecahan 3/4, pembilangnya adalah 3."
       }
     }
   ],
@@ -876,14 +892,18 @@
     {
       "id": "matematika-b7-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika sebuah pizza dipotong jadi 2 bagian lalu kamu makan 1 potong (1/2), apakah sama banyaknya dengan pizza yang dipotong 4 lalu kamu makan 2 potong (2/4)?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama, misalnya: Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pecahan adalah bagian dari suatu keseluruhan yang dinyatakan sebagai a/b (a = pembilang di atas, b = penyebut di bawah, b ≠ 0). Pecahan senilai adalah dua atau lebih pecahan berbeda angka tetapi bernilai sama besar. Contoh penerapan: Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+        "teks": "1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4). Selain itu, menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4. Istilah penting yang perlu diingat adalah \"Pembilang\", yaitu angka bagian atas pada pecahan yang menyatakan bagian diambil."
+      }
     },
     {
       "id": "matematika-b7-s1-ur-10",
@@ -901,6 +921,85 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama, misalnya: Menyederhanakan 6/8: bagi pembilang dan penyebut dengan FPB 2 → 3/4. dan Membandingkan: 3/5 > 2/5 (penyebut sama, bandingkan atasnya); 3/4 > 2/3 (kali silang 3×3=9 dan 4×2=8)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "matematika-b7-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Diagram: Visual Pecahan Senilai: 1/2 dan 2/4",
+      "svgVisual": {
+        "jenis": "pecahan",
+        "judul": "Visual Pecahan Senilai: 1/2 dan 2/4",
+        "keterangan": "Bagian berwarna pada 1/2 (1 dari 2 potong) sama luasnya dengan 2/4 (2 dari 4 potong).",
+        "data": {
+          "items": [
+            {
+              "num": 1,
+              "den": 2,
+              "label": "1/2"
+            },
+            {
+              "num": 2,
+              "den": 4,
+              "label": "2/4"
+            }
+          ]
+        }
+      },
+      "pertanyaan": "Perhatikan diagram visual \"Visual Pecahan Senilai: 1/2 dan 2/4\" di atas! Jelaskan informasi utama yang ditunjukkan oleh diagram tersebut dan kaitannya dengan materi Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama!",
+      "jawaban": "Bagian berwarna pada 1/2 (1 dari 2 potong) sama luasnya dengan 2/4 (2 dari 4 potong).",
+      "pembahasan": "Diagram menunjukkan: Bagian berwarna pada 1/2 (1 dari 2 potong) sama luasnya dengan 2/4 (2 dari 4 potong).. Hal ini membantu kita memahami tujuan pembelajaran: Menentukan pecahan senilai, memberi tanda perbandingan (<, >, =), dan menghitung penjumlahan/pengurangan pecahan berpenyebut sama."
+    },
+    {
+      "id": "matematika-b7-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+      "tabel": {
+        "judul": "Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama",
+        "kolom": [
+          "Konsep",
+          "Aturan / Rumus",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Pecahan Senilai",
+            "Pembilang & penyebut dikali/dibagi bilangan sama",
+            "2/3 × 2/2 = 4/6"
+          ],
+          [
+            "Menyederhanakan",
+            "Bagi pembilang & penyebut sampai habis",
+            "8/12 ÷ 4/4 = 2/3"
+          ],
+          [
+            "Membandingkan (≠)",
+            "Kali silang pembilang dengan penyebut lawan",
+            "2/3 (2×4=8) < 3/4 (3×3=9)"
+          ],
+          [
+            "Tambah/Kurang (=)",
+            "Pembilang dihitung, penyebut TETAP",
+            "5/9 − 2/9 = 3/9 = 1/3"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Ringkasan Pecahan Senilai dan Operasi Berpenyebut Sama\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Aturan / Rumus\" antara baris pertama (\"Pecahan Senilai\") dan baris terakhir (\"Tambah/Kurang (=)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pecahan Senilai\", keterangannya adalah \"Pembilang & penyebut dikali/dibagi bilangan sama\", sedangkan pada \"Tambah/Kurang (=)\" keterangannya adalah \"Pembilang dihitung, penyebut TETAP\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Konsep, Aturan / Rumus, Contoh), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "matematika-b7-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama",
+      "bacaan": {
+        "judul": "Trik Cepat Pecahan (Cara Ruangguru/Zenius)",
+        "teks": "1) PECAHAN SENILAI: Kalikan atau bagilah pembilang dan penyebut dengan angka SAMA! (contoh: 1/2 × 3/3 = 3/6). 2) MEMBANDINGKAN PECAHAN: Gunakan Kali Silang dari bawah ke atas! Misal 2/3 vs 3/5 → kiri: 2×5 = 10, kanan: 3×3 = 9 → karena 10 > 9, maka 2/3 > 3/5. 3) TAMBAH/KURANG PENYEBUT SAMA: Cukup jumlah/kurangkan pembilang atasnya saja, penyebut bawah TETAP!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Pada pecahan a/b, a adalah pembilang (atas) dan b adalah penyebut (bawah). Langkah nyata: Pecahan senilai: 1/2 = 2/4 = 3/6 = 4/8 (pembilang dan penyebut dikali 2, 3, atau 4).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Pecahan Senilai, Membandingkan, dan Operasi Berpenyebut Sama\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

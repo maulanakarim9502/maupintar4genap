@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Gerak Dasar Renang Gaya Dada (Gaya Katak)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengenal teknik dasar posisi badan, gerakan kaki, lengan, dan pernapasan renang gaya dada."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -84,6 +83,23 @@
       "paragraf": [
         "Ingat mantra mudah gaya dada: \"Tarik (lengan) – Napas (angkat kepala) – Tendang (kaki katak) – Luncur (badan lurus).\" Jangan terburu-buru; nikmati luncurannya sebentar!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "paragraf": [
+        "Untuk memahami Gerak Dasar Renang Gaya Dada (Gaya Katak) secara luas dan langsung ke intinya, kenali kata kunci utamanya: Gaya Dada (gaya renang seperti katak dengan dada menghadap permukaan air); Streamline (posisi tubuh lurus rata dengan permukaan air untuk mengurangi hambatan); Recovery (gerakan mengembalikan tangan/kaki ke posisi awal lurus). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat posisi badan telungkup lurus sejajar permukaan air (streamline). Selain itu, Gerakan kaki katak: tekuk lutut (tarik tumit), putar telapak kaki ke luar, tendang/dorong, lalu rapatkan lurus. Wawasan tambahan: Gaya dada adalah gaya renang paling populer untuk rekreasi karena perenang dapat melihat arah depan saat mengangkat kepala mengambil napas!"
+      ],
+      "poin": [
+        "Renang gaya dada disebut juga gaya katak (bahasa Inggris: breaststroke).",
+        "Posisi badan gaya dada adalah telungkup (dada menghadap ke permukaan air).",
+        "Gerakan kaki gaya dada: tarik tumit, buka ke luar, tendang/dorong, lalu rapatkan.",
+        "Gerakan kedua lengan membuka ke samping, menarik ke bawah dada, lalu lurus ke depan."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Gaya Dada\" dalam materi Gerak Dasar Renang Gaya Dada (Gaya Katak)!",
+        "jawaban": "Gaya Dada adalah gaya renang seperti katak dengan dada menghadap permukaan air. Contoh: Gaya dada dikenal juga sebagai breaststroke."
+      }
     }
   ],
   "tabel": {
@@ -834,14 +850,18 @@
     {
       "id": "pjok-b6-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Gerak Dasar Renang Gaya Dada (Gaya Katak)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Hewan apa yang gerakannya mirip dengan renang gaya dada?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Gerak Dasar Renang Gaya Dada (Gaya Katak), misalnya: Posisi badan telungkup lurus sejajar permukaan air (streamline).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada. Contoh penerapan: Posisi badan telungkup lurus sejajar permukaan air (streamline).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+        "teks": "Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada. Ingat mantra mudah gaya dada: \"Tarik (lengan) – Napas (angkat kepala) – Tendang (kaki katak) – Luncur (badan lurus).\" Jangan terburu-buru; nikmati luncurannya sebentar! Contohnya dalam keseharian: Posisi badan telungkup lurus sejajar permukaan air (streamline). Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Posisi badan telungkup lurus sejajar permukaan air (streamline). Selain itu, gerakan kaki katak: tekuk lutut (tarik tumit), putar telapak kaki ke luar, tendang/dorong, lalu rapatkan lurus. Istilah penting yang perlu diingat adalah \"Gaya Dada\", yaitu gaya renang seperti katak dengan dada menghadap permukaan air."
+      }
     },
     {
       "id": "pjok-b6-s2-ur-10",
@@ -859,6 +879,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Gerak Dasar Renang Gaya Dada (Gaya Katak), misalnya: Gerakan kaki katak: tekuk lutut (tarik tumit), putar telapak kaki ke luar, tendang/dorong, lalu rapatkan lurus. dan Gerakan lengan: lurus ke depan, buka ke samping seperti membelah air, tekuk di bawah dada, dorong lurus lagi..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+    "teks": "Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada. Ingat mantra mudah gaya dada: \"Tarik (lengan) – Napas (angkat kepala) – Tendang (kaki katak) – Luncur (badan lurus).\" Jangan terburu-buru; nikmati luncurannya sebentar! Contohnya dalam keseharian: Posisi badan telungkup lurus sejajar permukaan air (streamline)."
+  },
+  "latihanMateri": [
+    {
+      "id": "pjok-b6-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Gerak Dasar Renang Gaya Dada (Gaya Katak) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Posisi badan telungkup lurus sejajar permukaan air (streamline). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Gerak Dasar Renang Gaya Dada (Gaya Katak) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menjelaskan urutan gerak kaki, tangan, dan napas pada renang gaya dada.), contoh nyatanya antara lain: Posisi badan telungkup lurus sejajar permukaan air (streamline). dan Gerakan kaki katak: tekuk lutut (tarik tumit), putar telapak kaki ke luar, tendang/dorong, lalu rapatkan lurus.."
+    },
+    {
+      "id": "pjok-b6-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Komponen Teknik Renang Gaya Dada",
+      "tabel": {
+        "judul": "Komponen Teknik Renang Gaya Dada",
+        "kolom": [
+          "Bagian Tubuh",
+          "Arah / Posisi",
+          "Tips Benar"
+        ],
+        "baris": [
+          [
+            "Posisi Badan",
+            "Telungkup sejajar air",
+            "Lurus dan rileks (streamline)"
+          ],
+          [
+            "Gerakan Kaki",
+            "Tarik – buka – tendang – rapatkan",
+            "Seperti kaki katak mendorong air"
+          ],
+          [
+            "Gerakan Lengan",
+            "Lurus – buka samping – tarik bawah dada",
+            "Siku tetap tinggi, telapak mengayuh"
+          ],
+          [
+            "Pernapasan",
+            "Angkat dagu saat lengan menarik",
+            "Buang napas saat wajah masuk air"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Komponen Teknik Renang Gaya Dada\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Arah / Posisi\" antara baris pertama (\"Posisi Badan\") dan baris terakhir (\"Pernapasan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Posisi Badan\", keterangannya adalah \"Telungkup sejajar air\", sedangkan pada \"Pernapasan\" keterangannya adalah \"Angkat dagu saat lengan menarik\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Bagian Tubuh, Arah / Posisi, Tips Benar), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pjok-b6-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Gerak Dasar Renang Gaya Dada (Gaya Katak)",
+        "teks": "Renang gaya dada adalah gaya renang dengan posisi dada menghadap permukaan air, gerakan kaki mendorong seperti katak, dan kedua lengan membuka ke samping lalu ditarik di bawah dada. Ingat mantra mudah gaya dada: \"Tarik (lengan) – Napas (angkat kepala) – Tendang (kaki katak) – Luncur (badan lurus).\" Jangan terburu-buru; nikmati luncurannya sebentar! Contohnya dalam keseharian: Posisi badan telungkup lurus sejajar permukaan air (streamline)."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Renang gaya dada disebut juga gaya katak (bahasa Inggris: breaststroke). Langkah nyata: Posisi badan telungkup lurus sejajar permukaan air (streamline).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Gerak Dasar Renang Gaya Dada (Gaya Katak)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

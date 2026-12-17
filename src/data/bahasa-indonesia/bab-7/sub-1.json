@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Rima dalam Lagu dan Syair",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mengidentifikasi bunyi akhir (rima) dalam lagu, pantun, dan puisi."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Rima dalam Lagu dan Syair",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -85,6 +84,23 @@
         "Untuk menentukan rima, perhatikan suku kata terakhir di setiap baris! Jika bunyi akhirnya sama semua disebut rima terus (a-a-a-a). Jika baris 1 sama dengan baris 3 dan baris 2 sama dengan baris 4 disebut rima silang (a-b-a-b).",
         "Ada juga rima pasangan (a-a-b-b) dan rima peluk (a-b-b-a)."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Rima dalam Lagu dan Syair",
+      "paragraf": [
+        "Untuk memahami Rima dalam Lagu dan Syair secara luas dan langsung ke intinya, kenali kata kunci utamanya: Rima (persamaan bunyi di akhir baris puisi, pantun, atau lagu); Pantun (puisi lama 4 baris bersajak a-b-a-b (2 sampiran, 2 isi)); Syair (puisi lama 4 baris bersajak a-a-a-a yang semuanya berupa isi). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku. Selain itu, Pola rima silang (a-b-a-b) pada pantun: \"Jalan-jalan ke Kota Sidoarjo / Membeli bandeng dan juga roti / Ayo belajar janganlah bodoh / Agar tercapai cita di hati.\" (o-i-o-i). Wawasan tambahan: Pantun Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak tahun 2020!"
+      ],
+      "poin": [
+        "Rima adalah persamaan bunyi pada akhir larik puisi, pantun, syair, atau lagu.",
+        "Pantun memiliki 4 baris dengan pola rima silang (a-b-a-b).",
+        "Baris 1–2 pantun disebut sampiran; baris 3–4 disebut isi.",
+        "Syair memiliki 4 baris dengan pola rima terus (a-a-a-a) dan semua baris adalah isi."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Rima\" dalam materi Rima dalam Lagu dan Syair!",
+        "jawaban": "Rima adalah persamaan bunyi di akhir baris puisi, pantun, atau lagu. Contoh: Rima membuat pantun mudah dihafalkan."
+      }
     }
   ],
   "tabel": {
@@ -835,14 +851,18 @@
     {
       "id": "bahasa-indonesia-b7-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Rima dalam Lagu dan Syair",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu menyanyikan lagu \"Nenek Moyangku Seorang Pelaut\"?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Rima dalam Lagu dan Syair\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Rima dalam Lagu dan Syair, misalnya: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama. Contoh penerapan: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Rima dalam Lagu dan Syair",
+        "teks": "Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama. Untuk menentukan rima, perhatikan suku kata terakhir di setiap baris! Jika bunyi akhirnya sama semua disebut rima terus (a-a-a-a). Contohnya dalam keseharian: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku. Wawasan tambahan: Pantun Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak tahun 2020! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku. Selain itu, pola rima silang (a-b-a-b) pada pantun: \"Jalan-jalan ke Kota Sidoarjo / Membeli bandeng dan juga roti / Ayo belajar janganlah bodoh / Agar tercapai cita di hati.\" (o-i-o-i). Istilah penting yang perlu diingat adalah \"Rima\", yaitu persamaan bunyi di akhir baris puisi, pantun, atau lagu."
+      }
     },
     {
       "id": "bahasa-indonesia-b7-s1-ur-10",
@@ -860,6 +880,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Rima dalam Lagu dan Syair, misalnya: Pola rima silang (a-b-a-b) pada pantun: \"Jalan-jalan ke Kota Sidoarjo / Membeli bandeng dan juga roti / Ayo belajar janganlah bodoh / Agar tercapai cita di hati.\" (o-i-o-i). dan Lagu \"Nenek Moyangku\" ciptaan Ibu Sud menceritakan keberanian pelaut Nusantara..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Rima dalam Lagu dan Syair",
+    "teks": "Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama. Untuk menentukan rima, perhatikan suku kata terakhir di setiap baris! Jika bunyi akhirnya sama semua disebut rima terus (a-a-a-a). Contohnya dalam keseharian: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.  Wawasan tambahan: Pantun Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak tahun 2020!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-indonesia-b7-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Rima dalam Lagu dan Syair",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_pasar_ekonomi_1796682027610.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Rima dalam Lagu dan Syair tanpa teks",
+        "caption": "Amati ilustrasi materi \"Rima dalam Lagu dan Syair\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Rima dalam Lagu dan Syair\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Rima dalam Lagu dan Syair secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menentukan pola rima a-a-a-a dan a-b-a-b pada teks syair, pantun, atau lagu anak.), contoh nyatanya antara lain: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku. dan Pola rima silang (a-b-a-b) pada pantun: \"Jalan-jalan ke Kota Sidoarjo / Membeli bandeng dan juga roti / Ayo belajar janganlah bodoh / Agar tercapai cita di hati.\" (o-i-o-i).."
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Jenis Pola Rima Sederhana",
+      "tabel": {
+        "judul": "Jenis Pola Rima Sederhana",
+        "kolom": [
+          "Nama Pola Rima",
+          "Kode Pola",
+          "Contoh Bunyi Akhir Baris 1–4"
+        ],
+        "baris": [
+          [
+            "Rima terus (sama)",
+            "a-a-a-a",
+            "-an, -an, -an, -an"
+          ],
+          [
+            "Rima silang",
+            "a-b-a-b",
+            "-ra, -ti, -ra, -ti"
+          ],
+          [
+            "Rima pasangan",
+            "a-a-b-b",
+            "-ku, -ku, -mu, -mu"
+          ],
+          [
+            "Rima peluk",
+            "a-b-b-a",
+            "-la, -ri, -ri, -la"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Jenis Pola Rima Sederhana\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Kode Pola\" antara baris pertama (\"Rima terus (sama)\") dan baris terakhir (\"Rima peluk\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Rima terus (sama)\", keterangannya adalah \"a-a-a-a\", sedangkan pada \"Rima peluk\" keterangannya adalah \"a-b-b-a\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Pola Rima, Kode Pola, Contoh Bunyi Akhir Baris 1–4), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-indonesia-b7-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Rima dalam Lagu dan Syair",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Rima dalam Lagu dan Syair",
+        "teks": "Rima adalah pengulangan bunyi yang berselang atau sama di akhir baris (larik) pada puisi, pantun, syair, maupun lirik lagu sehingga terdengar merdu dan berirama. Untuk menentukan rima, perhatikan suku kata terakhir di setiap baris! Jika bunyi akhirnya sama semua disebut rima terus (a-a-a-a). Contohnya dalam keseharian: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.  Wawasan tambahan: Pantun Indonesia telah diakui UNESCO sebagai Warisan Budaya Takbenda Kemanusiaan sejak tahun 2020!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Rima adalah persamaan bunyi pada akhir larik puisi, pantun, syair, atau lagu. Langkah nyata: Pola rima sama (a-a-a-a): akhir baris berbunyi -ku, -ku, -ku, -ku.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Rima dalam Lagu dan Syair\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

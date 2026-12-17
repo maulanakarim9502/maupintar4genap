@@ -63,6 +63,7 @@ export function ChapterView({
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState('');
   const [showMiniAnswer, setShowMiniAnswer] = useState<Record<number, boolean>>({});
+  const [showLatihanAnswer, setShowLatihanAnswer] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     if (!bab.subBab.some((s) => s.id === activeSubId)) {
@@ -79,6 +80,7 @@ export function ChapterView({
     setTeacherUraian(null);
     setShowKeys(false);
     setShowMiniAnswer({});
+    setShowLatihanAnswer({});
 
     fetch(`/api/subbab/${encodeURIComponent(activeSubId)}`)
       .then(async (r) => {
@@ -136,7 +138,7 @@ export function ChapterView({
     } else {
       onRequestTeacherAuth(
         (tok) => fetchTeacherKeys(tok),
-        'Kunci jawaban dan pedoman penskoran uraian hanya dapat diakses dengan login Akun Google resmi guru (maulanakarim9502@gmail.com).'
+        'Kunci jawaban dan pedoman penskoran uraian hanya dapat diakses dengan login Akun Google resmi guru (maulanakarim9502@gmail.com) atau Sandi Guru.'
       );
     }
   }
@@ -316,8 +318,7 @@ export function ChapterView({
               <thead>
                 <tr className="border-b-2 border-slate-300 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-400">
                   <th className="py-2 pr-4">Sub Bab</th>
-                  <th className="py-2 pr-4">Capaian Pembelajaran (CP)</th>
-                  <th className="py-2 pr-4">Tujuan Pembelajaran (ATP)</th>
+                  <th className="py-2 pr-4">Tujuan Pembelajaran (TP)</th>
                   <th className="py-2">Halaman</th>
                 </tr>
               </thead>
@@ -327,7 +328,6 @@ export function ChapterView({
                     <td className="py-3 pr-4 font-bold text-slate-900 dark:text-white">
                       {s.subBabNo}. {s.subBabJudul}
                     </td>
-                    <td className="py-3 pr-4 text-slate-700 dark:text-slate-300">{s.cp}</td>
                     <td className="py-3 pr-4 text-slate-700 dark:text-slate-300">{s.atp}</td>
                     <td className="py-3 font-mono-num text-xs text-slate-500 whitespace-nowrap">{s.halaman}</td>
                   </tr>
@@ -374,16 +374,13 @@ export function ChapterView({
             </div>
           </div>
 
-          {/* Tujuan & Capaian Pembelajaran (Gaya Modul Pendamping SIBER Sidoarjo) */}
-          <section className="rounded-md border border-slate-300 dark:border-slate-700 bg-slate-50/90 dark:bg-slate-900/60 p-4 space-y-1.5 text-sm">
+          {/* Tujuan Pembelajaran (TP) */}
+          <section className="rounded-md border border-emerald-300 dark:border-emerald-800 bg-emerald-50/70 dark:bg-emerald-950/30 p-3.5 space-y-1 text-sm">
             <div className="text-xs font-extrabold uppercase tracking-wide text-emerald-800 dark:text-emerald-400">
-              Tujuan &amp; Capaian Pembelajaran (Kurikulum Merdeka · Fase B)
+              Tujuan Pembelajaran (TP)
             </div>
-            <p className="text-slate-800 dark:text-slate-200">
-              <strong>Tujuan Pembelajaran:</strong> {subData.atp[0]}
-            </p>
-            <p className="text-xs text-slate-600 dark:text-slate-400">
-              <strong>Capaian Pembelajaran:</strong> {subData.cp[0]}
+            <p className="text-slate-900 dark:text-slate-100 font-semibold leading-relaxed">
+              {subData.atp[0]}
             </p>
           </section>
 
@@ -605,14 +602,139 @@ export function ChapterView({
             </ul>
           </section>
 
-          {/* Sumber & Rujukan */}
-          <section className="border-t border-slate-200 dark:border-slate-700 pt-4 text-xs text-slate-600 dark:text-slate-400 space-y-1">
-            <div className="font-bold text-slate-800 dark:text-slate-200">Sumber &amp; Rujukan:</div>
-            {subData.sumber.map((s, i) => (
-              <div key={i}>
-                • {s.judul} — {s.penerbit} ({s.tahun}), {s.halaman}.
+          {/* Latihan Literasi & Numerasi Inside Materi (Gambar, Tabel, Bacaan) */}
+          {Array.isArray(subData.latihanMateri) && subData.latihanMateri.length > 0 && (
+            <section className="rounded-md border-2 border-sky-300 dark:border-sky-800 bg-sky-50/60 dark:bg-sky-950/25 p-5 space-y-4">
+              <div>
+                <h3 className="text-base font-extrabold text-sky-950 dark:text-sky-200">
+                  Latihan Literasi &amp; Numerasi Materi (Gambar, Tabel &amp; Bacaan)
+                </h3>
+                <p className="text-xs text-slate-600 dark:text-slate-400">
+                  Jawablah ketiga soal pemahaman gambar, tabel, dan teks bacaan berikut sebelum masuk ke soal uraian dan ujian.
+                </p>
               </div>
-            ))}
+              <div className="space-y-4">
+                {subData.latihanMateri.map((lm, lIdx) => {
+                  const revealed = Boolean(showLatihanAnswer[lm.id]);
+                  const tipeLabel =
+                    lm.tipe === 'gambar'
+                      ? 'Soal Gambar'
+                      : lm.tipe === 'tabel'
+                      ? 'Soal Tabel Numerasi'
+                      : 'Soal Bacaan Literasi';
+                  return (
+                    <div
+                      key={lm.id}
+                      className="rounded border border-sky-200 dark:border-sky-800 bg-white dark:bg-slate-900/70 p-4 space-y-3 text-sm"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="font-extrabold text-sky-900 dark:text-sky-300">
+                          {lIdx + 1}. {lm.judul}
+                        </span>
+                        <span className="rounded bg-sky-100 dark:bg-sky-900/70 px-2 py-0.5 text-[11px] font-bold text-sky-800 dark:text-sky-200">
+                          {tipeLabel}
+                        </span>
+                      </div>
+
+                      {lm.bacaan && (
+                        <div className="rounded border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-3 text-xs sm:text-sm space-y-1">
+                          {lm.bacaan.judul && (
+                            <div className="font-bold text-slate-900 dark:text-white">{lm.bacaan.judul}</div>
+                          )}
+                          <p className="text-slate-700 dark:text-slate-300 leading-relaxed whitespace-pre-line">
+                            {lm.bacaan.teks}
+                          </p>
+                        </div>
+                      )}
+
+                      {lm.gambar && (
+                        <figure className="rounded border border-slate-200 dark:border-slate-700 bg-white p-2 text-center">
+                          <img
+                            src={lm.gambar.file}
+                            alt={lm.gambar.alt}
+                            referrerPolicy="no-referrer"
+                            className="mx-auto max-h-40 w-auto rounded object-contain"
+                          />
+                          {lm.gambar.caption && (
+                            <figcaption className="mt-1 text-[11px] text-slate-600">{lm.gambar.caption}</figcaption>
+                          )}
+                        </figure>
+                      )}
+
+                      {lm.svgVisual && <SvgVisual config={lm.svgVisual} compact />}
+
+                      {lm.tabel && (
+                        <div className="overflow-x-auto rounded border border-slate-300 dark:border-slate-700">
+                          <div className="bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-extrabold text-slate-800 dark:text-slate-200">
+                            {lm.tabel.judul}
+                          </div>
+                          <table className="w-full text-left text-xs border-collapse">
+                            <thead>
+                              <tr className="border-b border-slate-200 dark:border-slate-700">
+                                {lm.tabel.kolom.map((col, ci) => (
+                                  <th key={ci} className="px-2.5 py-1.5 font-bold text-slate-700 dark:text-slate-200">
+                                    {col}
+                                  </th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
+                              {lm.tabel.baris.map((row, ri) => (
+                                <tr key={ri}>
+                                  {row.map((cell, ci) => (
+                                    <td key={ci} className="px-2.5 py-1.5 text-slate-700 dark:text-slate-300">
+                                      {cell}
+                                    </td>
+                                  ))}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      )}
+
+                      <p className="font-bold text-slate-900 dark:text-white">{lm.pertanyaan}</p>
+
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setShowLatihanAnswer((prev) => ({ ...prev, [lm.id]: !prev[lm.id] }))
+                        }
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 dark:text-sky-400 hover:underline cursor-pointer"
+                      >
+                        <Eye className="h-3.5 w-3.5" />
+                        <span>{revealed ? 'Sembunyikan Jawaban & Pembahasan' : 'Lihat Jawaban & Pembahasan'}</span>
+                      </button>
+
+                      {revealed && (
+                        <div className="rounded border border-emerald-300 dark:border-emerald-800 bg-emerald-50/80 dark:bg-emerald-950/40 p-3 text-xs space-y-1 text-emerald-950 dark:text-emerald-200">
+                          <div>
+                            <strong>Jawaban:</strong> {lm.jawaban}
+                          </div>
+                          {lm.pembahasan && (
+                            <div>
+                              <strong>Pembahasan:</strong> {lm.pembahasan}
+                            </div>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {/* Sumber & Rujukan (Buku Paket, Modul Lokal SIBER, & Artikel Pendukung — tanpa CP/Regulasi) */}
+          <section className="border-t border-slate-200 dark:border-slate-700 pt-4 text-xs text-slate-600 dark:text-slate-400 space-y-1">
+            <div className="font-bold text-slate-800 dark:text-slate-200">Sumber &amp; Rujukan Materi:</div>
+            {subData.sumber
+              .filter((s) => s.jenis !== 'regulasi')
+              .map((s, i) => (
+                <div key={i}>
+                  • {s.judul} — {s.penerbit} ({s.tahun}), {s.halaman}.
+                </div>
+              ))}
           </section>
 
           {/* Bottom Completion & Next Step Actions */}

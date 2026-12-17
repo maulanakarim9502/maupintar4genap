@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik memahami jenis ansambel serta membedakan fungsi alat musik ritmis, melodis, dan harmonis dalam permainan kelompok."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -91,6 +90,23 @@
         "3) Alat Harmonis = pengiring akor penambah keindahan (gitar, piano, sasando).",
         "Kunci sukses ansambel kelas: patuhi aba-aba dirigen/tempo, jaga kebersihan alat tiup masing-masing, dan JANGAN bermain terlalu keras hingga menutupi teman lain!"
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+      "paragraf": [
+        "Untuk memahami Bermain Ansambel Musik (Alat Melodis dan Ritmis) secara luas dan langsung ke intinya, kenali kata kunci utamanya: Ansambel (bermain musik secara bersama-sama dalam satu kelompok terpadu); Ansambel Sejenis (kelompok musik yang memainkan satu jenis alat musik yang sama); Ansambel Campuran (kelompok musik yang memadukan beberapa alat musik berbeda jenis). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua. Selain itu, Ansambel CAMPURAN: gabungan berbagai alat musik berbeda, misalnya pianika + rekorder + gitar + tamborin/marakas. Wawasan tambahan: Angklung dari Jawa Barat adalah alat musik bambu melodis tradisional Indonesia yang telah diakui UNESCO sebagai Warisan Budaya Dunia sejak tahun 2010!"
+      ],
+      "poin": [
+        "Ansambel adalah bermain musik secara bersama-sama dengan harmonis.",
+        "Ansambel sejenis memakai satu macam alat musik; ansambel campuran memadukan berbagai alat musik.",
+        "Alat musik RITMIS tidak bernada dan berfungsi mengatur ketukan (kendang, tamborin, marakas, triangel).",
+        "Alat musik MELODIS bernada dan memainkan nada utama lagu (pianika, rekorder, suling, angklung)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Ansambel\" dalam materi Bermain Ansambel Musik (Alat Melodis dan Ritmis)!",
+        "jawaban": "Ansambel adalah bermain musik secara bersama-sama dalam satu kelompok terpadu. Contoh: Ansambel berasal dari kata Prancis \"ensemble\" (bersama-sama)."
+      }
     }
   ],
   "tabel": {
@@ -781,14 +797,18 @@
     {
       "id": "seni-musik-b4-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Jika temanmu meniup pianika sambil yang lain mengetuk tamborin atau botol berisi beras, suara apa yang dihasilkan?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Bermain Ansambel Musik (Alat Melodis dan Ritmis)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Bermain Ansambel Musik (Alat Melodis dan Ritmis), misalnya: Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Ansambel musik adalah kegiatan bermain musik secara bersama-sama menggunakan beberapa alat musik yang sejenis atau bermacam-macam jenis. Dalam ansambel, kita memadukan alat musik ritmis (pengatur ketukan tanpa nada do-re-mi) dan alat musik melodis (penghasil nada melodi). Contoh penerapan: Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+        "teks": "Untuk membentuk kelompok musik di kelas tidak harus membeli alat mahal! Alat musik RITMIS dapat dibuat dari barang daur ulang seperti botol air mineral diisi biji kacang hijau sebagai marakas, atau galon air bekas sebagai drum perkusi. Ketika dipadukan dengan alat musik MELODIS seperti pianika dan rekorder yang membawa nada lagu, jadilah ansambel campuran yang kompak dan merdu! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua. Selain itu, ansambel CAMPURAN: gabungan berbagai alat musik berbeda, misalnya pianika + rekorder + gitar + tamborin/marakas. Istilah penting yang perlu diingat adalah \"Ansambel\", yaitu bermain musik secara bersama-sama dalam satu kelompok terpadu."
+      }
     },
     {
       "id": "seni-musik-b4-s2-ur-10",
@@ -806,6 +826,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Bermain Ansambel Musik (Alat Melodis dan Ritmis), misalnya: Ansambel CAMPURAN: gabungan berbagai alat musik berbeda, misalnya pianika + rekorder + gitar + tamborin/marakas. dan Alat musik RITMIS (tidak bernada): kendang, rebana, tamborin, triangel, marakas, kastanyet, drum..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "seni-musik-b4-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_seni_musik_tari_1797153993325.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Bermain Ansambel Musik (Alat Melodis dan Ritmis) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Bermain Ansambel Musik (Alat Melodis dan Ritmis)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Bermain Ansambel Musik (Alat Melodis dan Ritmis)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Bermain Ansambel Musik (Alat Melodis dan Ritmis) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Mengelompokkan alat musik ritmis (kendang, marakas, tamborin) dan melodis (pianika, rekorder, angklung) serta kekompakan ansambel.), contoh nyatanya antara lain: Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua. dan Ansambel CAMPURAN: gabungan berbagai alat musik berbeda, misalnya pianika + rekorder + gitar + tamborin/marakas.."
+    },
+    {
+      "id": "seni-musik-b4-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Pengelompokan Alat Musik Menurut Fungsinya",
+      "tabel": {
+        "judul": "Pengelompokan Alat Musik Menurut Fungsinya",
+        "kolom": [
+          "Fungsi",
+          "Ciri Khas",
+          "Contoh Alat Musik"
+        ],
+        "baris": [
+          [
+            "Ritmis",
+            "Tidak bernada, pengatur irama/ketukan",
+            "Kendang, rebana, tamborin, marakas, triangel, drum"
+          ],
+          [
+            "Melodis",
+            "Bernada (do–re–mi), memainkan melodi utama",
+            "Pianika, rekorder, seruling, saron, angklung"
+          ],
+          [
+            "Harmonis",
+            "Dapat memproduksi beberapa nada sekaligus (akor)",
+            "Gitar, piano, keyboard, sasando"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Pengelompokan Alat Musik Menurut Fungsinya\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Ciri Khas\" antara baris pertama (\"Ritmis\") dan baris terakhir (\"Harmonis\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"Ritmis\", keterangannya adalah \"Tidak bernada, pengatur irama/ketukan\", sedangkan pada \"Harmonis\" keterangannya adalah \"Dapat memproduksi beberapa nada sekaligus (akor)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Fungsi, Ciri Khas, Contoh Alat Musik), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "seni-musik-b4-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Bermain Ansambel Musik (Alat Melodis dan Ritmis)",
+      "bacaan": {
+        "judul": "Ansambel Kelas 4: Paduan Botol Pasir, Pianika, dan Rekorder",
+        "teks": "Untuk membentuk kelompok musik di kelas tidak harus membeli alat mahal! Alat musik RITMIS dapat dibuat dari barang daur ulang seperti botol air mineral diisi biji kacang hijau sebagai marakas, atau galon air bekas sebagai drum perkusi. Ketika dipadukan dengan alat musik MELODIS seperti pianika dan rekorder yang membawa nada lagu, jadilah ansambel campuran yang kompak dan merdu!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Ansambel adalah bermain musik secara bersama-sama dengan harmonis. Langkah nyata: Ansambel SEJENIS: sekelompok siswa seluruhnya memainkan alat musik yang sama, misalnya kelompok rekorder semua atau kelompok angklung semua.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Bermain Ansambel Musik (Alat Melodis dan Ritmis)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

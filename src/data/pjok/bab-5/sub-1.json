@@ -7,7 +7,7 @@
   "subBabNo": 1,
   "subBabJudul": "Variasi Gerak Langkah Kaki Berirama",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menunjukkan kemampuan mempraktikkan variasi dan kombinasi pola gerak dasar langkah kaki berirama."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Variasi Gerak Langkah Kaki Berirama",
+      "penerbit": "Portal Rumah Belajar, Zenius & Artikel Edukasi Seni/PJOK SD",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Mengapa gerakan lutut pada senam irama selalu sedikit mengeper dan tidak dikunci kaku?",
         "jawaban": "Untuk meredam hentakan sehingga sendi lutut aman serta menjaga keluwesan mengikuti irama."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Variasi Gerak Langkah Kaki Berirama",
+      "paragraf": [
+        "Untuk memahami Variasi Gerak Langkah Kaki Berirama secara luas dan langsung ke intinya, kenali kata kunci utamanya: Gerak Berirama (gerakan senam yang selaras dengan ketukan atau irama musik); Looppas (langkah biasa dalam senam irama); Bijtrekpas (langkah rapat (kaki belakang merapat ke kaki depan)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu. Selain itu, Langkah rapat (bijtrekpas): melangkah lalu merapatkan kaki belakang di samping kaki depan. Wawasan tambahan: Berolahraga mengikuti irama musik yang ceria dapat meningkatkan suasana hati dan membuat tubuh tidak cepat merasa lelah!"
+      ],
+      "poin": [
+        "Gerak berirama adalah gerakan teratur yang mengikuti irama musik, tepukan, atau hitungan.",
+        "Unsur utama gerak berirama: kelenturan, keseimbangan, ketepatan irama, dan keluwesan.",
+        "Langkah biasa disebut looppas; langkah rapat disebut bijtrekpas.",
+        "Tiga tahap senam: pemanasan, gerakan inti, dan pendinginan."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Gerak Berirama\" dalam materi Variasi Gerak Langkah Kaki Berirama!",
+        "jawaban": "Gerak Berirama adalah gerakan senam yang selaras dengan ketukan atau irama musik. Contoh: Gerak berirama melatih kelenturan dan kekompakan."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "pjok-b5-s1-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Variasi Gerak Langkah Kaki Berirama",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Pernahkah kamu mengikuti senam pagi bersama di halaman sekolah hari Jumat?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Variasi Gerak Langkah Kaki Berirama\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Variasi Gerak Langkah Kaki Berirama, misalnya: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan. Contoh penerapan: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Variasi Gerak Langkah Kaki Berirama",
+        "teks": "Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan. Senam irama memadukan keserasian gerak otot dengan irama ketukan (birama 2/4, 3/4, atau 4/4). Contohnya dalam keseharian: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu. Wawasan tambahan: Berolahraga mengikuti irama musik yang ceria dapat meningkatkan suasana hati dan membuat tubuh tidak cepat merasa lelah! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu. Selain itu, langkah rapat (bijtrekpas): melangkah lalu merapatkan kaki belakang di samping kaki depan. Istilah penting yang perlu diingat adalah \"Gerak Berirama\", yaitu gerakan senam yang selaras dengan ketukan atau irama musik."
+      }
     },
     {
       "id": "pjok-b5-s1-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Variasi Gerak Langkah Kaki Berirama, misalnya: Langkah rapat (bijtrekpas): melangkah lalu merapatkan kaki belakang di samping kaki depan. dan Langkah samping (zijpas): melangkah ke kanan lalu dirapatkan, kemudian ke kiri..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Variasi Gerak Langkah Kaki Berirama",
+    "teks": "Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan. Senam irama memadukan keserasian gerak otot dengan irama ketukan (birama 2/4, 3/4, atau 4/4). Contohnya dalam keseharian: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.  Wawasan tambahan: Berolahraga mengikuti irama musik yang ceria dapat meningkatkan suasana hati dan membuat tubuh tidak cepat merasa lelah!"
+  },
+  "latihanMateri": [
+    {
+      "id": "pjok-b5-s1-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Variasi Gerak Langkah Kaki Berirama",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_olahraga_pjok_1796682031305.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Variasi Gerak Langkah Kaki Berirama tanpa teks",
+        "caption": "Amati ilustrasi materi \"Variasi Gerak Langkah Kaki Berirama\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Variasi Gerak Langkah Kaki Berirama\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Variasi Gerak Langkah Kaki Berirama secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyebutkan jenis langkah dasar (biasa, rapat, keseimbangan, samping) sesuai hitungan 1–8.), contoh nyatanya antara lain: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu. dan Langkah rapat (bijtrekpas): melangkah lalu merapatkan kaki belakang di samping kaki depan.."
+    },
+    {
+      "id": "pjok-b5-s1-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Jenis Langkah Kaki Gerak Berirama",
+      "tabel": {
+        "judul": "Jenis Langkah Kaki Gerak Berirama",
+        "kolom": [
+          "Nama Langkah",
+          "Istilah",
+          "Ciri Gerakan"
+        ],
+        "baris": [
+          [
+            "Langkah biasa",
+            "Looppas",
+            "Melangkah alami bergantian kanan–kiri"
+          ],
+          [
+            "Langkah rapat",
+            "Bijtrekpas",
+            "Kaki belakang melangkah merapat ke kaki depan"
+          ],
+          [
+            "Langkah samping",
+            "Zijpas",
+            "Bergeser ke kanan dan ke kiri secara teratur"
+          ],
+          [
+            "Langkah depan",
+            "Galoppas",
+            "Melangkah cepat ke depan berirama"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Jenis Langkah Kaki Gerak Berirama\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Istilah\" antara baris pertama (\"Langkah biasa\") dan baris terakhir (\"Langkah depan\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Langkah biasa\", keterangannya adalah \"Looppas\", sedangkan pada \"Langkah depan\" keterangannya adalah \"Galoppas\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Nama Langkah, Istilah, Ciri Gerakan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "pjok-b5-s1-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Variasi Gerak Langkah Kaki Berirama",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Variasi Gerak Langkah Kaki Berirama",
+        "teks": "Gerak berirama (senam irama) adalah rangkaian gerakan tubuh yang dilakukan secara serasi, luwes, dan berkesinambungan mengikuti irama musik, ketukan, tepuk tangan, atau hitungan. Senam irama memadukan keserasian gerak otot dengan irama ketukan (birama 2/4, 3/4, atau 4/4). Contohnya dalam keseharian: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.  Wawasan tambahan: Berolahraga mengikuti irama musik yang ceria dapat meningkatkan suasana hati dan membuat tubuh tidak cepat merasa lelah!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Gerak berirama adalah gerakan teratur yang mengikuti irama musik, tepukan, atau hitungan. Langkah nyata: Langkah biasa (looppas): melangkah bergantian kaki kanan dan kiri dengan tumit menyentuh lantai dahulu.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Variasi Gerak Langkah Kaki Berirama\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

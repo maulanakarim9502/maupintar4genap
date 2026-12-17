@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik terampil menyalin dan merangkai ayat pendek Al-Qur’an secara lengkap beserta harakat yang benar."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+      "penerbit": "Portal Rumah Belajar Kemendikbudristek & Kajian PAI/BTQ Dasar",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -89,6 +88,23 @@
         "Kesalahan paling sering saat menyalin ayat adalah: lupa memberi jarak antarkata sehingga seluruh kalimat menyatu, tertukar jumlah gigi huruf Sin (3 gigi), atau lupa meletakkan harakat sukun (ـْ) dan tasydid (ـّ).",
         "Biasakan membacanya kembali setelah selesai menulis! Jika bisa dibaca persis sesuai bunyi Q.S. Al-Ikhlas atau An-Nasr, berarti tulisanmu sudah akurat."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+      "paragraf": [
+        "Untuk memahami Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr) secara luas dan langsung ke intinya, kenali kata kunci utamanya: Harakat (tanda bunyi vokal dan mati pada tulisan Arab (َ ِ ُ ْ ّ)); Fathah & Kasrah (garis miring di atas (bunyi \"a\") dan di bawah (bunyi \"i\")); Dammah (ـُ) (tanda seperti huruf wau kecil di atas huruf (bunyi \"u\")). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi). Selain itu, Menulis Q.S. Al-Ikhlas ayat 1: قُلْ هُوَ اللّٰهُ أَحَدٌ (4 kata jelas; أَحَدٌ dipisah karena Alif & Dal). Wawasan tambahan: Menyalin ayat Al-Qur’an dengan tangan melatih ketelitian mata, konsentrasi otak, dan keindahan tulisan sekaligus menambah pahala belajar!"
+      ],
+      "poin": [
+        "Urutan menulis Arab yang rapi: tulis kerangka kata → pasang titik huruf → pasang harakat.",
+        "Harakat dasar terdiri atas fathah (a), kasrah (i), dammah (u), sukun (mati), dan tasydid (ganda).",
+        "Kata demi kata dipisahkan dengan spasi yang cukup agar mudah dibaca.",
+        "Huruf Sin (س) dan Syin (ش) memiliki 3 gigi kecil sebelum huruf berikutnya."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Harakat\" dalam materi Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)!",
+        "jawaban": "Harakat adalah tanda bunyi vokal dan mati pada tulisan Arab (َ ِ ُ ْ ّ). Contoh: Tulisan ayat Al-Qur’an siswa SD wajib diberi harakat lengkap."
+      }
     }
   ],
   "tabel": {
@@ -754,14 +770,18 @@
     {
       "id": "btq-b4-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa saat menulis satu ayat Al-Qur’an kita perlu memberi jarak antarkata dan meletakkan harakat di tempat yang tepat?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr), misalnya: Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi).",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Menyalin dan merangkai ayat pendek berarti menuliskan kata demi kata Al-Qur’an dari kanan ke kiri dengan bentuk sambungan tepat, jarak antarkata jelas, titik huruf akurat, serta harakat (fathah, kasrah, dammah, sukun, tasydid) lengkap. Contoh penerapan: Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi).",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+        "teks": "Saat menyalin Q.S. Al-Ikhlas (\"Qul huwallaahu ahad\") atau Basmalah, ikuti 4 urutan praktis: (1) Tulis kerangka huruf satu kata penuh dari kanan ke kiri terlebih dahulu; (2) Pasang titik-titik huruf dengan teliti (jangan tertukar 1, 2, atau 3 titik); (3) Beri harakat di atas atau bawah huruf tepat di posisinya; (4) Beri tanda nomor akhir ayat di ujung kiri. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi). Selain itu, menulis Q.S. Al-Ikhlas ayat 1: قُلْ هُوَ اللّٰهُ أَحَدٌ (4 kata jelas; أَحَدٌ dipisah karena Alif & Dal). Istilah penting yang perlu diingat adalah \"Harakat\", yaitu tanda bunyi vokal dan mati pada tulisan Arab (َ ِ ُ ْ ّ)."
+      }
     },
     {
       "id": "btq-b4-s2-ur-10",
@@ -779,6 +799,66 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr), misalnya: Menulis Q.S. Al-Ikhlas ayat 1: قُلْ هُوَ اللّٰهُ أَحَدٌ (4 kata jelas; أَحَدٌ dipisah karena Alif & Dal). dan Menulis Q.S. An-Nasr ayat 1: إِذَا جَاءَ نَصْرُ اللّٰهِ وَالْفَتْحُ..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "latihanMateri": [
+    {
+      "id": "btq-b4-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_menulis_arab_rapi_1797153995077.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr) tanpa teks",
+        "caption": "Amati ilustrasi materi \"Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi). Penerapan tersebut penting agar kita terbiasa menjalankan konsep Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr) secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyalin kalimat Bismillah, Q.S. Al-Ikhlas, dan Q.S. An-Nasr dengan tanda baca, harakat, dan pemisahan kata yang benar.), contoh nyatanya antara lain: Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi). dan Menulis Q.S. Al-Ikhlas ayat 1: قُلْ هُوَ اللّٰهُ أَحَدٌ (4 kata jelas; أَحَدٌ dipisah karena Alif & Dal).."
+    },
+    {
+      "id": "btq-b4-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Panduan Menyalin Kata Kunci Surah Pendek",
+      "tabel": {
+        "judul": "Panduan Menyalin Kata Kunci Surah Pendek",
+        "kolom": [
+          "Lafal",
+          "Jumlah Kata",
+          "Hal yang Wajib Diperhatikan"
+        ],
+        "baris": [
+          [
+            "بِسْمِ اللّٰهِ",
+            "2 kata",
+            "Tiga gigi Sin pada بِسْمِ & tasydid pada اللّٰهُ"
+          ],
+          [
+            "قُلْ هُوَ اللّٰهُ أَحَدٌ",
+            "4 kata",
+            "Harakat dammah pada قُلْ, Wau di هُوَ tidak menyambung ke kiri"
+          ],
+          [
+            "إِذَا جَاءَ نَصْرُ اللّٰهِ",
+            "4 kata",
+            "Hamzah bawah di إِذَا, Alif pemisah sebelum ء pada جَاءَ"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Panduan Menyalin Kata Kunci Surah Pendek\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Jumlah Kata\" antara baris pertama (\"بِسْمِ اللّٰهِ\") dan baris terakhir (\"إِذَا جَاءَ نَصْرُ اللّٰهِ\")!",
+      "jawaban": "(a) Terdapat 3 baris data pada tabel. (b) Pada \"بِسْمِ اللّٰهِ\", keterangannya adalah \"2 kata\", sedangkan pada \"إِذَا جَاءَ نَصْرُ اللّٰهِ\" keterangannya adalah \"4 kata\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Lafal, Jumlah Kata, Hal yang Wajib Diperhatikan), menghitung jumlah baris (3 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "btq-b4-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)",
+      "bacaan": {
+        "judul": "Empat Langkah Menyalin Ayat Tanpa Salah Titik",
+        "teks": "Saat menyalin Q.S. Al-Ikhlas (\"Qul huwallaahu ahad\") atau Basmalah, ikuti 4 urutan praktis: (1) Tulis kerangka huruf satu kata penuh dari kanan ke kiri terlebih dahulu; (2) Pasang titik-titik huruf dengan teliti (jangan tertukar 1, 2, atau 3 titik); (3) Beri harakat di atas atau bawah huruf tepat di posisinya; (4) Beri tanda nomor akhir ayat di ujung kiri."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Urutan menulis Arab yang rapi: tulis kerangka kata → pasang titik huruf → pasang harakat. Langkah nyata: Menyalin Basmalah: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ (terdiri dari 4 kata yang dipisah rapi).",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Menulis Per Kata dan Merangkai Ayat Pendek (Q.S. Al-Ikhlas & An-Nasr)\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

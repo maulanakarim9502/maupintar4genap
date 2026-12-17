@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik mempraktikkan tata krama berbahasa krama serta mengenali tembung lingga dan tembung andhahan (wuwuhan) bertema panganan sehat."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+      "penerbit": "Portal Basa Jawa Timur & Ringkasan Materi Siswa (Ruangguru/Zenius)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -88,6 +87,23 @@
       "latihanSingkat": {
         "pertanyaan": "Tembung \"panganan\" asale saka tembung lingga \"pangan\". Wuwuhan \"-an\" ing mburi diarani apa?",
         "jawaban": "Diarani panambang (akhiran)."
+      }
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+      "paragraf": [
+        "Untuk memahami Tata Krama, Panganan Sehat, lan Tembung Wuwuhan secara luas dan langsung ke intinya, kenali kata kunci utamanya: Nuwun sewu (permisi / mohon maaf sebelum bertanya atau lewat); Matur nuwun (terima kasih); Tembung Lingga (tembung asli sing durung owah utawa durung oleh wuwuhan (kata dasar)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\" Selain itu, Izin guru menyang toilet: \"Nuwun sewu, Bu Guru, kula nyuwun izin badhe dhateng wingking.\" Wawasan tambahan: Istilah \"dhateng wingking\" (ke belakang) dipakai sebagai ungkapan halus dan sopan saat izin ke kamar mandi, dene \"panganan sehat\" khas Sidoarjo akeh sing ngandhut protein iwak bandeng lan kupang!"
+      ],
+      "poin": [
+        "Pamit sekolah: \"Kula nyuwun pamit badhe bidhal sekolah.\" lan liwat: \"Nuwun sewu, ndherek langkung.\"",
+        "Minta maaf: \"Kula nyuwun pangapunten.\" lan terima kasih: \"Matur nuwun sanget.\"",
+        "Tembung lingga yaiku tembung asli sing durung entuk wuwuhan (tuladha: pangan, goreng, ombe).",
+        "Tembung andhahan yaiku tembung sing wis owah amarga entuk wuwuhan (tuladha: panganan, nggoreng)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"Nuwun sewu\" dalam materi Tata Krama, Panganan Sehat, lan Tembung Wuwuhan!",
+        "jawaban": "Nuwun sewu adalah permisi / mohon maaf sebelum bertanya atau lewat. Contoh: Nuwun sewu, Bu, kula badhe tanglet."
       }
     }
   ],
@@ -839,14 +855,18 @@
     {
       "id": "bahasa-jawa-b8-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Kepriye carane matur izin menyang toilet marang guru nganggo basa Jawa alus?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Tata Krama, Panganan Sehat, lan Tembung Wuwuhan\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Tata Krama, Panganan Sehat, lan Tembung Wuwuhan, misalnya: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\"",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Ngetrapake tata krama yaiku nggabungake basa krama alus karo solah bawa sopan (pamit, nyuwun tulung, matur nuwun). Dene ing Tantri Basa Wulangan Panganan lan Gizi, siswa uga sinau tembung lingga (kata dasar) kang owah dadi tembung andhahan (kata berimbuhan) amarga entuk wuwuhan (ater-ater, seselan, lan panambang). Contoh penerapan: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\"",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+        "teks": "Ngetrapake tata krama yaiku nggabungake basa krama alus karo solah bawa sopan (pamit, nyuwun tulung, matur nuwun). Dene ing Tantri Basa Wulangan Panganan lan Gizi, siswa uga sinau tembung lingga (kata dasar) kang owah dadi tembung andhahan (kata berimbuhan) amarga entuk wuwuhan (ater-ater, seselan, lan panambang). Contohnya dalam keseharian: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\" Wawasan tambahan: Istilah \"dhateng wingking\" (ke belakang) dipakai sebagai ungkapan halus dan sopan saat izin ke kamar mandi, dene \"panganan sehat\" khas Sidoarjo akeh sing ngandhut protein iwak bandeng lan kupang! Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\" Selain itu, izin guru menyang toilet: \"Nuwun sewu, Bu Guru, kula nyuwun izin badhe dhateng wingking.\" Istilah penting yang perlu diingat adalah \"Nuwun sewu\", yaitu permisi / mohon maaf sebelum bertanya atau lewat."
+      }
     },
     {
       "id": "bahasa-jawa-b8-s2-ur-10",
@@ -864,6 +884,75 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Tata Krama, Panganan Sehat, lan Tembung Wuwuhan, misalnya: Izin guru menyang toilet: \"Nuwun sewu, Bu Guru, kula nyuwun izin badhe dhateng wingking.\" dan Tembung lingga \"pangan\" + panambang \"-an\" → \"panganan\" (makanan bergizi kaya sega, bandeng, kupang)..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+    "teks": "Ngetrapake tata krama yaiku nggabungake basa krama alus karo solah bawa sopan (pamit, nyuwun tulung, matur nuwun). Dene ing Tantri Basa Wulangan Panganan lan Gizi, siswa uga sinau tembung lingga (kata dasar) kang owah dadi tembung andhahan (kata berimbuhan) amarga entuk wuwuhan (ater-ater, seselan, lan panambang). Contohnya dalam keseharian: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\"  Wawasan tambahan: Istilah \"dhateng wingking\" (ke belakang) dipakai sebagai ungkapan halus dan sopan saat izin ke kamar mandi, dene \"panganan sehat\" khas Sidoarjo akeh sing ngandhut protein iwak bandeng lan kupang!"
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-jawa-b8-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_aksara_jawa_budaya_1796989399474.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Tata Krama, Panganan Sehat, lan Tembung Wuwuhan tanpa teks",
+        "caption": "Amati ilustrasi materi \"Tata Krama, Panganan Sehat, lan Tembung Wuwuhan\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Tata Krama, Panganan Sehat, lan Tembung Wuwuhan\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\" Penerapan tersebut penting agar kita terbiasa menjalankan konsep Tata Krama, Panganan Sehat, lan Tembung Wuwuhan secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Menyusun kalimat pamit dan terima kasih yang sopan serta membedakan ater-ater, seselan, lan panambang pada tembung Jawa.), contoh nyatanya antara lain: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\" dan Izin guru menyang toilet: \"Nuwun sewu, Bu Guru, kula nyuwun izin badhe dhateng wingking.\"."
+    },
+    {
+      "id": "bahasa-jawa-b8-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Tata Krama Saben Dina lan Jinis Tembung Wuwuhan",
+      "tabel": {
+        "judul": "Tata Krama Saben Dina lan Jinis Tembung Wuwuhan",
+        "kolom": [
+          "Jinis / Kahanan",
+          "Tuladha Ukara / Tembung",
+          "Katerangan"
+        ],
+        "baris": [
+          [
+            "Pamit & Liwat Ngarep Wong Tuwa",
+            "Nuwun sewu, ndherek langkung / nyuwun pamit.",
+            "Diucapake kanthi ndhingkluk sithik lan sopan"
+          ],
+          [
+            "Ater-ater (Awalan)",
+            "nulis (n- + tulis), diolah (di- + olah)",
+            "Wuwuhan dipasang ing ngarep tembung lingga"
+          ],
+          [
+            "Seselan (Sisipan)",
+            "gumuyu (-um- + guyu), tinulis (-in- + tulis)",
+            "Wuwuhan diseselake ing tengah tembung"
+          ],
+          [
+            "Panambang (Akhiran)",
+            "panganan (pangan + -an), jupukna (jupuk + -na)",
+            "Wuwuhan dipasang ing pungkasaning tembung"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Tata Krama Saben Dina lan Jinis Tembung Wuwuhan\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"Tuladha Ukara / Tembung\" antara baris pertama (\"Pamit & Liwat Ngarep Wong Tuwa\") dan baris terakhir (\"Panambang (Akhiran)\")!",
+      "jawaban": "(a) Terdapat 4 baris data pada tabel. (b) Pada \"Pamit & Liwat Ngarep Wong Tuwa\", keterangannya adalah \"Nuwun sewu, ndherek langkung / nyuwun pamit.\", sedangkan pada \"Panambang (Akhiran)\" keterangannya adalah \"panganan (pangan + -an), jupukna (jupuk + -na)\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (Jinis / Kahanan, Tuladha Ukara / Tembung, Katerangan), menghitung jumlah baris (4 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-jawa-b8-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Tata Krama, Panganan Sehat, lan Tembung Wuwuhan",
+        "teks": "Ngetrapake tata krama yaiku nggabungake basa krama alus karo solah bawa sopan (pamit, nyuwun tulung, matur nuwun). Dene ing Tantri Basa Wulangan Panganan lan Gizi, siswa uga sinau tembung lingga (kata dasar) kang owah dadi tembung andhahan (kata berimbuhan) amarga entuk wuwuhan (ater-ater, seselan, lan panambang). Contohnya dalam keseharian: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\"  Wawasan tambahan: Istilah \"dhateng wingking\" (ke belakang) dipakai sebagai ungkapan halus dan sopan saat izin ke kamar mandi, dene \"panganan sehat\" khas Sidoarjo akeh sing ngandhut protein iwak bandeng lan kupang!"
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: Pamit sekolah: \"Kula nyuwun pamit badhe bidhal sekolah.\" lan liwat: \"Nuwun sewu, ndherek langkung.\" Langkah nyata: Pamit sekolah: \"Bu, Pak, kula nyuwun pamit badhe bidhal sekolah.\"",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Tata Krama, Panganan Sehat, lan Tembung Wuwuhan\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }

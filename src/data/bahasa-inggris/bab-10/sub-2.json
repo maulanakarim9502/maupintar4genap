@@ -7,7 +7,7 @@
   "subBabNo": 2,
   "subBabJudul": "Simple Present: I/You/We/They vs He/She/It",
   "verifikasi": true,
-  "modulPorong": "Disusun selaras dengan Buku Siswa SIBI/Kemendikbudristek, CP BSKAP 032/H/KR/2024, dan sistematika Modul Pendamping Siswa Sidoarjo (gaya Sigap Belajar/SIBER)",
+  "modulPorong": "Disusun selaras dengan Tujuan Pembelajaran (TP), Buku Siswa SIBI Kemendikbudristek, Modul Pendamping Siswa Sidoarjo (SIBER / Sigap Belajar), dan artikel pendukung pemahaman materi",
   "cp": [
     "Peserta didik menerapkan perubahan kata kerja dasar (+s/+es) pada kalimat kebiasaan."
   ],
@@ -25,19 +25,18 @@
       "url": "https://buku.kemdikbud.go.id"
     },
     {
-      "jenis": "regulasi",
-      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Fase B",
-      "penerbit": "Kemendikbudristek",
-      "tahun": 2024,
-      "halaman": "Fase B (Kelas III–IV)",
-      "url": "https://kurikulum.kemdikbud.go.id"
-    },
-    {
       "jenis": "modul-lokal",
       "judul": "Pola Modul Pendamping Siswa Kabupaten Sidoarjo / Kecamatan Porong (Gaya SIBER)",
       "penerbit": "MauPintar Bimbingan Belajar · Konteks KKG Sidoarjo",
       "tahun": 2025,
       "halaman": "Ringkasan Materi, Bacaan Panjang, Hafalkan, & Uji Kompetensi HOTS"
+    },
+    {
+      "jenis": "artikel",
+      "judul": "Artikel Pendukung Materi: Simple Present: I/You/We/They vs He/She/It",
+      "penerbit": "Artikel Edukasi Ramah Siswa (Ruangguru, Zenius & Portal Rumah Belajar)",
+      "tahun": 2025,
+      "halaman": "Penjelasan Inti To-The-Point, Tabel & Contoh Kontekstual"
     }
   ],
   "pemantik": [
@@ -83,6 +82,23 @@
       "paragraf": [
         "Tambahkan -es untuk kata kerja berakhiran -o, -ch, -sh, -s, atau -x (go → goes, wash → washes, brush → brushes, watch → watches). Khusus \"study\" (konsonan + y) menjadi \"studies\"."
       ]
+    },
+    {
+      "subjudul": "Wawasan Luas & Penerapan: Simple Present: I/You/We/They vs He/She/It",
+      "paragraf": [
+        "Untuk memahami Simple Present: I/You/We/They vs He/She/It secara luas dan langsung ke intinya, kenali kata kunci utamanya: He / She (dia laki-laki / Dia perempuan); They / We (mereka / Kami (jamak)); goes (bentuk He/She dari \"go\" (pergi)). Memahami istilah inti membuat kamu lebih cepat menangkap maksud soal cerita maupun bacaan.",
+        "Dalam kehidupan sehari-hari di sekolah maupun di lingkungan Sidoarjo, penerapan nyata terlihat saat i get up at 5 o’clock. → He gets up at 5 o’clock. Selain itu, They go to school together. → She goes to school by bike. Wawasan tambahan: Cara mudah menghafal subjek tanpa \"s\": Ayu Dewi (I, You, They, We) tidak suka \"es\"!"
+      ],
+      "poin": [
+        "I, You, We, They → kata kerja dasar (tanpa -s/-es).",
+        "He, She, It, 1 nama orang → kata kerja ditambah -s / -es.",
+        "go → goes; do → does; watch → watches; brush → brushes.",
+        "study → studies (y setelah konsonan berubah jadi ies)."
+      ],
+      "latihanSingkat": {
+        "pertanyaan": "Jelaskan dengan singkat apa yang dimaksud dengan \"He / She\" dalam materi Simple Present: I/You/We/They vs He/She/It!",
+        "jawaban": "He / She adalah dia laki-laki / Dia perempuan. Contoh: He always reads a book."
+      }
     }
   ],
   "tabel": {
@@ -903,14 +919,18 @@
     {
       "id": "bahasa-inggris-b10-s2-ur-09",
       "indikator": "Menuliskan kembali dan bernalar HOTS pada materi Simple Present: I/You/We/They vs He/She/It",
-      "soal": "[HOTS Penalaran] Jawablah pertanyaan pemantik ini disertai alasan logis: Mengapa \"I get up\" tidak pakai \"s\", sedangkan \"He gets up\" memakai \"s\"?",
+      "soal": "[HOTS Literasi & Penalaran] Bacalah teks \"Simple Present: I/You/We/They vs He/She/It\" di atas dengan cermat! Jelaskan gagasan pokok bacaan tersebut serta tuliskan satu cara penerapannya dalam kegiatan sehari-hari!",
       "hots": true,
-      "kognitif": "HOTS (C5)",
+      "kognitif": "HOTS (C4-C5)",
       "skor": 8,
       "barisJawaban": 4,
       "tulisKembali": false,
-      "kunci": "Jawaban bervariasi namun relevan dengan konsep Simple Present: I/You/We/They vs He/She/It, misalnya: I get up at 5 o’clock. → He gets up at 5 o’clock.",
-      "pedoman": "Skor 8 jika jawaban logis, sesuai materi, dan disertai alasan yang kuat."
+      "kunci": "Gagasan pokok: Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches). Contoh penerapan: I get up at 5 o’clock. → He gets up at 5 o’clock.",
+      "pedoman": "Skor 8 jika siswa menjelaskan gagasan pokok bacaan dengan tepat (4 poin) dan menuliskan penerapan nyatanya (4 poin).",
+      "bacaan": {
+        "judul": "Bacaan Literasi: Simple Present: I/You/We/They vs He/She/It",
+        "teks": "Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches). Tambahkan -es untuk kata kerja berakhiran -o, -ch, -sh, -s, atau -x (go → goes, wash → washes, brush → brushes, watch → watches). Contohnya dalam keseharian: I get up at 5 o’clock. → He gets up at 5 o’clock. Contoh penerapan nyata dalam keseharian siswa kelas IV antara lain: I get up at 5 o’clock. → He gets up at 5 o’clock. Selain itu, they go to school together. → She goes to school by bike. Istilah penting yang perlu diingat adalah \"He / She\", yaitu dia laki-laki / Dia perempuan."
+      }
     },
     {
       "id": "bahasa-inggris-b10-s2-ur-10",
@@ -928,6 +948,80 @@
       "tulisKembali": false,
       "kunci": "Siswa menjelaskan langkah nyata menerapkan Simple Present: I/You/We/They vs He/She/It, misalnya: They go to school together. → She goes to school by bike. dan We watch TV in the evening. → Aisyah watches TV in the evening..",
       "pedoman": "Skor 10 jika jawaban runtut, memberi solusi/langkah nyata, dan sesuai nilai positif kelas 4."
+    }
+  ],
+  "bacaanInti": {
+    "judul": "Wawasan Pintar: Simple Present: I/You/We/They vs He/She/It",
+    "teks": "Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches). Tambahkan -es untuk kata kerja berakhiran -o, -ch, -sh, -s, atau -x (go → goes, wash → washes, brush → brushes, watch → watches). Contohnya dalam keseharian: I get up at 5 o’clock. → He gets up at 5 o’clock."
+  },
+  "latihanMateri": [
+    {
+      "id": "bahasa-inggris-b10-s2-lm-1",
+      "tipe": "gambar",
+      "judul": "Amati Ilustrasi: Simple Present: I/You/We/They vs He/She/It",
+      "gambar": {
+        "file": "/src/assets/images/ilustrasi_inggris_aktivitas_1796989399247.jpg",
+        "alt": "Ilustrasi kartun ramah anak tentang Simple Present: I/You/We/They vs He/She/It tanpa teks",
+        "caption": "Amati ilustrasi materi \"Simple Present: I/You/We/They vs He/She/It\" berikut."
+      },
+      "pertanyaan": "Perhatikan ilustrasi di atas! Perilaku atau kegiatan positif apa yang mencerminkan pemahaman \"Simple Present: I/You/We/They vs He/She/It\" di sekolah atau di rumah, dan mengapa hal itu penting?",
+      "jawaban": "I get up at 5 o’clock. → He gets up at 5 o’clock. Penerapan tersebut penting agar kita terbiasa menjalankan konsep Simple Present: I/You/We/They vs He/She/It secara tepat.",
+      "pembahasan": "Sesuai ilustrasi dan tujuan pembelajaran (Memilih bentuk kata kerja yang benar untuk subjek I/You/We/They dan He/She/It.), contoh nyatanya antara lain: I get up at 5 o’clock. → He gets up at 5 o’clock. dan They go to school together. → She goes to school by bike.."
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-lm-2",
+      "tipe": "tabel",
+      "judul": "Analisis Tabel: Perubahan Kata Kerja untuk He / She / 1 Nama",
+      "tabel": {
+        "judul": "Perubahan Kata Kerja untuk He / She / 1 Nama",
+        "kolom": [
+          "I / You / We / They",
+          "He / She / It / 1 Nama",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "get up",
+            "gets up",
+            "bangun tidur"
+          ],
+          [
+            "go",
+            "goes",
+            "pergi"
+          ],
+          [
+            "brush / wash",
+            "brushes / washes",
+            "menggosok / mencuci"
+          ],
+          [
+            "study",
+            "studies",
+            "belajar"
+          ],
+          [
+            "have",
+            "has",
+            "makan / memiliki"
+          ]
+        ]
+      },
+      "pertanyaan": "Cermati tabel \"Perubahan Kata Kerja untuk He / She / 1 Nama\"! (a) Ada berapa baris data utama pada tabel tersebut? (b) Bandingkan keterangan \"He / She / It / 1 Nama\" antara baris pertama (\"get up\") dan baris terakhir (\"have\")!",
+      "jawaban": "(a) Terdapat 5 baris data pada tabel. (b) Pada \"get up\", keterangannya adalah \"gets up\", sedangkan pada \"have\" keterangannya adalah \"has\".",
+      "pembahasan": "Membaca tabel dimulai dari mengecek judul kolom (I / You / We / They, He / She / It / 1 Nama, Arti), menghitung jumlah baris (5 data), lalu membandingkan setiap baris secara teliti."
+    },
+    {
+      "id": "bahasa-inggris-b10-s2-lm-3",
+      "tipe": "bacaan",
+      "judul": "Pahami Bacaan: Simple Present: I/You/We/They vs He/She/It",
+      "bacaan": {
+        "judul": "Wawasan Pintar: Simple Present: I/You/We/They vs He/She/It",
+        "teks": "Pada kalimat kebiasaan (Simple Present Tense), jika subjeknya I, You, We, atau They, kata kerja tetap asli (get, go, watch). Jika subjeknya tunggal He, She, It, atau 1 nama orang, tambahkan -s atau -es (gets, goes, watches). Tambahkan -es untuk kata kerja berakhiran -o, -ch, -sh, -s, atau -x (go → goes, wash → washes, brush → brushes, watch → watches). Contohnya dalam keseharian: I get up at 5 o’clock. → He gets up at 5 o’clock."
+      },
+      "pertanyaan": "Bacalah teks di atas dengan cermat! Tuliskan gagasan utama bacaan tersebut serta satu langkah nyata yang dapat kamu praktikkan dari materi ini!",
+      "jawaban": "Gagasan utama: I, You, We, They → kata kerja dasar (tanpa -s/-es). Langkah nyata: I get up at 5 o’clock. → He gets up at 5 o’clock.",
+      "pembahasan": "Gagasan utama bacaan merangkum inti materi \"Simple Present: I/You/We/They vs He/She/It\", lalu dikaitkan dengan contoh praktik langsung di sekolah maupun di rumah."
     }
   ]
 }
